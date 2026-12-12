@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1242" height="422" viewBox="0 0 1242 422" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">
+<!-- generado-por-motor/roadmap.py -->
+<title>Research, engineering and learning</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g fill="none" stroke="#000000" stroke-width="1">
+<path d="M344.0,205.5 H367.0 V57.0 H390.0"/>
+<path d="M344.0,205.5 H367.0 V156.0 H390.0"/>
+<path d="M344.0,205.5 H367.0 V178.0 H390.0"/>
+<path d="M344.0,205.5 H367.0 V266.0 H390.0"/>
+<path d="M344.0,205.5 H367.0 V354.0 H390.0"/>
+<path d="M740.0,57.0 H763.0 V24.0 H786.0"/>
+<path d="M740.0,57.0 H763.0 V46.0 H786.0"/>
+<path d="M740.0,57.0 H763.0 V68.0 H786.0"/>
+<path d="M740.0,57.0 H763.0 V90.0 H786.0"/>
+<path d="M630.8,156.0 H708.4 V112.0 H786.0"/>
+<path d="M630.8,156.0 H708.4 V134.0 H786.0"/>
+<path d="M630.8,156.0 H708.4 V156.0 H786.0"/>
+<path d="M630.8,156.0 H708.4 V178.0 H786.0"/>
+<path d="M630.8,156.0 H708.4 V200.0 H786.0"/>
+<path d="M580.4,266.0 H683.2 V222.0 H786.0"/>
+<path d="M580.4,266.0 H683.2 V244.0 H786.0"/>
+<path d="M580.4,266.0 H683.2 V266.0 H786.0"/>
+<path d="M580.4,266.0 H683.2 V288.0 H786.0"/>
+<path d="M580.4,266.0 H683.2 V310.0 H786.0"/>
+<path d="M706.4,354.0 H746.2 V332.0 H786.0"/>
+<path d="M706.4,354.0 H746.2 V354.0 H786.0"/>
+<path d="M706.4,354.0 H746.2 V376.0 H786.0"/>
+</g>
+<g data-id="investigacion-y-aprendizaje"><rect x="24.0" y="196.5" width="320.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="1.6"/><text x="31.0" y="209.5" font-size="15" font-weight="bold">Research, engineering and learning</text></g>
+<g data-id="metodo-cientifico-y-empirico"><rect x="390.0" y="48.0" width="350.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="397.0" y="61.0" font-size="14" font-weight="bold">Scientific method and empirical research</text></g>
+<g data-id="swe-18-4"><rect x="786.0" y="15.0" width="410.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="793.0" y="28.0" font-size="12" font-weight="normal">SWE 18.4  Empirical Methods and Experimental Techniques</text></g>
+<g data-id="swe-18-7"><rect x="786.0" y="37.0" width="165.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="793.0" y="50.0" font-size="12" font-weight="normal">SWE 18.7  Measurement</text></g>
+<g data-id="swe-18-9"><rect x="786.0" y="59.0" width="222.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="793.0" y="72.0" font-size="12" font-weight="normal">SWE 18.9  Root Cause Analysis</text></g>
+<g data-id="own-inv-01"><rect x="786.0" y="81.0" width="345.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="793.0" y="94.0" font-size="12" font-weight="normal">INV-01  Literature review and critical reading</text></g>
+<g data-id="ingenieria-como-disciplina"><rect x="390.0" y="147.0" width="240.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="397.0" y="160.0" font-size="14" font-weight="bold">Engineering as a discipline</text></g>
+<g data-id="swe-18-1"><rect x="786.0" y="103.0" width="251.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="793.0" y="116.0" font-size="12" font-weight="normal">SWE 18.1  The Engineering Process</text></g>
+<g data-id="swe-18-2"><rect x="786.0" y="125.0" width="215.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="793.0" y="138.0" font-size="12" font-weight="normal">SWE 18.2  Engineering Design</text></g>
+<g data-id="swe-18-3"><rect x="786.0" y="147.0" width="294.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="793.0" y="160.0" font-size="12" font-weight="normal">SWE 18.3  Abstraction and Encapsulation</text></g>
+<g data-id="swe-18-6"><rect x="786.0" y="169.0" width="352.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="793.0" y="182.0" font-size="12" font-weight="normal">SWE 18.6  Modeling, Simulation, and Prototyping</text></g>
+<g data-id="swe-18-8"><rect x="786.0" y="191.0" width="150.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="793.0" y="204.0" font-size="12" font-weight="normal">SWE 18.8  Standards</text></g>
+<g data-id="filosofia-de-la-ciencia"><rect x="390.0" y="169.0" width="291.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="397.0" y="182.0" font-size="14" font-weight="bold">Philosophy and history of science</text></g>
+<g data-id="aprender-a-aprender"><rect x="390.0" y="257.0" width="190.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="397.0" y="270.0" font-size="14" font-weight="bold">Learning how to learn</text></g>
+<g data-id="own-apr-01"><rect x="786.0" y="213.0" width="280.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="793.0" y="226.0" font-size="12" font-weight="normal">APR-01  Retrieval and spaced practice</text></g>
+<g data-id="own-apr-02"><rect x="786.0" y="235.0" width="201.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="793.0" y="248.0" font-size="12" font-weight="normal">APR-02  Deep understanding</text></g>
+<g data-id="own-apr-03"><rect x="786.0" y="257.0" width="410.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="793.0" y="270.0" font-size="12" font-weight="normal">APR-03  Guidance, cognitive load and productive failure</text></g>
+<g data-id="own-apr-04"><rect x="786.0" y="279.0" width="338.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="793.0" y="292.0" font-size="12" font-weight="normal">APR-04  Metacognition and deliberate practice</text></g>
+<g data-id="own-apr-05"><rect x="786.0" y="301.0" width="395.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="793.0" y="314.0" font-size="12" font-weight="normal">APR-05  Learning with AI without delegating reasoning</text></g>
+<g data-id="lectura-escritura-y-registro"><rect x="390.0" y="345.0" width="316.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="397.0" y="358.0" font-size="14" font-weight="bold">Reading, writing and keeping records</text></g>
+<g data-id="own-lec-01"><rect x="786.0" y="323.0" width="374.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="793.0" y="336.0" font-size="12" font-weight="normal">LEC-01  Reading papers and technical documentation</text></g>
+<g data-id="own-lec-02"><rect x="786.0" y="345.0" width="323.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="793.0" y="358.0" font-size="12" font-weight="normal">LEC-02  Writing to think and to communicate</text></g>
+<g data-id="own-lec-03"><rect x="786.0" y="367.0" width="395.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="793.0" y="380.0" font-size="12" font-weight="normal">LEC-03  Research notebook, error log and own diagrams</text></g>
+</svg>

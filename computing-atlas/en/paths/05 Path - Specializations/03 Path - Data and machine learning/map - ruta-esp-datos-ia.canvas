@@ -1,0 +1,75 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "e177c6aaa2207772",
+   "type": "file",
+   "file": "paths/05 Path - Specializations/03 Path - Data and machine learning/Path - Data and machine learning.md",
+   "x": 38,
+   "y": 138,
+   "width": 507,
+   "height": 50
+  },
+  {
+   "id": "f77025a8e9e1562e",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/05 Probability and statistics/MSF-Statistics - Statistics.md",
+   "x": 652,
+   "y": 72,
+   "width": 386,
+   "height": 50
+  },
+  {
+   "id": "26c4461cd3e6142b",
+   "type": "file",
+   "file": "knowledge/03 Computer science/12 Artificial intelligence/AI-Introduction - Fundamental Issues.md",
+   "x": 652,
+   "y": 138,
+   "width": 499,
+   "height": 50
+  },
+  {
+   "id": "7461598b39f7fd59",
+   "type": "file",
+   "file": "knowledge/03 Computer science/12 Artificial intelligence/AI-ML - Machine Learning.md",
+   "x": 652,
+   "y": 204,
+   "width": 348,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "3b5532ae183ab18b",
+   "fromNode": "e177c6aaa2207772",
+   "fromSide": "right",
+   "toNode": "f77025a8e9e1562e",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "c1d6cedc7d550a80",
+   "fromNode": "e177c6aaa2207772",
+   "fromSide": "right",
+   "toNode": "26c4461cd3e6142b",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4b96d28442c9b493",
+   "fromNode": "e177c6aaa2207772",
+   "fromSide": "right",
+   "toNode": "7461598b39f7fd59",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

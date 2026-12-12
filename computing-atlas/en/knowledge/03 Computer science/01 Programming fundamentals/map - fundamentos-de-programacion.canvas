@@ -1,0 +1,92 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "e0b6688690ca8020",
+   "type": "file",
+   "file": "knowledge/03 Computer science/01 Programming fundamentals/Programming fundamentals.md",
+   "x": 38,
+   "y": 171,
+   "width": 345,
+   "height": 50
+  },
+  {
+   "id": "af2dda4a1861fe8d",
+   "type": "file",
+   "file": "knowledge/03 Computer science/01 Programming fundamentals/SDF-Fundamentals - Fundamental Programming Concepts and Practices.md",
+   "x": 480,
+   "y": 72,
+   "width": 827,
+   "height": 50
+  },
+  {
+   "id": "f843267017fde8bd",
+   "type": "file",
+   "file": "knowledge/03 Computer science/01 Programming fundamentals/SDF-Algorithms - Algorithms.md",
+   "x": 480,
+   "y": 138,
+   "width": 348,
+   "height": 50
+  },
+  {
+   "id": "584ef312d62fadf4",
+   "type": "file",
+   "file": "knowledge/03 Computer science/01 Programming fundamentals/SDF-Practices - Software Development Practices.md",
+   "x": 480,
+   "y": 204,
+   "width": 588,
+   "height": 50
+  },
+  {
+   "id": "5241e8569b1a62e4",
+   "type": "file",
+   "file": "knowledge/03 Computer science/01 Programming fundamentals/SDF-SEP - Society, Ethics, and the Profession.md",
+   "x": 480,
+   "y": 270,
+   "width": 575,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "dfa9a2205397581d",
+   "fromNode": "e0b6688690ca8020",
+   "fromSide": "right",
+   "toNode": "af2dda4a1861fe8d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "5524642c880fc29f",
+   "fromNode": "e0b6688690ca8020",
+   "fromSide": "right",
+   "toNode": "f843267017fde8bd",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "3df96c3f2d3333cb",
+   "fromNode": "e0b6688690ca8020",
+   "fromSide": "right",
+   "toNode": "584ef312d62fadf4",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "a5dc02d4aa6682b5",
+   "fromNode": "e0b6688690ca8020",
+   "fromSide": "right",
+   "toNode": "5241e8569b1a62e4",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

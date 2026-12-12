@@ -1,0 +1,16 @@
+{
+ "nombre": "Computing Atlas",
+ "idioma": "en",
+ "carpetas": {
+  "base": "knowledge",
+  "rutas": "paths",
+  "mapas": "maps",
+  "biblioteca": "library",
+  "trabajo": "work",
+  "sistema": "system",
+  "metodo": "method",
+  "plantillas": "templates",
+  "actualidad": "news"
+ },
+ "subtitulo_mapa": "Root: OECD FORD fields. Deep: mathematics, computer science, software engineering; basic: physics and electronics, history, learning; skeleton (dashed border): areas still to be developed. Dashed unit = not verbatim from a source."
+}

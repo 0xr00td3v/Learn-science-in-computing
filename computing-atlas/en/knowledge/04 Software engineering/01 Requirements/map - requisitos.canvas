@@ -1,0 +1,160 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "696f84fec1da5bd0",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/01 Requirements/Requirements.md",
+   "x": 38,
+   "y": 303,
+   "width": 183,
+   "height": 50
+  },
+  {
+   "id": "783bb5d24d98fbcf",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/01 Requirements/SWE 1.1 - Software Requirements Fundamentals.md",
+   "x": 307,
+   "y": 72,
+   "width": 562,
+   "height": 50
+  },
+  {
+   "id": "d0e0038b9ca43a3a",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/01 Requirements/SWE 1.2 - Requirements Elicitation.md",
+   "x": 307,
+   "y": 138,
+   "width": 436,
+   "height": 50
+  },
+  {
+   "id": "233d037b62b5dfa5",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/01 Requirements/SWE 1.3 - Requirements Analysis.md",
+   "x": 307,
+   "y": 204,
+   "width": 399,
+   "height": 50
+  },
+  {
+   "id": "07d1e31b8cf3dee6",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/01 Requirements/SWE 1.4 - Requirements Specification.md",
+   "x": 307,
+   "y": 270,
+   "width": 462,
+   "height": 50
+  },
+  {
+   "id": "c8fb9bca1bec0b1d",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/01 Requirements/SWE 1.5 - Requirements Validation.md",
+   "x": 307,
+   "y": 336,
+   "width": 424,
+   "height": 50
+  },
+  {
+   "id": "cb78abc93de701c3",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/01 Requirements/SWE 1.6 - Requirements Management Activities.md",
+   "x": 307,
+   "y": 402,
+   "width": 562,
+   "height": 50
+  },
+  {
+   "id": "38fdb105dcda0720",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/01 Requirements/SWE 1.7 - Practical Considerations.md",
+   "x": 307,
+   "y": 468,
+   "width": 436,
+   "height": 50
+  },
+  {
+   "id": "fbe28d412ec06c00",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/01 Requirements/SWE 1.8 - Software Requirements Tools.md",
+   "x": 307,
+   "y": 534,
+   "width": 474,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "5525341279bcb04e",
+   "fromNode": "696f84fec1da5bd0",
+   "fromSide": "right",
+   "toNode": "783bb5d24d98fbcf",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "de2a5d3aba2caf33",
+   "fromNode": "696f84fec1da5bd0",
+   "fromSide": "right",
+   "toNode": "d0e0038b9ca43a3a",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "8a8c17c25b8e75df",
+   "fromNode": "696f84fec1da5bd0",
+   "fromSide": "right",
+   "toNode": "233d037b62b5dfa5",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "15fef5aa3cc250a0",
+   "fromNode": "696f84fec1da5bd0",
+   "fromSide": "right",
+   "toNode": "07d1e31b8cf3dee6",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "fd1a44e73b0ac225",
+   "fromNode": "696f84fec1da5bd0",
+   "fromSide": "right",
+   "toNode": "c8fb9bca1bec0b1d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9ffbd8ebc8be04fc",
+   "fromNode": "696f84fec1da5bd0",
+   "fromSide": "right",
+   "toNode": "cb78abc93de701c3",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "35106912b9d20a21",
+   "fromNode": "696f84fec1da5bd0",
+   "fromSide": "right",
+   "toNode": "38fdb105dcda0720",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "bc07bbf2a1d4cab4",
+   "fromNode": "696f84fec1da5bd0",
+   "fromSide": "right",
+   "toNode": "fbe28d412ec06c00",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

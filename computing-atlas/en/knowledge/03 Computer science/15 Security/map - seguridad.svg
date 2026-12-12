@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2312" height="1808" viewBox="0 0 2312 1808" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">
+<!-- generado-por-motor/roadmap.py -->
+<title>Security</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g fill="none" stroke="#000000" stroke-width="1">
+<path d="M110.0,937.0 H133.0 V189.0 H156.0"/>
+<path d="M110.0,937.0 H133.0 V552.0 H156.0"/>
+<path d="M110.0,937.0 H133.0 V904.0 H156.0"/>
+<path d="M110.0,937.0 H133.0 V1190.0 H156.0"/>
+<path d="M110.0,937.0 H133.0 V1388.0 H156.0"/>
+<path d="M110.0,937.0 H133.0 V1531.0 H156.0"/>
+<path d="M110.0,937.0 H133.0 V1685.0 H156.0"/>
+<path d="M489.2,189.0 H600.4 V24.0 H711.6"/>
+<path d="M489.2,189.0 H600.4 V46.0 H711.6"/>
+<path d="M489.2,189.0 H600.4 V68.0 H711.6"/>
+<path d="M489.2,189.0 H600.4 V90.0 H711.6"/>
+<path d="M489.2,189.0 H600.4 V112.0 H711.6"/>
+<path d="M489.2,189.0 H600.4 V134.0 H711.6"/>
+<path d="M489.2,189.0 H600.4 V156.0 H711.6"/>
+<path d="M489.2,189.0 H600.4 V178.0 H711.6"/>
+<path d="M489.2,189.0 H600.4 V200.0 H711.6"/>
+<path d="M489.2,189.0 H600.4 V222.0 H711.6"/>
+<path d="M489.2,189.0 H600.4 V244.0 H711.6"/>
+<path d="M489.2,189.0 H600.4 V266.0 H711.6"/>
+<path d="M489.2,189.0 H600.4 V288.0 H711.6"/>
+<path d="M489.2,189.0 H600.4 V310.0 H711.6"/>
+<path d="M489.2,189.0 H600.4 V332.0 H711.6"/>
+<path d="M489.2,189.0 H600.4 V354.0 H711.6"/>
+<path d="M380.0,552.0 H545.8 V376.0 H711.6"/>
+<path d="M380.0,552.0 H545.8 V398.0 H711.6"/>
+<path d="M380.0,552.0 H545.8 V420.0 H711.6"/>
+<path d="M380.0,552.0 H545.8 V442.0 H711.6"/>
+<path d="M380.0,552.0 H545.8 V464.0 H711.6"/>
+<path d="M380.0,552.0 H545.8 V486.0 H711.6"/>
+<path d="M380.0,552.0 H545.8 V508.0 H711.6"/>
+<path d="M380.0,552.0 H545.8 V530.0 H711.6"/>
+<path d="M380.0,552.0 H545.8 V552.0 H711.6"/>
+<path d="M380.0,552.0 H545.8 V574.0 H711.6"/>
+<path d="M380.0,552.0 H545.8 V596.0 H711.6"/>
+<path d="M380.0,552.0 H545.8 V618.0 H711.6"/>
+<path d="M380.0,552.0 H545.8 V640.0 H711.6"/>
+<path d="M380.0,552.0 H545.8 V662.0 H711.6"/>
+<path d="M380.0,552.0 H545.8 V684.0 H711.6"/>
+<path d="M380.0,552.0 H545.8 V706.0 H711.6"/>
+<path d="M380.0,552.0 H545.8 V728.0 H711.6"/>
+<path d="M371.6,904.0 H541.6 V750.0 H711.6"/>
+<path d="M371.6,904.0 H541.6 V772.0 H711.6"/>
+<path d="M371.6,904.0 H541.6 V794.0 H711.6"/>
+<path d="M371.6,904.0 H541.6 V816.0 H711.6"/>
+<path d="M371.6,904.0 H541.6 V838.0 H711.6"/>
+<path d="M371.6,904.0 H541.6 V860.0 H711.6"/>
+<path d="M371.6,904.0 H541.6 V882.0 H711.6"/>
+<path d="M371.6,904.0 H541.6 V904.0 H711.6"/>
+<path d="M371.6,904.0 H541.6 V926.0 H711.6"/>
+<path d="M371.6,904.0 H541.6 V948.0 H711.6"/>
+<path d="M371.6,904.0 H541.6 V970.0 H711.6"/>
+<path d="M371.6,904.0 H541.6 V992.0 H711.6"/>
+<path d="M371.6,904.0 H541.6 V1014.0 H711.6"/>
+<path d="M371.6,904.0 H541.6 V1036.0 H711.6"/>
+<path d="M371.6,904.0 H541.6 V1058.0 H711.6"/>
+<path d="M665.6,1190.0 H688.6 V1080.0 H711.6"/>
+<path d="M665.6,1190.0 H688.6 V1102.0 H711.6"/>
+<path d="M665.6,1190.0 H688.6 V1124.0 H711.6"/>
+<path d="M665.6,1190.0 H688.6 V1146.0 H711.6"/>
+<path d="M665.6,1190.0 H688.6 V1168.0 H711.6"/>
+<path d="M665.6,1190.0 H688.6 V1190.0 H711.6"/>
+<path d="M665.6,1190.0 H688.6 V1212.0 H711.6"/>
+<path d="M665.6,1190.0 H688.6 V1234.0 H711.6"/>
+<path d="M665.6,1190.0 H688.6 V1256.0 H711.6"/>
+<path d="M665.6,1190.0 H688.6 V1278.0 H711.6"/>
+<path d="M665.6,1190.0 H688.6 V1300.0 H711.6"/>
+<path d="M438.8,1388.0 H575.2 V1322.0 H711.6"/>
+<path d="M438.8,1388.0 H575.2 V1344.0 H711.6"/>
+<path d="M438.8,1388.0 H575.2 V1366.0 H711.6"/>
+<path d="M438.8,1388.0 H575.2 V1388.0 H711.6"/>
+<path d="M438.8,1388.0 H575.2 V1410.0 H711.6"/>
+<path d="M438.8,1388.0 H575.2 V1432.0 H711.6"/>
+<path d="M438.8,1388.0 H575.2 V1454.0 H711.6"/>
+<path d="M464.0,1531.0 H587.8 V1476.0 H711.6"/>
+<path d="M464.0,1531.0 H587.8 V1498.0 H711.6"/>
+<path d="M464.0,1531.0 H587.8 V1520.0 H711.6"/>
+<path d="M464.0,1531.0 H587.8 V1542.0 H711.6"/>
+<path d="M464.0,1531.0 H587.8 V1564.0 H711.6"/>
+<path d="M464.0,1531.0 H587.8 V1586.0 H711.6"/>
+<path d="M539.6,1685.0 H625.6 V1608.0 H711.6"/>
+<path d="M539.6,1685.0 H625.6 V1630.0 H711.6"/>
+<path d="M539.6,1685.0 H625.6 V1652.0 H711.6"/>
+<path d="M539.6,1685.0 H625.6 V1674.0 H711.6"/>
+<path d="M539.6,1685.0 H625.6 V1696.0 H711.6"/>
+<path d="M539.6,1685.0 H625.6 V1718.0 H711.6"/>
+<path d="M539.6,1685.0 H625.6 V1740.0 H711.6"/>
+<path d="M539.6,1685.0 H625.6 V1762.0 H711.6"/>
+</g>
+<g data-id="seguridad"><rect x="24.0" y="928.0" width="86.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="31.0" y="941.0" font-size="15" font-weight="bold">Security</text></g>
+<g data-id="cs-sec-foundations"><rect x="156.0" y="180.0" width="333.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="163.0" y="193.0" font-size="14" font-weight="normal">SEC-Foundations  Foundational Security</text></g>
+<g data-id="cs-sec-foundations#t01"><text x="718.6" y="28.0" font-size="12" font-weight="normal" font-style="italic">Developing a security mindset incorporating crosscutting concepts: confidentiality, integrity, availability, risk assessment, systems thinking, adversarial thinking, human-centered</text></g>
+<g data-id="cs-sec-foundations#t02"><text x="718.6" y="50.0" font-size="12" font-weight="normal" font-style="italic">Basic concepts of authentication and authorization/access control</text></g>
+<g data-id="cs-sec-foundations#t03"><text x="718.6" y="72.0" font-size="12" font-weight="normal" font-style="italic">Vulnerabilities, threats, attack surfaces, and attack vectors</text></g>
+<g data-id="cs-sec-foundations#t04"><text x="718.6" y="94.0" font-size="12" font-weight="normal" font-style="italic">Denial of Service (DoS) and Distributed Denial of Service (DDoS)</text></g>
+<g data-id="cs-sec-foundations#t05"><text x="718.6" y="116.0" font-size="12" font-weight="normal" font-style="italic">Principles and practices of protection, e.g., least privilege, open design, fail-safe defaults, defense in depth, and zero trust; and how they can be implemented (See also: OS-Principles, OS-Protection</text></g>
+<g data-id="cs-sec-foundations#t06"><text x="718.6" y="138.0" font-size="12" font-weight="normal" font-style="italic">Optimization considerations between security, privacy, performance, and other design goals</text></g>
+<g data-id="cs-sec-foundations#t07"><text x="718.6" y="160.0" font-size="12" font-weight="normal" font-style="italic">Impact of AI on security and privacy: using AI to bolster defenses as well as address increased adversarial capabilities due to AI</text></g>
+<g data-id="cs-sec-foundations#t08"><text x="718.6" y="182.0" font-size="12" font-weight="normal" font-style="italic">Access control models (e.g., discretionary, mandatory, role-based, and attribute-based)</text></g>
+<g data-id="cs-sec-foundations#t09"><text x="718.6" y="204.0" font-size="12" font-weight="normal" font-style="italic">Security controls</text></g>
+<g data-id="cs-sec-foundations#t10"><text x="718.6" y="226.0" font-size="12" font-weight="normal" font-style="italic">Concepts of trust and trustworthiness</text></g>
+<g data-id="cs-sec-foundations#t11"><text x="718.6" y="248.0" font-size="12" font-weight="normal" font-style="italic">Applications of a security mindset: web, cloud, and mobile devices</text></g>
+<g data-id="cs-sec-foundations#t12"><text x="718.6" y="270.0" font-size="12" font-weight="normal" font-style="italic">Protecting embedded and cyber-physical systems</text></g>
+<g data-id="cs-sec-foundations#t13"><text x="718.6" y="292.0" font-size="12" font-weight="normal" font-style="italic">Principles of usable security and human-centered computing</text></g>
+<g data-id="cs-sec-foundations#t14"><text x="718.6" y="314.0" font-size="12" font-weight="normal" font-style="italic">Security and trust in AI/machine learning systems, e.g., fit for purpose, ethical operating boundaries, authoritative knowledge sources, verified training data</text></g>
+<g data-id="cs-sec-foundations#t15"><text x="718.6" y="336.0" font-size="12" font-weight="normal" font-style="italic">Security risks in building and operating AI/machine learning systems (e.g., algorithm bias, knowledge corpus bias, training corpus bias, copyright violation) (See</text></g>
+<g data-id="cs-sec-foundations#t16"><text x="718.6" y="358.0" font-size="12" font-weight="normal" font-style="italic">Hardware considerations in security, e.g., principles of secure hardware, secure processor architectures, cryptographic acceleration, compartmentalization, software-hardware interaction</text></g>
+<g data-id="cs-sec-coding"><rect x="156.0" y="543.0" width="224.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="163.0" y="556.0" font-size="14" font-weight="normal">SEC-Coding  Secure Coding</text></g>
+<g data-id="cs-sec-coding#t01"><text x="718.6" y="380.0" font-size="12" font-weight="normal" font-style="italic">Common vulnerabilities and weaknesses</text></g>
+<g data-id="cs-sec-coding#t02"><text x="718.6" y="402.0" font-size="12" font-weight="normal" font-style="italic">SQL injection and other injection attacks</text></g>
+<g data-id="cs-sec-coding#t03"><text x="718.6" y="424.0" font-size="12" font-weight="normal" font-style="italic">Cross-site scripting techniques and mitigations</text></g>
+<g data-id="cs-sec-coding#t04"><text x="718.6" y="446.0" font-size="12" font-weight="normal" font-style="italic">Input validation and data sanitization</text></g>
+<g data-id="cs-sec-coding#t05"><text x="718.6" y="468.0" font-size="12" font-weight="normal" font-style="italic">Type safety and type-safe languages</text></g>
+<g data-id="cs-sec-coding#t06"><text x="718.6" y="490.0" font-size="12" font-weight="normal" font-style="italic">Buffer overflows, stack smashing, and integer overflows</text></g>
+<g data-id="cs-sec-coding#t07"><text x="718.6" y="512.0" font-size="12" font-weight="normal" font-style="italic">Security issues due to race conditions</text></g>
+<g data-id="cs-sec-coding#t08"><text x="718.6" y="534.0" font-size="12" font-weight="normal" font-style="italic">Principles of noninterference and nondeducibility</text></g>
+<g data-id="cs-sec-coding#t09"><text x="718.6" y="556.0" font-size="12" font-weight="normal" font-style="italic">Preventing information flow attacks</text></g>
+<g data-id="cs-sec-coding#t10"><text x="718.6" y="578.0" font-size="12" font-weight="normal" font-style="italic">Offensive security techniques as a defense</text></g>
+<g data-id="cs-sec-coding#t11"><text x="718.6" y="600.0" font-size="12" font-weight="normal" font-style="italic">AI-assisted malware detection techniques</text></g>
+<g data-id="cs-sec-coding#t12"><text x="718.6" y="622.0" font-size="12" font-weight="normal" font-style="italic">Ransomware: creation, prevention, and mitigation</text></g>
+<g data-id="cs-sec-coding#t13"><text x="718.6" y="644.0" font-size="12" font-weight="normal" font-style="italic">Secure use of third-party components</text></g>
+<g data-id="cs-sec-coding#t14"><text x="718.6" y="666.0" font-size="12" font-weight="normal" font-style="italic">Malware: varieties, creation, reverse engineering, and defense against them</text></g>
+<g data-id="cs-sec-coding#t15"><text x="718.6" y="688.0" font-size="12" font-weight="normal" font-style="italic">Assurance: testing (including fuzzing and penetration testing), verification, and validation</text></g>
+<g data-id="cs-sec-coding#t16"><text x="718.6" y="710.0" font-size="12" font-weight="normal" font-style="italic">Static and dynamic analyses</text></g>
+<g data-id="cs-sec-coding#t17"><text x="718.6" y="732.0" font-size="12" font-weight="normal" font-style="italic">Secure compilers and secure code generation</text></g>
+<g data-id="cs-sec-crypto"><rect x="156.0" y="895.0" width="215.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="163.0" y="908.0" font-size="14" font-weight="normal">SEC-Crypto  Cryptography</text></g>
+<g data-id="cs-sec-crypto#t01"><text x="718.6" y="754.0" font-size="12" font-weight="normal" font-style="italic">Differences between algorithmic, applied, and mathematical views of cryptography</text></g>
+<g data-id="cs-sec-crypto#t02"><text x="718.6" y="776.0" font-size="12" font-weight="normal" font-style="italic">Mathematical preliminaries: modular arithmetic, Euclidean algorithm, probabilistic independence, linear algebra basics, number theory, finite fields, complexity, asymptotic analysis (See also: MSF-Discrete</text></g>
+<g data-id="cs-sec-crypto#t03"><text x="718.6" y="798.0" font-size="12" font-weight="normal" font-style="italic">Basic cryptography: symmetric key and public key cryptography</text></g>
+<g data-id="cs-sec-crypto#t04"><text x="718.6" y="820.0" font-size="12" font-weight="normal" font-style="italic">Basic cryptographic building blocks, including symmetric encryption, asymmetric encryption, hashing, and message authentication</text></g>
+<g data-id="cs-sec-crypto#t05"><text x="718.6" y="842.0" font-size="12" font-weight="normal" font-style="italic">Classical cryptosystems, such as shift, substitution, transposition ciphers, code books, and machines</text></g>
+<g data-id="cs-sec-crypto#t06"><text x="718.6" y="864.0" font-size="12" font-weight="normal" font-style="italic">Kerckhoff s principle and use of vetted libraries</text></g>
+<g data-id="cs-sec-crypto#t07"><text x="718.6" y="886.0" font-size="12" font-weight="normal" font-style="italic">Usage of cryptography in real-world applications, e.g., electronic cash, secure channels between clients and servers, secure electronic mail, entity authentication, device pairing, steganography, and voting systems</text></g>
+<g data-id="cs-sec-crypto#t08"><text x="718.6" y="908.0" font-size="12" font-weight="normal" font-style="italic">Additional mathematics: primality, factoring, and elliptic curve cryptography</text></g>
+<g data-id="cs-sec-crypto#t09"><text x="718.6" y="930.0" font-size="12" font-weight="normal" font-style="italic">Private-key cryptosystems: substitution-permutation networks, linear cryptanalysis, differential cryptanalysis, DES, and AES</text></g>
+<g data-id="cs-sec-crypto#t10"><text x="718.6" y="952.0" font-size="12" font-weight="normal" font-style="italic">Public-key cryptosystems: Diffie-Hellman and RSA</text></g>
+<g data-id="cs-sec-crypto#t11"><text x="718.6" y="974.0" font-size="12" font-weight="normal" font-style="italic">Data integrity and authentication: hashing, and digital signatures</text></g>
+<g data-id="cs-sec-crypto#t12"><text x="718.6" y="996.0" font-size="12" font-weight="normal" font-style="italic">Cryptographic protocols: challenge-response authentication, zero-knowledge protocols, commitment, oblivious transfer, secure two- or multi-party computation, hash</text></g>
+<g data-id="cs-sec-crypto#t13"><text x="718.6" y="1018.0" font-size="12" font-weight="normal" font-style="italic">Attacker capabilities: chosen-message attack (for signatures), birthday attacks, side channel attacks, and fault injection attacks</text></g>
+<g data-id="cs-sec-crypto#t14"><text x="718.6" y="1040.0" font-size="12" font-weight="normal" font-style="italic">Quantum cryptography; Post Quantum/Quantum resistant cryptography</text></g>
+<g data-id="cs-sec-crypto#t15"><text x="718.6" y="1062.0" font-size="12" font-weight="normal" font-style="italic">Blockchain and cryptocurrencies</text></g>
+<g data-id="cs-sec-engineering"><rect x="156.0" y="1181.0" width="509.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="163.0" y="1194.0" font-size="14" font-weight="normal">SEC-Engineering  Security Analysis, Design, and Engineering</text></g>
+<g data-id="cs-sec-engineering#t01"><text x="718.6" y="1084.0" font-size="12" font-weight="normal" font-style="italic">Security engineering goals: building systems that remain dependable despite errors, accidents, or malicious adversaries (See also: SE-Construction, SE-Validation</text></g>
+<g data-id="cs-sec-engineering#t02"><text x="718.6" y="1106.0" font-size="12" font-weight="normal" font-style="italic">Privacy engineering goals: building systems that design, implement, and deploy privacy features and controls</text></g>
+<g data-id="cs-sec-engineering#t03"><text x="718.6" y="1128.0" font-size="12" font-weight="normal" font-style="italic">Problem analysis and situational analysis to address system security</text></g>
+<g data-id="cs-sec-engineering#t04"><text x="718.6" y="1150.0" font-size="12" font-weight="normal" font-style="italic">Engineering tradeoff analysis based on time, cost, risk tolerance, risk acceptance, return on investment, and so on</text></g>
+<g data-id="cs-sec-engineering#t05"><text x="718.6" y="1172.0" font-size="12" font-weight="normal" font-style="italic">Security design and engineering, including functional requirements, security subsystems, information protection, security testing, security assessment, and evaluation (See also: PDC-Evaluation</text></g>
+<g data-id="cs-sec-engineering#t06"><text x="718.6" y="1194.0" font-size="12" font-weight="normal" font-style="italic">Security analysis, covering security requirements analysis; security controls analysis; threat analysis; and vulnerability analysis</text></g>
+<g data-id="cs-sec-engineering#t07"><text x="718.6" y="1216.0" font-size="12" font-weight="normal" font-style="italic">Security attack domains and attack surfaces, e.g., communications and networking, hardware, physical, social engineering, software, and supply chain</text></g>
+<g data-id="cs-sec-engineering#t08"><text x="718.6" y="1238.0" font-size="12" font-weight="normal" font-style="italic">Security attack modes, techniques, and tactics, e.g., authentication abuse; brute force; buffer manipulation; code injection; content insertion; denial of service; eavesdropping; function bypass; impersonation</text></g>
+<g data-id="cs-sec-engineering#t09"><text x="718.6" y="1260.0" font-size="12" font-weight="normal" font-style="italic">Attestation of software products with respect to their specification and adaptiveness</text></g>
+<g data-id="cs-sec-engineering#t10"><text x="718.6" y="1282.0" font-size="12" font-weight="normal" font-style="italic">Design and development of cyber-physical systems</text></g>
+<g data-id="cs-sec-engineering#t11"><text x="718.6" y="1304.0" font-size="12" font-weight="normal" font-style="italic">Considerations for trustworthy computing, e.g., tamper resistant packaging, trusted boot, trusted kernel, hardware root of trust, software signing and verification</text></g>
+<g data-id="cs-sec-forensics"><rect x="156.0" y="1379.0" width="282.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="163.0" y="1392.0" font-size="14" font-weight="normal">SEC-Forensics  Digital Forensics</text></g>
+<g data-id="cs-sec-forensics#t01"><text x="718.6" y="1326.0" font-size="12" font-weight="normal" font-style="italic">Basic principles and methodologies for digital forensics</text></g>
+<g data-id="cs-sec-forensics#t02"><text x="718.6" y="1348.0" font-size="12" font-weight="normal" font-style="italic">System design for forensics</text></g>
+<g data-id="cs-sec-forensics#t03"><text x="718.6" y="1370.0" font-size="12" font-weight="normal" font-style="italic">Forensics in different situations: operating systems, file systems, application forensics, web forensics, network forensics, mobile device forensics, use of database auditing</text></g>
+<g data-id="cs-sec-forensics#t04"><text x="718.6" y="1392.0" font-size="12" font-weight="normal" font-style="italic">Attacks on forensics and preventing such attacks</text></g>
+<g data-id="cs-sec-forensics#t05"><text x="718.6" y="1414.0" font-size="12" font-weight="normal" font-style="italic">Incident handling processes</text></g>
+<g data-id="cs-sec-forensics#t06"><text x="718.6" y="1436.0" font-size="12" font-weight="normal" font-style="italic">Rules of evidence general concepts and differences between jurisdictions</text></g>
+<g data-id="cs-sec-forensics#t07"><text x="718.6" y="1458.0" font-size="12" font-weight="normal" font-style="italic">Legal issues: digital evidence protection and management, chains of custody, reporting, serving as an expert witness</text></g>
+<g data-id="cs-sec-governance"><rect x="156.0" y="1522.0" width="308.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="163.0" y="1535.0" font-size="14" font-weight="normal">SEC-Governance  Security Governance</text></g>
+<g data-id="cs-sec-governance#t01"><text x="718.6" y="1480.0" font-size="12" font-weight="normal" font-style="italic">Protecting critical assets from threats</text></g>
+<g data-id="cs-sec-governance#t02"><text x="718.6" y="1502.0" font-size="12" font-weight="normal" font-style="italic">Security governance: organizational objectives and general risk assessment</text></g>
+<g data-id="cs-sec-governance#t03"><text x="718.6" y="1524.0" font-size="12" font-weight="normal" font-style="italic">Security management: achieve and maintain appropriate levels of confidentiality, integrity, availability, accountability, authenticity, and reliability</text></g>
+<g data-id="cs-sec-governance#t04"><text x="718.6" y="1546.0" font-size="12" font-weight="normal" font-style="italic">Security policy: organizational policies, issue-specific policies, system-specific policies</text></g>
+<g data-id="cs-sec-governance#t05"><text x="718.6" y="1568.0" font-size="12" font-weight="normal" font-style="italic">Approaches to identifying and mitigating risks to computing infrastructure</text></g>
+<g data-id="cs-sec-governance#t06"><text x="718.6" y="1590.0" font-size="12" font-weight="normal" font-style="italic">Data lifecycle management policies: data collection, backups, and retention; cloud storage and services; breach disclosure</text></g>
+<g data-id="cs-sec-sep"><rect x="156.0" y="1676.0" width="383.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="163.0" y="1689.0" font-size="14" font-weight="normal">SEC-SEP  Society, Ethics, and the Profession</text></g>
+<g data-id="cs-sec-sep#t01"><text x="718.6" y="1612.0" font-size="12" font-weight="normal" font-style="italic">Principles and practices of privacy</text></g>
+<g data-id="cs-sec-sep#t02"><text x="718.6" y="1634.0" font-size="12" font-weight="normal" font-style="italic">Societal impacts on breakdowns in security and privacy</text></g>
+<g data-id="cs-sec-sep#t03"><text x="718.6" y="1656.0" font-size="12" font-weight="normal" font-style="italic">Applicability of laws and regulations on security and privacy</text></g>
+<g data-id="cs-sec-sep#t04"><text x="718.6" y="1678.0" font-size="12" font-weight="normal" font-style="italic">Professional ethical considerations when designing secure systems and maintaining privacy; ethical hacking</text></g>
+<g data-id="cs-sec-sep#t05"><text x="718.6" y="1700.0" font-size="12" font-weight="normal" font-style="italic">Security by design</text></g>
+<g data-id="cs-sec-sep#t06"><text x="718.6" y="1722.0" font-size="12" font-weight="normal" font-style="italic">Privacy by design and privacy engineering</text></g>
+<g data-id="cs-sec-sep#t07"><text x="718.6" y="1744.0" font-size="12" font-weight="normal" font-style="italic">Security and privacy implications of malicious AI/machine learning actors, e.g., identifying deep fakes</text></g>
+<g data-id="cs-sec-sep#t08"><text x="718.6" y="1766.0" font-size="12" font-weight="normal" font-style="italic">Societal impacts of Internet of Things (IoT) devices and other emerging technologies on security and privacy</text></g>
+</svg>

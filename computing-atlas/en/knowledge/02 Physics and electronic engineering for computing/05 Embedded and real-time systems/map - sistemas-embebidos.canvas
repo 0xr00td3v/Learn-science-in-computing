@@ -1,0 +1,92 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "4e088ec181038596",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/05 Embedded and real-time systems/Embedded and real-time systems.md",
+   "x": 38,
+   "y": 171,
+   "width": 426,
+   "height": 50
+  },
+  {
+   "id": "416df41df5a95943",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/05 Embedded and real-time systems/SPD-Embedded - Embedded Platforms.md",
+   "x": 566,
+   "y": 72,
+   "width": 424,
+   "height": 50
+  },
+  {
+   "id": "fb48fa51391a79be",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/05 Embedded and real-time systems/SPD-Robot - Robot Platforms.md",
+   "x": 566,
+   "y": 138,
+   "width": 348,
+   "height": 50
+  },
+  {
+   "id": "dfa43d157d94f708",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/05 Embedded and real-time systems/EMB-01 - Microcontrollers and peripherals.md",
+   "x": 566,
+   "y": 204,
+   "width": 525,
+   "height": 50
+  },
+  {
+   "id": "8951bc1b16b3c0a2",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/05 Embedded and real-time systems/EMB-02 - Real-time operating systems.md",
+   "x": 566,
+   "y": 270,
+   "width": 462,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "6d6b92ad5ad3c58f",
+   "fromNode": "4e088ec181038596",
+   "fromSide": "right",
+   "toNode": "416df41df5a95943",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "0d86fd0fadfd2464",
+   "fromNode": "4e088ec181038596",
+   "fromSide": "right",
+   "toNode": "fb48fa51391a79be",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "358fbbb11b53c44c",
+   "fromNode": "4e088ec181038596",
+   "fromSide": "right",
+   "toNode": "dfa43d157d94f708",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "c73bb8c458d4f71f",
+   "fromNode": "4e088ec181038596",
+   "fromSide": "right",
+   "toNode": "8951bc1b16b3c0a2",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

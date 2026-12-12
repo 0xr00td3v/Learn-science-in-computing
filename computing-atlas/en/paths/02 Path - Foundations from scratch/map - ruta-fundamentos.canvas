@@ -1,0 +1,415 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "ab178b0df74cb0f3",
+   "type": "file",
+   "file": "paths/02 Path - Foundations from scratch/Path - Foundations from scratch.md",
+   "x": 38,
+   "y": 600,
+   "width": 345,
+   "height": 50
+  },
+  {
+   "id": "bd2b872c06e4587c",
+   "type": "file",
+   "file": "paths/02 Path - Foundations from scratch/01 Path - Numbers and algebraic language/Path - Numbers and algebraic language.md",
+   "x": 480,
+   "y": 105,
+   "width": 436,
+   "height": 50
+  },
+  {
+   "id": "81215b3823c2dc25",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-01 - Numbers and operations.md",
+   "x": 1194,
+   "y": 72,
+   "width": 399,
+   "height": 50
+  },
+  {
+   "id": "1edb8cd6b997a0eb",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-02 - Algebraic language and linear equations.md",
+   "x": 1194,
+   "y": 138,
+   "width": 582,
+   "height": 50
+  },
+  {
+   "id": "ba7de5c1624e31ed",
+   "type": "file",
+   "file": "paths/02 Path - Foundations from scratch/02 Path - First programs/Path - First programs.md",
+   "x": 480,
+   "y": 237,
+   "width": 235,
+   "height": 50
+  },
+  {
+   "id": "0bc50c99a95e566c",
+   "type": "file",
+   "file": "knowledge/03 Computer science/01 Programming fundamentals/SDF-Fundamentals - Fundamental Programming Concepts and Practices.md",
+   "x": 1194,
+   "y": 204,
+   "width": 766,
+   "height": 50
+  },
+  {
+   "id": "b8952aa49d41b2af",
+   "type": "file",
+   "file": "knowledge/03 Computer science/01 Programming fundamentals/SDF-Practices - Software Development Practices.md",
+   "x": 1194,
+   "y": 270,
+   "width": 561,
+   "height": 50
+  },
+  {
+   "id": "f16ce883ac3978db",
+   "type": "file",
+   "file": "paths/02 Path - Foundations from scratch/03 Path - Graphs, polynomials and quadratic equations/Path - Graphs, polynomials and quadratic equations.md",
+   "x": 480,
+   "y": 402,
+   "width": 600,
+   "height": 50
+  },
+  {
+   "id": "ec0ee9403d35ed9d",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-03 - Graphs and systems of linear equations.md",
+   "x": 1194,
+   "y": 336,
+   "width": 571,
+   "height": 50
+  },
+  {
+   "id": "8da2a3afb3f456b0",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-04 - Polynomials, factoring and rational expressions.md",
+   "x": 1194,
+   "y": 402,
+   "width": 669,
+   "height": 50
+  },
+  {
+   "id": "7a644100e030cdf2",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-05 - Roots and quadratic equations.md",
+   "x": 1194,
+   "y": 468,
+   "width": 474,
+   "height": 50
+  },
+  {
+   "id": "f0026b454228df2f",
+   "type": "file",
+   "file": "paths/02 Path - Foundations from scratch/04 Path - Programming with method/Path - Programming with method.md",
+   "x": 480,
+   "y": 600,
+   "width": 348,
+   "height": 50
+  },
+  {
+   "id": "8b973a7a3d085793",
+   "type": "file",
+   "file": "knowledge/03 Computer science/01 Programming fundamentals/SDF-Algorithms - Algorithms.md",
+   "x": 1194,
+   "y": 534,
+   "width": 355,
+   "height": 50
+  },
+  {
+   "id": "75ecc2a558f440d9",
+   "type": "file",
+   "file": "knowledge/03 Computer science/01 Programming fundamentals/SDF-Practices - Software Development Practices.md",
+   "x": 1194,
+   "y": 600,
+   "width": 561,
+   "height": 50
+  },
+  {
+   "id": "33cb85a25da30770",
+   "type": "file",
+   "file": "knowledge/03 Computer science/04 Programming paradigms and languages/FPL-OOP - Object-Oriented Programming.md",
+   "x": 1194,
+   "y": 666,
+   "width": 463,
+   "height": 50
+  },
+  {
+   "id": "36c50e2a11bbbc3a",
+   "type": "file",
+   "file": "paths/02 Path - Foundations from scratch/05 Path - Functions, exponentials and trigonometry/Path - Functions, exponentials and trigonometry.md",
+   "x": 480,
+   "y": 864,
+   "width": 562,
+   "height": 50
+  },
+  {
+   "id": "a7bd1f5cee108753",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-06 - Functions.md",
+   "x": 1194,
+   "y": 732,
+   "width": 258,
+   "height": 50
+  },
+  {
+   "id": "edaae73157f5895f",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-07 - Exponential and logarithmic functions.md",
+   "x": 1194,
+   "y": 798,
+   "width": 561,
+   "height": 50
+  },
+  {
+   "id": "4d5c8ec39c4e8f62",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-08 - Trigonometry.md",
+   "x": 1194,
+   "y": 864,
+   "width": 291,
+   "height": 50
+  },
+  {
+   "id": "7700a12e128c2b41",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-09 - Geometry and analytic geometry.md",
+   "x": 1194,
+   "y": 930,
+   "width": 485,
+   "height": 50
+  },
+  {
+   "id": "cb9cc6a75b290e04",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-10 - Sequences, counting and elementary probability.md",
+   "x": 1194,
+   "y": 996,
+   "width": 658,
+   "height": 50
+  },
+  {
+   "id": "668d34805b69386d",
+   "type": "file",
+   "file": "paths/02 Path - Foundations from scratch/06 Path - Reasoning and proving/Path - Reasoning and proving.md",
+   "x": 480,
+   "y": 1095,
+   "width": 323,
+   "height": 50
+  },
+  {
+   "id": "e91286a5096945d3",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/01 Logic and proof/SWE 17.1 - Basic Logic.md",
+   "x": 1194,
+   "y": 1062,
+   "width": 301,
+   "height": 50
+  },
+  {
+   "id": "0affcfacb29fcf4b",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/01 Logic and proof/SWE 17.2 - Proof Techniques.md",
+   "x": 1194,
+   "y": 1128,
+   "width": 355,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "955c700510421532",
+   "fromNode": "ab178b0df74cb0f3",
+   "fromSide": "right",
+   "toNode": "bd2b872c06e4587c",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "3c74c391e0b4f71e",
+   "fromNode": "ab178b0df74cb0f3",
+   "fromSide": "right",
+   "toNode": "ba7de5c1624e31ed",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "f883b2336b0115c9",
+   "fromNode": "ab178b0df74cb0f3",
+   "fromSide": "right",
+   "toNode": "f16ce883ac3978db",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "1c93905053353e3c",
+   "fromNode": "ab178b0df74cb0f3",
+   "fromSide": "right",
+   "toNode": "f0026b454228df2f",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7f6c0e30c7b2fcef",
+   "fromNode": "ab178b0df74cb0f3",
+   "fromSide": "right",
+   "toNode": "36c50e2a11bbbc3a",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "ab4e106daed02539",
+   "fromNode": "ab178b0df74cb0f3",
+   "fromSide": "right",
+   "toNode": "668d34805b69386d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "d31c14bb6fd24816",
+   "fromNode": "bd2b872c06e4587c",
+   "fromSide": "right",
+   "toNode": "81215b3823c2dc25",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7a1ac7d7c6f831bc",
+   "fromNode": "bd2b872c06e4587c",
+   "fromSide": "right",
+   "toNode": "1edb8cd6b997a0eb",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "543f11da11a5cf9f",
+   "fromNode": "ba7de5c1624e31ed",
+   "fromSide": "right",
+   "toNode": "0bc50c99a95e566c",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9142e044e5b51d9e",
+   "fromNode": "ba7de5c1624e31ed",
+   "fromSide": "right",
+   "toNode": "b8952aa49d41b2af",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7ea32c839bdea48a",
+   "fromNode": "f16ce883ac3978db",
+   "fromSide": "right",
+   "toNode": "ec0ee9403d35ed9d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "accf133ef1c10205",
+   "fromNode": "f16ce883ac3978db",
+   "fromSide": "right",
+   "toNode": "8da2a3afb3f456b0",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "11c846757642cd1d",
+   "fromNode": "f16ce883ac3978db",
+   "fromSide": "right",
+   "toNode": "7a644100e030cdf2",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9647c65d0b05533e",
+   "fromNode": "f0026b454228df2f",
+   "fromSide": "right",
+   "toNode": "8b973a7a3d085793",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "0b431fe8950f97b8",
+   "fromNode": "f0026b454228df2f",
+   "fromSide": "right",
+   "toNode": "75ecc2a558f440d9",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "577d2271ebe7aac4",
+   "fromNode": "f0026b454228df2f",
+   "fromSide": "right",
+   "toNode": "33cb85a25da30770",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "185d23e64a92f4d1",
+   "fromNode": "36c50e2a11bbbc3a",
+   "fromSide": "right",
+   "toNode": "a7bd1f5cee108753",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "a2cc133f036ec928",
+   "fromNode": "36c50e2a11bbbc3a",
+   "fromSide": "right",
+   "toNode": "edaae73157f5895f",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "d1de85f106e41600",
+   "fromNode": "36c50e2a11bbbc3a",
+   "fromSide": "right",
+   "toNode": "4d5c8ec39c4e8f62",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6ff9d4895eb1e1af",
+   "fromNode": "36c50e2a11bbbc3a",
+   "fromSide": "right",
+   "toNode": "7700a12e128c2b41",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "debbfbb3e91724d5",
+   "fromNode": "36c50e2a11bbbc3a",
+   "fromSide": "right",
+   "toNode": "cb9cc6a75b290e04",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "bb2788f4c425b915",
+   "fromNode": "668d34805b69386d",
+   "fromSide": "right",
+   "toNode": "e91286a5096945d3",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "43d2a9257a843e56",
+   "fromNode": "668d34805b69386d",
+   "fromSide": "right",
+   "toNode": "0affcfacb29fcf4b",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

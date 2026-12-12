@@ -1,0 +1,583 @@
+{
+ "titulo": "University Physics Volume 2",
+ "licencia": "Creative Commons Attribution-NonCommercial-ShareAlike License",
+ "licencia_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "url": "https://openstax.org/details/books/university-physics-volume-2",
+ "metodo": "archivo OpenStax /apps/archive/20260604.144757 7a0f9770-1c44-4acd-9920-1cd9a99f2a1e@d0ed34a",
+ "capitulos": [
+  {
+   "n": "1",
+   "t": "Temperature and Heat",
+   "secciones": [
+    {
+     "n": "1.1",
+     "t": "Temperature and Thermal Equilibrium",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/1-1-temperature-and-thermal-equilibrium"
+    },
+    {
+     "n": "1.2",
+     "t": "Thermometers and Temperature Scales",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/1-2-thermometers-and-temperature-scales"
+    },
+    {
+     "n": "1.3",
+     "t": "Thermal Expansion",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/1-3-thermal-expansion"
+    },
+    {
+     "n": "1.4",
+     "t": "Heat Transfer, Specific Heat, and Calorimetry",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry"
+    },
+    {
+     "n": "1.5",
+     "t": "Phase Changes",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes"
+    },
+    {
+     "n": "1.6",
+     "t": "Mechanisms of Heat Transfer",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer"
+    }
+   ]
+  },
+  {
+   "n": "2",
+   "t": "The Kinetic Theory of Gases",
+   "secciones": [
+    {
+     "n": "2.1",
+     "t": "Molecular Model of an Ideal Gas",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/2-1-molecular-model-of-an-ideal-gas"
+    },
+    {
+     "n": "2.2",
+     "t": "Pressure, Temperature, and RMS Speed",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/2-2-pressure-temperature-and-rms-speed"
+    },
+    {
+     "n": "2.3",
+     "t": "Heat Capacity and Equipartition of Energy",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/2-3-heat-capacity-and-equipartition-of-energy"
+    },
+    {
+     "n": "2.4",
+     "t": "Distribution of Molecular Speeds",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/2-4-distribution-of-molecular-speeds"
+    }
+   ]
+  },
+  {
+   "n": "3",
+   "t": "The First Law of Thermodynamics",
+   "secciones": [
+    {
+     "n": "3.1",
+     "t": "Thermodynamic Systems",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/3-1-thermodynamic-systems"
+    },
+    {
+     "n": "3.2",
+     "t": "Work, Heat, and Internal Energy",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/3-2-work-heat-and-internal-energy"
+    },
+    {
+     "n": "3.3",
+     "t": "First Law of Thermodynamics",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics"
+    },
+    {
+     "n": "3.4",
+     "t": "Thermodynamic Processes",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/3-4-thermodynamic-processes"
+    },
+    {
+     "n": "3.5",
+     "t": "Heat Capacities of an Ideal Gas",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/3-5-heat-capacities-of-an-ideal-gas"
+    },
+    {
+     "n": "3.6",
+     "t": "Adiabatic Processes for an Ideal Gas",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/3-6-adiabatic-processes-for-an-ideal-gas"
+    }
+   ]
+  },
+  {
+   "n": "4",
+   "t": "The Second Law of Thermodynamics",
+   "secciones": [
+    {
+     "n": "4.1",
+     "t": "Reversible and Irreversible Processes",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/4-1-reversible-and-irreversible-processes"
+    },
+    {
+     "n": "4.2",
+     "t": "Heat Engines",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/4-2-heat-engines"
+    },
+    {
+     "n": "4.3",
+     "t": "Refrigerators and Heat Pumps",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/4-3-refrigerators-and-heat-pumps"
+    },
+    {
+     "n": "4.4",
+     "t": "Statements of the Second Law of Thermodynamics",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/4-4-statements-of-the-second-law-of-thermodynamics"
+    },
+    {
+     "n": "4.5",
+     "t": "The Carnot Cycle",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/4-5-the-carnot-cycle"
+    },
+    {
+     "n": "4.6",
+     "t": "Entropy",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/4-6-entropy"
+    },
+    {
+     "n": "4.7",
+     "t": "Entropy on a Microscopic Scale",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/4-7-entropy-on-a-microscopic-scale"
+    }
+   ]
+  },
+  {
+   "n": "5",
+   "t": "Electric Charges and Fields",
+   "secciones": [
+    {
+     "n": "5.1",
+     "t": "Electric Charge",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/5-1-electric-charge"
+    },
+    {
+     "n": "5.2",
+     "t": "Conductors, Insulators, and Charging by Induction",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/5-2-conductors-insulators-and-charging-by-induction"
+    },
+    {
+     "n": "5.3",
+     "t": "Coulomb's Law",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/5-3-coulombs-law"
+    },
+    {
+     "n": "5.4",
+     "t": "Electric Field",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/5-4-electric-field"
+    },
+    {
+     "n": "5.5",
+     "t": "Calculating Electric Fields of Charge Distributions",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/5-5-calculating-electric-fields-of-charge-distributions"
+    },
+    {
+     "n": "5.6",
+     "t": "Electric Field Lines",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/5-6-electric-field-lines"
+    },
+    {
+     "n": "5.7",
+     "t": "Electric Dipoles",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/5-7-electric-dipoles"
+    }
+   ]
+  },
+  {
+   "n": "6",
+   "t": "Gauss's Law",
+   "secciones": [
+    {
+     "n": "6.1",
+     "t": "Electric Flux",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/6-1-electric-flux"
+    },
+    {
+     "n": "6.2",
+     "t": "Explaining Gauss’s Law",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/6-2-explaining-gausss-law"
+    },
+    {
+     "n": "6.3",
+     "t": "Applying Gauss’s Law",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/6-3-applying-gausss-law"
+    },
+    {
+     "n": "6.4",
+     "t": "Conductors in Electrostatic Equilibrium",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/6-4-conductors-in-electrostatic-equilibrium"
+    }
+   ]
+  },
+  {
+   "n": "7",
+   "t": "Electric Potential",
+   "secciones": [
+    {
+     "n": "7.1",
+     "t": "Electric Potential Energy",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/7-1-electric-potential-energy"
+    },
+    {
+     "n": "7.2",
+     "t": "Electric Potential and Potential Difference",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/7-2-electric-potential-and-potential-difference"
+    },
+    {
+     "n": "7.3",
+     "t": "Calculations of Electric Potential",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/7-3-calculations-of-electric-potential"
+    },
+    {
+     "n": "7.4",
+     "t": "Determining Field from Potential",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/7-4-determining-field-from-potential"
+    },
+    {
+     "n": "7.5",
+     "t": "Equipotential Surfaces and Conductors",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/7-5-equipotential-surfaces-and-conductors"
+    },
+    {
+     "n": "7.6",
+     "t": "Applications of Electrostatics",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/7-6-applications-of-electrostatics"
+    }
+   ]
+  },
+  {
+   "n": "8",
+   "t": "Capacitance",
+   "secciones": [
+    {
+     "n": "8.1",
+     "t": "Capacitors and Capacitance",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/8-1-capacitors-and-capacitance"
+    },
+    {
+     "n": "8.2",
+     "t": "Capacitors in Series and in Parallel",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/8-2-capacitors-in-series-and-in-parallel"
+    },
+    {
+     "n": "8.3",
+     "t": "Energy Stored in a Capacitor",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/8-3-energy-stored-in-a-capacitor"
+    },
+    {
+     "n": "8.4",
+     "t": "Capacitor with a Dielectric",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/8-4-capacitor-with-a-dielectric"
+    },
+    {
+     "n": "8.5",
+     "t": "Molecular Model of a Dielectric",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/8-5-molecular-model-of-a-dielectric"
+    }
+   ]
+  },
+  {
+   "n": "9",
+   "t": "Current and Resistance",
+   "secciones": [
+    {
+     "n": "9.1",
+     "t": "Electrical Current",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/9-1-electrical-current"
+    },
+    {
+     "n": "9.2",
+     "t": "Model of Conduction in Metals",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/9-2-model-of-conduction-in-metals"
+    },
+    {
+     "n": "9.3",
+     "t": "Resistivity and Resistance",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/9-3-resistivity-and-resistance"
+    },
+    {
+     "n": "9.4",
+     "t": "Ohm's Law",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/9-4-ohms-law"
+    },
+    {
+     "n": "9.5",
+     "t": "Electrical Energy and Power",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/9-5-electrical-energy-and-power"
+    },
+    {
+     "n": "9.6",
+     "t": "Superconductors",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/9-6-superconductors"
+    }
+   ]
+  },
+  {
+   "n": "10",
+   "t": "Direct-Current Circuits",
+   "secciones": [
+    {
+     "n": "10.1",
+     "t": "Electromotive Force",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/10-1-electromotive-force"
+    },
+    {
+     "n": "10.2",
+     "t": "Resistors in Series and Parallel",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel"
+    },
+    {
+     "n": "10.3",
+     "t": "Kirchhoff's Rules",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/10-3-kirchhoffs-rules"
+    },
+    {
+     "n": "10.4",
+     "t": "Electrical Measuring Instruments",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/10-4-electrical-measuring-instruments"
+    },
+    {
+     "n": "10.5",
+     "t": "RC Circuits",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/10-5-rc-circuits"
+    },
+    {
+     "n": "10.6",
+     "t": "Household Wiring and Electrical Safety",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/10-6-household-wiring-and-electrical-safety"
+    }
+   ]
+  },
+  {
+   "n": "11",
+   "t": "Magnetic Forces and Fields",
+   "secciones": [
+    {
+     "n": "11.1",
+     "t": "Magnetism and Its Historical Discoveries",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/11-1-magnetism-and-its-historical-discoveries"
+    },
+    {
+     "n": "11.2",
+     "t": "Magnetic Fields and Lines",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/11-2-magnetic-fields-and-lines"
+    },
+    {
+     "n": "11.3",
+     "t": "Motion of a Charged Particle in a Magnetic Field",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/11-3-motion-of-a-charged-particle-in-a-magnetic-field"
+    },
+    {
+     "n": "11.4",
+     "t": "Magnetic Force on a Current-Carrying Conductor",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/11-4-magnetic-force-on-a-current-carrying-conductor"
+    },
+    {
+     "n": "11.5",
+     "t": "Force and Torque on a Current Loop",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/11-5-force-and-torque-on-a-current-loop"
+    },
+    {
+     "n": "11.6",
+     "t": "The Hall Effect",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/11-6-the-hall-effect"
+    },
+    {
+     "n": "11.7",
+     "t": "Applications of Magnetic Forces and Fields",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/11-7-applications-of-magnetic-forces-and-fields"
+    }
+   ]
+  },
+  {
+   "n": "12",
+   "t": "Sources of Magnetic Fields",
+   "secciones": [
+    {
+     "n": "12.1",
+     "t": "The Biot-Savart Law",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/12-1-the-biot-savart-law"
+    },
+    {
+     "n": "12.2",
+     "t": "Magnetic Field Due to a Thin Straight Wire",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/12-2-magnetic-field-due-to-a-thin-straight-wire"
+    },
+    {
+     "n": "12.3",
+     "t": "Magnetic Force between Two Parallel Currents",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/12-3-magnetic-force-between-two-parallel-currents"
+    },
+    {
+     "n": "12.4",
+     "t": "Magnetic Field of a Current Loop",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/12-4-magnetic-field-of-a-current-loop"
+    },
+    {
+     "n": "12.5",
+     "t": "Ampère’s Law",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/12-5-amperes-law"
+    },
+    {
+     "n": "12.6",
+     "t": "Solenoids and Toroids",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/12-6-solenoids-and-toroids"
+    },
+    {
+     "n": "12.7",
+     "t": "Magnetism in Matter",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/12-7-magnetism-in-matter"
+    }
+   ]
+  },
+  {
+   "n": "13",
+   "t": "Electromagnetic Induction",
+   "secciones": [
+    {
+     "n": "13.1",
+     "t": "Faraday’s Law",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law"
+    },
+    {
+     "n": "13.2",
+     "t": "Lenz's Law",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/13-2-lenzs-law"
+    },
+    {
+     "n": "13.3",
+     "t": "Motional Emf",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/13-3-motional-emf"
+    },
+    {
+     "n": "13.4",
+     "t": "Induced Electric Fields",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/13-4-induced-electric-fields"
+    },
+    {
+     "n": "13.5",
+     "t": "Eddy Currents",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/13-5-eddy-currents"
+    },
+    {
+     "n": "13.6",
+     "t": "Electric Generators and Back Emf",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/13-6-electric-generators-and-back-emf"
+    },
+    {
+     "n": "13.7",
+     "t": "Applications of Electromagnetic Induction",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/13-7-applications-of-electromagnetic-induction"
+    }
+   ]
+  },
+  {
+   "n": "14",
+   "t": "Inductance",
+   "secciones": [
+    {
+     "n": "14.1",
+     "t": "Mutual Inductance",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/14-1-mutual-inductance"
+    },
+    {
+     "n": "14.2",
+     "t": "Self-Inductance and Inductors",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/14-2-self-inductance-and-inductors"
+    },
+    {
+     "n": "14.3",
+     "t": "Energy in a Magnetic Field",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/14-3-energy-in-a-magnetic-field"
+    },
+    {
+     "n": "14.4",
+     "t": "RL Circuits",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/14-4-rl-circuits"
+    },
+    {
+     "n": "14.5",
+     "t": "Oscillations in an LC Circuit",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/14-5-oscillations-in-an-lc-circuit"
+    },
+    {
+     "n": "14.6",
+     "t": "RLC Series Circuits",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/14-6-rlc-series-circuits"
+    }
+   ]
+  },
+  {
+   "n": "15",
+   "t": "Alternating-Current Circuits",
+   "secciones": [
+    {
+     "n": "15.1",
+     "t": "AC Sources",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/15-1-ac-sources"
+    },
+    {
+     "n": "15.2",
+     "t": "Simple AC Circuits",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/15-2-simple-ac-circuits"
+    },
+    {
+     "n": "15.3",
+     "t": "RLC Series Circuits with AC",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/15-3-rlc-series-circuits-with-ac"
+    },
+    {
+     "n": "15.4",
+     "t": "Power in an AC Circuit",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/15-4-power-in-an-ac-circuit"
+    },
+    {
+     "n": "15.5",
+     "t": "Resonance in an AC Circuit",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/15-5-resonance-in-an-ac-circuit"
+    },
+    {
+     "n": "15.6",
+     "t": "Transformers",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers"
+    }
+   ]
+  },
+  {
+   "n": "16",
+   "t": "Electromagnetic Waves",
+   "secciones": [
+    {
+     "n": "16.1",
+     "t": "Maxwell’s Equations and Electromagnetic Waves",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves"
+    },
+    {
+     "n": "16.2",
+     "t": "Plane Electromagnetic Waves",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/16-2-plane-electromagnetic-waves"
+    },
+    {
+     "n": "16.3",
+     "t": "Energy Carried by Electromagnetic Waves",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/16-3-energy-carried-by-electromagnetic-waves"
+    },
+    {
+     "n": "16.4",
+     "t": "Momentum and Radiation Pressure",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/16-4-momentum-and-radiation-pressure"
+    },
+    {
+     "n": "16.5",
+     "t": "The Electromagnetic Spectrum",
+     "url": "https://openstax.org/books/university-physics-volume-2/pages/16-5-the-electromagnetic-spectrum"
+    }
+   ]
+  }
+ ],
+ "clave": "openstax-uphys2",
+ "fecha": "2026-12-11",
+ "licencia_verificada": true
+}

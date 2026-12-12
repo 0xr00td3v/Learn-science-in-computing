@@ -1,0 +1,23 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "4552adb0b7eadad8",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/10 Systems engineering/Systems engineering.md",
+   "x": 38,
+   "y": 72,
+   "width": 277,
+   "height": 50
+  }
+ ],
+ "edges": []
+}

@@ -1,0 +1,75 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "7fe2b43f3cae0354",
+   "type": "file",
+   "file": "paths/05 Path - Specializations/01 Path - Systems and low level/Path - Systems and low level.md",
+   "x": 38,
+   "y": 138,
+   "width": 453,
+   "height": 50
+  },
+  {
+   "id": "0ee4390581babaae",
+   "type": "file",
+   "file": "knowledge/03 Computer science/08 Operating systems/OS-Virtualization - Virtualization.md",
+   "x": 595,
+   "y": 72,
+   "width": 474,
+   "height": 50
+  },
+  {
+   "id": "f85b2ecf6e4a3116",
+   "type": "file",
+   "file": "knowledge/03 Computer science/07 Systems fundamentals/SF-Performance - System Performance.md",
+   "x": 595,
+   "y": 138,
+   "width": 487,
+   "height": 50
+  },
+  {
+   "id": "baf87f2cd1a24d8f",
+   "type": "file",
+   "file": "knowledge/03 Computer science/08 Operating systems/OS-Protection - Protection and Safety.md",
+   "x": 595,
+   "y": 204,
+   "width": 512,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "6a8e030e6bb01ea1",
+   "fromNode": "7fe2b43f3cae0354",
+   "fromSide": "right",
+   "toNode": "0ee4390581babaae",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7abaeaaec6c94e61",
+   "fromNode": "7fe2b43f3cae0354",
+   "fromSide": "right",
+   "toNode": "f85b2ecf6e4a3116",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "805b8a8a9f2024bd",
+   "fromNode": "7fe2b43f3cae0354",
+   "fromSide": "right",
+   "toNode": "baf87f2cd1a24d8f",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

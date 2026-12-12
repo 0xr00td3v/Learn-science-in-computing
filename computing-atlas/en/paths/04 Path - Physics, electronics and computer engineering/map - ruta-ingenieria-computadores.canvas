@@ -1,0 +1,143 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "7e464e6e7c20d322",
+   "type": "file",
+   "file": "paths/04 Path - Physics, electronics and computer engineering/Path - Physics, electronics and computer engineering.md",
+   "x": 38,
+   "y": 270,
+   "width": 628,
+   "height": 50
+  },
+  {
+   "id": "a4772aecf1d9b2c2",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/01 Physics for computing/Physics for computing.md",
+   "x": 782,
+   "y": 72,
+   "width": 323,
+   "height": 50
+  },
+  {
+   "id": "9db82b73ced63291",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/01 Physics for computing/FIS-01 - Electricity and magnetism.md",
+   "x": 782,
+   "y": 138,
+   "width": 474,
+   "height": 50
+  },
+  {
+   "id": "b605e8c1f68fbe6a",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/02 Circuits and electronics/CE-CAE1 - History and Overview.md",
+   "x": 782,
+   "y": 204,
+   "width": 424,
+   "height": 50
+  },
+  {
+   "id": "6ce761e0c75137ee",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/02 Circuits and electronics/ELE-04 - Circuit analysis.md",
+   "x": 782,
+   "y": 270,
+   "width": 361,
+   "height": 50
+  },
+  {
+   "id": "414529cdf2043ed2",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/03 Digital design/AR-Logic - Digital Logic and Digital Systems.md",
+   "x": 782,
+   "y": 336,
+   "width": 600,
+   "height": 50
+  },
+  {
+   "id": "743b22758a81fb51",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/03 Digital design/DIG-02 - Sequential logic and state machines.md",
+   "x": 782,
+   "y": 402,
+   "width": 600,
+   "height": 50
+  },
+  {
+   "id": "5ca36300f07f5411",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/05 Embedded and real-time systems/EMB-01 - Microcontrollers and peripherals.md",
+   "x": 782,
+   "y": 468,
+   "width": 562,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "68544ee3989fba66",
+   "fromNode": "7e464e6e7c20d322",
+   "fromSide": "right",
+   "toNode": "a4772aecf1d9b2c2",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "b8114dcb6640ff50",
+   "fromNode": "7e464e6e7c20d322",
+   "fromSide": "right",
+   "toNode": "9db82b73ced63291",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "b84cc0f82d13f75a",
+   "fromNode": "7e464e6e7c20d322",
+   "fromSide": "right",
+   "toNode": "b605e8c1f68fbe6a",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "f865d89c2d333384",
+   "fromNode": "7e464e6e7c20d322",
+   "fromSide": "right",
+   "toNode": "6ce761e0c75137ee",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "479179b410d50e83",
+   "fromNode": "7e464e6e7c20d322",
+   "fromSide": "right",
+   "toNode": "414529cdf2043ed2",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "183555fe38207320",
+   "fromNode": "7e464e6e7c20d322",
+   "fromSide": "right",
+   "toNode": "743b22758a81fb51",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6f12b1b0efd7e653",
+   "fromNode": "7e464e6e7c20d322",
+   "fromSide": "right",
+   "toNode": "5ca36300f07f5411",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

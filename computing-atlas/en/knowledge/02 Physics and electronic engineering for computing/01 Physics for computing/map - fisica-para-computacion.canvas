@@ -1,0 +1,92 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "39c0d5fad1aac50f",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/01 Physics for computing/Physics for computing.md",
+   "x": 38,
+   "y": 171,
+   "width": 304,
+   "height": 50
+  },
+  {
+   "id": "f24857efc5c0682d",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/01 Physics for computing/FIS-01 - Electricity and magnetism.md",
+   "x": 436,
+   "y": 72,
+   "width": 436,
+   "height": 50
+  },
+  {
+   "id": "c2f41f9162bf33e1",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/01 Physics for computing/FIS-02 - Waves and signal propagation.md",
+   "x": 436,
+   "y": 138,
+   "width": 474,
+   "height": 50
+  },
+  {
+   "id": "cd1295fc7d3bf5c1",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/01 Physics for computing/FIS-03 - Semiconductor physics.md",
+   "x": 436,
+   "y": 204,
+   "width": 386,
+   "height": 50
+  },
+  {
+   "id": "6287311639b7083a",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/01 Physics for computing/FIS-04 - Thermodynamics and physical limits of computation.md",
+   "x": 436,
+   "y": 270,
+   "width": 739,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "934d047af33ec47a",
+   "fromNode": "39c0d5fad1aac50f",
+   "fromSide": "right",
+   "toNode": "f24857efc5c0682d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "915ed01f7657f83e",
+   "fromNode": "39c0d5fad1aac50f",
+   "fromSide": "right",
+   "toNode": "c2f41f9162bf33e1",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "98ee73322d8fa889",
+   "fromNode": "39c0d5fad1aac50f",
+   "fromSide": "right",
+   "toNode": "cd1295fc7d3bf5c1",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "1d4f3efbe8205982",
+   "fromNode": "39c0d5fad1aac50f",
+   "fromSide": "right",
+   "toNode": "6287311639b7083a",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

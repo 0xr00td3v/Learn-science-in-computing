@@ -1,0 +1,18 @@
+filters:
+  and:
+    - file.inFolder("library")
+    - 'file.ext == "md"'
+views:
+  - type: table
+    name: Library
+    groupBy:
+      property: note.tipo
+      direction: ASC
+    order: [file.name, titulo, anio, acceso, consulta_ia, lectura]
+  - type: table
+    name: Open access, unread
+    filters:
+      and:
+        - 'acceso == "abierto"'
+        - 'lectura == "sin-leer"'
+    order: [titulo, anio]

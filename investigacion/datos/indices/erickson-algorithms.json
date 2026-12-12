@@ -1,0 +1,81 @@
+{
+ "titulo": "Algorithms (Jeff Erickson)",
+ "licencia": "Creative Commons Attribution 4.0 International license",
+ "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/",
+ "metodo": "enlaces a capítulos de la página del autor (número tomado del nombre del archivo)",
+ "capitulos": [
+  {
+   "n": "0",
+   "t": "Introduction",
+   "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/00-intro.pdf"
+  },
+  {
+   "n": "1",
+   "t": "Recursion",
+   "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/01-recursion.pdf"
+  },
+  {
+   "n": "2",
+   "t": "Backtracking",
+   "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/02-backtracking.pdf"
+  },
+  {
+   "n": "3",
+   "t": "Dynamic Programming",
+   "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/03-dynprog.pdf"
+  },
+  {
+   "n": "4",
+   "t": "Greedy Algorithms",
+   "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/04-greedy.pdf"
+  },
+  {
+   "n": "5",
+   "t": "Basic Graph Algorithms",
+   "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf"
+  },
+  {
+   "n": "6",
+   "t": "Depth-First Search",
+   "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/06-dfs.pdf"
+  },
+  {
+   "n": "7",
+   "t": "Minimum Spanning Trees",
+   "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/07-mst.pdf"
+  },
+  {
+   "n": "8",
+   "t": "Shortest Paths",
+   "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/08-sssp.pdf"
+  },
+  {
+   "n": "9",
+   "t": "All-Pairs Shortest Paths",
+   "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/09-apsp.pdf"
+  },
+  {
+   "n": "10",
+   "t": "Maximum Flows & Minimum Cuts",
+   "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/10-maxflow.pdf"
+  },
+  {
+   "n": "11",
+   "t": "Applications of Flows and Cuts",
+   "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/11-maxflowapps.pdf"
+  },
+  {
+   "n": "12",
+   "t": "NP-Hardness",
+   "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/12-nphard.pdf"
+  },
+  {
+   "n": "99",
+   "t": "Back matter: Indices, image credits, colophon",
+   "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/99-backmatter.pdf"
+  }
+ ],
+ "clave": "erickson-algorithms",
+ "fecha": "2026-12-11",
+ "licencia_verificada": true
+}

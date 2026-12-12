@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1554" height="818" viewBox="0 0 1554 818" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">
+<!-- generado-por-motor/roadmap.py -->
+<title>Algorithms and data structures</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g fill="none" stroke="#000000" stroke-width="1">
+<path d="M308.0,475.0 H331.0 V255.0 H354.0"/>
+<path d="M308.0,475.0 H331.0 V552.0 H354.0"/>
+<path d="M308.0,475.0 H331.0 V695.0 H354.0"/>
+<path d="M872.0,255.0 H895.0 V24.0 H918.0"/>
+<path d="M872.0,255.0 H895.0 V46.0 H918.0"/>
+<path d="M872.0,255.0 H895.0 V68.0 H918.0"/>
+<path d="M872.0,255.0 H895.0 V90.0 H918.0"/>
+<path d="M872.0,255.0 H895.0 V112.0 H918.0"/>
+<path d="M872.0,255.0 H895.0 V134.0 H918.0"/>
+<path d="M872.0,255.0 H895.0 V156.0 H918.0"/>
+<path d="M872.0,255.0 H895.0 V178.0 H918.0"/>
+<path d="M872.0,255.0 H895.0 V200.0 H918.0"/>
+<path d="M872.0,255.0 H895.0 V222.0 H918.0"/>
+<path d="M872.0,255.0 H895.0 V244.0 H918.0"/>
+<path d="M872.0,255.0 H895.0 V266.0 H918.0"/>
+<path d="M872.0,255.0 H895.0 V288.0 H918.0"/>
+<path d="M872.0,255.0 H895.0 V310.0 H918.0"/>
+<path d="M872.0,255.0 H895.0 V332.0 H918.0"/>
+<path d="M872.0,255.0 H895.0 V354.0 H918.0"/>
+<path d="M872.0,255.0 H895.0 V376.0 H918.0"/>
+<path d="M872.0,255.0 H895.0 V398.0 H918.0"/>
+<path d="M872.0,255.0 H895.0 V420.0 H918.0"/>
+<path d="M872.0,255.0 H895.0 V442.0 H918.0"/>
+<path d="M872.0,255.0 H895.0 V464.0 H918.0"/>
+<path d="M872.0,255.0 H895.0 V486.0 H918.0"/>
+<path d="M678.8,552.0 H798.4 V508.0 H918.0"/>
+<path d="M678.8,552.0 H798.4 V530.0 H918.0"/>
+<path d="M678.8,552.0 H798.4 V552.0 H918.0"/>
+<path d="M678.8,552.0 H798.4 V574.0 H918.0"/>
+<path d="M678.8,552.0 H798.4 V596.0 H918.0"/>
+<path d="M729.2,695.0 H823.6 V618.0 H918.0"/>
+<path d="M729.2,695.0 H823.6 V640.0 H918.0"/>
+<path d="M729.2,695.0 H823.6 V662.0 H918.0"/>
+<path d="M729.2,695.0 H823.6 V684.0 H918.0"/>
+<path d="M729.2,695.0 H823.6 V706.0 H918.0"/>
+<path d="M729.2,695.0 H823.6 V728.0 H918.0"/>
+<path d="M729.2,695.0 H823.6 V750.0 H918.0"/>
+<path d="M729.2,695.0 H823.6 V772.0 H918.0"/>
+</g>
+<g data-id="algoritmos-y-estructuras-de-datos"><rect x="24.0" y="466.0" width="284.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="31.0" y="479.0" font-size="15" font-weight="bold">Algorithms and data structures</text></g>
+<g data-id="cs-al-foundational"><rect x="354.0" y="246.0" width="518.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="361.0" y="259.0" font-size="14" font-weight="normal">AL-Foundational  Foundational Data Structures and Algorithms</text></g>
+<g data-id="cs-al-foundational#t01"><text x="925.0" y="28.0" font-size="12" font-weight="normal" font-style="italic">Abstract Data Type (ADT) and operations on an ADT</text></g>
+<g data-id="cs-al-foundational#t02"><text x="925.0" y="50.0" font-size="12" font-weight="normal" font-style="italic">Arrays</text></g>
+<g data-id="cs-al-foundational#t03"><text x="925.0" y="72.0" font-size="12" font-weight="normal" font-style="italic">Records/Structs/Tuples and Objects</text></g>
+<g data-id="cs-al-foundational#t04"><text x="925.0" y="94.0" font-size="12" font-weight="normal" font-style="italic">Linked lists (for historical reasons)</text></g>
+<g data-id="cs-al-foundational#t05"><text x="925.0" y="116.0" font-size="12" font-weight="normal" font-style="italic">Stacks</text></g>
+<g data-id="cs-al-foundational#t06"><text x="925.0" y="138.0" font-size="12" font-weight="normal" font-style="italic">Queues and deques</text></g>
+<g data-id="cs-al-foundational#t07"><text x="925.0" y="160.0" font-size="12" font-weight="normal" font-style="italic">Hash tables/maps</text></g>
+<g data-id="cs-al-foundational#t08"><text x="925.0" y="182.0" font-size="12" font-weight="normal" font-style="italic">Graphs (e.g., [un]directed, [a]cyclic, [un]connected, and [un]weighted)</text></g>
+<g data-id="cs-al-foundational#t09"><text x="925.0" y="204.0" font-size="12" font-weight="normal" font-style="italic">Trees</text></g>
+<g data-id="cs-al-foundational#t10"><text x="925.0" y="226.0" font-size="12" font-weight="normal" font-style="italic">Sets</text></g>
+<g data-id="cs-al-foundational#t11"><text x="925.0" y="248.0" font-size="12" font-weight="normal" font-style="italic">Search algorithms</text></g>
+<g data-id="cs-al-foundational#t12"><text x="925.0" y="270.0" font-size="12" font-weight="normal" font-style="italic">Sorting algorithms (e.g., stable, unstable)</text></g>
+<g data-id="cs-al-foundational#t13"><text x="925.0" y="292.0" font-size="12" font-weight="normal" font-style="italic">Graph algorithms</text></g>
+<g data-id="cs-al-foundational#t14"><text x="925.0" y="314.0" font-size="12" font-weight="normal" font-style="italic">Sorting algorithms</text></g>
+<g data-id="cs-al-foundational#t15"><text x="925.0" y="336.0" font-size="12" font-weight="normal" font-style="italic">Graph algorithms</text></g>
+<g data-id="cs-al-foundational#t16"><text x="925.0" y="358.0" font-size="12" font-weight="normal" font-style="italic">Matching</text></g>
+<g data-id="cs-al-foundational#t17"><text x="925.0" y="380.0" font-size="12" font-weight="normal" font-style="italic">Cryptography algorithms (e.g., SHA-256)</text></g>
+<g data-id="cs-al-foundational#t18"><text x="925.0" y="402.0" font-size="12" font-weight="normal" font-style="italic">Parallel algorithms</text></g>
+<g data-id="cs-al-foundational#t19"><text x="925.0" y="424.0" font-size="12" font-weight="normal" font-style="italic">Consensus algorithms (e.g., Blockchain)</text></g>
+<g data-id="cs-al-foundational#t20"><text x="925.0" y="446.0" font-size="12" font-weight="normal" font-style="italic">Quantum computing algorithms</text></g>
+<g data-id="cs-al-foundational#t21"><text x="925.0" y="468.0" font-size="12" font-weight="normal" font-style="italic">Fast-Fourier Transform (FFT) algorithm</text></g>
+<g data-id="cs-al-foundational#t22"><text x="925.0" y="490.0" font-size="12" font-weight="normal" font-style="italic">Differential evolution algorithm</text></g>
+<g data-id="cs-al-strategies"><rect x="354.0" y="543.0" width="324.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="361.0" y="556.0" font-size="14" font-weight="normal">AL-Strategies  Algorithmic Strategies</text></g>
+<g data-id="cs-al-strategies#t01"><text x="925.0" y="512.0" font-size="12" font-weight="normal" font-style="italic">Paradigms</text></g>
+<g data-id="cs-al-strategies#t02"><text x="925.0" y="534.0" font-size="12" font-weight="normal" font-style="italic">Handling exponential growth (e.g., heuristic A*, branch-and-bound, backtracking)</text></g>
+<g data-id="cs-al-strategies#t03"><text x="925.0" y="556.0" font-size="12" font-weight="normal" font-style="italic">Iteration vs recursion (e.g., factorial, tree search)</text></g>
+<g data-id="cs-al-strategies#t04"><text x="925.0" y="578.0" font-size="12" font-weight="normal" font-style="italic">Paradigms</text></g>
+<g data-id="cs-al-strategies#t05"><text x="925.0" y="600.0" font-size="12" font-weight="normal" font-style="italic">Quantum computing</text></g>
+<g data-id="cs-al-sep"><rect x="354.0" y="686.0" width="375.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="361.0" y="699.0" font-size="14" font-weight="normal">AL-SEP  Society, Ethics, and the Profession</text></g>
+<g data-id="cs-al-sep#t01"><text x="925.0" y="622.0" font-size="12" font-weight="normal" font-style="italic">Social, ethical, and secure algorithms</text></g>
+<g data-id="cs-al-sep#t02"><text x="925.0" y="644.0" font-size="12" font-weight="normal" font-style="italic">Algorithmic fairness</text></g>
+<g data-id="cs-al-sep#t03"><text x="925.0" y="666.0" font-size="12" font-weight="normal" font-style="italic">Anonymity (e.g., Differential Privacy)</text></g>
+<g data-id="cs-al-sep#t04"><text x="925.0" y="688.0" font-size="12" font-weight="normal" font-style="italic">Accountability/Transparency</text></g>
+<g data-id="cs-al-sep#t05"><text x="925.0" y="710.0" font-size="12" font-weight="normal" font-style="italic">Responsible algorithms</text></g>
+<g data-id="cs-al-sep#t06"><text x="925.0" y="732.0" font-size="12" font-weight="normal" font-style="italic">Economic and other impacts of inefficient algorithms</text></g>
+<g data-id="cs-al-sep#t07"><text x="925.0" y="754.0" font-size="12" font-weight="normal" font-style="italic">Sustainability</text></g>
+<g data-id="cs-al-sep#t08"><text x="925.0" y="776.0" font-size="12" font-weight="normal" font-style="italic">Context aware computing</text></g>
+</svg>

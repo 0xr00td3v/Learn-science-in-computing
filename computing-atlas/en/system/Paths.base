@@ -1,0 +1,18 @@
+filters:
+  and:
+    - file.inFolder("paths")
+    - 'tipo == "ruta"'
+views:
+  - type: table
+    name: Continue where I left off
+    filters:
+      and:
+        - 'estado != "sin-empezar"'
+        - 'estado != "completada"'
+    order: [file.name, estado, cobertura]
+  - type: table
+    name: All paths
+    groupBy:
+      property: note.estado
+      direction: ASC
+    order: [file.name, estado, cobertura, procedencia]

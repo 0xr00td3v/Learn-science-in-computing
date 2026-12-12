@@ -1,0 +1,75 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "f0026b454228df2f",
+   "type": "file",
+   "file": "paths/02 Path - Foundations from scratch/04 Path - Programming with method/Path - Programming with method.md",
+   "x": 38,
+   "y": 138,
+   "width": 331,
+   "height": 50
+  },
+  {
+   "id": "8b973a7a3d085793",
+   "type": "file",
+   "file": "knowledge/03 Computer science/01 Programming fundamentals/SDF-Algorithms - Algorithms.md",
+   "x": 465,
+   "y": 72,
+   "width": 386,
+   "height": 50
+  },
+  {
+   "id": "75ecc2a558f440d9",
+   "type": "file",
+   "file": "knowledge/03 Computer science/01 Programming fundamentals/SDF-Practices - Software Development Practices.md",
+   "x": 465,
+   "y": 138,
+   "width": 625,
+   "height": 50
+  },
+  {
+   "id": "33cb85a25da30770",
+   "type": "file",
+   "file": "knowledge/03 Computer science/04 Programming paradigms and languages/FPL-OOP - Object-Oriented Programming.md",
+   "x": 465,
+   "y": 204,
+   "width": 512,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "9647c65d0b05533e",
+   "fromNode": "f0026b454228df2f",
+   "fromSide": "right",
+   "toNode": "8b973a7a3d085793",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "0b431fe8950f97b8",
+   "fromNode": "f0026b454228df2f",
+   "fromSide": "right",
+   "toNode": "75ecc2a558f440d9",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "577d2271ebe7aac4",
+   "fromNode": "f0026b454228df2f",
+   "fromSide": "right",
+   "toNode": "33cb85a25da30770",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

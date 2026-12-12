@@ -1,0 +1,75 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "ba01443a2457e2ee",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/04 Signals and systems/Signals and systems.md",
+   "x": 38,
+   "y": 138,
+   "width": 277,
+   "height": 50
+  },
+  {
+   "id": "7d0e62eb9a561068",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/04 Signals and systems/SEN-01 - Signals and linear systems.md",
+   "x": 408,
+   "y": 72,
+   "width": 449,
+   "height": 50
+  },
+  {
+   "id": "2d8b49e91997ee59",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/04 Signals and systems/SEN-02 - Sampling and quantization.md",
+   "x": 408,
+   "y": 138,
+   "width": 436,
+   "height": 50
+  },
+  {
+   "id": "39bdf5ce69ff8af5",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/04 Signals and systems/SEN-03 - Frequency analysis and filtering.md",
+   "x": 408,
+   "y": 204,
+   "width": 525,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "532ce92a2fd7b6ad",
+   "fromNode": "ba01443a2457e2ee",
+   "fromSide": "right",
+   "toNode": "7d0e62eb9a561068",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "b8d9463b2fb10a7f",
+   "fromNode": "ba01443a2457e2ee",
+   "fromSide": "right",
+   "toNode": "2d8b49e91997ee59",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "857a8e60fb4eb346",
+   "fromNode": "ba01443a2457e2ee",
+   "fromSide": "right",
+   "toNode": "39bdf5ce69ff8af5",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

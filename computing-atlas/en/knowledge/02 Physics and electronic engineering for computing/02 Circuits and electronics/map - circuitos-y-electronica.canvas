@@ -1,0 +1,109 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "a5912bc22a011fab",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/02 Circuits and electronics/Circuits and electronics.md",
+   "x": 38,
+   "y": 204,
+   "width": 345,
+   "height": 50
+  },
+  {
+   "id": "21f7adaeb682a047",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/02 Circuits and electronics/CE-CAE1 - History and Overview.md",
+   "x": 480,
+   "y": 72,
+   "width": 386,
+   "height": 50
+  },
+  {
+   "id": "c393b93dda8781c0",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/02 Circuits and electronics/CE-CAE2 - Relevant tools, standards, andor engineering constraints.md",
+   "x": 480,
+   "y": 138,
+   "width": 852,
+   "height": 50
+  },
+  {
+   "id": "b6656039a2744d6f",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/02 Circuits and electronics/CE-CAE3 - Electrical quantities and basic elements.md",
+   "x": 480,
+   "y": 204,
+   "width": 638,
+   "height": 50
+  },
+  {
+   "id": "1bf42622ab35f328",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/02 Circuits and electronics/ELE-04 - Circuit analysis.md",
+   "x": 480,
+   "y": 270,
+   "width": 323,
+   "height": 50
+  },
+  {
+   "id": "3f093626fd7c7178",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/02 Circuits and electronics/ELE-05 - Semiconductor devices and analog circuits.md",
+   "x": 480,
+   "y": 336,
+   "width": 638,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "6d1c6732692a3c59",
+   "fromNode": "a5912bc22a011fab",
+   "fromSide": "right",
+   "toNode": "21f7adaeb682a047",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "24d2d6021055e3f8",
+   "fromNode": "a5912bc22a011fab",
+   "fromSide": "right",
+   "toNode": "c393b93dda8781c0",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "71e05ea33190ebbe",
+   "fromNode": "a5912bc22a011fab",
+   "fromSide": "right",
+   "toNode": "b6656039a2744d6f",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "127b6fa1fd0828a9",
+   "fromNode": "a5912bc22a011fab",
+   "fromSide": "right",
+   "toNode": "1bf42622ab35f328",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "5b91d14013120a0f",
+   "fromNode": "a5912bc22a011fab",
+   "fromSide": "right",
+   "toNode": "3f093626fd7c7178",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

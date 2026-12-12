@@ -1,0 +1,92 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "949eab93fd8ebc5b",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/01 Scientific method and empirical research/Scientific method and empirical research.md",
+   "x": 38,
+   "y": 171,
+   "width": 561,
+   "height": 50
+  },
+  {
+   "id": "3141d105dcba5759",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/01 Scientific method and empirical research/SWE 18.4 - Empirical Methods and Experimental Techniques.md",
+   "x": 710,
+   "y": 72,
+   "width": 714,
+   "height": 50
+  },
+  {
+   "id": "2fe4aac2c3482579",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/01 Scientific method and empirical research/SWE 18.7 - Measurement.md",
+   "x": 710,
+   "y": 138,
+   "width": 285,
+   "height": 50
+  },
+  {
+   "id": "871bd62b744b1052",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/01 Scientific method and empirical research/SWE 18.9 - Root Cause Analysis.md",
+   "x": 710,
+   "y": 204,
+   "width": 386,
+   "height": 50
+  },
+  {
+   "id": "fa4f3cfff0dfb9f4",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/01 Scientific method and empirical research/INV-01 - Literature review and critical reading.md",
+   "x": 710,
+   "y": 270,
+   "width": 600,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "e3836c2306f29092",
+   "fromNode": "949eab93fd8ebc5b",
+   "fromSide": "right",
+   "toNode": "3141d105dcba5759",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "5827137fe3161e93",
+   "fromNode": "949eab93fd8ebc5b",
+   "fromSide": "right",
+   "toNode": "2fe4aac2c3482579",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "998fead2fe4aaa85",
+   "fromNode": "949eab93fd8ebc5b",
+   "fromSide": "right",
+   "toNode": "871bd62b744b1052",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "cbc15d2ae4bd74ab",
+   "fromNode": "949eab93fd8ebc5b",
+   "fromSide": "right",
+   "toNode": "fa4f3cfff0dfb9f4",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

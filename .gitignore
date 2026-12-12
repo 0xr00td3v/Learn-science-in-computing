@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+investigacion/.cache-web/
+investigacion/fuentes-primarias/
+**/.obsidian/workspace*
+**/.obsidian/cache
+# vault personal (se crea con herramientas/sincronizar.py) / personal vault
+mi-master-roadmap/

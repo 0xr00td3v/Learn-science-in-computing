@@ -1,0 +1,126 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "98241f13f9d0bc25",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/08 Software security/Software security.md",
+   "x": 38,
+   "y": 237,
+   "width": 250,
+   "height": 50
+  },
+  {
+   "id": "1f99b99317820d74",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/08 Software security/SWE 13.1 - Software Security Fundamentals.md",
+   "x": 379,
+   "y": 72,
+   "width": 525,
+   "height": 50
+  },
+  {
+   "id": "63af49db74b3e0e0",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/08 Software security/SWE 13.2 - Security Management and Organization.md",
+   "x": 379,
+   "y": 138,
+   "width": 600,
+   "height": 50
+  },
+  {
+   "id": "b6a40d0b1f05c9f6",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/08 Software security/SWE 13.3 - Software Security Engineering and Processes.md",
+   "x": 379,
+   "y": 204,
+   "width": 688,
+   "height": 50
+  },
+  {
+   "id": "763116303f74f869",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/08 Software security/SWE 13.4 - Security Engineering for Software Systems.md",
+   "x": 379,
+   "y": 270,
+   "width": 663,
+   "height": 50
+  },
+  {
+   "id": "82e1464238a84122",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/08 Software security/SWE 13.5 - Software Security Tools.md",
+   "x": 379,
+   "y": 336,
+   "width": 436,
+   "height": 50
+  },
+  {
+   "id": "45c63c4ae862d34c",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/08 Software security/SWE 13.6 - Domain-Specific Software Security.md",
+   "x": 379,
+   "y": 402,
+   "width": 562,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "05c4acb5db1ab3e0",
+   "fromNode": "98241f13f9d0bc25",
+   "fromSide": "right",
+   "toNode": "1f99b99317820d74",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "162eb39ce485353b",
+   "fromNode": "98241f13f9d0bc25",
+   "fromSide": "right",
+   "toNode": "63af49db74b3e0e0",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "b4ee86434485f3ba",
+   "fromNode": "98241f13f9d0bc25",
+   "fromSide": "right",
+   "toNode": "b6a40d0b1f05c9f6",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "de06cd26df503f91",
+   "fromNode": "98241f13f9d0bc25",
+   "fromSide": "right",
+   "toNode": "763116303f74f869",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "d11000c65db3eeb9",
+   "fromNode": "98241f13f9d0bc25",
+   "fromSide": "right",
+   "toNode": "82e1464238a84122",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "c86456e7be9b9e03",
+   "fromNode": "98241f13f9d0bc25",
+   "fromSide": "right",
+   "toNode": "45c63c4ae862d34c",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

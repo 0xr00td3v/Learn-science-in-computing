@@ -1,0 +1,17 @@
+filters:
+  and:
+    - file.inFolder("knowledge")
+    - 'tipo == "unidad"'
+views:
+  - type: table
+    name: In progress
+    filters:
+      and:
+        - 'estado != "sin-empezar"'
+    order: [file.name, estado, codigo, procedencia]
+  - type: table
+    name: All units
+    groupBy:
+      property: note.estado
+      direction: ASC
+    order: [file.name, estado, codigo]

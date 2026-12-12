@@ -1,0 +1,23 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "c0750d2c4fe87be2",
+   "type": "file",
+   "file": "knowledge/03 Computer science/18 Quantum computing/Quantum computing.md",
+   "x": 38,
+   "y": 72,
+   "width": 250,
+   "height": 50
+  }
+ ],
+ "edges": []
+}

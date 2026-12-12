@@ -1,0 +1,446 @@
+{
+ "titulo": "Pro Git (2nd edition)",
+ "licencia": "Creative Commons Attribution Non Commercial Share Alike 3.0",
+ "url": "https://git-scm.com/book/en/v2",
+ "metodo": "índice de git-scm.com",
+ "capitulos": [
+  {
+   "n": "1",
+   "t": "Getting Started",
+   "secciones": [
+    {
+     "n": "1.1",
+     "t": "About Version Control",
+     "url": "https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control"
+    },
+    {
+     "n": "1.2",
+     "t": "A Short History of Git",
+     "url": "https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git"
+    },
+    {
+     "n": "1.3",
+     "t": "What is Git?",
+     "url": "https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F"
+    },
+    {
+     "n": "1.4",
+     "t": "The Command Line",
+     "url": "https://git-scm.com/book/en/v2/Getting-Started-The-Command-Line"
+    },
+    {
+     "n": "1.5",
+     "t": "Installing Git",
+     "url": "https://git-scm.com/book/en/v2/Getting-Started-Installing-Git"
+    },
+    {
+     "n": "1.6",
+     "t": "First-Time Git Setup",
+     "url": "https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup"
+    },
+    {
+     "n": "1.7",
+     "t": "Getting Help",
+     "url": "https://git-scm.com/book/en/v2/Getting-Started-Getting-Help"
+    },
+    {
+     "n": "1.8",
+     "t": "Summary",
+     "url": "https://git-scm.com/book/en/v2/Getting-Started-Summary"
+    }
+   ]
+  },
+  {
+   "n": "2",
+   "t": "Git Basics",
+   "secciones": [
+    {
+     "n": "2.1",
+     "t": "Getting a Git Repository",
+     "url": "https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository"
+    },
+    {
+     "n": "2.2",
+     "t": "Recording Changes to the Repository",
+     "url": "https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository"
+    },
+    {
+     "n": "2.3",
+     "t": "Viewing the Commit History",
+     "url": "https://git-scm.com/book/en/v2/Git-Basics-Viewing-the-Commit-History"
+    },
+    {
+     "n": "2.4",
+     "t": "Undoing Things",
+     "url": "https://git-scm.com/book/en/v2/Git-Basics-Undoing-Things"
+    },
+    {
+     "n": "2.5",
+     "t": "Working with Remotes",
+     "url": "https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes"
+    },
+    {
+     "n": "2.6",
+     "t": "Tagging",
+     "url": "https://git-scm.com/book/en/v2/Git-Basics-Tagging"
+    },
+    {
+     "n": "2.7",
+     "t": "Git Aliases",
+     "url": "https://git-scm.com/book/en/v2/Git-Basics-Git-Aliases"
+    },
+    {
+     "n": "2.8",
+     "t": "Summary",
+     "url": "https://git-scm.com/book/en/v2/Git-Basics-Summary"
+    }
+   ]
+  },
+  {
+   "n": "3",
+   "t": "Git Branching",
+   "secciones": [
+    {
+     "n": "3.1",
+     "t": "Branches in a Nutshell",
+     "url": "https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell"
+    },
+    {
+     "n": "3.2",
+     "t": "Basic Branching and Merging",
+     "url": "https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging"
+    },
+    {
+     "n": "3.3",
+     "t": "Branch Management",
+     "url": "https://git-scm.com/book/en/v2/Git-Branching-Branch-Management"
+    },
+    {
+     "n": "3.4",
+     "t": "Branching Workflows",
+     "url": "https://git-scm.com/book/en/v2/Git-Branching-Branching-Workflows"
+    },
+    {
+     "n": "3.5",
+     "t": "Remote Branches",
+     "url": "https://git-scm.com/book/en/v2/Git-Branching-Remote-Branches"
+    },
+    {
+     "n": "3.6",
+     "t": "Rebasing",
+     "url": "https://git-scm.com/book/en/v2/Git-Branching-Rebasing"
+    },
+    {
+     "n": "3.7",
+     "t": "Summary",
+     "url": "https://git-scm.com/book/en/v2/Git-Branching-Summary"
+    }
+   ]
+  },
+  {
+   "n": "4",
+   "t": "Git on the Server",
+   "secciones": [
+    {
+     "n": "4.1",
+     "t": "The Protocols",
+     "url": "https://git-scm.com/book/en/v2/Git-on-the-Server-The-Protocols"
+    },
+    {
+     "n": "4.2",
+     "t": "Getting Git on a Server",
+     "url": "https://git-scm.com/book/en/v2/Git-on-the-Server-Getting-Git-on-a-Server"
+    },
+    {
+     "n": "4.3",
+     "t": "Generating Your SSH Public Key",
+     "url": "https://git-scm.com/book/en/v2/Git-on-the-Server-Generating-Your-SSH-Public-Key"
+    },
+    {
+     "n": "4.4",
+     "t": "Setting Up the Server",
+     "url": "https://git-scm.com/book/en/v2/Git-on-the-Server-Setting-Up-the-Server"
+    },
+    {
+     "n": "4.5",
+     "t": "Git Daemon",
+     "url": "https://git-scm.com/book/en/v2/Git-on-the-Server-Git-Daemon"
+    },
+    {
+     "n": "4.6",
+     "t": "Smart HTTP",
+     "url": "https://git-scm.com/book/en/v2/Git-on-the-Server-Smart-HTTP"
+    },
+    {
+     "n": "4.7",
+     "t": "GitWeb",
+     "url": "https://git-scm.com/book/en/v2/Git-on-the-Server-GitWeb"
+    },
+    {
+     "n": "4.8",
+     "t": "GitLab",
+     "url": "https://git-scm.com/book/en/v2/Git-on-the-Server-GitLab"
+    },
+    {
+     "n": "4.9",
+     "t": "Third Party Hosted Options",
+     "url": "https://git-scm.com/book/en/v2/Git-on-the-Server-Third-Party-Hosted-Options"
+    },
+    {
+     "n": "4.10",
+     "t": "Summary",
+     "url": "https://git-scm.com/book/en/v2/Git-on-the-Server-Summary"
+    }
+   ]
+  },
+  {
+   "n": "5",
+   "t": "Distributed Git",
+   "secciones": [
+    {
+     "n": "5.1",
+     "t": "Distributed Workflows",
+     "url": "https://git-scm.com/book/en/v2/Distributed-Git-Distributed-Workflows"
+    },
+    {
+     "n": "5.2",
+     "t": "Contributing to a Project",
+     "url": "https://git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project"
+    },
+    {
+     "n": "5.3",
+     "t": "Maintaining a Project",
+     "url": "https://git-scm.com/book/en/v2/Distributed-Git-Maintaining-a-Project"
+    },
+    {
+     "n": "5.4",
+     "t": "Summary",
+     "url": "https://git-scm.com/book/en/v2/Distributed-Git-Summary"
+    }
+   ]
+  },
+  {
+   "n": "6",
+   "t": "GitHub",
+   "secciones": [
+    {
+     "n": "6.1",
+     "t": "Account Setup and Configuration",
+     "url": "https://git-scm.com/book/en/v2/GitHub-Account-Setup-and-Configuration"
+    },
+    {
+     "n": "6.2",
+     "t": "Contributing to a Project",
+     "url": "https://git-scm.com/book/en/v2/GitHub-Contributing-to-a-Project"
+    },
+    {
+     "n": "6.3",
+     "t": "Maintaining a Project",
+     "url": "https://git-scm.com/book/en/v2/GitHub-Maintaining-a-Project"
+    },
+    {
+     "n": "6.4",
+     "t": "Managing an organization",
+     "url": "https://git-scm.com/book/en/v2/GitHub-Managing-an-organization"
+    },
+    {
+     "n": "6.5",
+     "t": "Scripting GitHub",
+     "url": "https://git-scm.com/book/en/v2/GitHub-Scripting-GitHub"
+    },
+    {
+     "n": "6.6",
+     "t": "Summary",
+     "url": "https://git-scm.com/book/en/v2/GitHub-Summary"
+    }
+   ]
+  },
+  {
+   "n": "7",
+   "t": "Git Tools",
+   "secciones": [
+    {
+     "n": "7.1",
+     "t": "Revision Selection",
+     "url": "https://git-scm.com/book/en/v2/Git-Tools-Revision-Selection"
+    },
+    {
+     "n": "7.2",
+     "t": "Interactive Staging",
+     "url": "https://git-scm.com/book/en/v2/Git-Tools-Interactive-Staging"
+    },
+    {
+     "n": "7.3",
+     "t": "Stashing and Cleaning",
+     "url": "https://git-scm.com/book/en/v2/Git-Tools-Stashing-and-Cleaning"
+    },
+    {
+     "n": "7.4",
+     "t": "Signing Your Work",
+     "url": "https://git-scm.com/book/en/v2/Git-Tools-Signing-Your-Work"
+    },
+    {
+     "n": "7.5",
+     "t": "Searching",
+     "url": "https://git-scm.com/book/en/v2/Git-Tools-Searching"
+    },
+    {
+     "n": "7.6",
+     "t": "Rewriting History",
+     "url": "https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History"
+    },
+    {
+     "n": "7.7",
+     "t": "Reset Demystified",
+     "url": "https://git-scm.com/book/en/v2/Git-Tools-Reset-Demystified"
+    },
+    {
+     "n": "7.8",
+     "t": "Advanced Merging",
+     "url": "https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging"
+    },
+    {
+     "n": "7.9",
+     "t": "Rerere",
+     "url": "https://git-scm.com/book/en/v2/Git-Tools-Rerere"
+    },
+    {
+     "n": "7.10",
+     "t": "Debugging with Git",
+     "url": "https://git-scm.com/book/en/v2/Git-Tools-Debugging-with-Git"
+    },
+    {
+     "n": "7.11",
+     "t": "Submodules",
+     "url": "https://git-scm.com/book/en/v2/Git-Tools-Submodules"
+    },
+    {
+     "n": "7.12",
+     "t": "Bundling",
+     "url": "https://git-scm.com/book/en/v2/Git-Tools-Bundling"
+    },
+    {
+     "n": "7.13",
+     "t": "Replace",
+     "url": "https://git-scm.com/book/en/v2/Git-Tools-Replace"
+    },
+    {
+     "n": "7.14",
+     "t": "Credential Storage",
+     "url": "https://git-scm.com/book/en/v2/Git-Tools-Credential-Storage"
+    },
+    {
+     "n": "7.15",
+     "t": "Summary",
+     "url": "https://git-scm.com/book/en/v2/Git-Tools-Summary"
+    }
+   ]
+  },
+  {
+   "n": "8",
+   "t": "Customizing Git",
+   "secciones": [
+    {
+     "n": "8.1",
+     "t": "Git Configuration",
+     "url": "https://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration"
+    },
+    {
+     "n": "8.2",
+     "t": "Git Attributes",
+     "url": "https://git-scm.com/book/en/v2/Customizing-Git-Git-Attributes"
+    },
+    {
+     "n": "8.3",
+     "t": "Git Hooks",
+     "url": "https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks"
+    },
+    {
+     "n": "8.4",
+     "t": "An Example Git-Enforced Policy",
+     "url": "https://git-scm.com/book/en/v2/Customizing-Git-An-Example-Git-Enforced-Policy"
+    },
+    {
+     "n": "8.5",
+     "t": "Summary",
+     "url": "https://git-scm.com/book/en/v2/Customizing-Git-Summary"
+    }
+   ]
+  },
+  {
+   "n": "9",
+   "t": "Git and Other Systems",
+   "secciones": [
+    {
+     "n": "9.1",
+     "t": "Git as a Client",
+     "url": "https://git-scm.com/book/en/v2/Git-and-Other-Systems-Git-as-a-Client"
+    },
+    {
+     "n": "9.2",
+     "t": "Migrating to Git",
+     "url": "https://git-scm.com/book/en/v2/Git-and-Other-Systems-Migrating-to-Git"
+    },
+    {
+     "n": "9.3",
+     "t": "Summary",
+     "url": "https://git-scm.com/book/en/v2/Git-and-Other-Systems-Summary"
+    }
+   ]
+  },
+  {
+   "n": "10",
+   "t": "Git Internals",
+   "secciones": [
+    {
+     "n": "10.1",
+     "t": "Plumbing and Porcelain",
+     "url": "https://git-scm.com/book/en/v2/Git-Internals-Plumbing-and-Porcelain"
+    },
+    {
+     "n": "10.2",
+     "t": "Git Objects",
+     "url": "https://git-scm.com/book/en/v2/Git-Internals-Git-Objects"
+    },
+    {
+     "n": "10.3",
+     "t": "Git References",
+     "url": "https://git-scm.com/book/en/v2/Git-Internals-Git-References"
+    },
+    {
+     "n": "10.4",
+     "t": "Packfiles",
+     "url": "https://git-scm.com/book/en/v2/Git-Internals-Packfiles"
+    },
+    {
+     "n": "10.5",
+     "t": "The Refspec",
+     "url": "https://git-scm.com/book/en/v2/Git-Internals-The-Refspec"
+    },
+    {
+     "n": "10.6",
+     "t": "Transfer Protocols",
+     "url": "https://git-scm.com/book/en/v2/Git-Internals-Transfer-Protocols"
+    },
+    {
+     "n": "10.7",
+     "t": "Maintenance and Data Recovery",
+     "url": "https://git-scm.com/book/en/v2/Git-Internals-Maintenance-and-Data-Recovery"
+    },
+    {
+     "n": "10.8",
+     "t": "Environment Variables",
+     "url": "https://git-scm.com/book/en/v2/Git-Internals-Environment-Variables"
+    },
+    {
+     "n": "10.9",
+     "t": "Summary",
+     "url": "https://git-scm.com/book/en/v2/Git-Internals-Summary"
+    }
+   ]
+  }
+ ],
+ "clave": "pro-git",
+ "fecha": "2026-12-11",
+ "licencia_verificada": true
+}

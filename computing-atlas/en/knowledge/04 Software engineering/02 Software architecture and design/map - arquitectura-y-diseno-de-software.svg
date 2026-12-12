@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1754" height="1148" viewBox="0 0 1754 1148" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">
+<!-- generado-por-motor/roadmap.py -->
+<title>Software architecture and design</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g fill="none" stroke="#000000" stroke-width="1">
+<path d="M326.0,552.0 H349.0 V46.0 H372.0"/>
+<path d="M326.0,552.0 H349.0 V123.0 H372.0"/>
+<path d="M326.0,552.0 H349.0 V211.0 H372.0"/>
+<path d="M326.0,552.0 H349.0 V299.0 H372.0"/>
+<path d="M326.0,552.0 H349.0 V387.0 H372.0"/>
+<path d="M326.0,552.0 H349.0 V453.0 H372.0"/>
+<path d="M326.0,552.0 H349.0 V563.0 H372.0"/>
+<path d="M326.0,552.0 H349.0 V717.0 H372.0"/>
+<path d="M326.0,552.0 H349.0 V893.0 H372.0"/>
+<path d="M326.0,552.0 H349.0 V1058.0 H372.0"/>
+<path d="M747.2,46.0 H824.8 V24.0 H902.4"/>
+<path d="M747.2,46.0 H824.8 V46.0 H902.4"/>
+<path d="M747.2,46.0 H824.8 V68.0 H902.4"/>
+<path d="M738.8,123.0 H820.6 V90.0 H902.4"/>
+<path d="M738.8,123.0 H820.6 V112.0 H902.4"/>
+<path d="M738.8,123.0 H820.6 V134.0 H902.4"/>
+<path d="M738.8,123.0 H820.6 V156.0 H902.4"/>
+<path d="M705.2,211.0 H803.8 V178.0 H902.4"/>
+<path d="M705.2,211.0 H803.8 V200.0 H902.4"/>
+<path d="M705.2,211.0 H803.8 V222.0 H902.4"/>
+<path d="M705.2,211.0 H803.8 V244.0 H902.4"/>
+<path d="M730.4,299.0 H816.4 V266.0 H902.4"/>
+<path d="M730.4,299.0 H816.4 V288.0 H902.4"/>
+<path d="M730.4,299.0 H816.4 V310.0 H902.4"/>
+<path d="M730.4,299.0 H816.4 V332.0 H902.4"/>
+<path d="M696.8,387.0 H799.6 V354.0 H902.4"/>
+<path d="M696.8,387.0 H799.6 V376.0 H902.4"/>
+<path d="M696.8,387.0 H799.6 V398.0 H902.4"/>
+<path d="M696.8,387.0 H799.6 V420.0 H902.4"/>
+<path d="M671.6,453.0 H787.0 V442.0 H902.4"/>
+<path d="M671.6,453.0 H787.0 V464.0 H902.4"/>
+<path d="M671.6,563.0 H787.0 V486.0 H902.4"/>
+<path d="M671.6,563.0 H787.0 V508.0 H902.4"/>
+<path d="M671.6,563.0 H787.0 V530.0 H902.4"/>
+<path d="M671.6,563.0 H787.0 V552.0 H902.4"/>
+<path d="M671.6,563.0 H787.0 V574.0 H902.4"/>
+<path d="M671.6,563.0 H787.0 V596.0 H902.4"/>
+<path d="M671.6,563.0 H787.0 V618.0 H902.4"/>
+<path d="M671.6,563.0 H787.0 V640.0 H902.4"/>
+<path d="M680.0,717.0 H791.2 V662.0 H902.4"/>
+<path d="M680.0,717.0 H791.2 V684.0 H902.4"/>
+<path d="M680.0,717.0 H791.2 V706.0 H902.4"/>
+<path d="M680.0,717.0 H791.2 V728.0 H902.4"/>
+<path d="M680.0,717.0 H791.2 V750.0 H902.4"/>
+<path d="M680.0,717.0 H791.2 V772.0 H902.4"/>
+<path d="M780.8,893.0 H841.6 V794.0 H902.4"/>
+<path d="M780.8,893.0 H841.6 V816.0 H902.4"/>
+<path d="M780.8,893.0 H841.6 V838.0 H902.4"/>
+<path d="M780.8,893.0 H841.6 V860.0 H902.4"/>
+<path d="M780.8,893.0 H841.6 V882.0 H902.4"/>
+<path d="M780.8,893.0 H841.6 V904.0 H902.4"/>
+<path d="M780.8,893.0 H841.6 V926.0 H902.4"/>
+<path d="M780.8,893.0 H841.6 V948.0 H902.4"/>
+<path d="M780.8,893.0 H841.6 V970.0 H902.4"/>
+<path d="M780.8,893.0 H841.6 V992.0 H902.4"/>
+<path d="M856.4,1058.0 H879.4 V1014.0 H902.4"/>
+<path d="M856.4,1058.0 H879.4 V1036.0 H902.4"/>
+<path d="M856.4,1058.0 H879.4 V1058.0 H902.4"/>
+<path d="M856.4,1058.0 H879.4 V1080.0 H902.4"/>
+<path d="M856.4,1058.0 H879.4 V1102.0 H902.4"/>
+</g>
+<g data-id="arquitectura-y-diseno-de-software"><rect x="24.0" y="543.0" width="302.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="31.0" y="556.0" font-size="15" font-weight="bold">Software architecture and design</text></g>
+<g data-id="swe-2-1"><rect x="372.0" y="37.0" width="375.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="379.0" y="50.0" font-size="14" font-weight="normal">SWE 2.1  Software Architecture Fundamentals</text></g>
+<g data-id="swe-2-1#t01"><text x="909.4" y="28.0" font-size="12" font-weight="normal" font-style="italic">The Senses of &quot;Architecture&quot;</text></g>
+<g data-id="swe-2-1#t02"><text x="909.4" y="50.0" font-size="12" font-weight="normal" font-style="italic">Stakeholders and Concerns</text></g>
+<g data-id="swe-2-1#t03"><text x="909.4" y="72.0" font-size="12" font-weight="normal" font-style="italic">Uses of Architecture</text></g>
+<g data-id="swe-2-2"><rect x="372.0" y="114.0" width="366.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="379.0" y="127.0" font-size="14" font-weight="normal">SWE 2.2  Software Architecture Description</text></g>
+<g data-id="swe-2-2#t01"><text x="909.4" y="94.0" font-size="12" font-weight="normal" font-style="italic">Architecture Views and Viewpoints</text></g>
+<g data-id="swe-2-2#t02"><text x="909.4" y="116.0" font-size="12" font-weight="normal" font-style="italic">Architecture Patterns, Styles and Reference Architectures</text></g>
+<g data-id="swe-2-2#t03"><text x="909.4" y="138.0" font-size="12" font-weight="normal" font-style="italic">Architecture Description Languages and Architecture Frameworks</text></g>
+<g data-id="swe-2-2#t04"><text x="909.4" y="160.0" font-size="12" font-weight="normal" font-style="italic">Architecture as Significant Decisions</text></g>
+<g data-id="swe-2-3"><rect x="372.0" y="202.0" width="333.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="379.0" y="215.0" font-size="14" font-weight="normal">SWE 2.3  Software Architecture Process</text></g>
+<g data-id="swe-2-3#t01"><text x="909.4" y="182.0" font-size="12" font-weight="normal" font-style="italic">Architecture in Context 3.1.1. Relation of Architecture to Design</text></g>
+<g data-id="swe-2-3#t02"><text x="909.4" y="204.0" font-size="12" font-weight="normal" font-style="italic">Architectural Design 3.2.1. Architecture Analysis 3.2.2. Architecture Synthesis 3.2.3. Architecture Evaluation</text></g>
+<g data-id="swe-2-3#t03"><text x="909.4" y="226.0" font-size="12" font-weight="normal" font-style="italic">Architecture Practices, Methods, and Tactics</text></g>
+<g data-id="swe-2-3#t04"><text x="909.4" y="248.0" font-size="12" font-weight="normal" font-style="italic">Architecting in the Large</text></g>
+<g data-id="swe-2-4"><rect x="372.0" y="290.0" width="358.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="379.0" y="303.0" font-size="14" font-weight="normal">SWE 2.4  Software Architecture Evaluation</text></g>
+<g data-id="swe-2-4#t01"><text x="909.4" y="270.0" font-size="12" font-weight="normal" font-style="italic">Goodness in Architecture</text></g>
+<g data-id="swe-2-4#t02"><text x="909.4" y="292.0" font-size="12" font-weight="normal" font-style="italic">Reasoning about Architectures</text></g>
+<g data-id="swe-2-4#t03"><text x="909.4" y="314.0" font-size="12" font-weight="normal" font-style="italic">Architecture Reviews</text></g>
+<g data-id="swe-2-4#t04"><text x="909.4" y="336.0" font-size="12" font-weight="normal" font-style="italic">Architecture Metrics</text></g>
+<g data-id="swe-3-1"><rect x="372.0" y="378.0" width="324.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="379.0" y="391.0" font-size="14" font-weight="normal">SWE 3.1  Software Design Fundamentals</text></g>
+<g data-id="swe-3-1#t01"><text x="909.4" y="358.0" font-size="12" font-weight="normal" font-style="italic">Design Thinking</text></g>
+<g data-id="swe-3-1#t02"><text x="909.4" y="380.0" font-size="12" font-weight="normal" font-style="italic">Context of Software Design</text></g>
+<g data-id="swe-3-1#t03"><text x="909.4" y="402.0" font-size="12" font-weight="normal" font-style="italic">Key Issues in Software Design</text></g>
+<g data-id="swe-3-1#t04"><text x="909.4" y="424.0" font-size="12" font-weight="normal" font-style="italic">Software Design Principles</text></g>
+<g data-id="swe-3-2"><rect x="372.0" y="444.0" width="299.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="379.0" y="457.0" font-size="14" font-weight="normal">SWE 3.2  Software Design Processes</text></g>
+<g data-id="swe-3-2#t01"><text x="909.4" y="446.0" font-size="12" font-weight="normal" font-style="italic">High-Level Design</text></g>
+<g data-id="swe-3-2#t02"><text x="909.4" y="468.0" font-size="12" font-weight="normal" font-style="italic">Detailed Design</text></g>
+<g data-id="swe-3-3"><rect x="372.0" y="554.0" width="299.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="379.0" y="567.0" font-size="14" font-weight="normal">SWE 3.3  Software Design Qualities</text></g>
+<g data-id="swe-3-3#t01"><text x="909.4" y="490.0" font-size="12" font-weight="normal" font-style="italic">Concurrency</text></g>
+<g data-id="swe-3-3#t02"><text x="909.4" y="512.0" font-size="12" font-weight="normal" font-style="italic">Control and Event Handling</text></g>
+<g data-id="swe-3-3#t03"><text x="909.4" y="534.0" font-size="12" font-weight="normal" font-style="italic">Data Persistence</text></g>
+<g data-id="swe-3-3#t04"><text x="909.4" y="556.0" font-size="12" font-weight="normal" font-style="italic">Distribution of Components</text></g>
+<g data-id="swe-3-3#t05"><text x="909.4" y="578.0" font-size="12" font-weight="normal" font-style="italic">Errors and Exception Handling, Fault Tolerance</text></g>
+<g data-id="swe-3-3#t06"><text x="909.4" y="600.0" font-size="12" font-weight="normal" font-style="italic">Integration and Interoperability</text></g>
+<g data-id="swe-3-3#t07"><text x="909.4" y="622.0" font-size="12" font-weight="normal" font-style="italic">Assurance, Security, and Safety</text></g>
+<g data-id="swe-3-3#t08"><text x="909.4" y="644.0" font-size="12" font-weight="normal" font-style="italic">Variability</text></g>
+<g data-id="swe-3-4"><rect x="372.0" y="708.0" width="308.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="379.0" y="721.0" font-size="14" font-weight="normal">SWE 3.4  Recording Software Designs</text></g>
+<g data-id="swe-3-4#t01"><text x="909.4" y="666.0" font-size="12" font-weight="normal" font-style="italic">Model-Based Design</text></g>
+<g data-id="swe-3-4#t02"><text x="909.4" y="688.0" font-size="12" font-weight="normal" font-style="italic">Structural Design Descriptions</text></g>
+<g data-id="swe-3-4#t03"><text x="909.4" y="710.0" font-size="12" font-weight="normal" font-style="italic">Behavioral Design Descriptions</text></g>
+<g data-id="swe-3-4#t04"><text x="909.4" y="732.0" font-size="12" font-weight="normal" font-style="italic">Design Patterns and Styles</text></g>
+<g data-id="swe-3-4#t05"><text x="909.4" y="754.0" font-size="12" font-weight="normal" font-style="italic">Specialized and Domain-Specific Languages</text></g>
+<g data-id="swe-3-4#t06"><text x="909.4" y="776.0" font-size="12" font-weight="normal" font-style="italic">Design Rationale</text></g>
+<g data-id="swe-3-5"><rect x="372.0" y="884.0" width="408.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="379.0" y="897.0" font-size="14" font-weight="normal">SWE 3.5  Software Design Strategies and Methods</text></g>
+<g data-id="swe-3-5#t01"><text x="909.4" y="798.0" font-size="12" font-weight="normal" font-style="italic">General Strategies</text></g>
+<g data-id="swe-3-5#t02"><text x="909.4" y="820.0" font-size="12" font-weight="normal" font-style="italic">Function-Oriented (or Structured) Design</text></g>
+<g data-id="swe-3-5#t03"><text x="909.4" y="842.0" font-size="12" font-weight="normal" font-style="italic">Data-Centered Design</text></g>
+<g data-id="swe-3-5#t04"><text x="909.4" y="864.0" font-size="12" font-weight="normal" font-style="italic">Object-Oriented Design</text></g>
+<g data-id="swe-3-5#t05"><text x="909.4" y="886.0" font-size="12" font-weight="normal" font-style="italic">User-Centered Design</text></g>
+<g data-id="swe-3-5#t06"><text x="909.4" y="908.0" font-size="12" font-weight="normal" font-style="italic">Component-Based Design (CBD)</text></g>
+<g data-id="swe-3-5#t07"><text x="909.4" y="930.0" font-size="12" font-weight="normal" font-style="italic">Event-Driven Design</text></g>
+<g data-id="swe-3-5#t08"><text x="909.4" y="952.0" font-size="12" font-weight="normal" font-style="italic">Aspect-Oriented Design (AOD)</text></g>
+<g data-id="swe-3-5#t09"><text x="909.4" y="974.0" font-size="12" font-weight="normal" font-style="italic">Constraint-Based Design</text></g>
+<g data-id="swe-3-5#t10"><text x="909.4" y="996.0" font-size="12" font-weight="normal" font-style="italic">Other Methods</text></g>
+<g data-id="swe-3-6"><rect x="372.0" y="1049.0" width="484.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="379.0" y="1062.0" font-size="14" font-weight="normal">SWE 3.6  Software Design Quality Analysis and Evaluation</text></g>
+<g data-id="swe-3-6#t01"><text x="909.4" y="1018.0" font-size="12" font-weight="normal" font-style="italic">Design Reviews and Audits</text></g>
+<g data-id="swe-3-6#t02"><text x="909.4" y="1040.0" font-size="12" font-weight="normal" font-style="italic">Quality Attributes</text></g>
+<g data-id="swe-3-6#t03"><text x="909.4" y="1062.0" font-size="12" font-weight="normal" font-style="italic">Quality Analysis and Evaluation Techniques</text></g>
+<g data-id="swe-3-6#t04"><text x="909.4" y="1084.0" font-size="12" font-weight="normal" font-style="italic">Measures and Metrics</text></g>
+<g data-id="swe-3-6#t05"><text x="909.4" y="1106.0" font-size="12" font-weight="normal" font-style="italic">Verification, Validation, and Certification</text></g>
+</svg>

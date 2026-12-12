@@ -1,0 +1,75 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "d4dea743322628c8",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/05 Reading, writing and keeping records/Reading, writing and keeping records.md",
+   "x": 38,
+   "y": 138,
+   "width": 507,
+   "height": 50
+  },
+  {
+   "id": "96bdea6b0d5cb193",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/05 Reading, writing and keeping records/LEC-01 - Reading papers and technical documentation.md",
+   "x": 652,
+   "y": 72,
+   "width": 651,
+   "height": 50
+  },
+  {
+   "id": "0429db9f5275a44e",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/05 Reading, writing and keeping records/LEC-02 - Writing to think and to communicate.md",
+   "x": 652,
+   "y": 138,
+   "width": 562,
+   "height": 50
+  },
+  {
+   "id": "e229d290b1cc7b5a",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/05 Reading, writing and keeping records/LEC-03 - Research notebook, error log and own diagrams.md",
+   "x": 652,
+   "y": 204,
+   "width": 688,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "2ebb0dbe87c6d0ad",
+   "fromNode": "d4dea743322628c8",
+   "fromSide": "right",
+   "toNode": "96bdea6b0d5cb193",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "baae5f72f1bb6a10",
+   "fromNode": "d4dea743322628c8",
+   "fromSide": "right",
+   "toNode": "0429db9f5275a44e",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "3192e95279743386",
+   "fromNode": "d4dea743322628c8",
+   "fromSide": "right",
+   "toNode": "e229d290b1cc7b5a",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

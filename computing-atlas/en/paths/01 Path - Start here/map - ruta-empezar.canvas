@@ -1,0 +1,92 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "a825fe0c57929360",
+   "type": "file",
+   "file": "paths/01 Path - Start here/Path - Start here.md",
+   "x": 38,
+   "y": 171,
+   "width": 160,
+   "height": 50
+  },
+  {
+   "id": "25f173260877b4a3",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/04 Learning how to learn/APR-01 - Retrieval and spaced practice.md",
+   "x": 278,
+   "y": 72,
+   "width": 525,
+   "height": 50
+  },
+  {
+   "id": "9973ba495796571f",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/04 Learning how to learn/APR-05 - Learning with AI without delegating reasoning.md",
+   "x": 278,
+   "y": 138,
+   "width": 726,
+   "height": 50
+  },
+  {
+   "id": "6ebd7c8dacd4a676",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/05 Reading, writing and keeping records/LEC-03 - Research notebook, error log and own diagrams.md",
+   "x": 278,
+   "y": 204,
+   "width": 726,
+   "height": 50
+  },
+  {
+   "id": "8067327c8242ca2a",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/04 Learning how to learn/APR-02 - Deep understanding.md",
+   "x": 278,
+   "y": 270,
+   "width": 386,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "e317ce51e5656f80",
+   "fromNode": "a825fe0c57929360",
+   "fromSide": "right",
+   "toNode": "25f173260877b4a3",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7d328cbe09d498a5",
+   "fromNode": "a825fe0c57929360",
+   "fromSide": "right",
+   "toNode": "9973ba495796571f",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "e74e3f5b5a493857",
+   "fromNode": "a825fe0c57929360",
+   "fromSide": "right",
+   "toNode": "6ebd7c8dacd4a676",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "5f5468be5a7fb97a",
+   "fromNode": "a825fe0c57929360",
+   "fromSide": "right",
+   "toNode": "8067327c8242ca2a",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

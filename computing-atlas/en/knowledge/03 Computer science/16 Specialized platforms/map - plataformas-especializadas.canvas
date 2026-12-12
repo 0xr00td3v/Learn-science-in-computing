@@ -1,0 +1,109 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "894c096690451f91",
+   "type": "file",
+   "file": "knowledge/03 Computer science/16 Specialized platforms/Specialized platforms.md",
+   "x": 38,
+   "y": 204,
+   "width": 304,
+   "height": 50
+  },
+  {
+   "id": "a8104e0bd6cdaaaa",
+   "type": "file",
+   "file": "knowledge/03 Computer science/16 Specialized platforms/SPD-Common - Common AspectsShared Concerns.md",
+   "x": 436,
+   "y": 72,
+   "width": 550,
+   "height": 50
+  },
+  {
+   "id": "2c02e0222e5947bc",
+   "type": "file",
+   "file": "knowledge/03 Computer science/16 Specialized platforms/SPD-Web - Web Platforms.md",
+   "x": 436,
+   "y": 138,
+   "width": 298,
+   "height": 50
+  },
+  {
+   "id": "3111593ccf00b0e7",
+   "type": "file",
+   "file": "knowledge/03 Computer science/16 Specialized platforms/SPD-Mobile - Mobile Platforms.md",
+   "x": 436,
+   "y": 204,
+   "width": 373,
+   "height": 50
+  },
+  {
+   "id": "44231c692451b4ff",
+   "type": "file",
+   "file": "knowledge/03 Computer science/16 Specialized platforms/SPD-Game - Game Platforms.md",
+   "x": 436,
+   "y": 270,
+   "width": 323,
+   "height": 50
+  },
+  {
+   "id": "61463401f69668e0",
+   "type": "file",
+   "file": "knowledge/03 Computer science/16 Specialized platforms/SPD-Interactive - Interactive Computing Platforms.md",
+   "x": 436,
+   "y": 336,
+   "width": 625,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "60cf4f3cc75b476d",
+   "fromNode": "894c096690451f91",
+   "fromSide": "right",
+   "toNode": "a8104e0bd6cdaaaa",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "74480e61e10b44c3",
+   "fromNode": "894c096690451f91",
+   "fromSide": "right",
+   "toNode": "2c02e0222e5947bc",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "1c10e60f2550ed0d",
+   "fromNode": "894c096690451f91",
+   "fromSide": "right",
+   "toNode": "3111593ccf00b0e7",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "2d5b84a0cccce46b",
+   "fromNode": "894c096690451f91",
+   "fromSide": "right",
+   "toNode": "44231c692451b4ff",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "fcdcbd2628574bb0",
+   "fromNode": "894c096690451f91",
+   "fromSide": "right",
+   "toNode": "61463401f69668e0",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "d4eb8f036ce27ba2",
+   "type": "file",
+   "file": "paths/03 Path - Computer science/04 Path - Languages and interpreters/Path - Languages and interpreters.md",
+   "x": 38,
+   "y": 237,
+   "width": 372,
+   "height": 50
+  },
+  {
+   "id": "d65f93e70b1a3e36",
+   "type": "file",
+   "file": "knowledge/03 Computer science/04 Programming paradigms and languages/FPL-Functional - Functional Programming.md",
+   "x": 508,
+   "y": 72,
+   "width": 537,
+   "height": 50
+  },
+  {
+   "id": "d20a5953c9c5741f",
+   "type": "file",
+   "file": "knowledge/03 Computer science/05 Compilers and language implementation/FPL-Syntax - Syntax Analysis.md",
+   "x": 508,
+   "y": 138,
+   "width": 399,
+   "height": 50
+  },
+  {
+   "id": "0707e31a0a920dc4",
+   "type": "file",
+   "file": "knowledge/03 Computer science/05 Compilers and language implementation/FPL-Semantics - Compiler Semantic Analysis.md",
+   "x": 508,
+   "y": 204,
+   "width": 575,
+   "height": 50
+  },
+  {
+   "id": "572295f81717c96d",
+   "type": "file",
+   "file": "knowledge/03 Computer science/05 Compilers and language implementation/FPL-Translation - Language Translation and Execution.md",
+   "x": 508,
+   "y": 270,
+   "width": 701,
+   "height": 50
+  },
+  {
+   "id": "f23599c9a6509c2e",
+   "type": "file",
+   "file": "knowledge/03 Computer science/05 Compilers and language implementation/FPL-Code - Code Generation.md",
+   "x": 508,
+   "y": 336,
+   "width": 373,
+   "height": 50
+  },
+  {
+   "id": "9383b45bb4328cad",
+   "type": "file",
+   "file": "knowledge/03 Computer science/05 Compilers and language implementation/FPL-Systems - Systems Execution and Memory Model.md",
+   "x": 508,
+   "y": 402,
+   "width": 651,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "282d37d621cf0362",
+   "fromNode": "d4eb8f036ce27ba2",
+   "fromSide": "right",
+   "toNode": "d65f93e70b1a3e36",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "f2a671b823196c5e",
+   "fromNode": "d4eb8f036ce27ba2",
+   "fromSide": "right",
+   "toNode": "d20a5953c9c5741f",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "61a898abfa6e582f",
+   "fromNode": "d4eb8f036ce27ba2",
+   "fromSide": "right",
+   "toNode": "0707e31a0a920dc4",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "a0c44a07106e3da5",
+   "fromNode": "d4eb8f036ce27ba2",
+   "fromSide": "right",
+   "toNode": "572295f81717c96d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "275d7723f2aa8a03",
+   "fromNode": "d4eb8f036ce27ba2",
+   "fromSide": "right",
+   "toNode": "f23599c9a6509c2e",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "89778a4c5f0f8fbe",
+   "fromNode": "d4eb8f036ce27ba2",
+   "fromSide": "right",
+   "toNode": "9383b45bb4328cad",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

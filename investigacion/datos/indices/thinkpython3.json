@@ -1,0 +1,106 @@
+{
+ "titulo": "Think Python, 3rd edition (Allen B. Downey)",
+ "licencia": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0",
+ "url": "https://allendowney.github.io/ThinkPython/",
+ "metodo": "índice de la edición en línea",
+ "capitulos": [
+  {
+   "n": "1",
+   "t": "Programming as a way of thinking",
+   "url": "https://allendowney.github.io/ThinkPython/chap01.html"
+  },
+  {
+   "n": "2",
+   "t": "Variables and Statements",
+   "url": "https://allendowney.github.io/ThinkPython/chap02.html"
+  },
+  {
+   "n": "3",
+   "t": "Functions",
+   "url": "https://allendowney.github.io/ThinkPython/chap03.html"
+  },
+  {
+   "n": "4",
+   "t": "Functions and Interfaces",
+   "url": "https://allendowney.github.io/ThinkPython/chap04.html"
+  },
+  {
+   "n": "5",
+   "t": "Conditionals and Recursion",
+   "url": "https://allendowney.github.io/ThinkPython/chap05.html"
+  },
+  {
+   "n": "6",
+   "t": "Return Values",
+   "url": "https://allendowney.github.io/ThinkPython/chap06.html"
+  },
+  {
+   "n": "7",
+   "t": "Iteration and Search",
+   "url": "https://allendowney.github.io/ThinkPython/chap07.html"
+  },
+  {
+   "n": "8",
+   "t": "Strings and Regular Expressions",
+   "url": "https://allendowney.github.io/ThinkPython/chap08.html"
+  },
+  {
+   "n": "9",
+   "t": "Lists",
+   "url": "https://allendowney.github.io/ThinkPython/chap09.html"
+  },
+  {
+   "n": "10",
+   "t": "Dictionaries",
+   "url": "https://allendowney.github.io/ThinkPython/chap10.html"
+  },
+  {
+   "n": "11",
+   "t": "Tuples",
+   "url": "https://allendowney.github.io/ThinkPython/chap11.html"
+  },
+  {
+   "n": "12",
+   "t": "Text Analysis and Generation",
+   "url": "https://allendowney.github.io/ThinkPython/chap12.html"
+  },
+  {
+   "n": "13",
+   "t": "Files and Databases",
+   "url": "https://allendowney.github.io/ThinkPython/chap13.html"
+  },
+  {
+   "n": "14",
+   "t": "Classes and Functions",
+   "url": "https://allendowney.github.io/ThinkPython/chap14.html"
+  },
+  {
+   "n": "15",
+   "t": "Classes and Methods",
+   "url": "https://allendowney.github.io/ThinkPython/chap15.html"
+  },
+  {
+   "n": "16",
+   "t": "Classes and Objects",
+   "url": "https://allendowney.github.io/ThinkPython/chap16.html"
+  },
+  {
+   "n": "17",
+   "t": "Inheritance",
+   "url": "https://allendowney.github.io/ThinkPython/chap17.html"
+  },
+  {
+   "n": "18",
+   "t": "Python Extras",
+   "url": "https://allendowney.github.io/ThinkPython/chap18.html"
+  },
+  {
+   "n": "19",
+   "t": "Final thoughts",
+   "url": "https://allendowney.github.io/ThinkPython/chap19.html"
+  }
+ ],
+ "clave": "thinkpython3",
+ "fecha": "2026-12-11",
+ "licencia_verificada": true
+}

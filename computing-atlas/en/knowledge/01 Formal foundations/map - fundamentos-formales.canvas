@@ -1,0 +1,619 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "cfe98c33808f67a3",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/Formal foundations.md",
+   "x": 38,
+   "y": 1095,
+   "width": 264,
+   "height": 50
+  },
+  {
+   "id": "cd2a3e3c57f8060a",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/Elementary mathematics.md",
+   "x": 393,
+   "y": 369,
+   "width": 298,
+   "height": 50
+  },
+  {
+   "id": "c2f2bab058d6b78e",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-01 - Numbers and operations.md",
+   "x": 839,
+   "y": 72,
+   "width": 345,
+   "height": 50
+  },
+  {
+   "id": "3688d39e3191c143",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-02 - Algebraic language and linear equations.md",
+   "x": 839,
+   "y": 138,
+   "width": 528,
+   "height": 50
+  },
+  {
+   "id": "06479b4e56b5b6c6",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-03 - Graphs and systems of linear equations.md",
+   "x": 839,
+   "y": 204,
+   "width": 517,
+   "height": 50
+  },
+  {
+   "id": "55c4092adab79056",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-04 - Polynomials, factoring and rational expressions.md",
+   "x": 839,
+   "y": 270,
+   "width": 615,
+   "height": 50
+  },
+  {
+   "id": "9b81a09cc1b71875",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-05 - Roots and quadratic equations.md",
+   "x": 839,
+   "y": 336,
+   "width": 420,
+   "height": 50
+  },
+  {
+   "id": "b312afcfa65bde8a",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-06 - Functions.md",
+   "x": 839,
+   "y": 402,
+   "width": 204,
+   "height": 50
+  },
+  {
+   "id": "c58d38ed2ed3c33b",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-07 - Exponential and logarithmic functions.md",
+   "x": 839,
+   "y": 468,
+   "width": 507,
+   "height": 50
+  },
+  {
+   "id": "693a3a7f5b9917de",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-08 - Trigonometry.md",
+   "x": 839,
+   "y": 534,
+   "width": 237,
+   "height": 50
+  },
+  {
+   "id": "f2349dd4780abf13",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-09 - Geometry and analytic geometry.md",
+   "x": 839,
+   "y": 600,
+   "width": 431,
+   "height": 50
+  },
+  {
+   "id": "23e4179e9606b118",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-10 - Sequences, counting and elementary probability.md",
+   "x": 839,
+   "y": 666,
+   "width": 604,
+   "height": 50
+  },
+  {
+   "id": "962372e018be01d2",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/01 Logic and proof/Logic and proof.md",
+   "x": 393,
+   "y": 765,
+   "width": 210,
+   "height": 50
+  },
+  {
+   "id": "559f0fd2ba13d296",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/01 Logic and proof/SWE 17.1 - Basic Logic.md",
+   "x": 839,
+   "y": 732,
+   "width": 247,
+   "height": 50
+  },
+  {
+   "id": "0b74f8391fde0f4f",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/01 Logic and proof/SWE 17.2 - Proof Techniques.md",
+   "x": 839,
+   "y": 798,
+   "width": 301,
+   "height": 50
+  },
+  {
+   "id": "7b48e7b36dfa28fd",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/02 Discrete mathematics/Discrete mathematics.md",
+   "x": 393,
+   "y": 1029,
+   "width": 273,
+   "height": 50
+  },
+  {
+   "id": "1664803c13b8c3c9",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/02 Discrete mathematics/MSF-Discrete - Discrete Mathematics.md",
+   "x": 839,
+   "y": 864,
+   "width": 388,
+   "height": 50
+  },
+  {
+   "id": "d0675285b430d0f5",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/02 Discrete mathematics/SWE 17.3 - Set, Relation, Function.md",
+   "x": 839,
+   "y": 930,
+   "width": 377,
+   "height": 50
+  },
+  {
+   "id": "94c0fd445cd217c8",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/02 Discrete mathematics/SWE 17.4 - Graph and Tree.md",
+   "x": 839,
+   "y": 996,
+   "width": 280,
+   "height": 50
+  },
+  {
+   "id": "cc7c99c1f9799611",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/02 Discrete mathematics/SWE 17.7 - Number Theory.md",
+   "x": 839,
+   "y": 1062,
+   "width": 269,
+   "height": 50
+  },
+  {
+   "id": "56710e70f0d6a2d7",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/02 Discrete mathematics/SWE 17.8 - Basics of Counting.md",
+   "x": 839,
+   "y": 1128,
+   "width": 323,
+   "height": 50
+  },
+  {
+   "id": "d89e6440d0cbc0bd",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/02 Discrete mathematics/SWE 17.11 - Algebraic Structures.md",
+   "x": 839,
+   "y": 1194,
+   "width": 355,
+   "height": 50
+  },
+  {
+   "id": "47c2870d6f46ec36",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/03 Linear algebra/Linear algebra.md",
+   "x": 393,
+   "y": 1260,
+   "width": 197,
+   "height": 50
+  },
+  {
+   "id": "a5a17e693b93185e",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/03 Linear algebra/MSF-Linear - Linear Algebra.md",
+   "x": 839,
+   "y": 1260,
+   "width": 301,
+   "height": 50
+  },
+  {
+   "id": "0b7ab79271ea9bd0",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/04 Calculus and analysis/Calculus and analysis.md",
+   "x": 393,
+   "y": 1392,
+   "width": 285,
+   "height": 50
+  },
+  {
+   "id": "4dc173af9840e127",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/04 Calculus and analysis/SWE 17.12 - Engineering Calculus.md",
+   "x": 839,
+   "y": 1326,
+   "width": 355,
+   "height": 50
+  },
+  {
+   "id": "eeaec03b2db529e5",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/04 Calculus and analysis/CAL-02 - Multivariable calculus and optimisation.md",
+   "x": 839,
+   "y": 1392,
+   "width": 528,
+   "height": 50
+  },
+  {
+   "id": "8bd348afc3bbf67c",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/04 Calculus and analysis/CAL-03 - Differential equations.md",
+   "x": 839,
+   "y": 1458,
+   "width": 345,
+   "height": 50
+  },
+  {
+   "id": "b8818306cb6046b7",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/05 Probability and statistics/Probability and statistics.md",
+   "x": 393,
+   "y": 1623,
+   "width": 348,
+   "height": 50
+  },
+  {
+   "id": "fb5f4c93ebc7c660",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/05 Probability and statistics/MSF-Probability - Probability.md",
+   "x": 839,
+   "y": 1524,
+   "width": 323,
+   "height": 50
+  },
+  {
+   "id": "5b1bdc56cb9536cc",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/05 Probability and statistics/MSF-Statistics - Statistics.md",
+   "x": 839,
+   "y": 1590,
+   "width": 301,
+   "height": 50
+  },
+  {
+   "id": "1601e8c15ac95385",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/05 Probability and statistics/SWE 17.9 - Discrete Probability.md",
+   "x": 839,
+   "y": 1656,
+   "width": 345,
+   "height": 50
+  },
+  {
+   "id": "760b349ad8fbfa27",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/05 Probability and statistics/SWE 18.5 - Statistical Analysis.md",
+   "x": 839,
+   "y": 1722,
+   "width": 345,
+   "height": 50
+  },
+  {
+   "id": "cf25548ba313062f",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/06 Numerical analysis/Numerical analysis.md",
+   "x": 393,
+   "y": 1821,
+   "width": 247,
+   "height": 50
+  },
+  {
+   "id": "297f66f27add4527",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/06 Numerical analysis/SWE 17.10 - Numerical Precision, Accuracy, and Error.md",
+   "x": 839,
+   "y": 1788,
+   "width": 571,
+   "height": 50
+  },
+  {
+   "id": "4d9eb54fea501fa8",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/06 Numerical analysis/NUM-02 - Fundamental numerical methods.md",
+   "x": 839,
+   "y": 1854,
+   "width": 420,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "7bccf2812b614419",
+   "fromNode": "cfe98c33808f67a3",
+   "fromSide": "right",
+   "toNode": "cd2a3e3c57f8060a",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "442bc6c01292f7ee",
+   "fromNode": "cfe98c33808f67a3",
+   "fromSide": "right",
+   "toNode": "962372e018be01d2",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "236c41b007b740be",
+   "fromNode": "cfe98c33808f67a3",
+   "fromSide": "right",
+   "toNode": "7b48e7b36dfa28fd",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "dc6519e636a5fa0f",
+   "fromNode": "cfe98c33808f67a3",
+   "fromSide": "right",
+   "toNode": "47c2870d6f46ec36",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "d45565fa3f8614ef",
+   "fromNode": "cfe98c33808f67a3",
+   "fromSide": "right",
+   "toNode": "0b7ab79271ea9bd0",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "368585269b587740",
+   "fromNode": "cfe98c33808f67a3",
+   "fromSide": "right",
+   "toNode": "b8818306cb6046b7",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "13d0a2cc4b40e7b4",
+   "fromNode": "cfe98c33808f67a3",
+   "fromSide": "right",
+   "toNode": "cf25548ba313062f",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "dbea884faa15e526",
+   "fromNode": "cd2a3e3c57f8060a",
+   "fromSide": "right",
+   "toNode": "c2f2bab058d6b78e",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "b440a1caa786f33d",
+   "fromNode": "cd2a3e3c57f8060a",
+   "fromSide": "right",
+   "toNode": "3688d39e3191c143",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "5b7d37c77b6e95d6",
+   "fromNode": "cd2a3e3c57f8060a",
+   "fromSide": "right",
+   "toNode": "06479b4e56b5b6c6",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "c09e5e69a567ebb5",
+   "fromNode": "cd2a3e3c57f8060a",
+   "fromSide": "right",
+   "toNode": "55c4092adab79056",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "0b96b9e13510d8bd",
+   "fromNode": "cd2a3e3c57f8060a",
+   "fromSide": "right",
+   "toNode": "9b81a09cc1b71875",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "85f161f8ef98bb47",
+   "fromNode": "cd2a3e3c57f8060a",
+   "fromSide": "right",
+   "toNode": "b312afcfa65bde8a",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "15dda114a37f03d4",
+   "fromNode": "cd2a3e3c57f8060a",
+   "fromSide": "right",
+   "toNode": "c58d38ed2ed3c33b",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6c2f4c7440a13700",
+   "fromNode": "cd2a3e3c57f8060a",
+   "fromSide": "right",
+   "toNode": "693a3a7f5b9917de",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "428a57246dfd969d",
+   "fromNode": "cd2a3e3c57f8060a",
+   "fromSide": "right",
+   "toNode": "f2349dd4780abf13",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4a0963af0757c27d",
+   "fromNode": "cd2a3e3c57f8060a",
+   "fromSide": "right",
+   "toNode": "23e4179e9606b118",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "159baafe947c9a12",
+   "fromNode": "962372e018be01d2",
+   "fromSide": "right",
+   "toNode": "559f0fd2ba13d296",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "a734feb10e9cb16f",
+   "fromNode": "962372e018be01d2",
+   "fromSide": "right",
+   "toNode": "0b74f8391fde0f4f",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7694e70611d213da",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "1664803c13b8c3c9",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "1d2a8ba17f844539",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "d0675285b430d0f5",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6bdee52668e580f9",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "94c0fd445cd217c8",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9273741dd66f83ba",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "cc7c99c1f9799611",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "a6893b888f0ba247",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "56710e70f0d6a2d7",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "5645cb52cd7d7ff7",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "d89e6440d0cbc0bd",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "27f732be53b4836d",
+   "fromNode": "47c2870d6f46ec36",
+   "fromSide": "right",
+   "toNode": "a5a17e693b93185e",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "107116fb50026dd2",
+   "fromNode": "0b7ab79271ea9bd0",
+   "fromSide": "right",
+   "toNode": "4dc173af9840e127",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "216d823e69552fba",
+   "fromNode": "0b7ab79271ea9bd0",
+   "fromSide": "right",
+   "toNode": "eeaec03b2db529e5",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "d515fe730c11cb67",
+   "fromNode": "0b7ab79271ea9bd0",
+   "fromSide": "right",
+   "toNode": "8bd348afc3bbf67c",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "606e455a5abd6124",
+   "fromNode": "b8818306cb6046b7",
+   "fromSide": "right",
+   "toNode": "fb5f4c93ebc7c660",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "d9e5a47489196dc4",
+   "fromNode": "b8818306cb6046b7",
+   "fromSide": "right",
+   "toNode": "5b1bdc56cb9536cc",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "252f192c95120ea2",
+   "fromNode": "b8818306cb6046b7",
+   "fromSide": "right",
+   "toNode": "1601e8c15ac95385",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "f668dc16a094d0d4",
+   "fromNode": "b8818306cb6046b7",
+   "fromSide": "right",
+   "toNode": "760b349ad8fbfa27",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "f0d55512a2859e9b",
+   "fromNode": "cf25548ba313062f",
+   "fromSide": "right",
+   "toNode": "297f66f27add4527",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9c231354a3942f81",
+   "fromNode": "cf25548ba313062f",
+   "fromSide": "right",
+   "toNode": "4d9eb54fea501fa8",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

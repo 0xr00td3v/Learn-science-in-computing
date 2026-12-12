@@ -1,0 +1,92 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "3509c5de3029e0a3",
+   "type": "file",
+   "file": "paths/03 Path - Computer science/01 Path - Mathematics for computing/Path - Mathematics for computing.md",
+   "x": 38,
+   "y": 171,
+   "width": 358,
+   "height": 50
+  },
+  {
+   "id": "4fe18d622a073b41",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/02 Discrete mathematics/MSF-Discrete - Discrete Mathematics.md",
+   "x": 494,
+   "y": 72,
+   "width": 487,
+   "height": 50
+  },
+  {
+   "id": "b4e4aa5f93361d1f",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/02 Discrete mathematics/SWE 17.4 - Graph and Tree.md",
+   "x": 494,
+   "y": 138,
+   "width": 361,
+   "height": 50
+  },
+  {
+   "id": "992ff21f3e534240",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/05 Probability and statistics/MSF-Probability - Probability.md",
+   "x": 494,
+   "y": 204,
+   "width": 411,
+   "height": 50
+  },
+  {
+   "id": "bfd7e7d1a1264e09",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/03 Linear algebra/MSF-Linear - Linear Algebra.md",
+   "x": 494,
+   "y": 270,
+   "width": 386,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "7ad2067d19fae7ec",
+   "fromNode": "3509c5de3029e0a3",
+   "fromSide": "right",
+   "toNode": "4fe18d622a073b41",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "05908db3a6d056d2",
+   "fromNode": "3509c5de3029e0a3",
+   "fromSide": "right",
+   "toNode": "b4e4aa5f93361d1f",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "b65cbd7ced71a8db",
+   "fromNode": "3509c5de3029e0a3",
+   "fromSide": "right",
+   "toNode": "992ff21f3e534240",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "60879dc2c69745aa",
+   "fromNode": "3509c5de3029e0a3",
+   "fromSide": "right",
+   "toNode": "bfd7e7d1a1264e09",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

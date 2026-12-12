@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+<head><title>Master Roadmap — fuentes de actualidad (verificadas 2026-12-11)</title></head>
+<body>
+<outline text="estandar">
+  <outline type="rss" text="RFC Editor: RFC publicados" xmlUrl="https://www.rfc-editor.org/rfcrss.xml" clase="estandar" area="Redes y comunicaciones"/>
+  <outline type="rss" text="W3C News" xmlUrl="https://www.w3.org/news/feed/" clase="estandar" area="Plataformas especializadas"/>
+</outline>
+<outline text="preprint">
+  <outline type="rss" text="arXiv cs.AI" xmlUrl="https://rss.arxiv.org/rss/cs.AI" clase="preprint" area="Inteligencia artificial"/>
+  <outline type="rss" text="arXiv cs.AR" xmlUrl="https://rss.arxiv.org/rss/cs.AR" clase="preprint" area="Arquitectura de computadores"/>
+  <outline type="rss" text="arXiv cs.CC" xmlUrl="https://rss.arxiv.org/rss/cs.CC" clase="preprint" area="Teoría de la computación"/>
+  <outline type="rss" text="arXiv cs.CL" xmlUrl="https://rss.arxiv.org/rss/cs.CL" clase="preprint" area="Inteligencia artificial"/>
+  <outline type="rss" text="arXiv cs.CR" xmlUrl="https://rss.arxiv.org/rss/cs.CR" clase="preprint" area="Seguridad"/>
+  <outline type="rss" text="arXiv cs.DB" xmlUrl="https://rss.arxiv.org/rss/cs.DB" clase="preprint" area="Gestión de datos"/>
+  <outline type="rss" text="arXiv cs.DC" xmlUrl="https://rss.arxiv.org/rss/cs.DC" clase="preprint" area="Computación paralela y distribuida"/>
+  <outline type="rss" text="arXiv cs.DS" xmlUrl="https://rss.arxiv.org/rss/cs.DS" clase="preprint" area="Algoritmos y estructuras de datos"/>
+  <outline type="rss" text="arXiv cs.FL" xmlUrl="https://rss.arxiv.org/rss/cs.FL" clase="preprint" area="Teoría de la computación"/>
+  <outline type="rss" text="arXiv cs.GR" xmlUrl="https://rss.arxiv.org/rss/cs.GR" clase="preprint" area="Gráficos y técnicas interactivas"/>
+  <outline type="rss" text="arXiv cs.HC" xmlUrl="https://rss.arxiv.org/rss/cs.HC" clase="preprint" area="Interacción persona-computador"/>
+  <outline type="rss" text="arXiv cs.LG" xmlUrl="https://rss.arxiv.org/rss/cs.LG" clase="preprint" area="Inteligencia artificial"/>
+  <outline type="rss" text="arXiv cs.LO" xmlUrl="https://rss.arxiv.org/rss/cs.LO" clase="preprint" area="Lógica y demostración"/>
+  <outline type="rss" text="arXiv cs.NI" xmlUrl="https://rss.arxiv.org/rss/cs.NI" clase="preprint" area="Redes y comunicaciones"/>
+  <outline type="rss" text="arXiv cs.OS" xmlUrl="https://rss.arxiv.org/rss/cs.OS" clase="preprint" area="Sistemas operativos"/>
+  <outline type="rss" text="arXiv cs.PL" xmlUrl="https://rss.arxiv.org/rss/cs.PL" clase="preprint" area="Paradigmas y lenguajes de programación"/>
+  <outline type="rss" text="arXiv cs.SE" xmlUrl="https://rss.arxiv.org/rss/cs.SE" clase="preprint" area="Construcción de software"/>
+  <outline type="rss" text="arXiv math.NA" xmlUrl="https://rss.arxiv.org/rss/math.NA" clase="preprint" area="Análisis numérico"/>
+</outline>
+<outline text="lanzamiento">
+  <outline type="rss" text="Linux kernel releases" xmlUrl="https://www.kernel.org/feeds/kdist.xml" clase="lanzamiento" area="Sistemas operativos"/>
+  <outline type="rss" text="Python Insider" xmlUrl="https://blog.python.org/feeds/posts/default" clase="lanzamiento" area="Paradigmas y lenguajes de programación"/>
+  <outline type="rss" text="Rust Blog" xmlUrl="https://blog.rust-lang.org/feed.xml" clase="lanzamiento" area="Paradigmas y lenguajes de programación"/>
+  <outline type="rss" text="LLVM Blog" xmlUrl="https://blog.llvm.org/index.xml" clase="lanzamiento" area="Compiladores e implementación de lenguajes"/>
+</outline>
+<outline text="noticia">
+  <outline type="rss" text="LWN.net" xmlUrl="https://lwn.net/headlines/rss" clase="noticia" area="Sistemas operativos"/>
+  <outline type="rss" text="Quanta Magazine: Computer Science" xmlUrl="https://www.quantamagazine.org/computer-science/feed/" clase="noticia" area=""/>
+  <outline type="rss" text="IEEE Spectrum Computing" xmlUrl="https://spectrum.ieee.org/feeds/topic/computing.rss" clase="noticia" area=""/>
+  <outline type="rss" text="Hacker News (portada)" xmlUrl="https://news.ycombinator.com/rss" clase="noticia" area=""/>
+</outline>
+</body>
+</opml>

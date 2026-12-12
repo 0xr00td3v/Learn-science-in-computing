@@ -1,0 +1,194 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "a74466d82c7ec28b",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/02 Software architecture and design/Software architecture and design.md",
+   "x": 38,
+   "y": 369,
+   "width": 453,
+   "height": 50
+  },
+  {
+   "id": "7daa6e60563dd6e7",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/02 Software architecture and design/SWE 2.1 - Software Architecture Fundamentals.md",
+   "x": 595,
+   "y": 72,
+   "width": 562,
+   "height": 50
+  },
+  {
+   "id": "5b97c1f48f17083c",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/02 Software architecture and design/SWE 2.2 - Software Architecture Description.md",
+   "x": 595,
+   "y": 138,
+   "width": 550,
+   "height": 50
+  },
+  {
+   "id": "e1753c27fe16eab4",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/02 Software architecture and design/SWE 2.3 - Software Architecture Process.md",
+   "x": 595,
+   "y": 204,
+   "width": 499,
+   "height": 50
+  },
+  {
+   "id": "0a744e4809f7cdcf",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/02 Software architecture and design/SWE 2.4 - Software Architecture Evaluation.md",
+   "x": 595,
+   "y": 270,
+   "width": 537,
+   "height": 50
+  },
+  {
+   "id": "4a4f19ea4c8a5003",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/02 Software architecture and design/SWE 3.1 - Software Design Fundamentals.md",
+   "x": 595,
+   "y": 336,
+   "width": 487,
+   "height": 50
+  },
+  {
+   "id": "6a58d4c67650d9f6",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/02 Software architecture and design/SWE 3.2 - Software Design Processes.md",
+   "x": 595,
+   "y": 402,
+   "width": 449,
+   "height": 50
+  },
+  {
+   "id": "7a3872983e4badfc",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/02 Software architecture and design/SWE 3.3 - Software Design Qualities.md",
+   "x": 595,
+   "y": 468,
+   "width": 449,
+   "height": 50
+  },
+  {
+   "id": "c927229ba06484dc",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/02 Software architecture and design/SWE 3.4 - Recording Software Designs.md",
+   "x": 595,
+   "y": 534,
+   "width": 462,
+   "height": 50
+  },
+  {
+   "id": "98d2867fee2ea6db",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/02 Software architecture and design/SWE 3.5 - Software Design Strategies and Methods.md",
+   "x": 595,
+   "y": 600,
+   "width": 613,
+   "height": 50
+  },
+  {
+   "id": "3fbb23811a6e164e",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/02 Software architecture and design/SWE 3.6 - Software Design Quality Analysis and Evaluation.md",
+   "x": 595,
+   "y": 666,
+   "width": 726,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "a8d814ecf778555b",
+   "fromNode": "a74466d82c7ec28b",
+   "fromSide": "right",
+   "toNode": "7daa6e60563dd6e7",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "68fabb0efaf84cd6",
+   "fromNode": "a74466d82c7ec28b",
+   "fromSide": "right",
+   "toNode": "5b97c1f48f17083c",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4f594dac4acd4f45",
+   "fromNode": "a74466d82c7ec28b",
+   "fromSide": "right",
+   "toNode": "e1753c27fe16eab4",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "b821af5bd95ea7b2",
+   "fromNode": "a74466d82c7ec28b",
+   "fromSide": "right",
+   "toNode": "0a744e4809f7cdcf",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "624d4d1500be6c97",
+   "fromNode": "a74466d82c7ec28b",
+   "fromSide": "right",
+   "toNode": "4a4f19ea4c8a5003",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "2d042140fa2c72d8",
+   "fromNode": "a74466d82c7ec28b",
+   "fromSide": "right",
+   "toNode": "6a58d4c67650d9f6",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "ffa22eeccfd31a5c",
+   "fromNode": "a74466d82c7ec28b",
+   "fromSide": "right",
+   "toNode": "7a3872983e4badfc",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "a1322d5ff196327b",
+   "fromNode": "a74466d82c7ec28b",
+   "fromSide": "right",
+   "toNode": "c927229ba06484dc",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "862fcfa3016b8345",
+   "fromNode": "a74466d82c7ec28b",
+   "fromSide": "right",
+   "toNode": "98d2867fee2ea6db",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "e281c084a81d0bc0",
+   "fromNode": "a74466d82c7ec28b",
+   "fromSide": "right",
+   "toNode": "3fbb23811a6e164e",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

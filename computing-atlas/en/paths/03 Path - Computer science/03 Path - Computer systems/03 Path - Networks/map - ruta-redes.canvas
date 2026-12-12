@@ -1,0 +1,92 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "26d67d75b7106686",
+   "type": "file",
+   "file": "paths/03 Path - Computer science/03 Path - Computer systems/03 Path - Networks/Path - Networks.md",
+   "x": 38,
+   "y": 171,
+   "width": 160,
+   "height": 50
+  },
+  {
+   "id": "8c7d14790bf44345",
+   "type": "file",
+   "file": "knowledge/03 Computer science/09 Networking and communication/NC-Fundamentals - Fundamentals.md",
+   "x": 249,
+   "y": 72,
+   "width": 424,
+   "height": 50
+  },
+  {
+   "id": "e2e992128610233e",
+   "type": "file",
+   "file": "knowledge/03 Computer science/09 Networking and communication/NC-Reliability - Reliability Support.md",
+   "x": 249,
+   "y": 138,
+   "width": 499,
+   "height": 50
+  },
+  {
+   "id": "314be538e946b664",
+   "type": "file",
+   "file": "knowledge/03 Computer science/09 Networking and communication/NC-Routing - Routing and Forwarding.md",
+   "x": 249,
+   "y": 204,
+   "width": 487,
+   "height": 50
+  },
+  {
+   "id": "80b43ef1cd4c7ede",
+   "type": "file",
+   "file": "knowledge/03 Computer science/09 Networking and communication/NC-Applications - Networked Applications.md",
+   "x": 249,
+   "y": 270,
+   "width": 550,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "90eece890ec6d87d",
+   "fromNode": "26d67d75b7106686",
+   "fromSide": "right",
+   "toNode": "8c7d14790bf44345",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6ba4b7ef6b08f99a",
+   "fromNode": "26d67d75b7106686",
+   "fromSide": "right",
+   "toNode": "e2e992128610233e",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "13e6e01d16d472f2",
+   "fromNode": "26d67d75b7106686",
+   "fromSide": "right",
+   "toNode": "314be538e946b664",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "55b3c4a8c03973eb",
+   "fromNode": "26d67d75b7106686",
+   "fromSide": "right",
+   "toNode": "80b43ef1cd4c7ede",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

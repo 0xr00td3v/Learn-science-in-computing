@@ -1,0 +1,75 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "f5a6a7af20304edb",
+   "type": "file",
+   "file": "paths/03 Path - Computer science/02 Path - Algorithms and data structures/Path - Algorithms and data structures.md",
+   "x": 38,
+   "y": 138,
+   "width": 426,
+   "height": 50
+  },
+  {
+   "id": "9ac5de691e5ccec9",
+   "type": "file",
+   "file": "knowledge/03 Computer science/02 Algorithms and data structures/AL-Strategies - Algorithmic Strategies.md",
+   "x": 566,
+   "y": 72,
+   "width": 525,
+   "height": 50
+  },
+  {
+   "id": "8ef16ad8c09c34e1",
+   "type": "file",
+   "file": "knowledge/03 Computer science/02 Algorithms and data structures/AL-Foundational - Foundational Data Structures and Algorithms.md",
+   "x": 566,
+   "y": 138,
+   "width": 814,
+   "height": 50
+  },
+  {
+   "id": "250520e2751cda4d",
+   "type": "file",
+   "file": "knowledge/03 Computer science/03 Theory of computation/AL-Complexity - Complexity.md",
+   "x": 566,
+   "y": 204,
+   "width": 373,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "24b392da283f43e9",
+   "fromNode": "f5a6a7af20304edb",
+   "fromSide": "right",
+   "toNode": "9ac5de691e5ccec9",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "f638f52ad472e758",
+   "fromNode": "f5a6a7af20304edb",
+   "fromSide": "right",
+   "toNode": "8ef16ad8c09c34e1",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4f61c558c52c96b5",
+   "fromNode": "f5a6a7af20304edb",
+   "fromSide": "right",
+   "toNode": "250520e2751cda4d",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

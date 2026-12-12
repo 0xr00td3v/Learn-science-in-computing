@@ -1,0 +1,41 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "47c2870d6f46ec36",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/03 Linear algebra/Linear algebra.md",
+   "x": 38,
+   "y": 72,
+   "width": 210,
+   "height": 50
+  },
+  {
+   "id": "a5a17e693b93185e",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/03 Linear algebra/MSF-Linear - Linear Algebra.md",
+   "x": 336,
+   "y": 72,
+   "width": 348,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "27f732be53b4836d",
+   "fromNode": "47c2870d6f46ec36",
+   "fromSide": "right",
+   "toNode": "a5a17e693b93185e",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

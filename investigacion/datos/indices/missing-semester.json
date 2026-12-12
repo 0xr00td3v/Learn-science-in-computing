@@ -1,0 +1,66 @@
+{
+ "titulo": "The Missing Semester of Your CS Education (MIT, 2020)",
+ "licencia": "no verificada (la página no declara licencia en el texto descargado)",
+ "url": "https://missing.csail.mit.edu/2020/",
+ "metodo": "lista de clases de la página oficial",
+ "capitulos": [
+  {
+   "n": "1",
+   "t": "Course Overview + The Shell",
+   "url": "https://missing.csail.mit.edu/2020/course-shell/"
+  },
+  {
+   "n": "2",
+   "t": "Shell Tools and Scripting",
+   "url": "https://missing.csail.mit.edu/2020/shell-tools/"
+  },
+  {
+   "n": "3",
+   "t": "Editors (Vim)",
+   "url": "https://missing.csail.mit.edu/2020/editors/"
+  },
+  {
+   "n": "4",
+   "t": "Data Wrangling",
+   "url": "https://missing.csail.mit.edu/2020/data-wrangling/"
+  },
+  {
+   "n": "5",
+   "t": "Command-line Environment",
+   "url": "https://missing.csail.mit.edu/2020/command-line/"
+  },
+  {
+   "n": "6",
+   "t": "Version Control (Git)",
+   "url": "https://missing.csail.mit.edu/2020/version-control/"
+  },
+  {
+   "n": "7",
+   "t": "Debugging and Profiling",
+   "url": "https://missing.csail.mit.edu/2020/debugging-profiling/"
+  },
+  {
+   "n": "8",
+   "t": "Metaprogramming",
+   "url": "https://missing.csail.mit.edu/2020/metaprogramming/"
+  },
+  {
+   "n": "9",
+   "t": "Security and Cryptography",
+   "url": "https://missing.csail.mit.edu/2020/security/"
+  },
+  {
+   "n": "10",
+   "t": "Potpourri",
+   "url": "https://missing.csail.mit.edu/2020/potpourri/"
+  },
+  {
+   "n": "11",
+   "t": "Q&A",
+   "url": "https://missing.csail.mit.edu/2020/qa/"
+  }
+ ],
+ "clave": "missing-semester",
+ "fecha": "2026-12-11",
+ "licencia_verificada": false
+}

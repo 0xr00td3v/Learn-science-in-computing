@@ -1,0 +1,3295 @@
+[
+ {
+  "id": "cs2023",
+  "type": "report",
+  "title": "Knowledge Areas - CS2023",
+  "URL": "https://csed.acm.org/knowledge-areas/",
+  "publisher": "ACM, IEEE Computer Society y AAAI (Joint Task Force)",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  }
+ },
+ {
+  "id": "swebok4",
+  "type": "report",
+  "title": "Software Engineering Body of Knowledge (SWEBOK)",
+  "URL": "https://www.computer.org/education/bodies-of-knowledge/software-engineering/topics",
+  "publisher": "IEEE Computer Society",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  }
+ },
+ {
+  "id": "ce2016",
+  "type": "report",
+  "title": "CE Mockup - CS2023",
+  "URL": "https://csed.acm.org/mockup-ce/",
+  "publisher": "ACM e IEEE Computer Society (Joint Task Force on Computer Engineering Curricula)",
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  }
+ },
+ {
+  "id": "csec2017",
+  "type": "report",
+  "title": "Cybersecurity Curricula 2017: Curriculum Guidelines for Post-Secondary Degree Programs in Cybersecurity",
+  "URL": "https://doi.org/10.1145/3184594",
+  "author": [
+   {
+    "literal": "Joint Task Force on Cybersecurity Education"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "DOI": "10.1145/3184594",
+  "container-title": "ACM"
+ },
+ {
+  "id": "frascati2015",
+  "type": "report",
+  "title": "Frascati Manual 2015: Guidelines for Collecting and Reporting Data on Research and Experimental Development",
+  "URL": "https://doi.org/10.1787/9789264239012-en",
+  "author": [
+   {
+    "literal": ""
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "DOI": "10.1787/9789264239012-en",
+  "container-title": "The Measurement of Scientific, Technological and Innovation Activities"
+ },
+ {
+  "id": "ossu-cs",
+  "type": "webpage",
+  "title": "GitHub - ossu/computer-science: 🎓 Path to a free self-taught education in Computer Science! · GitHub",
+  "URL": "https://github.com/ossu/computer-science",
+  "publisher": "Open Source Society University (comunidad)"
+ },
+ {
+  "id": "tycs",
+  "type": "webpage",
+  "title": "Teach Yourself Computer Science",
+  "URL": "https://teachyourselfcs.com/"
+ },
+ {
+  "id": "roadmap-sh",
+  "type": "webpage",
+  "title": "Computer Science Roadmap: Curriculum for the self taught developer",
+  "URL": "https://roadmap.sh/computer-science",
+  "publisher": "roadmap.sh (comunidad)",
+  "author": [
+   {
+    "family": "Ahmed",
+    "given": "Kamran"
+   }
+  ]
+ },
+ {
+  "id": "skos",
+  "type": "report",
+  "title": "SKOS Simple Knowledge Organization System Reference",
+  "URL": "https://www.w3.org/TR/skos-reference/",
+  "publisher": "W3C",
+  "author": [
+   {
+    "family": "Miles",
+    "given": "Alistair"
+   },
+   {
+    "family": "Bechhofer",
+    "given": "Sean"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2009
+    ]
+   ]
+  }
+ },
+ {
+  "id": "jsoncanvas",
+  "type": "report",
+  "title": "JSON Canvas - JSON Canvas Spec",
+  "URL": "https://jsoncanvas.org/spec/1.0/",
+  "publisher": "Obsidian",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  }
+ },
+ {
+  "id": "lehman-mcs",
+  "type": "book",
+  "title": "Mathematics for Computer Science | Electrical Engineering and Computer Science | MIT OpenCourseWare",
+  "URL": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/",
+  "publisher": "MIT OpenCourseWare",
+  "author": [
+   {
+    "family": "Lehman",
+    "given": "Eric"
+   },
+   {
+    "family": "Leighton",
+    "given": "F. Thomson"
+   },
+   {
+    "family": "Meyer",
+    "given": "Albert R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  }
+ },
+ {
+  "id": "velleman-prove",
+  "type": "book",
+  "title": "How to Prove It: A Structured Approach",
+  "URL": "https://openlibrary.org/isbn/9781108439534",
+  "author": [
+   {
+    "literal": "Daniel J. Velleman"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "ISBN": "9781108439534",
+  "container-title": "Cambridge University Press"
+ },
+ {
+  "id": "concrete-math",
+  "type": "book",
+  "title": "Concrete mathematics: a foundation for computer science",
+  "URL": "https://openlibrary.org/isbn/9780201558029",
+  "author": [
+   {
+    "literal": "Ronald L. Graham"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1994
+    ]
+   ]
+  },
+  "ISBN": "9780201558029",
+  "container-title": "Addison-Wesley"
+ },
+ {
+  "id": "axler-ladr",
+  "type": "book",
+  "title": "Linear Algebra Done Right",
+  "URL": "https://doi.org/10.1007/978-3-031-41026-0",
+  "author": [
+   {
+    "family": "Axler",
+    "given": "Sheldon"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "DOI": "10.1007/978-3-031-41026-0",
+  "container-title": "Undergraduate Texts in Mathematics"
+ },
+ {
+  "id": "blitzstein-prob",
+  "type": "book",
+  "title": "Introduction to Probability",
+  "URL": "https://doi.org/10.1201/9780429428357",
+  "author": [
+   {
+    "family": "Blitzstein",
+    "given": "Joseph K."
+   },
+   {
+    "family": "Hwang",
+    "given": "Jessica"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "DOI": "10.1201/9780429428357",
+  "container-title": "Chapman and Hall/CRC"
+ },
+ {
+  "id": "higham-accuracy",
+  "type": "book",
+  "title": "Accuracy and Stability of Numerical Algorithms: Second Edition",
+  "URL": "https://doi.org/10.1137/1.9780898718027",
+  "author": [
+   {
+    "family": "Higham",
+    "given": "Nicholas J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2002
+    ]
+   ]
+  },
+  "DOI": "10.1137/1.9780898718027",
+  "container-title": "Society for Industrial and Applied Mathematics"
+ },
+ {
+  "id": "goldberg-float",
+  "type": "article-journal",
+  "title": "What every computer scientist should know about floating-point arithmetic",
+  "URL": "https://doi.org/10.1145/103162.103163",
+  "author": [
+   {
+    "family": "Goldberg",
+    "given": "David"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1991
+    ]
+   ]
+  },
+  "DOI": "10.1145/103162.103163",
+  "container-title": "ACM Computing Surveys"
+ },
+ {
+  "id": "feynman-lectures",
+  "type": "book",
+  "title": "The Feynman lectures on physics: New Millenium Edition",
+  "URL": "https://openlibrary.org/isbn/9780465023820",
+  "author": [
+   {
+    "literal": "Richard Phillips Feynman"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2011
+    ]
+   ]
+  },
+  "ISBN": "9780465023820",
+  "container-title": "Basic Books"
+ },
+ {
+  "id": "horowitz-hill",
+  "type": "book",
+  "title": "The art of electronics",
+  "URL": "https://openlibrary.org/isbn/9780521809269",
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "ISBN": "9780521809269",
+  "container-title": "Cambridge University Press"
+ },
+ {
+  "id": "harris-ddca-riscv",
+  "type": "book",
+  "title": "Digital Design and Computer Architecture: RISC-V Edition",
+  "URL": "https://openlibrary.org/isbn/9780128200643",
+  "author": [
+   {
+    "literal": "Sarah L. Harris"
+   },
+   {
+    "literal": "David Harris"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "ISBN": "9780128200643",
+  "container-title": "Morgan Kaufmann"
+ },
+ {
+  "id": "nand2tetris",
+  "type": "webpage",
+  "title": "Home | nand2tetris",
+  "URL": "https://www.nand2tetris.org/",
+  "author": [
+   {
+    "family": "Nisan",
+    "given": "Noam"
+   },
+   {
+    "family": "Schocken",
+    "given": "Shimon"
+   }
+  ]
+ },
+ {
+  "id": "dspguide",
+  "type": "book",
+  "title": "The Scientist and Engineer's Guide to Digital Signal Processing",
+  "URL": "https://www.dspguide.com/",
+  "author": [
+   {
+    "family": "Smith",
+    "given": "Steven W."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1997
+    ]
+   ]
+  }
+ },
+ {
+  "id": "landauer-1961",
+  "type": "article-journal",
+  "title": "Irreversibility and Heat Generation in the Computing Process",
+  "URL": "https://doi.org/10.1147/rd.53.0183",
+  "author": [
+   {
+    "family": "Landauer",
+    "given": "R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1961
+    ]
+   ]
+  },
+  "DOI": "10.1147/rd.53.0183",
+  "container-title": "IBM Journal of Research and Development"
+ },
+ {
+  "id": "shannon-1949",
+  "type": "article-journal",
+  "title": "Communication in the Presence of Noise",
+  "URL": "https://doi.org/10.1109/JRPROC.1949.232969",
+  "author": [
+   {
+    "family": "Shannon",
+    "given": "C.E."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1949
+    ]
+   ]
+  },
+  "DOI": "10.1109/JRPROC.1949.232969",
+  "container-title": "Proceedings of the IRE"
+ },
+ {
+  "id": "white-embedded",
+  "type": "book",
+  "title": "Making Embedded Systems: Design Patterns for Great Software",
+  "URL": "https://openlibrary.org/isbn/9781098151546",
+  "author": [
+   {
+    "literal": "Elecia White"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "ISBN": "9781098151546",
+  "container-title": "O'Reilly Media, Incorporated"
+ },
+ {
+  "id": "sicp",
+  "type": "book",
+  "title": "Welcome to the SICP Web Site",
+  "URL": "https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/index.html",
+  "publisher": "MIT Press",
+  "author": [
+   {
+    "family": "Abelson",
+    "given": "Harold"
+   },
+   {
+    "family": "Sussman",
+    "given": "Gerald Jay"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1996
+    ]
+   ]
+  }
+ },
+ {
+  "id": "htdp",
+  "type": "book",
+  "title": "How to Design Programs",
+  "URL": "https://htdp.org/",
+  "publisher": "MIT Press",
+  "author": [
+   {
+    "family": "Felleisen",
+    "given": "Matthias"
+   },
+   {
+    "family": "Findler",
+    "given": "Robert Bruce"
+   },
+   {
+    "family": "Flatt",
+    "given": "Matthew"
+   },
+   {
+    "family": "Krishnamurthi",
+    "given": "Shriram"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  }
+ },
+ {
+  "id": "erickson-algorithms",
+  "type": "book",
+  "title": "Algorithms by Jeff Erickson",
+  "URL": "https://jeffe.cs.illinois.edu/teaching/algorithms/",
+  "author": [
+   {
+    "family": "Erickson",
+    "given": "Jeff"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  }
+ },
+ {
+  "id": "clrs4",
+  "type": "book",
+  "title": "Introduction to Algorithms",
+  "URL": "https://openlibrary.org/isbn/9780262046305",
+  "author": [
+   {
+    "literal": "Thomas H. Cormen"
+   },
+   {
+    "literal": "Charles E. Leiserson"
+   },
+   {
+    "literal": "Ronald L. Rivest"
+   },
+   {
+    "literal": "Clifford Stein"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "ISBN": "9780262046305",
+  "container-title": "MIT Press"
+ },
+ {
+  "id": "sipser3",
+  "type": "book",
+  "title": "Introduction to the theory of computation",
+  "URL": "https://openlibrary.org/isbn/9781133187790",
+  "author": [
+   {
+    "literal": "Michael Sipser"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "ISBN": "9781133187790",
+  "container-title": "Cengage Learning"
+ },
+ {
+  "id": "crafting-interpreters",
+  "type": "book",
+  "title": "Crafting Interpreters",
+  "URL": "https://craftinginterpreters.com/",
+  "author": [
+   {
+    "family": "Nystrom",
+    "given": "Robert"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  }
+ },
+ {
+  "id": "cooper-eac3",
+  "type": "book",
+  "title": "Engineering a Compiler",
+  "URL": "https://openlibrary.org/isbn/9780128154120",
+  "author": [
+   {
+    "literal": "Keith D. Cooper"
+   },
+   {
+    "literal": "Linda Torczon"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "ISBN": "9780128154120",
+  "container-title": "Elsevier Science & Technology"
+ },
+ {
+  "id": "pierce-tapl",
+  "type": "book",
+  "title": "Types and Programming Languages",
+  "URL": "https://openlibrary.org/isbn/9780262162098",
+  "author": [
+   {
+    "literal": "Benjamin C. Pierce"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2002
+    ]
+   ]
+  },
+  "ISBN": "9780262162098",
+  "container-title": "The MIT Press"
+ },
+ {
+  "id": "software-foundations",
+  "type": "book",
+  "title": "Software Foundations",
+  "URL": "https://softwarefoundations.cis.upenn.edu/",
+  "author": [
+   {
+    "family": "Pierce",
+    "given": "Benjamin C."
+   }
+  ]
+ },
+ {
+  "id": "csapp3",
+  "type": "book",
+  "title": "Computer Systems: A Programmer's Perspective (3rd Edition)",
+  "URL": "https://openlibrary.org/isbn/9780134092669",
+  "author": [
+   {
+    "literal": "Randal E. Bryant"
+   },
+   {
+    "literal": "David R. O'Hallaron"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "ISBN": "9780134092669",
+  "container-title": "Pearson"
+ },
+ {
+  "id": "patterson-hennessy-riscv",
+  "type": "book",
+  "title": "Computer Organization and Design RISC-V Edition: The Hardware Software Interface",
+  "URL": "https://openlibrary.org/isbn/9780128203316",
+  "author": [
+   {
+    "literal": "David A. Patterson"
+   },
+   {
+    "literal": "John L. Hennessy"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "ISBN": "9780128203316",
+  "container-title": "Elsevier Science & Technology, Morgan Kaufmann"
+ },
+ {
+  "id": "ostep",
+  "type": "book",
+  "title": "Operating Systems: Three Easy Pieces",
+  "URL": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+  "author": [
+   {
+    "family": "Arpaci-Dusseau",
+    "given": "Remzi H."
+   },
+   {
+    "family": "Arpaci-Dusseau",
+    "given": "Andrea C."
+   }
+  ]
+ },
+ {
+  "id": "peterson-davie",
+  "type": "book",
+  "title": "Computer Networks: A Systems Approach (6th Edition) - Computer Networks: A Systems Approach Version 6.2-dev documentation",
+  "URL": "https://book.systemsapproach.org/",
+  "author": [
+   {
+    "family": "Peterson",
+    "given": "Larry L."
+   },
+   {
+    "family": "Davie",
+    "given": "Bruce S."
+   }
+  ]
+ },
+ {
+  "id": "kurose-ross8",
+  "type": "book",
+  "title": "Computer Networking [RENTAL EDITION]",
+  "URL": "https://openlibrary.org/isbn/9780136681557",
+  "author": [
+   {
+    "literal": "James F. Kurose"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "ISBN": "9780136681557",
+  "container-title": "Pearson"
+ },
+ {
+  "id": "rfc9293",
+  "type": "report",
+  "title": "RFC 9293: Transmission Control Protocol (TCP)",
+  "URL": "https://www.rfc-editor.org/rfc/rfc9293.html",
+  "publisher": "IETF",
+  "author": [
+   {
+    "family": "Eddy",
+    "given": "Wesley M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  }
+ },
+ {
+  "id": "rfc9000",
+  "type": "report",
+  "title": "RFC 9000: QUIC: A UDP-Based Multiplexed and Secure Transport",
+  "URL": "https://www.rfc-editor.org/rfc/rfc9000.html",
+  "publisher": "IETF",
+  "author": [
+   {
+    "family": "Iyengar",
+    "given": "Jana"
+   },
+   {
+    "family": "Thomson",
+    "given": "Martin"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  }
+ },
+ {
+  "id": "rfc8446",
+  "type": "report",
+  "title": "Internet Engineering Task Force (IETF) E. Rescorla Request for Comments: 8446 Mozilla Obsoletes: 5077 , 5246 , 6961 Augu",
+  "URL": "https://www.rfc-editor.org/rfc/rfc8446.html",
+  "publisher": "IETF",
+  "author": [
+   {
+    "family": "Rescorla",
+    "given": "Eric"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  }
+ },
+ {
+  "id": "van-steen-ds",
+  "type": "book",
+  "title": "DISTRIBUTED-SYSTEMS.NET - Maarten van Steen",
+  "URL": "https://www.distributed-systems.net/",
+  "author": [
+   {
+    "family": "van Steen",
+    "given": "Maarten"
+   },
+   {
+    "family": "Tanenbaum",
+    "given": "Andrew S."
+   }
+  ]
+ },
+ {
+  "id": "lamport-1978",
+  "type": "article-journal",
+  "title": "Time, clocks, and the ordering of events in a distributed system",
+  "URL": "https://doi.org/10.1145/359545.359563",
+  "author": [
+   {
+    "family": "Lamport",
+    "given": "Leslie"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1978
+    ]
+   ]
+  },
+  "DOI": "10.1145/359545.359563",
+  "container-title": "Communications of the ACM"
+ },
+ {
+  "id": "raft-2014",
+  "type": "article-journal",
+  "title": "Raft Consensus Algorithm",
+  "URL": "https://raft.github.io/",
+  "author": [
+   {
+    "family": "Ongaro",
+    "given": "Diego"
+   },
+   {
+    "family": "Ousterhout",
+    "given": "John"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  }
+ },
+ {
+  "id": "ddia",
+  "type": "book",
+  "title": "Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems",
+  "URL": "https://openlibrary.org/isbn/9781449373320",
+  "author": [
+   {
+    "literal": "Martin Kleppmann"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "ISBN": "9781449373320",
+  "container-title": "O'Reilly Media"
+ },
+ {
+  "id": "silberschatz-db7",
+  "type": "book",
+  "title": "Database System Concepts",
+  "URL": "https://openlibrary.org/isbn/9780078022159",
+  "author": [
+   {
+    "literal": "Abraham Silberschatz"
+   },
+   {
+    "literal": "Henry Korth"
+   },
+   {
+    "literal": "S. Sudarshan"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "ISBN": "9780078022159",
+  "container-title": "McGraw-Hill Education"
+ },
+ {
+  "id": "codd-1970",
+  "type": "article-journal",
+  "title": "A relational model of data for large shared data banks",
+  "URL": "https://doi.org/10.1145/362384.362685",
+  "author": [
+   {
+    "family": "Codd",
+    "given": "E. F."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1970
+    ]
+   ]
+  },
+  "DOI": "10.1145/362384.362685",
+  "container-title": "Communications of the ACM"
+ },
+ {
+  "id": "aima4",
+  "type": "book",
+  "title": "Artificial Intelligence: A Modern Approach",
+  "URL": "https://openlibrary.org/isbn/9780134610993",
+  "author": [
+   {
+    "literal": "Stuart J. Russell"
+   },
+   {
+    "literal": "Peter Norvig"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "ISBN": "9780134610993",
+  "container-title": "Pearson"
+ },
+ {
+  "id": "goodfellow-dl",
+  "type": "book",
+  "title": "Deep Learning",
+  "URL": "https://www.deeplearningbook.org/",
+  "publisher": "MIT Press",
+  "author": [
+   {
+    "family": "Goodfellow",
+    "given": "Ian"
+   },
+   {
+    "family": "Bengio",
+    "given": "Yoshua"
+   },
+   {
+    "family": "Courville",
+    "given": "Aaron"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  }
+ },
+ {
+  "id": "d2l",
+  "type": "book",
+  "title": "Dive into Deep Learning",
+  "URL": "https://d2l.ai/"
+ },
+ {
+  "id": "vaswani-2017",
+  "type": "article-journal",
+  "title": "Attention Is All You Need",
+  "URL": "https://arxiv.org/abs/1706.03762",
+  "author": [
+   {
+    "literal": "Ashish Vaswani"
+   },
+   {
+    "literal": "Noam Shazeer"
+   },
+   {
+    "literal": "Niki Parmar"
+   },
+   {
+    "literal": "Jakob Uszkoreit"
+   },
+   {
+    "literal": "Llion Jones"
+   },
+   {
+    "literal": "Aidan N. Gomez"
+   },
+   {
+    "literal": "Lukasz Kaiser"
+   },
+   {
+    "literal": "Illia Polosukhin"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "container-title": "arXiv"
+ },
+ {
+  "id": "bishop-prml",
+  "type": "book",
+  "title": "Pattern Recognition and Machine Learning (Information Science and Statistics)",
+  "URL": "https://openlibrary.org/isbn/9780387310732",
+  "author": [
+   {
+    "literal": "Christopher M. Bishop"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2008
+    ]
+   ]
+  },
+  "ISBN": "9780387310732",
+  "container-title": "Springer"
+ },
+ {
+  "id": "real-time-rendering4",
+  "type": "book",
+  "title": "Real-Time Rendering, Fourth Edition",
+  "URL": "https://openlibrary.org/isbn/9781138627000",
+  "author": [
+   {
+    "literal": "Tomas Akenine-Möller"
+   },
+   {
+    "literal": "Eric Haines"
+   },
+   {
+    "literal": "Naty Hoffman"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "ISBN": "9781138627000",
+  "container-title": "A K Peters/CRC Press"
+ },
+ {
+  "id": "norman-doet",
+  "type": "book",
+  "title": "The Design of Everyday Things",
+  "URL": "https://openlibrary.org/isbn/9780465050659",
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "ISBN": "9780465050659",
+  "container-title": "Basic Books"
+ },
+ {
+  "id": "wcag22",
+  "type": "report",
+  "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+  "URL": "https://www.w3.org/TR/WCAG22/",
+  "publisher": "W3C",
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  }
+ },
+ {
+  "id": "anderson-se3",
+  "type": "book",
+  "title": "Security Engineering - A Guide to Building Dependable Distributed Systems",
+  "URL": "https://www.cl.cam.ac.uk/~rja14/book.html",
+  "author": [
+   {
+    "family": "Anderson",
+    "given": "Ross"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  }
+ },
+ {
+  "id": "boneh-shoup",
+  "type": "book",
+  "title": "A Graduate Course in Applied Cryptography",
+  "URL": "https://toc.cryptobook.us/",
+  "author": [
+   {
+    "family": "Boneh",
+    "given": "Dan"
+   },
+   {
+    "family": "Shoup",
+    "given": "Victor"
+   }
+  ]
+ },
+ {
+  "id": "fips203",
+  "type": "report",
+  "title": "Module-lattice-based key-encapsulation mechanism standard",
+  "URL": "https://doi.org/10.6028/NIST.FIPS.203",
+  "author": [
+   {
+    "literal": ""
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "DOI": "10.6028/NIST.FIPS.203",
+  "container-title": "National Institute of Standards and Technology (U.S.)"
+ },
+ {
+  "id": "sp800-207",
+  "type": "report",
+  "title": "Zero Trust Architecture",
+  "URL": "https://doi.org/10.6028/NIST.SP.800-207",
+  "author": [
+   {
+    "family": "Rose",
+    "given": "Scott"
+   },
+   {
+    "family": "Borchert",
+    "given": "Oliver"
+   },
+   {
+    "family": "Mitchell",
+    "given": "Stu"
+   },
+   {
+    "family": "Connelly",
+    "given": "Sean"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "DOI": "10.6028/NIST.SP.800-207",
+  "container-title": "National Institute of Standards and Technology"
+ },
+ {
+  "id": "thompson-1984",
+  "type": "article-journal",
+  "title": "Reflections on trusting trust",
+  "URL": "https://doi.org/10.1145/358198.358210",
+  "author": [
+   {
+    "family": "Thompson",
+    "given": "Ken"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1984
+    ]
+   ]
+  },
+  "DOI": "10.1145/358198.358210",
+  "container-title": "Communications of the ACM"
+ },
+ {
+  "id": "mdn",
+  "type": "webpage",
+  "title": "MDN Web Docs",
+  "URL": "https://developer.mozilla.org/en-US/",
+  "publisher": "Mozilla"
+ },
+ {
+  "id": "brooks-mmm",
+  "type": "book",
+  "title": "The Mythical Man-Month: Essays on Software Engineering",
+  "URL": "https://openlibrary.org/isbn/9780201835953",
+  "author": [
+   {
+    "literal": "Frederick P. Brooks"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1995
+    ]
+   ]
+  },
+  "ISBN": "9780201835953",
+  "container-title": "Addison-Wesley Professional"
+ },
+ {
+  "id": "brooks-1987",
+  "type": "article-journal",
+  "title": "No Silver Bullet Essence and Accidents of Software Engineering",
+  "URL": "https://doi.org/10.1109/MC.1987.1663532",
+  "author": [
+   {
+    "literal": "Brooks"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1987
+    ]
+   ]
+  },
+  "DOI": "10.1109/MC.1987.1663532",
+  "container-title": "Computer"
+ },
+ {
+  "id": "parnas-1972",
+  "type": "article-journal",
+  "title": "On the criteria to be used in decomposing systems into modules",
+  "URL": "https://doi.org/10.1145/361598.361623",
+  "author": [
+   {
+    "family": "Parnas",
+    "given": "D. L."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1972
+    ]
+   ]
+  },
+  "DOI": "10.1145/361598.361623",
+  "container-title": "Communications of the ACM"
+ },
+ {
+  "id": "ousterhout-posd",
+  "type": "book",
+  "title": "A Philosophy of Software Design",
+  "URL": "https://openlibrary.org/isbn/9781732102200",
+  "author": [
+   {
+    "literal": "John K. Ousterhout"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "ISBN": "9781732102200",
+  "container-title": "Yaknyam Press"
+ },
+ {
+  "id": "swe-at-google",
+  "type": "book",
+  "title": "abseil / Software Engineering at Google",
+  "URL": "https://abseil.io/resources/swe-book",
+  "publisher": "O'Reilly",
+  "author": [
+   {
+    "family": "Winters",
+    "given": "Titus"
+   },
+   {
+    "family": "Manshreck",
+    "given": "Tom"
+   },
+   {
+    "family": "Wright",
+    "given": "Hyrum"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  }
+ },
+ {
+  "id": "sre-book",
+  "type": "book",
+  "title": "Google SRE book- Comprehensive guide to site reliability",
+  "URL": "https://sre.google/books/",
+  "publisher": "O'Reilly",
+  "author": [
+   {
+    "family": "Beyer",
+    "given": "Betsy"
+   },
+   {
+    "family": "Jones",
+    "given": "Chris"
+   },
+   {
+    "family": "Petoff",
+    "given": "Jennifer"
+   },
+   {
+    "family": "Murphy",
+    "given": "Niall Richard"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  }
+ },
+ {
+  "id": "pro-git",
+  "type": "book",
+  "title": "Git",
+  "URL": "https://git-scm.com/book/en/v2",
+  "publisher": "Apress",
+  "author": [
+   {
+    "family": "Chacon",
+    "given": "Scott"
+   },
+   {
+    "family": "Straub",
+    "given": "Ben"
+   }
+  ]
+ },
+ {
+  "id": "turing-1936",
+  "type": "article-journal",
+  "title": "On Computable Numbers, with an Application to the Entscheidungsproblem",
+  "URL": "https://doi.org/10.1112/plms/s2-42.1.230",
+  "author": [
+   {
+    "family": "Turing",
+    "given": "A. M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1937
+    ]
+   ]
+  },
+  "DOI": "10.1112/plms/s2-42.1.230",
+  "container-title": "Proceedings of the London Mathematical Society"
+ },
+ {
+  "id": "shannon-1948",
+  "type": "article-journal",
+  "title": "A Mathematical Theory of Communication",
+  "URL": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+  "author": [
+   {
+    "family": "Shannon",
+    "given": "C. E."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1948
+    ]
+   ]
+  },
+  "DOI": "10.1002/j.1538-7305.1948.tb01338.x",
+  "container-title": "Bell System Technical Journal"
+ },
+ {
+  "id": "von-neumann-1945",
+  "type": "article-journal",
+  "title": "First draft of a report on the EDVAC",
+  "URL": "https://doi.org/10.1109/85.238389",
+  "author": [
+   {
+    "family": "von Neumann",
+    "given": "J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1993
+    ]
+   ]
+  },
+  "DOI": "10.1109/85.238389",
+  "container-title": "IEEE Annals of the History of Computing"
+ },
+ {
+  "id": "dijkstra-1968",
+  "type": "article-journal",
+  "title": "Letters to the editor: go to statement considered harmful",
+  "URL": "https://doi.org/10.1145/362929.362947",
+  "author": [
+   {
+    "family": "Dijkstra",
+    "given": "Edsger W."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1968
+    ]
+   ]
+  },
+  "DOI": "10.1145/362929.362947",
+  "container-title": "Communications of the ACM"
+ },
+ {
+  "id": "hoare-1969",
+  "type": "article-journal",
+  "title": "An axiomatic basis for computer programming",
+  "URL": "https://doi.org/10.1145/363235.363259",
+  "author": [
+   {
+    "family": "Hoare",
+    "given": "C. A. R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1969
+    ]
+   ]
+  },
+  "DOI": "10.1145/363235.363259",
+  "container-title": "Communications of the ACM"
+ },
+ {
+  "id": "chm-timeline",
+  "type": "webpage",
+  "title": "Welcome | Timeline of Computer History | Computer History Museum",
+  "URL": "https://www.computerhistory.org/timeline/",
+  "publisher": "Computer History Museum"
+ },
+ {
+  "id": "ewd-archive",
+  "type": "webpage",
+  "title": "E.W.Dijkstra Archive: Home page",
+  "URL": "https://www.cs.utexas.edu/~EWD/",
+  "publisher": "University of Texas at Austin"
+ },
+ {
+  "id": "dunlosky-2013",
+  "type": "article-journal",
+  "title": "Improving Students’ Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology",
+  "URL": "https://doi.org/10.1177/1529100612453266",
+  "author": [
+   {
+    "family": "Dunlosky",
+    "given": "John"
+   },
+   {
+    "family": "Rawson",
+    "given": "Katherine A."
+   },
+   {
+    "family": "Marsh",
+    "given": "Elizabeth J."
+   },
+   {
+    "family": "Nathan",
+    "given": "Mitchell J."
+   },
+   {
+    "family": "Willingham",
+    "given": "Daniel T."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "DOI": "10.1177/1529100612453266",
+  "container-title": "Psychological Science in the Public Interest"
+ },
+ {
+  "id": "freeman-2014",
+  "type": "article-journal",
+  "title": "Active learning increases student performance in science, engineering, and mathematics",
+  "URL": "https://doi.org/10.1073/pnas.1319030111",
+  "author": [
+   {
+    "family": "Freeman",
+    "given": "Scott"
+   },
+   {
+    "family": "Eddy",
+    "given": "Sarah L."
+   },
+   {
+    "family": "McDonough",
+    "given": "Miles"
+   },
+   {
+    "family": "Smith",
+    "given": "Michelle K."
+   },
+   {
+    "family": "Okoroafor",
+    "given": "Nnadozie"
+   },
+   {
+    "family": "Jordt",
+    "given": "Hannah"
+   },
+   {
+    "family": "Wenderoth",
+    "given": "Mary Pat"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "DOI": "10.1073/pnas.1319030111",
+  "container-title": "Proceedings of the National Academy of Sciences"
+ },
+ {
+  "id": "cepeda-2006",
+  "type": "article-journal",
+  "title": "Distributed practice in verbal recall tasks: A review and quantitative synthesis.",
+  "URL": "https://doi.org/10.1037/0033-2909.132.3.354",
+  "author": [
+   {
+    "family": "Cepeda",
+    "given": "Nicholas J."
+   },
+   {
+    "family": "Pashler",
+    "given": "Harold"
+   },
+   {
+    "family": "Vul",
+    "given": "Edward"
+   },
+   {
+    "family": "Wixted",
+    "given": "John T."
+   },
+   {
+    "family": "Rohrer",
+    "given": "Doug"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2006
+    ]
+   ]
+  },
+  "DOI": "10.1037/0033-2909.132.3.354",
+  "container-title": "Psychological Bulletin"
+ },
+ {
+  "id": "roediger-karpicke-2006",
+  "type": "article-journal",
+  "title": "Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention",
+  "URL": "https://doi.org/10.1111/j.1467-9280.2006.01693.x",
+  "author": [
+   {
+    "family": "Roediger",
+    "given": "Henry L."
+   },
+   {
+    "family": "Karpicke",
+    "given": "Jeffrey D."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2006
+    ]
+   ]
+  },
+  "DOI": "10.1111/j.1467-9280.2006.01693.x",
+  "container-title": "Psychological Science"
+ },
+ {
+  "id": "adesope-2017",
+  "type": "article-journal",
+  "title": "Rethinking the Use of Tests: A Meta-Analysis of Practice Testing",
+  "URL": "https://doi.org/10.3102/0034654316689306",
+  "author": [
+   {
+    "family": "Adesope",
+    "given": "Olusola O."
+   },
+   {
+    "family": "Trevisan",
+    "given": "Dominic A."
+   },
+   {
+    "family": "Sundararajan",
+    "given": "Narayankripa"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "DOI": "10.3102/0034654316689306",
+  "container-title": "Review of Educational Research"
+ },
+ {
+  "id": "kirschner-2006",
+  "type": "article-journal",
+  "title": "Why Minimal Guidance During Instruction Does Not Work: An Analysis of the Failure of Constructivist, Discovery, Problem-Based, Experiential, and Inquiry-Based Teaching",
+  "URL": "https://doi.org/10.1207/s15326985ep4102_1",
+  "author": [
+   {
+    "family": "Kirschner",
+    "given": "Paul A."
+   },
+   {
+    "family": "Sweller",
+    "given": "John"
+   },
+   {
+    "family": "Clark",
+    "given": "Richard E."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2006
+    ]
+   ]
+  },
+  "DOI": "10.1207/s15326985ep4102_1",
+  "container-title": "Educational Psychologist"
+ },
+ {
+  "id": "sinha-kapur-2021",
+  "type": "article-journal",
+  "title": "When Problem Solving Followed by Instruction Works: Evidence for Productive Failure",
+  "URL": "https://doi.org/10.3102/00346543211019105",
+  "author": [
+   {
+    "family": "Sinha",
+    "given": "Tanmay"
+   },
+   {
+    "family": "Kapur",
+    "given": "Manu"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "DOI": "10.3102/00346543211019105",
+  "container-title": "Review of Educational Research"
+ },
+ {
+  "id": "macnamara-2014",
+  "type": "article-journal",
+  "title": "Deliberate Practice and Performance in Music, Games, Sports, Education, and Professions: A Meta-Analysis",
+  "URL": "https://doi.org/10.1177/0956797614535810",
+  "author": [
+   {
+    "family": "Macnamara",
+    "given": "Brooke N."
+   },
+   {
+    "family": "Hambrick",
+    "given": "David Z."
+   },
+   {
+    "family": "Oswald",
+    "given": "Frederick L."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "DOI": "10.1177/0956797614535810",
+  "container-title": "Psychological Science"
+ },
+ {
+  "id": "ericsson-1993",
+  "type": "article-journal",
+  "title": "The role of deliberate practice in the acquisition of expert performance.",
+  "URL": "https://doi.org/10.1037/0033-295X.100.3.363",
+  "author": [
+   {
+    "family": "Ericsson",
+    "given": "K. Anders"
+   },
+   {
+    "family": "Krampe",
+    "given": "Ralf T."
+   },
+   {
+    "family": "Tesch-Römer",
+    "given": "Clemens"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1993
+    ]
+   ]
+  },
+  "DOI": "10.1037/0033-295X.100.3.363",
+  "container-title": "Psychological Review"
+ },
+ {
+  "id": "chi-1989",
+  "type": "article-journal",
+  "title": "Self‐Explanations: How Students Study and Use Examples in Learning to Solve Problems",
+  "URL": "https://doi.org/10.1207/s15516709cog1302_1",
+  "author": [
+   {
+    "family": "Chi",
+    "given": "Michelene T.H."
+   },
+   {
+    "family": "Bassok",
+    "given": "Miriam"
+   },
+   {
+    "family": "Lewis",
+    "given": "Matthew W."
+   },
+   {
+    "family": "Reimann",
+    "given": "Peter"
+   },
+   {
+    "family": "Glaser",
+    "given": "Robert"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1989
+    ]
+   ]
+  },
+  "DOI": "10.1207/s15516709cog1302_1",
+  "container-title": "Cognitive Science"
+ },
+ {
+  "id": "sweller-1988",
+  "type": "article-journal",
+  "title": "Cognitive Load During Problem Solving: Effects on Learning",
+  "URL": "https://doi.org/10.1207/s15516709cog1202_4",
+  "author": [
+   {
+    "family": "Sweller",
+    "given": "John"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1988
+    ]
+   ]
+  },
+  "DOI": "10.1207/s15516709cog1202_4",
+  "container-title": "Cognitive Science"
+ },
+ {
+  "id": "vanlehn-2011",
+  "type": "article-journal",
+  "title": "The Relative Effectiveness of Human Tutoring, Intelligent Tutoring Systems, and Other Tutoring Systems",
+  "URL": "https://doi.org/10.1080/00461520.2011.611369",
+  "author": [
+   {
+    "family": "VanLEHN",
+    "given": "KURT"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2011
+    ]
+   ]
+  },
+  "DOI": "10.1080/00461520.2011.611369",
+  "container-title": "Educational Psychologist"
+ },
+ {
+  "id": "bloom-1984",
+  "type": "article-journal",
+  "title": "The 2 Sigma Problem: The Search for Methods of Group Instruction as Effective as One-to-One Tutoring",
+  "URL": "https://doi.org/10.3102/0013189X013006004",
+  "author": [
+   {
+    "family": "BLOOM",
+    "given": "BENJAMIN S."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1984
+    ]
+   ]
+  },
+  "DOI": "10.3102/0013189X013006004",
+  "container-title": "Educational Researcher"
+ },
+ {
+  "id": "risko-gilbert-2016",
+  "type": "article-journal",
+  "title": "Cognitive Offloading",
+  "URL": "https://doi.org/10.1016/j.tics.2016.07.002",
+  "author": [
+   {
+    "family": "Risko",
+    "given": "Evan F."
+   },
+   {
+    "family": "Gilbert",
+    "given": "Sam J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.tics.2016.07.002",
+  "container-title": "Trends in Cognitive Sciences"
+ },
+ {
+  "id": "bastani-2025",
+  "type": "article-journal",
+  "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+  "URL": "https://doi.org/10.1073/pnas.2422633122",
+  "author": [
+   {
+    "family": "Bastani",
+    "given": "Hamsa"
+   },
+   {
+    "family": "Bastani",
+    "given": "Osbert"
+   },
+   {
+    "family": "Sungu",
+    "given": "Alp"
+   },
+   {
+    "family": "Ge",
+    "given": "Haosen"
+   },
+   {
+    "family": "Kabakcı",
+    "given": "Özge"
+   },
+   {
+    "family": "Mariman",
+    "given": "Rei"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "DOI": "10.1073/pnas.2422633122",
+  "container-title": "Proceedings of the National Academy of Sciences"
+ },
+ {
+  "id": "kestin-2025",
+  "type": "article-journal",
+  "title": "AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting",
+  "URL": "https://doi.org/10.1038/s41598-025-97652-6",
+  "author": [
+   {
+    "family": "Kestin",
+    "given": "Greg"
+   },
+   {
+    "family": "Miller",
+    "given": "Kelly"
+   },
+   {
+    "family": "Klales",
+    "given": "Anna"
+   },
+   {
+    "family": "Milbourne",
+    "given": "Timothy"
+   },
+   {
+    "family": "Ponti",
+    "given": "Gregorio"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "DOI": "10.1038/s41598-025-97652-6",
+  "container-title": "Scientific Reports"
+ },
+ {
+  "id": "shen-tamkin-2026",
+  "type": "article-journal",
+  "title": "How AI Impacts Skill Formation",
+  "URL": "https://arxiv.org/abs/2601.20245",
+  "author": [
+   {
+    "literal": "Judy Hanwen Shen"
+   },
+   {
+    "literal": "Alex Tamkin"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "container-title": "arXiv"
+ },
+ {
+  "id": "prather-2024",
+  "type": "article-journal",
+  "title": "The Widening Gap: The Benefits and Harms of Generative AI for Novice Programmers",
+  "URL": "https://arxiv.org/abs/2405.17739",
+  "author": [
+   {
+    "literal": "James Prather"
+   },
+   {
+    "literal": "Brent Reeves"
+   },
+   {
+    "literal": "Juho Leinonen"
+   },
+   {
+    "literal": "Stephen MacNeil"
+   },
+   {
+    "literal": "Arisoa S. Randrianasolo"
+   },
+   {
+    "literal": "Brett Becker"
+   },
+   {
+    "literal": "Bailey Kimmel"
+   },
+   {
+    "literal": "Jared Wright"
+   },
+   {
+    "literal": "Ben Briggs"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "arXiv"
+ },
+ {
+  "id": "lehmann-2024",
+  "type": "article-journal",
+  "title": "AI Meets the Classroom: When Do Large Language Models Harm Learning?",
+  "URL": "https://arxiv.org/abs/2409.09047",
+  "author": [
+   {
+    "literal": "Matthias Lehmann"
+   },
+   {
+    "literal": "Philipp B. Cornelius"
+   },
+   {
+    "literal": "Fabian J. Sting"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "arXiv"
+ },
+ {
+  "id": "kosmyna-2025",
+  "type": "article-journal",
+  "title": "Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task",
+  "URL": "https://arxiv.org/abs/2506.08872",
+  "author": [
+   {
+    "literal": "Nataliya Kosmyna"
+   },
+   {
+    "literal": "Eugene Hauptmann"
+   },
+   {
+    "literal": "Ye Tong Yuan"
+   },
+   {
+    "literal": "Jessica Situ"
+   },
+   {
+    "literal": "Xian-Hao Liao"
+   },
+   {
+    "literal": "Ashly Vivian Beresnitzky"
+   },
+   {
+    "literal": "Iris Braunstein"
+   },
+   {
+    "literal": "Pattie Maes"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title": "arXiv"
+ },
+ {
+  "id": "hamming-1986",
+  "type": "webpage",
+  "title": "You and Your Research",
+  "URL": "https://www.cs.virginia.edu/~robins/YouAndYourResearch.html",
+  "publisher": "Bell Communications Research (transcripción de J. F. Kaiser)",
+  "author": [
+   {
+    "family": "Hamming",
+    "given": "Richard W."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1986
+    ]
+   ]
+  }
+ },
+ {
+  "id": "keshav-2007",
+  "type": "article-journal",
+  "title": "How to read a paper",
+  "URL": "https://doi.org/10.1145/1273445.1273458",
+  "author": [
+   {
+    "family": "Keshav",
+    "given": "S."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2007
+    ]
+   ]
+  },
+  "DOI": "10.1145/1273445.1273458",
+  "container-title": "ACM SIGCOMM Computer Communication Review"
+ },
+ {
+  "id": "polya-htsi",
+  "type": "book",
+  "title": "How to Solve It: A New Aspect of Mathematical Method",
+  "URL": "https://openlibrary.org/isbn/9780691164076",
+  "author": [
+   {
+    "literal": "George Pólya"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "ISBN": "9780691164076",
+  "container-title": "Princeton University Press"
+ },
+ {
+  "id": "knuth-1984",
+  "type": "article-journal",
+  "title": "Literate Programming",
+  "URL": "https://doi.org/10.1093/comjnl/27.2.97",
+  "author": [
+   {
+    "family": "Knuth",
+    "given": "D. E."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1984
+    ]
+   ]
+  },
+  "DOI": "10.1093/comjnl/27.2.97",
+  "container-title": "The Computer Journal"
+ },
+ {
+  "id": "luhmann-archiv",
+  "type": "webpage",
+  "title": "Niklas Luhmann-Archiv",
+  "URL": "https://niklas-luhmann-archiv.de/",
+  "publisher": "Universität Bielefeld"
+ },
+ {
+  "id": "reingold-tilford-1981",
+  "type": "article-journal",
+  "title": "Tidier Drawings of Trees",
+  "URL": "https://doi.org/10.1109/TSE.1981.234519",
+  "author": [
+   {
+    "family": "Reingold",
+    "given": "E.M."
+   },
+   {
+    "family": "Tilford",
+    "given": "J.S."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1981
+    ]
+   ]
+  },
+  "DOI": "10.1109/TSE.1981.234519",
+  "container-title": "IEEE Transactions on Software Engineering"
+ },
+ {
+  "id": "buchheim-2002",
+  "type": "article-journal",
+  "title": "Improving Walker’s Algorithm to Run in Linear Time",
+  "URL": "https://doi.org/10.1007/3-540-36151-0_32",
+  "author": [
+   {
+    "family": "Buchheim",
+    "given": "Christoph"
+   },
+   {
+    "family": "Jünger",
+    "given": "Michael"
+   },
+   {
+    "family": "Leipert",
+    "given": "Sebastian"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2002
+    ]
+   ]
+  },
+  "DOI": "10.1007/3-540-36151-0_32",
+  "container-title": "Lecture Notes in Computer Science Graph Drawing"
+ },
+ {
+  "id": "purchase-1997",
+  "type": "article-journal",
+  "title": "Which aesthetic has the greatest effect on human understanding?",
+  "URL": "https://doi.org/10.1007/3-540-63938-1_67",
+  "author": [
+   {
+    "family": "Purchase",
+    "given": "Helen"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1997
+    ]
+   ]
+  },
+  "DOI": "10.1007/3-540-63938-1_67",
+  "container-title": "Lecture Notes in Computer Science Graph Drawing"
+ },
+ {
+  "id": "sugiyama-1981",
+  "type": "article-journal",
+  "title": "Methods for Visual Understanding of Hierarchical System Structures",
+  "URL": "https://doi.org/10.1109/TSMC.1981.4308636",
+  "author": [
+   {
+    "family": "Sugiyama",
+    "given": "Kozo"
+   },
+   {
+    "family": "Tagawa",
+    "given": "Shojiro"
+   },
+   {
+    "family": "Toda",
+    "given": "Mitsuhiko"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1981
+    ]
+   ]
+  },
+  "DOI": "10.1109/TSMC.1981.4308636",
+  "container-title": "IEEE Transactions on Systems, Man, and Cybernetics"
+ },
+ {
+  "id": "openstax-prealgebra2e",
+  "type": "book",
+  "title": "Preface - Prealgebra 2e | OpenStax",
+  "URL": "https://openstax.org/books/prealgebra-2e/pages/preface"
+ },
+ {
+  "id": "openstax-elemalgebra2e",
+  "type": "book",
+  "title": "Preface - Elementary Algebra 2e | OpenStax",
+  "URL": "https://openstax.org/books/elementary-algebra-2e/pages/preface"
+ },
+ {
+  "id": "openstax-intalgebra2e",
+  "type": "book",
+  "title": "Preface - Intermediate Algebra 2e | OpenStax",
+  "URL": "https://openstax.org/books/intermediate-algebra-2e/pages/preface"
+ },
+ {
+  "id": "openstax-precalc2e",
+  "type": "book",
+  "title": "Preface - Precalculus 2e | OpenStax",
+  "URL": "https://openstax.org/books/precalculus-2e/pages/preface"
+ },
+ {
+  "id": "openstax-calc1",
+  "type": "book",
+  "title": "Preface - Calculus Volume 1 | OpenStax",
+  "URL": "https://openstax.org/books/calculus-volume-1/pages/preface"
+ },
+ {
+  "id": "openstax-calc2",
+  "type": "book",
+  "title": "Preface - Calculus Volume 2 | OpenStax",
+  "URL": "https://openstax.org/books/calculus-volume-2/pages/preface"
+ },
+ {
+  "id": "openstax-calc3",
+  "type": "book",
+  "title": "Preface - Calculus Volume 3 | OpenStax",
+  "URL": "https://openstax.org/books/calculus-volume-3/pages/preface"
+ },
+ {
+  "id": "openstax-uphys1",
+  "type": "book",
+  "title": "Preface - University Physics Volume 1 | OpenStax",
+  "URL": "https://openstax.org/books/university-physics-volume-1/pages/preface"
+ },
+ {
+  "id": "openstax-uphys2",
+  "type": "book",
+  "title": "Preface - University Physics Volume 2 | OpenStax",
+  "URL": "https://openstax.org/books/university-physics-volume-2/pages/preface"
+ },
+ {
+  "id": "openstax-uphys3",
+  "type": "book",
+  "title": "Preface - University Physics Volume 3 | OpenStax",
+  "URL": "https://openstax.org/books/university-physics-volume-3/pages/preface"
+ },
+ {
+  "id": "openstax-introstats2e",
+  "type": "book",
+  "title": "Preface - Introductory Statistics 2e | OpenStax",
+  "URL": "https://openstax.org/books/introductory-statistics-2e/pages/preface"
+ },
+ {
+  "id": "thinkpython3",
+  "type": "book",
+  "title": "Think Python, 3rd edition - Think Python",
+  "URL": "https://allendowney.github.io/ThinkPython/"
+ },
+ {
+  "id": "missing-semester",
+  "type": "webpage",
+  "title": "2020 Lectures · Missing Semester",
+  "URL": "https://missing.csail.mit.edu/2020/"
+ },
+ {
+  "id": "bangert-drowns-2004",
+  "type": "article-journal",
+  "title": "The Effects of School-Based Writing-to-Learn Interventions on Academic Achievement: A Meta-Analysis",
+  "URL": "https://doi.org/10.3102/00346543074001029",
+  "author": [
+   {
+    "family": "Bangert-Drowns",
+    "given": "Robert L"
+   },
+   {
+    "family": "Hurley",
+    "given": "Marlene M"
+   },
+   {
+    "family": "Wilkinson",
+    "given": "Barbara"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2004
+    ]
+   ]
+  },
+  "DOI": "10.3102/00346543074001029",
+  "container-title": "Review of Educational Research"
+ },
+ {
+  "id": "fiorella-zhang-2018",
+  "type": "article-journal",
+  "title": "Drawing Boundary Conditions for Learning by Drawing",
+  "URL": "https://doi.org/10.1007/s10648-018-9444-8",
+  "author": [
+   {
+    "family": "Fiorella",
+    "given": "Logan"
+   },
+   {
+    "family": "Zhang",
+    "given": "Qian"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "DOI": "10.1007/s10648-018-9444-8",
+  "container-title": "Educational Psychology Review"
+ },
+ {
+  "id": "chi-wylie-2014",
+  "type": "article-journal",
+  "title": "The ICAP Framework: Linking Cognitive Engagement to Active Learning Outcomes",
+  "URL": "https://doi.org/10.1080/00461520.2014.965823",
+  "author": [
+   {
+    "family": "Chi",
+    "given": "Michelene T. H."
+   },
+   {
+    "family": "Wylie",
+    "given": "Ruth"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "DOI": "10.1080/00461520.2014.965823",
+  "container-title": "Educational Psychologist"
+ },
+ {
+  "id": "kalyuga-2003",
+  "type": "article-journal",
+  "title": "The Expertise Reversal Effect",
+  "URL": "https://doi.org/10.1207/S15326985EP3801_4",
+  "author": [
+   {
+    "family": "Kalyuga",
+    "given": "Slava"
+   },
+   {
+    "family": "Ayres",
+    "given": "Paul"
+   },
+   {
+    "family": "Chandler",
+    "given": "Paul"
+   },
+   {
+    "family": "Sweller",
+    "given": "John"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2003
+    ]
+   ]
+  },
+  "DOI": "10.1207/S15326985EP3801_4",
+  "container-title": "Educational Psychologist"
+ },
+ {
+  "id": "fiorella-mayer-2016",
+  "type": "article-journal",
+  "title": "Eight Ways to Promote Generative Learning",
+  "URL": "https://doi.org/10.1007/s10648-015-9348-9",
+  "author": [
+   {
+    "family": "Fiorella",
+    "given": "Logan"
+   },
+   {
+    "family": "Mayer",
+    "given": "Richard E."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "DOI": "10.1007/s10648-015-9348-9",
+  "container-title": "Educational Psychology Review"
+ },
+ {
+  "id": "bisra-2018",
+  "type": "article-journal",
+  "title": "Inducing Self-Explanation: a Meta-Analysis",
+  "URL": "https://doi.org/10.1007/s10648-018-9434-x",
+  "author": [
+   {
+    "family": "Bisra",
+    "given": "Kiran"
+   },
+   {
+    "family": "Liu",
+    "given": "Qing"
+   },
+   {
+    "family": "Nesbit",
+    "given": "John C."
+   },
+   {
+    "family": "Salimi",
+    "given": "Farimah"
+   },
+   {
+    "family": "Winne",
+    "given": "Philip H."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "DOI": "10.1007/s10648-018-9434-x",
+  "container-title": "Educational Psychology Review"
+ },
+ {
+  "id": "barnett-ceci-2002",
+  "type": "article-journal",
+  "title": "When and where do we apply what we learn?: A taxonomy for far transfer.",
+  "URL": "https://doi.org/10.1037/0033-2909.128.4.612",
+  "author": [
+   {
+    "family": "Barnett",
+    "given": "Susan M."
+   },
+   {
+    "family": "Ceci",
+    "given": "Stephen J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2002
+    ]
+   ]
+  },
+  "DOI": "10.1037/0033-2909.128.4.612",
+  "container-title": "Psychological Bulletin"
+ },
+ {
+  "id": "zimmerman-2002",
+  "type": "article-journal",
+  "title": "Becoming a Self-Regulated Learner: An Overview",
+  "URL": "https://doi.org/10.1207/s15430421tip4102_2",
+  "author": [
+   {
+    "family": "Zimmerman",
+    "given": "Barry J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2002
+    ]
+   ]
+  },
+  "DOI": "10.1207/s15430421tip4102_2",
+  "container-title": "Theory Into Practice"
+ },
+ {
+  "id": "zimmerman-2007",
+  "type": "article-journal",
+  "title": "The development of scientific thinking skills in elementary and middle school",
+  "URL": "https://doi.org/10.1016/j.dr.2006.12.001",
+  "author": [
+   {
+    "family": "Zimmerman",
+    "given": "Corinne"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2007
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.dr.2006.12.001",
+  "container-title": "Developmental Review"
+ },
+ {
+  "id": "rohrer-taylor-2007",
+  "type": "article-journal",
+  "title": "The shuffling of mathematics problems improves learning",
+  "URL": "https://doi.org/10.1007/s11251-007-9015-8",
+  "author": [
+   {
+    "family": "Rohrer",
+    "given": "Doug"
+   },
+   {
+    "family": "Taylor",
+    "given": "Kelli"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2007
+    ]
+   ]
+  },
+  "DOI": "10.1007/s11251-007-9015-8",
+  "container-title": "Instructional Science"
+ },
+ {
+  "id": "mccauley-2008",
+  "type": "article-journal",
+  "title": "Debugging: a review of the literature from an educational perspective",
+  "URL": "https://doi.org/10.1080/08993400802114581",
+  "author": [
+   {
+    "family": "McCauley",
+    "given": "Renée"
+   },
+   {
+    "family": "Fitzgerald",
+    "given": "Sue"
+   },
+   {
+    "family": "Lewandowski",
+    "given": "Gary"
+   },
+   {
+    "family": "Murphy",
+    "given": "Laurie"
+   },
+   {
+    "family": "Simon",
+    "given": "Beth"
+   },
+   {
+    "family": "Thomas",
+    "given": "Lynda"
+   },
+   {
+    "family": "Zander",
+    "given": "Carol"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2008
+    ]
+   ]
+  },
+  "DOI": "10.1080/08993400802114581",
+  "container-title": "Computer Science Education"
+ },
+ {
+  "id": "sorva-2013",
+  "type": "article-journal",
+  "title": "Notional machines and introductory programming education",
+  "URL": "https://doi.org/10.1145/2483710.2483713",
+  "author": [
+   {
+    "family": "Sorva",
+    "given": "Juha"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "DOI": "10.1145/2483710.2483713",
+  "container-title": "ACM Transactions on Computing Education"
+ },
+ {
+  "id": "dym-2005",
+  "type": "article-journal",
+  "title": "Engineering Design Thinking, Teaching, and Learning",
+  "URL": "https://doi.org/10.1002/j.2168-9830.2005.tb00832.x",
+  "author": [
+   {
+    "family": "Dym",
+    "given": "Clive L."
+   },
+   {
+    "family": "Agogino",
+    "given": "Alice M."
+   },
+   {
+    "family": "Eris",
+    "given": "Ozgur"
+   },
+   {
+    "family": "Frey",
+    "given": "Daniel D."
+   },
+   {
+    "family": "Leifer",
+    "given": "Larry J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2005
+    ]
+   ]
+  },
+  "DOI": "10.1002/j.2168-9830.2005.tb00832.x",
+  "container-title": "Journal of Engineering Education"
+ },
+ {
+  "id": "lee-2025",
+  "type": "article-journal",
+  "title": "The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers",
+  "URL": "https://doi.org/10.1145/3706598.3713778",
+  "author": [
+   {
+    "family": "Lee",
+    "given": "Hao-Ping (Hank)"
+   },
+   {
+    "family": "Sarkar",
+    "given": "Advait"
+   },
+   {
+    "family": "Tankelevitch",
+    "given": "Lev"
+   },
+   {
+    "family": "Drosos",
+    "given": "Ian"
+   },
+   {
+    "family": "Rintel",
+    "given": "Sean"
+   },
+   {
+    "family": "Banks",
+    "given": "Richard"
+   },
+   {
+    "family": "Wilson",
+    "given": "Nicholas"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "DOI": "10.1145/3706598.3713778",
+  "container-title": "Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems"
+ },
+ {
+  "id": "fan-2024",
+  "type": "article-journal",
+  "title": "Beware of metacognitive laziness: Effects of generative artificial intelligence on learning motivation, processes, and performance",
+  "URL": "https://doi.org/10.1111/bjet.13544",
+  "author": [
+   {
+    "family": "Fan",
+    "given": "Yizhou"
+   },
+   {
+    "family": "Tang",
+    "given": "Luzhen"
+   },
+   {
+    "family": "Le",
+    "given": "Huixiao"
+   },
+   {
+    "family": "Shen",
+    "given": "Kejie"
+   },
+   {
+    "family": "Tan",
+    "given": "Shufang"
+   },
+   {
+    "family": "Zhao",
+    "given": "Yueying"
+   },
+   {
+    "family": "Shen",
+    "given": "Yuan"
+   },
+   {
+    "family": "Li",
+    "given": "Xinyu"
+   },
+   {
+    "family": "Gašević",
+    "given": "Dragan"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "DOI": "10.1111/bjet.13544",
+  "container-title": "British Journal of Educational Technology"
+ },
+ {
+  "id": "darvishi-2024",
+  "type": "article-journal",
+  "title": "Impact of AI assistance on student agency",
+  "URL": "https://doi.org/10.1016/j.compedu.2023.104967",
+  "author": [
+   {
+    "family": "Darvishi",
+    "given": "Ali"
+   },
+   {
+    "family": "Khosravi",
+    "given": "Hassan"
+   },
+   {
+    "family": "Sadiq",
+    "given": "Shazia"
+   },
+   {
+    "family": "Gašević",
+    "given": "Dragan"
+   },
+   {
+    "family": "Siemens",
+    "given": "George"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.compedu.2023.104967",
+  "container-title": "Computers &amp; Education"
+ },
+ {
+  "id": "kazemitabaar-2023",
+  "type": "article-journal",
+  "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+  "URL": "https://doi.org/10.1145/3544548.3580919",
+  "author": [
+   {
+    "family": "Kazemitabaar",
+    "given": "Majeed"
+   },
+   {
+    "family": "Chow",
+    "given": "Justin"
+   },
+   {
+    "family": "Ma",
+    "given": "Carl Ka To"
+   },
+   {
+    "family": "Ericson",
+    "given": "Barbara J."
+   },
+   {
+    "family": "Weintrop",
+    "given": "David"
+   },
+   {
+    "family": "Grossman",
+    "given": "Tovi"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "DOI": "10.1145/3544548.3580919",
+  "container-title": "Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems"
+ },
+ {
+  "id": "kazemitabaar-2024",
+  "type": "article-journal",
+  "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+  "URL": "https://doi.org/10.1145/3613904.3642773",
+  "author": [
+   {
+    "family": "Kazemitabaar",
+    "given": "Majeed"
+   },
+   {
+    "family": "Ye",
+    "given": "Runlong"
+   },
+   {
+    "family": "Wang",
+    "given": "Xiaoning"
+   },
+   {
+    "family": "Henley",
+    "given": "Austin Zachary"
+   },
+   {
+    "family": "Denny",
+    "given": "Paul"
+   },
+   {
+    "family": "Craig",
+    "given": "Michelle"
+   },
+   {
+    "family": "Grossman",
+    "given": "Tovi"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "DOI": "10.1145/3613904.3642773",
+  "container-title": "Proceedings of the CHI Conference on Human Factors in Computing Systems"
+ },
+ {
+  "id": "shannon-1938",
+  "type": "article-journal",
+  "title": "A symbolic analysis of relay and switching circuits",
+  "URL": "https://doi.org/10.1109/T-AIEE.1938.5057767",
+  "author": [
+   {
+    "family": "Shannon",
+    "given": "Claude E."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1938
+    ]
+   ]
+  },
+  "DOI": "10.1109/T-AIEE.1938.5057767",
+  "container-title": "Transactions of the American Institute of Electrical Engineers"
+ },
+ {
+  "id": "hamming-1950",
+  "type": "article-journal",
+  "title": "Error Detecting and Error Correcting Codes",
+  "URL": "https://doi.org/10.1002/j.1538-7305.1950.tb00463.x",
+  "author": [
+   {
+    "family": "Hamming",
+    "given": "R. W."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1950
+    ]
+   ]
+  },
+  "DOI": "10.1002/j.1538-7305.1950.tb00463.x",
+  "container-title": "Bell System Technical Journal"
+ },
+ {
+  "id": "turing-1950",
+  "type": "article-journal",
+  "title": "I.—COMPUTING MACHINERY AND INTELLIGENCE",
+  "URL": "https://doi.org/10.1093/mind/LIX.236.433",
+  "author": [
+   {
+    "family": "TURING",
+    "given": "A. M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1950
+    ]
+   ]
+  },
+  "DOI": "10.1093/mind/LIX.236.433",
+  "container-title": "Mind"
+ },
+ {
+  "id": "mccarthy-1960",
+  "type": "article-journal",
+  "title": "Recursive functions of symbolic expressions and their computation by machine, Part I",
+  "URL": "https://doi.org/10.1145/367177.367199",
+  "author": [
+   {
+    "family": "McCarthy",
+    "given": "John"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1960
+    ]
+   ]
+  },
+  "DOI": "10.1145/367177.367199",
+  "container-title": "Communications of the ACM"
+ },
+ {
+  "id": "cook-1971",
+  "type": "article-journal",
+  "title": "The complexity of theorem-proving procedures",
+  "URL": "https://doi.org/10.1145/800157.805047",
+  "author": [
+   {
+    "family": "Cook",
+    "given": "Stephen A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1971
+    ]
+   ]
+  },
+  "DOI": "10.1145/800157.805047",
+  "container-title": "Proceedings of the third annual ACM symposium on Theory of computing  - STOC '71"
+ },
+ {
+  "id": "cerf-kahn-1974",
+  "type": "article-journal",
+  "title": "A Protocol for Packet Network Intercommunication",
+  "URL": "https://doi.org/10.1109/TCOM.1974.1092259",
+  "author": [
+   {
+    "family": "Cerf",
+    "given": "V."
+   },
+   {
+    "family": "Kahn",
+    "given": "R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1974
+    ]
+   ]
+  },
+  "DOI": "10.1109/TCOM.1974.1092259",
+  "container-title": "IEEE Transactions on Communications"
+ },
+ {
+  "id": "ritchie-thompson-1974",
+  "type": "article-journal",
+  "title": "The UNIX time-sharing system",
+  "URL": "https://doi.org/10.1145/361011.361061",
+  "author": [
+   {
+    "family": "Ritchie",
+    "given": "Dennis M."
+   },
+   {
+    "family": "Thompson",
+    "given": "Ken"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1974
+    ]
+   ]
+  },
+  "DOI": "10.1145/361011.361061",
+  "container-title": "Communications of the ACM"
+ },
+ {
+  "id": "diffie-hellman-1976",
+  "type": "article-journal",
+  "title": "New directions in cryptography",
+  "URL": "https://doi.org/10.1109/TIT.1976.1055638",
+  "author": [
+   {
+    "family": "Diffie",
+    "given": "W."
+   },
+   {
+    "family": "Hellman",
+    "given": "M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1976
+    ]
+   ]
+  },
+  "DOI": "10.1109/TIT.1976.1055638",
+  "container-title": "IEEE Transactions on Information Theory"
+ },
+ {
+  "id": "rsa-1978",
+  "type": "article-journal",
+  "title": "A method for obtaining digital signatures and public-key cryptosystems",
+  "URL": "https://doi.org/10.1145/359340.359342",
+  "author": [
+   {
+    "family": "Rivest",
+    "given": "R. L."
+   },
+   {
+    "family": "Shamir",
+    "given": "A."
+   },
+   {
+    "family": "Adleman",
+    "given": "L."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1978
+    ]
+   ]
+  },
+  "DOI": "10.1145/359340.359342",
+  "container-title": "Communications of the ACM"
+ },
+ {
+  "id": "backus-1978",
+  "type": "article-journal",
+  "title": "Can programming be liberated from the von Neumann style?: a functional style and its algebra of programs",
+  "URL": "https://doi.org/10.1145/359576.359579",
+  "author": [
+   {
+    "family": "Backus",
+    "given": "John"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1978
+    ]
+   ]
+  },
+  "DOI": "10.1145/359576.359579",
+  "container-title": "Communications of the ACM"
+ },
+ {
+  "id": "saltzer-1984",
+  "type": "article-journal",
+  "title": "End-to-end arguments in system design",
+  "URL": "https://doi.org/10.1145/357401.357402",
+  "author": [
+   {
+    "family": "Saltzer",
+    "given": "J. H."
+   },
+   {
+    "family": "Reed",
+    "given": "D. P."
+   },
+   {
+    "family": "Clark",
+    "given": "D. D."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1984
+    ]
+   ]
+  },
+  "DOI": "10.1145/357401.357402",
+  "container-title": "ACM Transactions on Computer Systems"
+ },
+ {
+  "id": "lamport-1998",
+  "type": "article-journal",
+  "title": "The part-time parliament",
+  "URL": "https://doi.org/10.1145/279227.279229",
+  "author": [
+   {
+    "family": "Lamport",
+    "given": "Leslie"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1998
+    ]
+   ]
+  },
+  "DOI": "10.1145/279227.279229",
+  "container-title": "ACM Transactions on Computer Systems"
+ },
+ {
+  "id": "dean-ghemawat-2008",
+  "type": "article-journal",
+  "title": "MapReduce: simplified data processing on large clusters",
+  "URL": "https://doi.org/10.1145/1327452.1327492",
+  "author": [
+   {
+    "family": "Dean",
+    "given": "Jeffrey"
+   },
+   {
+    "family": "Ghemawat",
+    "given": "Sanjay"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2008
+    ]
+   ]
+  },
+  "DOI": "10.1145/1327452.1327492",
+  "container-title": "Communications of the ACM"
+ }
+]

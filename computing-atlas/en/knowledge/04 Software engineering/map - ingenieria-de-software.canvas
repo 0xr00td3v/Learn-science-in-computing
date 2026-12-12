@@ -1,0 +1,1656 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "fbdb7aca294fa6db",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/Software engineering.md",
+   "x": 38,
+   "y": 2992,
+   "width": 291,
+   "height": 50
+  },
+  {
+   "id": "696f84fec1da5bd0",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/01 Requirements/Requirements.md",
+   "x": 422,
+   "y": 303,
+   "width": 172,
+   "height": 50
+  },
+  {
+   "id": "783bb5d24d98fbcf",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/01 Requirements/SWE 1.1 - Software Requirements Fundamentals.md",
+   "x": 1069,
+   "y": 72,
+   "width": 485,
+   "height": 50
+  },
+  {
+   "id": "d0e0038b9ca43a3a",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/01 Requirements/SWE 1.2 - Requirements Elicitation.md",
+   "x": 1069,
+   "y": 138,
+   "width": 377,
+   "height": 50
+  },
+  {
+   "id": "233d037b62b5dfa5",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/01 Requirements/SWE 1.3 - Requirements Analysis.md",
+   "x": 1069,
+   "y": 204,
+   "width": 345,
+   "height": 50
+  },
+  {
+   "id": "07d1e31b8cf3dee6",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/01 Requirements/SWE 1.4 - Requirements Specification.md",
+   "x": 1069,
+   "y": 270,
+   "width": 399,
+   "height": 50
+  },
+  {
+   "id": "c8fb9bca1bec0b1d",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/01 Requirements/SWE 1.5 - Requirements Validation.md",
+   "x": 1069,
+   "y": 336,
+   "width": 366,
+   "height": 50
+  },
+  {
+   "id": "cb78abc93de701c3",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/01 Requirements/SWE 1.6 - Requirements Management Activities.md",
+   "x": 1069,
+   "y": 402,
+   "width": 485,
+   "height": 50
+  },
+  {
+   "id": "38fdb105dcda0720",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/01 Requirements/SWE 1.7 - Practical Considerations.md",
+   "x": 1069,
+   "y": 468,
+   "width": 377,
+   "height": 50
+  },
+  {
+   "id": "fbe28d412ec06c00",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/01 Requirements/SWE 1.8 - Software Requirements Tools.md",
+   "x": 1069,
+   "y": 534,
+   "width": 409,
+   "height": 50
+  },
+  {
+   "id": "a74466d82c7ec28b",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/02 Software architecture and design/Software architecture and design.md",
+   "x": 422,
+   "y": 897,
+   "width": 424,
+   "height": 50
+  },
+  {
+   "id": "7daa6e60563dd6e7",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/02 Software architecture and design/SWE 2.1 - Software Architecture Fundamentals.md",
+   "x": 1069,
+   "y": 600,
+   "width": 485,
+   "height": 50
+  },
+  {
+   "id": "5b97c1f48f17083c",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/02 Software architecture and design/SWE 2.2 - Software Architecture Description.md",
+   "x": 1069,
+   "y": 666,
+   "width": 474,
+   "height": 50
+  },
+  {
+   "id": "e1753c27fe16eab4",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/02 Software architecture and design/SWE 2.3 - Software Architecture Process.md",
+   "x": 1069,
+   "y": 732,
+   "width": 431,
+   "height": 50
+  },
+  {
+   "id": "0a744e4809f7cdcf",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/02 Software architecture and design/SWE 2.4 - Software Architecture Evaluation.md",
+   "x": 1069,
+   "y": 798,
+   "width": 463,
+   "height": 50
+  },
+  {
+   "id": "4a4f19ea4c8a5003",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/02 Software architecture and design/SWE 3.1 - Software Design Fundamentals.md",
+   "x": 1069,
+   "y": 864,
+   "width": 420,
+   "height": 50
+  },
+  {
+   "id": "6a58d4c67650d9f6",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/02 Software architecture and design/SWE 3.2 - Software Design Processes.md",
+   "x": 1069,
+   "y": 930,
+   "width": 388,
+   "height": 50
+  },
+  {
+   "id": "7a3872983e4badfc",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/02 Software architecture and design/SWE 3.3 - Software Design Qualities.md",
+   "x": 1069,
+   "y": 996,
+   "width": 388,
+   "height": 50
+  },
+  {
+   "id": "c927229ba06484dc",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/02 Software architecture and design/SWE 3.4 - Recording Software Designs.md",
+   "x": 1069,
+   "y": 1062,
+   "width": 399,
+   "height": 50
+  },
+  {
+   "id": "98d2867fee2ea6db",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/02 Software architecture and design/SWE 3.5 - Software Design Strategies and Methods.md",
+   "x": 1069,
+   "y": 1128,
+   "width": 528,
+   "height": 50
+  },
+  {
+   "id": "3fbb23811a6e164e",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/02 Software architecture and design/SWE 3.6 - Software Design Quality Analysis and Evaluation.md",
+   "x": 1069,
+   "y": 1194,
+   "width": 625,
+   "height": 50
+  },
+  {
+   "id": "b4e0020ddb1d1da2",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/03 Software construction/Software construction.md",
+   "x": 422,
+   "y": 1392,
+   "width": 285,
+   "height": 50
+  },
+  {
+   "id": "e5a82c2949bfb814",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/03 Software construction/SWE 4.1 - Software Construction Fundamentals.md",
+   "x": 1069,
+   "y": 1260,
+   "width": 485,
+   "height": 50
+  },
+  {
+   "id": "391381d75f02fdf8",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/03 Software construction/SWE 4.2 - Managing Construction.md",
+   "x": 1069,
+   "y": 1326,
+   "width": 345,
+   "height": 50
+  },
+  {
+   "id": "fc96966fafd0aa23",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/03 Software construction/SWE 4.3 - Practical Considerations.md",
+   "x": 1069,
+   "y": 1392,
+   "width": 377,
+   "height": 50
+  },
+  {
+   "id": "29621bafde5a6961",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/03 Software construction/SWE 4.4 - Construction Technologies.md",
+   "x": 1069,
+   "y": 1458,
+   "width": 388,
+   "height": 50
+  },
+  {
+   "id": "e9414ab29a5cfc50",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/03 Software construction/SWE 4.5 - Software Construction Tools.md",
+   "x": 1069,
+   "y": 1524,
+   "width": 409,
+   "height": 50
+  },
+  {
+   "id": "cf35e1e9c96354c0",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/04 Testing and quality/Testing and quality.md",
+   "x": 422,
+   "y": 1953,
+   "width": 260,
+   "height": 50
+  },
+  {
+   "id": "6e8d62ba733b7be2",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/04 Testing and quality/SWE 5.1 - Software Testing Fundamentals.md",
+   "x": 1069,
+   "y": 1590,
+   "width": 431,
+   "height": 50
+  },
+  {
+   "id": "88699d5956c65a0c",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/04 Testing and quality/SWE 5.2 - Test Levels.md",
+   "x": 1069,
+   "y": 1656,
+   "width": 237,
+   "height": 50
+  },
+  {
+   "id": "6da6768971da88e1",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/04 Testing and quality/SWE 5.3 - Test Techniques.md",
+   "x": 1069,
+   "y": 1722,
+   "width": 280,
+   "height": 50
+  },
+  {
+   "id": "3d94cabf44c86c0d",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/04 Testing and quality/SWE 5.4 - Test-Related Measures.md",
+   "x": 1069,
+   "y": 1788,
+   "width": 345,
+   "height": 50
+  },
+  {
+   "id": "c21cb289f1ff7f93",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/04 Testing and quality/SWE 5.5 - Test Process.md",
+   "x": 1069,
+   "y": 1854,
+   "width": 247,
+   "height": 50
+  },
+  {
+   "id": "558d68c80bd36ccc",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/04 Testing and quality/SWE 5.6 - Software Testing in the Development Processes and the Application Domains.md",
+   "x": 1069,
+   "y": 1920,
+   "width": 906,
+   "height": 50
+  },
+  {
+   "id": "e4113fe888dac3c7",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/04 Testing and quality/SWE 5.7 - Testing of and Testing Through Emerging Technologies.md",
+   "x": 1069,
+   "y": 1986,
+   "width": 679,
+   "height": 50
+  },
+  {
+   "id": "df234df4f520efd8",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/04 Testing and quality/SWE 5.8 - Software Testing Tools.md",
+   "x": 1069,
+   "y": 2052,
+   "width": 355,
+   "height": 50
+  },
+  {
+   "id": "3d5ed584746c80bf",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/04 Testing and quality/SWE 12.1 - Software Quality Fundamentals.md",
+   "x": 1069,
+   "y": 2118,
+   "width": 442,
+   "height": 50
+  },
+  {
+   "id": "ab77ad1af7a30065",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/04 Testing and quality/SWE 12.2 - Software Quality Management Process.md",
+   "x": 1069,
+   "y": 2184,
+   "width": 507,
+   "height": 50
+  },
+  {
+   "id": "fd6a77f4467ed391",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/04 Testing and quality/SWE 12.3 - Software Quality Assurance Process.md",
+   "x": 1069,
+   "y": 2250,
+   "width": 496,
+   "height": 50
+  },
+  {
+   "id": "5038327c900bd883",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/04 Testing and quality/SWE 12.4 - Software Quality Tools.md",
+   "x": 1069,
+   "y": 2316,
+   "width": 366,
+   "height": 50
+  },
+  {
+   "id": "372d3e5de932512e",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/05 Operations, maintenance and configuration/Operations, maintenance and configuration.md",
+   "x": 422,
+   "y": 2943,
+   "width": 537,
+   "height": 50
+  },
+  {
+   "id": "1d554e3ca8bf9b23",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/05 Operations, maintenance and configuration/SWE 6.1 - Software Engineering Operations Fundamentals.md",
+   "x": 1069,
+   "y": 2382,
+   "width": 593,
+   "height": 50
+  },
+  {
+   "id": "2bc947655578a762",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/05 Operations, maintenance and configuration/SWE 6.2 - Software Engineering Operations Planning.md",
+   "x": 1069,
+   "y": 2448,
+   "width": 550,
+   "height": 50
+  },
+  {
+   "id": "cd2cfe3c7ef876da",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/05 Operations, maintenance and configuration/SWE 6.3 - Software Engineering Operations Delivery.md",
+   "x": 1069,
+   "y": 2514,
+   "width": 550,
+   "height": 50
+  },
+  {
+   "id": "377ec82facd054bb",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/05 Operations, maintenance and configuration/SWE 6.4 - Software Engineering Operations Control.md",
+   "x": 1069,
+   "y": 2580,
+   "width": 539,
+   "height": 50
+  },
+  {
+   "id": "7371089dc7c95fb8",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/05 Operations, maintenance and configuration/SWE 6.5 - Practical Considerations.md",
+   "x": 1069,
+   "y": 2646,
+   "width": 377,
+   "height": 50
+  },
+  {
+   "id": "19df55698b85d17f",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/05 Operations, maintenance and configuration/SWE 6.6 - Software Engineering Operations Tools.md",
+   "x": 1069,
+   "y": 2712,
+   "width": 517,
+   "height": 50
+  },
+  {
+   "id": "65e4068aeb2e9b65",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/05 Operations, maintenance and configuration/SWE 7.1 - Software Maintenance Fundamentals.md",
+   "x": 1069,
+   "y": 2778,
+   "width": 474,
+   "height": 50
+  },
+  {
+   "id": "5a13d41a7f6025b4",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/05 Operations, maintenance and configuration/SWE 7.2 - Key Issues in Software Maintenance.md",
+   "x": 1069,
+   "y": 2844,
+   "width": 485,
+   "height": 50
+  },
+  {
+   "id": "a34c167da892d63c",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/05 Operations, maintenance and configuration/SWE 7.3 - Software Maintenance Processes.md",
+   "x": 1069,
+   "y": 2910,
+   "width": 442,
+   "height": 50
+  },
+  {
+   "id": "f58bfa8e3fc5d769",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/05 Operations, maintenance and configuration/SWE 7.4 - Software Maintenance Techniques.md",
+   "x": 1069,
+   "y": 2976,
+   "width": 453,
+   "height": 50
+  },
+  {
+   "id": "cde48e744ffc4706",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/05 Operations, maintenance and configuration/SWE 7.5 - Software Maintenance Tools.md",
+   "x": 1069,
+   "y": 3042,
+   "width": 399,
+   "height": 50
+  },
+  {
+   "id": "6197553fabd6b3c2",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/05 Operations, maintenance and configuration/SWE 8.1 - Management of the SCM Process.md",
+   "x": 1069,
+   "y": 3108,
+   "width": 431,
+   "height": 50
+  },
+  {
+   "id": "bcd7dc5778da9294",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/05 Operations, maintenance and configuration/SWE 8.2 - Software Configuration Identification.md",
+   "x": 1069,
+   "y": 3174,
+   "width": 517,
+   "height": 50
+  },
+  {
+   "id": "c0df33960281c826",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/05 Operations, maintenance and configuration/SWE 8.3 - Software Configuration Change Control.md",
+   "x": 1069,
+   "y": 3240,
+   "width": 517,
+   "height": 50
+  },
+  {
+   "id": "0ea90059add7a5bd",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/05 Operations, maintenance and configuration/SWE 8.4 - Software Configuration Status Accounting.md",
+   "x": 1069,
+   "y": 3306,
+   "width": 550,
+   "height": 50
+  },
+  {
+   "id": "1a32b4092f5199d2",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/05 Operations, maintenance and configuration/SWE 8.5 - Software Configuration Auditing.md",
+   "x": 1069,
+   "y": 3372,
+   "width": 453,
+   "height": 50
+  },
+  {
+   "id": "8aa628cd5733c931",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/05 Operations, maintenance and configuration/SWE 8.6 - Software Release Management and Delivery.md",
+   "x": 1069,
+   "y": 3438,
+   "width": 550,
+   "height": 50
+  },
+  {
+   "id": "332250fc84818af9",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/05 Operations, maintenance and configuration/SWE 8.7 - Software Configuration Management Tools.md",
+   "x": 1069,
+   "y": 3504,
+   "width": 539,
+   "height": 50
+  },
+  {
+   "id": "5aea434613239002",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/Management, processes and models.md",
+   "x": 422,
+   "y": 3999,
+   "width": 424,
+   "height": 50
+  },
+  {
+   "id": "c6d570e0ab7cc1d9",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 9.1 - Initiation and Scope Definition.md",
+   "x": 1069,
+   "y": 3570,
+   "width": 453,
+   "height": 50
+  },
+  {
+   "id": "46b95deda810cf2d",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 9.2 - Software Project Planning.md",
+   "x": 1069,
+   "y": 3636,
+   "width": 388,
+   "height": 50
+  },
+  {
+   "id": "232a5fcde466277a",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 9.3 - Software Project Execution.md",
+   "x": 1069,
+   "y": 3702,
+   "width": 399,
+   "height": 50
+  },
+  {
+   "id": "725945c1213821f0",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 9.4 - Review and Evaluation.md",
+   "x": 1069,
+   "y": 3768,
+   "width": 345,
+   "height": 50
+  },
+  {
+   "id": "bb089c919565b3e9",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 9.5 - Closure.md",
+   "x": 1069,
+   "y": 3834,
+   "width": 193,
+   "height": 50
+  },
+  {
+   "id": "2f66073ef35b31d1",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 9.6 - Software Engineering Measurement.md",
+   "x": 1069,
+   "y": 3900,
+   "width": 463,
+   "height": 50
+  },
+  {
+   "id": "85fa3f787db370d6",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 9.7 - Software Engineering Management Tools.md",
+   "x": 1069,
+   "y": 3966,
+   "width": 517,
+   "height": 50
+  },
+  {
+   "id": "6e7d1a9249feb7b0",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 10.1 - Software Engineering Process Fundamentals.md",
+   "x": 1069,
+   "y": 4032,
+   "width": 571,
+   "height": 50
+  },
+  {
+   "id": "e698170380c37e26",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 10.2 - Life Cycles.md",
+   "x": 1069,
+   "y": 4098,
+   "width": 247,
+   "height": 50
+  },
+  {
+   "id": "a70da7e84ccf2d0c",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 10.3 - Software Process Assessment and Improvement.md",
+   "x": 1069,
+   "y": 4164,
+   "width": 593,
+   "height": 50
+  },
+  {
+   "id": "61a9031866082e13",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 11.1 - Modeling.md",
+   "x": 1069,
+   "y": 4230,
+   "width": 215,
+   "height": 50
+  },
+  {
+   "id": "de7caae2713a43bf",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 11.2 - Types of Models.md",
+   "x": 1069,
+   "y": 4296,
+   "width": 291,
+   "height": 50
+  },
+  {
+   "id": "4936a70bb1bd1812",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 11.3 - Analysis of Models.md",
+   "x": 1069,
+   "y": 4362,
+   "width": 323,
+   "height": 50
+  },
+  {
+   "id": "020cbc36cfdd4b70",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 11.4 - Software Engineering Methods.md",
+   "x": 1069,
+   "y": 4428,
+   "width": 431,
+   "height": 50
+  },
+  {
+   "id": "0de2533163c1e445",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/07 Software engineering economics/Software engineering economics.md",
+   "x": 422,
+   "y": 4791,
+   "width": 399,
+   "height": 50
+  },
+  {
+   "id": "17a68ea7d15adb9b",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/07 Software engineering economics/SWE 15.1 - Software Engineering Economics Fundamentals.md",
+   "x": 1069,
+   "y": 4494,
+   "width": 593,
+   "height": 50
+  },
+  {
+   "id": "d1fa1c6d01f72f25",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/07 Software engineering economics/SWE 15.2 - The Engineering Decision-Making Process.md",
+   "x": 1069,
+   "y": 4560,
+   "width": 550,
+   "height": 50
+  },
+  {
+   "id": "c19b5fe57e89401a",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/07 Software engineering economics/SWE 15.3 - For-Profit Decision-Making.md",
+   "x": 1069,
+   "y": 4626,
+   "width": 409,
+   "height": 50
+  },
+  {
+   "id": "d27b20ffdb42c41b",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/07 Software engineering economics/SWE 15.4 - Nonprofit Decision-Making.md",
+   "x": 1069,
+   "y": 4692,
+   "width": 399,
+   "height": 50
+  },
+  {
+   "id": "cb0e3fffcee48620",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/07 Software engineering economics/SWE 15.5 - Present Economy Decision-Making.md",
+   "x": 1069,
+   "y": 4758,
+   "width": 463,
+   "height": 50
+  },
+  {
+   "id": "5fd55087777038a1",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/07 Software engineering economics/SWE 15.6 - Multiple-Attribute Decision-Making.md",
+   "x": 1069,
+   "y": 4824,
+   "width": 496,
+   "height": 50
+  },
+  {
+   "id": "00f87d992106d113",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/07 Software engineering economics/SWE 15.7 - Identifying and Characterizing Intangible Assets.md",
+   "x": 1069,
+   "y": 4890,
+   "width": 647,
+   "height": 50
+  },
+  {
+   "id": "f064cf18efbed162",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/07 Software engineering economics/SWE 15.8 - Estimation.md",
+   "x": 1069,
+   "y": 4956,
+   "width": 237,
+   "height": 50
+  },
+  {
+   "id": "ee13e7da7d856fc6",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/07 Software engineering economics/SWE 15.9 - Practical Considerations.md",
+   "x": 1069,
+   "y": 5022,
+   "width": 388,
+   "height": 50
+  },
+  {
+   "id": "00d217d0db8a1529",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/07 Software engineering economics/SWE 15.10 - Related Concepts.md",
+   "x": 1069,
+   "y": 5088,
+   "width": 312,
+   "height": 50
+  },
+  {
+   "id": "98241f13f9d0bc25",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/08 Software security/Software security.md",
+   "x": 422,
+   "y": 5319,
+   "width": 235,
+   "height": 50
+  },
+  {
+   "id": "1f99b99317820d74",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/08 Software security/SWE 13.1 - Software Security Fundamentals.md",
+   "x": 1069,
+   "y": 5154,
+   "width": 453,
+   "height": 50
+  },
+  {
+   "id": "63af49db74b3e0e0",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/08 Software security/SWE 13.2 - Security Management and Organization.md",
+   "x": 1069,
+   "y": 5220,
+   "width": 517,
+   "height": 50
+  },
+  {
+   "id": "b6a40d0b1f05c9f6",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/08 Software security/SWE 13.3 - Software Security Engineering and Processes.md",
+   "x": 1069,
+   "y": 5286,
+   "width": 593,
+   "height": 50
+  },
+  {
+   "id": "763116303f74f869",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/08 Software security/SWE 13.4 - Security Engineering for Software Systems.md",
+   "x": 1069,
+   "y": 5352,
+   "width": 571,
+   "height": 50
+  },
+  {
+   "id": "82e1464238a84122",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/08 Software security/SWE 13.5 - Software Security Tools.md",
+   "x": 1069,
+   "y": 5418,
+   "width": 377,
+   "height": 50
+  },
+  {
+   "id": "45c63c4ae862d34c",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/08 Software security/SWE 13.6 - Domain-Specific Software Security.md",
+   "x": 1069,
+   "y": 5484,
+   "width": 485,
+   "height": 50
+  },
+  {
+   "id": "c728300bef2cb936",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/09 Professional practice/Professional practice.md",
+   "x": 422,
+   "y": 5616,
+   "width": 285,
+   "height": 50
+  },
+  {
+   "id": "4831cef9da361586",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/09 Professional practice/SWE 14.1 - Professionalism.md",
+   "x": 1069,
+   "y": 5550,
+   "width": 291,
+   "height": 50
+  },
+  {
+   "id": "ece5c81b170c3451",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/09 Professional practice/SWE 14.2 - Group Dynamics and Psychology.md",
+   "x": 1069,
+   "y": 5616,
+   "width": 442,
+   "height": 50
+  },
+  {
+   "id": "de46585932d8a96a",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/09 Professional practice/SWE 14.3 - Communication Skills.md",
+   "x": 1069,
+   "y": 5682,
+   "width": 345,
+   "height": 50
+  },
+  {
+   "id": "4552adb0b7eadad8",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/10 Systems engineering/Systems engineering.md",
+   "x": 422,
+   "y": 5682,
+   "width": 260,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "981170422b3ef39f",
+   "fromNode": "fbdb7aca294fa6db",
+   "fromSide": "right",
+   "toNode": "696f84fec1da5bd0",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9d29d5fc3dfa5bbf",
+   "fromNode": "fbdb7aca294fa6db",
+   "fromSide": "right",
+   "toNode": "a74466d82c7ec28b",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "a33e9ae2074b12f4",
+   "fromNode": "fbdb7aca294fa6db",
+   "fromSide": "right",
+   "toNode": "b4e0020ddb1d1da2",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "f93ed29d7ab78824",
+   "fromNode": "fbdb7aca294fa6db",
+   "fromSide": "right",
+   "toNode": "cf35e1e9c96354c0",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7f3865e2cabc6b2e",
+   "fromNode": "fbdb7aca294fa6db",
+   "fromSide": "right",
+   "toNode": "372d3e5de932512e",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "c2fd28f8e68e2cb2",
+   "fromNode": "fbdb7aca294fa6db",
+   "fromSide": "right",
+   "toNode": "5aea434613239002",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "e14b70392d3cc7f1",
+   "fromNode": "fbdb7aca294fa6db",
+   "fromSide": "right",
+   "toNode": "0de2533163c1e445",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "ae01dc1f762e1760",
+   "fromNode": "fbdb7aca294fa6db",
+   "fromSide": "right",
+   "toNode": "98241f13f9d0bc25",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "662cb9cd49f94b33",
+   "fromNode": "fbdb7aca294fa6db",
+   "fromSide": "right",
+   "toNode": "c728300bef2cb936",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "8eca2f445d2e5d90",
+   "fromNode": "fbdb7aca294fa6db",
+   "fromSide": "right",
+   "toNode": "4552adb0b7eadad8",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "5525341279bcb04e",
+   "fromNode": "696f84fec1da5bd0",
+   "fromSide": "right",
+   "toNode": "783bb5d24d98fbcf",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "de2a5d3aba2caf33",
+   "fromNode": "696f84fec1da5bd0",
+   "fromSide": "right",
+   "toNode": "d0e0038b9ca43a3a",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "8a8c17c25b8e75df",
+   "fromNode": "696f84fec1da5bd0",
+   "fromSide": "right",
+   "toNode": "233d037b62b5dfa5",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "15fef5aa3cc250a0",
+   "fromNode": "696f84fec1da5bd0",
+   "fromSide": "right",
+   "toNode": "07d1e31b8cf3dee6",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "fd1a44e73b0ac225",
+   "fromNode": "696f84fec1da5bd0",
+   "fromSide": "right",
+   "toNode": "c8fb9bca1bec0b1d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9ffbd8ebc8be04fc",
+   "fromNode": "696f84fec1da5bd0",
+   "fromSide": "right",
+   "toNode": "cb78abc93de701c3",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "35106912b9d20a21",
+   "fromNode": "696f84fec1da5bd0",
+   "fromSide": "right",
+   "toNode": "38fdb105dcda0720",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "bc07bbf2a1d4cab4",
+   "fromNode": "696f84fec1da5bd0",
+   "fromSide": "right",
+   "toNode": "fbe28d412ec06c00",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "a8d814ecf778555b",
+   "fromNode": "a74466d82c7ec28b",
+   "fromSide": "right",
+   "toNode": "7daa6e60563dd6e7",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "68fabb0efaf84cd6",
+   "fromNode": "a74466d82c7ec28b",
+   "fromSide": "right",
+   "toNode": "5b97c1f48f17083c",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4f594dac4acd4f45",
+   "fromNode": "a74466d82c7ec28b",
+   "fromSide": "right",
+   "toNode": "e1753c27fe16eab4",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "b821af5bd95ea7b2",
+   "fromNode": "a74466d82c7ec28b",
+   "fromSide": "right",
+   "toNode": "0a744e4809f7cdcf",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "624d4d1500be6c97",
+   "fromNode": "a74466d82c7ec28b",
+   "fromSide": "right",
+   "toNode": "4a4f19ea4c8a5003",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "2d042140fa2c72d8",
+   "fromNode": "a74466d82c7ec28b",
+   "fromSide": "right",
+   "toNode": "6a58d4c67650d9f6",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "ffa22eeccfd31a5c",
+   "fromNode": "a74466d82c7ec28b",
+   "fromSide": "right",
+   "toNode": "7a3872983e4badfc",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "a1322d5ff196327b",
+   "fromNode": "a74466d82c7ec28b",
+   "fromSide": "right",
+   "toNode": "c927229ba06484dc",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "862fcfa3016b8345",
+   "fromNode": "a74466d82c7ec28b",
+   "fromSide": "right",
+   "toNode": "98d2867fee2ea6db",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "e281c084a81d0bc0",
+   "fromNode": "a74466d82c7ec28b",
+   "fromSide": "right",
+   "toNode": "3fbb23811a6e164e",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "d55ef0a3876e0263",
+   "fromNode": "b4e0020ddb1d1da2",
+   "fromSide": "right",
+   "toNode": "e5a82c2949bfb814",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "e35b55c3c0b3e0cb",
+   "fromNode": "b4e0020ddb1d1da2",
+   "fromSide": "right",
+   "toNode": "391381d75f02fdf8",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "680cbb7a5d019990",
+   "fromNode": "b4e0020ddb1d1da2",
+   "fromSide": "right",
+   "toNode": "fc96966fafd0aa23",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "164503b1a6544e5f",
+   "fromNode": "b4e0020ddb1d1da2",
+   "fromSide": "right",
+   "toNode": "29621bafde5a6961",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "40bdc30f939d5a00",
+   "fromNode": "b4e0020ddb1d1da2",
+   "fromSide": "right",
+   "toNode": "e9414ab29a5cfc50",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "59eeb5e3db1d629e",
+   "fromNode": "cf35e1e9c96354c0",
+   "fromSide": "right",
+   "toNode": "6e8d62ba733b7be2",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "c069a9ca78fbcf0e",
+   "fromNode": "cf35e1e9c96354c0",
+   "fromSide": "right",
+   "toNode": "88699d5956c65a0c",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9286df3e8758e434",
+   "fromNode": "cf35e1e9c96354c0",
+   "fromSide": "right",
+   "toNode": "6da6768971da88e1",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4e5c01ad5d93e2d4",
+   "fromNode": "cf35e1e9c96354c0",
+   "fromSide": "right",
+   "toNode": "3d94cabf44c86c0d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "3c3f1ea035f1d852",
+   "fromNode": "cf35e1e9c96354c0",
+   "fromSide": "right",
+   "toNode": "c21cb289f1ff7f93",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "dd313eac7e82ecbe",
+   "fromNode": "cf35e1e9c96354c0",
+   "fromSide": "right",
+   "toNode": "558d68c80bd36ccc",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9454a57cfeb65355",
+   "fromNode": "cf35e1e9c96354c0",
+   "fromSide": "right",
+   "toNode": "e4113fe888dac3c7",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "684457f35d74646a",
+   "fromNode": "cf35e1e9c96354c0",
+   "fromSide": "right",
+   "toNode": "df234df4f520efd8",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6d375eeb826a3e89",
+   "fromNode": "cf35e1e9c96354c0",
+   "fromSide": "right",
+   "toNode": "3d5ed584746c80bf",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "eae6114b3810c5d8",
+   "fromNode": "cf35e1e9c96354c0",
+   "fromSide": "right",
+   "toNode": "ab77ad1af7a30065",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "352ab364d642d3f5",
+   "fromNode": "cf35e1e9c96354c0",
+   "fromSide": "right",
+   "toNode": "fd6a77f4467ed391",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "1335af9ebd709f8f",
+   "fromNode": "cf35e1e9c96354c0",
+   "fromSide": "right",
+   "toNode": "5038327c900bd883",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "b1277962a2b1fd9c",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "1d554e3ca8bf9b23",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "38cb37523008a2b3",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "2bc947655578a762",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "434cb9761e906fe2",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "cd2cfe3c7ef876da",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "ab8cf86fcbc3156f",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "377ec82facd054bb",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "65be19b8706d9eb9",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "7371089dc7c95fb8",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "57649a3507a720b1",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "19df55698b85d17f",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "bec1b0dd2d84f7e6",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "65e4068aeb2e9b65",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "fb2723a1d1570cd5",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "5a13d41a7f6025b4",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6afa80b0c77c7b9f",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "a34c167da892d63c",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "0030ba68d7910997",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "f58bfa8e3fc5d769",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "02929cec89dbe309",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "cde48e744ffc4706",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7c38709207a3fa31",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "6197553fabd6b3c2",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7ec099de0fd4a772",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "bcd7dc5778da9294",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "3128db8cef3f74c4",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "c0df33960281c826",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "51a5b050e26a90b5",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "0ea90059add7a5bd",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "d41133b096d7b300",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "1a32b4092f5199d2",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "450a84c9a7abb746",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "8aa628cd5733c931",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "ac715dd918e4b989",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "332250fc84818af9",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "8d7e1ea0d5be3ce6",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "c6d570e0ab7cc1d9",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7519dcd892b2c2f5",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "46b95deda810cf2d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "701ef160fca5ef21",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "232a5fcde466277a",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "2e6a32e8bb8223e1",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "725945c1213821f0",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "215b1cbf2aa955dd",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "bb089c919565b3e9",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "2e0ef5511d896aef",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "2f66073ef35b31d1",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "2f5e8af06927392e",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "85fa3f787db370d6",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "19bbe0e66c351bf7",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "6e7d1a9249feb7b0",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "21f35dc921fc5880",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "e698170380c37e26",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "1b1950892ee20360",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "a70da7e84ccf2d0c",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "b797fe62805d2618",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "61a9031866082e13",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "81e16c64683c4c84",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "de7caae2713a43bf",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "71ace3ef451ba4fd",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "4936a70bb1bd1812",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "cdc0fbc0dbf849ca",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "020cbc36cfdd4b70",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "88816601396122ae",
+   "fromNode": "0de2533163c1e445",
+   "fromSide": "right",
+   "toNode": "17a68ea7d15adb9b",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "58c40baf721848e0",
+   "fromNode": "0de2533163c1e445",
+   "fromSide": "right",
+   "toNode": "d1fa1c6d01f72f25",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4089869775c6c202",
+   "fromNode": "0de2533163c1e445",
+   "fromSide": "right",
+   "toNode": "c19b5fe57e89401a",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "ad3611f5303325eb",
+   "fromNode": "0de2533163c1e445",
+   "fromSide": "right",
+   "toNode": "d27b20ffdb42c41b",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9af071178c220e4d",
+   "fromNode": "0de2533163c1e445",
+   "fromSide": "right",
+   "toNode": "cb0e3fffcee48620",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9a2cc46bc358f261",
+   "fromNode": "0de2533163c1e445",
+   "fromSide": "right",
+   "toNode": "5fd55087777038a1",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "c0e55d2dfd913949",
+   "fromNode": "0de2533163c1e445",
+   "fromSide": "right",
+   "toNode": "00f87d992106d113",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "34bc349f75b57115",
+   "fromNode": "0de2533163c1e445",
+   "fromSide": "right",
+   "toNode": "f064cf18efbed162",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "e148a11795219df7",
+   "fromNode": "0de2533163c1e445",
+   "fromSide": "right",
+   "toNode": "ee13e7da7d856fc6",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7f83126af18f6f9c",
+   "fromNode": "0de2533163c1e445",
+   "fromSide": "right",
+   "toNode": "00d217d0db8a1529",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "05c4acb5db1ab3e0",
+   "fromNode": "98241f13f9d0bc25",
+   "fromSide": "right",
+   "toNode": "1f99b99317820d74",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "162eb39ce485353b",
+   "fromNode": "98241f13f9d0bc25",
+   "fromSide": "right",
+   "toNode": "63af49db74b3e0e0",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "b4ee86434485f3ba",
+   "fromNode": "98241f13f9d0bc25",
+   "fromSide": "right",
+   "toNode": "b6a40d0b1f05c9f6",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "de06cd26df503f91",
+   "fromNode": "98241f13f9d0bc25",
+   "fromSide": "right",
+   "toNode": "763116303f74f869",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "d11000c65db3eeb9",
+   "fromNode": "98241f13f9d0bc25",
+   "fromSide": "right",
+   "toNode": "82e1464238a84122",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "c86456e7be9b9e03",
+   "fromNode": "98241f13f9d0bc25",
+   "fromSide": "right",
+   "toNode": "45c63c4ae862d34c",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "b3071af7dc23fb9d",
+   "fromNode": "c728300bef2cb936",
+   "fromSide": "right",
+   "toNode": "4831cef9da361586",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "c131b5cccb685511",
+   "fromNode": "c728300bef2cb936",
+   "fromSide": "right",
+   "toNode": "ece5c81b170c3451",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7e1bc16485b09fc2",
+   "fromNode": "c728300bef2cb936",
+   "fromSide": "right",
+   "toNode": "de46585932d8a96a",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

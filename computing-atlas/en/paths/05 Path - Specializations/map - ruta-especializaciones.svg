@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1201" height="396" viewBox="0 0 1201 396" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">
+<!-- generado-por-motor/roadmap.py -->
+<title>Specializations</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="30" font-size="12">Path map: its steps and one more level. Open each sub-path to go deeper.</text>
+<g fill="none" stroke="#000000" stroke-width="1">
+<path d="M272.0,212.5 H295.0 V86.0 H318.0"/>
+<path d="M272.0,212.5 H295.0 V152.0 H318.0"/>
+<path d="M272.0,212.5 H295.0 V218.0 H318.0"/>
+<path d="M272.0,212.5 H295.0 V284.0 H318.0"/>
+<path d="M272.0,212.5 H295.0 V339.0 H318.0"/>
+<path d="M626.0,86.0 H728.8 V64.0 H831.6"/>
+<path d="M626.0,86.0 H728.8 V86.0 H831.6"/>
+<path d="M626.0,86.0 H728.8 V108.0 H831.6"/>
+<path d="M642.8,152.0 H737.2 V130.0 H831.6"/>
+<path d="M642.8,152.0 H737.2 V152.0 H831.6"/>
+<path d="M642.8,152.0 H737.2 V174.0 H831.6"/>
+<path d="M659.6,218.0 H745.6 V196.0 H831.6"/>
+<path d="M659.6,218.0 H745.6 V218.0 H831.6"/>
+<path d="M659.6,218.0 H745.6 V240.0 H831.6"/>
+<path d="M609.2,284.0 H720.4 V262.0 H831.6"/>
+<path d="M609.2,284.0 H720.4 V284.0 H831.6"/>
+<path d="M609.2,284.0 H720.4 V306.0 H831.6"/>
+<path d="M785.6,339.0 H808.6 V328.0 H831.6"/>
+<path d="M785.6,339.0 H808.6 V350.0 H831.6"/>
+</g>
+<g data-id="ruta-especializaciones"><rect x="24.0" y="203.5" width="248.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="1.6" stroke-dasharray="3,2"/><text x="31.0" y="216.5" font-size="15" font-weight="bold">Specializations (skeleton)</text></g>
+<g data-id="ruta-esp-sistemas"><rect x="318.0" y="77.0" width="308.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="325.0" y="90.0" font-size="14" font-weight="bold">1. Systems and low level (skeleton)</text></g>
+<g data-id="ruta-esp-sistemas&gt;cs-os-virtualization"><rect x="831.6" y="55.0" width="287.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="838.6" y="68.0" font-size="12" font-weight="normal">1.1. OS-Virtualization  Virtualization</text></g>
+<g data-id="ruta-esp-sistemas&gt;cs-sf-performance"><rect x="831.6" y="77.0" width="294.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="838.6" y="90.0" font-size="12" font-weight="normal">1.2. SF-Performance  System Performance</text></g>
+<g data-id="ruta-esp-sistemas&gt;cs-os-protection"><rect x="831.6" y="99.0" width="309.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="838.6" y="112.0" font-size="12" font-weight="normal">1.3. OS-Protection  Protection and Safety</text></g>
+<g data-id="ruta-esp-seguridad"><rect x="318.0" y="143.0" width="324.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="325.0" y="156.0" font-size="14" font-weight="bold">2. Security specialization (skeleton)</text></g>
+<g data-id="ruta-esp-seguridad&gt;cs-sec-foundations"><rect x="831.6" y="121.0" width="323.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="838.6" y="134.0" font-size="12" font-weight="normal">2.1. SEC-Foundations  Foundational Security</text></g>
+<g data-id="ruta-esp-seguridad&gt;cs-sec-crypto"><rect x="831.6" y="143.0" width="222.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="838.6" y="156.0" font-size="12" font-weight="normal">2.2. SEC-Crypto  Cryptography</text></g>
+<g data-id="ruta-esp-seguridad&gt;cs-sec-coding"><rect x="831.6" y="165.0" width="230.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="838.6" y="178.0" font-size="12" font-weight="normal">2.3. SEC-Coding  Secure Coding</text></g>
+<g data-id="ruta-esp-datos-ia"><rect x="318.0" y="209.0" width="341.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="325.0" y="222.0" font-size="14" font-weight="bold">3. Data and machine learning (skeleton)</text></g>
+<g data-id="ruta-esp-datos-ia&gt;cs-msf-statistics"><rect x="831.6" y="187.0" width="237.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="838.6" y="200.0" font-size="12" font-weight="normal">3.1. MSF-Statistics  Statistics</text></g>
+<g data-id="ruta-esp-datos-ia&gt;cs-ai-introduction"><rect x="831.6" y="209.0" width="302.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="838.6" y="222.0" font-size="12" font-weight="normal">3.2. AI-Introduction  Fundamental Issues</text></g>
+<g data-id="ruta-esp-datos-ia&gt;cs-ai-ml"><rect x="831.6" y="231.0" width="215.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="838.6" y="244.0" font-size="12" font-weight="normal">3.3. AI-ML  Machine Learning</text></g>
+<g data-id="ruta-esp-distribuidos"><rect x="318.0" y="275.0" width="291.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="325.0" y="288.0" font-size="14" font-weight="bold">4. Distributed systems (skeleton)</text></g>
+<g data-id="ruta-esp-distribuidos&gt;cs-pdc-communication"><rect x="831.6" y="253.0" width="280.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="838.6" y="266.0" font-size="12" font-weight="normal">4.1. PDC-Communication  Communication</text></g>
+<g data-id="ruta-esp-distribuidos&gt;cs-pdc-coordination"><rect x="831.6" y="275.0" width="266.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="838.6" y="288.0" font-size="12" font-weight="normal">4.2. PDC-Coordination  Coordination</text></g>
+<g data-id="ruta-esp-distribuidos&gt;cs-pdc-algorithms"><rect x="831.6" y="297.0" width="237.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="838.6" y="310.0" font-size="12" font-weight="normal">4.3. PDC-Algorithms  Algorithms</text></g>
+<g data-id="ruta-esp-teoria"><rect x="318.0" y="330.0" width="467.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="325.0" y="343.0" font-size="14" font-weight="bold">5. Formal sciences and theoretical research (skeleton)</text></g>
+<g data-id="ruta-esp-teoria&gt;cs-fpl-formalism"><rect x="831.6" y="319.0" width="273.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="838.6" y="332.0" font-size="12" font-weight="normal">5.1. FPL-Formalism  Formal Semantics</text></g>
+<g data-id="ruta-esp-teoria&gt;cs-fpl-types"><rect x="831.6" y="341.0" width="215.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="838.6" y="354.0" font-size="12" font-weight="normal">5.2. FPL-Types  Type Systems</text></g>
+</svg>

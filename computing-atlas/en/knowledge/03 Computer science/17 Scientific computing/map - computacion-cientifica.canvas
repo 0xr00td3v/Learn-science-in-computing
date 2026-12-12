@@ -1,0 +1,23 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "57be51dbaa068648",
+   "type": "file",
+   "file": "knowledge/03 Computer science/17 Scientific computing/Scientific computing.md",
+   "x": 38,
+   "y": 72,
+   "width": 291,
+   "height": 50
+  }
+ ],
+ "edges": []
+}

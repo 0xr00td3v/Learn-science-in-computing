@@ -1,0 +1,109 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "d51bfbaf4e9f7e73",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/02 Engineering as a discipline/Engineering as a discipline.md",
+   "x": 38,
+   "y": 204,
+   "width": 385,
+   "height": 50
+  },
+  {
+   "id": "7becbdd56b054b6d",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/02 Engineering as a discipline/SWE 18.1 - The Engineering Process.md",
+   "x": 523,
+   "y": 72,
+   "width": 436,
+   "height": 50
+  },
+  {
+   "id": "91eec0fed159261e",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/02 Engineering as a discipline/SWE 18.2 - Engineering Design.md",
+   "x": 523,
+   "y": 138,
+   "width": 373,
+   "height": 50
+  },
+  {
+   "id": "6a2f2f765f3b2e16",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/02 Engineering as a discipline/SWE 18.3 - Abstraction and Encapsulation.md",
+   "x": 523,
+   "y": 204,
+   "width": 512,
+   "height": 50
+  },
+  {
+   "id": "d4d716ef4d246294",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/02 Engineering as a discipline/SWE 18.6 - Modeling, Simulation, and Prototyping.md",
+   "x": 523,
+   "y": 270,
+   "width": 613,
+   "height": 50
+  },
+  {
+   "id": "1815de969de25c7e",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/02 Engineering as a discipline/SWE 18.8 - Standards.md",
+   "x": 523,
+   "y": 336,
+   "width": 260,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "2e2ad4098a1f0a9e",
+   "fromNode": "d51bfbaf4e9f7e73",
+   "fromSide": "right",
+   "toNode": "7becbdd56b054b6d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4701250348ec9f73",
+   "fromNode": "d51bfbaf4e9f7e73",
+   "fromSide": "right",
+   "toNode": "91eec0fed159261e",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "fa55584b84151d1b",
+   "fromNode": "d51bfbaf4e9f7e73",
+   "fromSide": "right",
+   "toNode": "6a2f2f765f3b2e16",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "1151690130aabc82",
+   "fromNode": "d51bfbaf4e9f7e73",
+   "fromSide": "right",
+   "toNode": "d4d716ef4d246294",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4fbd143dbd5a4e4d",
+   "fromNode": "d51bfbaf4e9f7e73",
+   "fromSide": "right",
+   "toNode": "1815de969de25c7e",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

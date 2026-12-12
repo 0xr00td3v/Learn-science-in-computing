@@ -1,0 +1,13 @@
+{
+ "doi": "10.1093/comjnl/27.2.97",
+ "titulo": "Literate Programming",
+ "autores": [
+  "D. E. Knuth"
+ ],
+ "anio": 1984,
+ "publicacion": "The Computer Journal",
+ "tipo": "journal-article",
+ "resumen": "The author and his associates have been experimenting for the past several years with a programming language and documentation system called WEB. This paper presents WEB by example, and discusses why the new system appears to be an improvement over previous ones.",
+ "acceso_abierto": null,
+ "citas_openalex": 1791
+}

@@ -1,0 +1,23 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "e60992007eb92b94",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/08 Robotics/Robotics.md",
+   "x": 38,
+   "y": 72,
+   "width": 160,
+   "height": 50
+  }
+ ],
+ "edges": []
+}

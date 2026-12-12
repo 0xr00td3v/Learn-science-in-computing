@@ -1,0 +1,75 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "cdbb2516e85b22ab",
+   "type": "file",
+   "file": "knowledge/03 Computer science/02 Algorithms and data structures/Algorithms and data structures.md",
+   "x": 38,
+   "y": 138,
+   "width": 426,
+   "height": 50
+  },
+  {
+   "id": "116f68676d3b2559",
+   "type": "file",
+   "file": "knowledge/03 Computer science/02 Algorithms and data structures/AL-Foundational - Foundational Data Structures and Algorithms.md",
+   "x": 566,
+   "y": 72,
+   "width": 777,
+   "height": 50
+  },
+  {
+   "id": "969d103f2184652f",
+   "type": "file",
+   "file": "knowledge/03 Computer science/02 Algorithms and data structures/AL-Strategies - Algorithmic Strategies.md",
+   "x": 566,
+   "y": 138,
+   "width": 487,
+   "height": 50
+  },
+  {
+   "id": "cd8ddc1bf6671107",
+   "type": "file",
+   "file": "knowledge/03 Computer science/02 Algorithms and data structures/AL-SEP - Society, Ethics, and the Profession.md",
+   "x": 566,
+   "y": 204,
+   "width": 562,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "2059a151ad8fb78b",
+   "fromNode": "cdbb2516e85b22ab",
+   "fromSide": "right",
+   "toNode": "116f68676d3b2559",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "068bf89ef5da9487",
+   "fromNode": "cdbb2516e85b22ab",
+   "fromSide": "right",
+   "toNode": "969d103f2184652f",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "f25243a361f5a46a",
+   "fromNode": "cdbb2516e85b22ab",
+   "fromSide": "right",
+   "toNode": "cd8ddc1bf6671107",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

@@ -1,0 +1,609 @@
+{
+ "titulo": "University Physics Volume 1",
+ "licencia": "Creative Commons Attribution-NonCommercial-ShareAlike License",
+ "licencia_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "url": "https://openstax.org/details/books/university-physics-volume-1",
+ "metodo": "archivo OpenStax /apps/archive/20260604.144757 d50f6e32-0fda-46ef-a362-9bd36ca7c97d@d0ed34a",
+ "capitulos": [
+  {
+   "n": "1",
+   "t": "Units and Measurement",
+   "secciones": [
+    {
+     "n": "1.1",
+     "t": "The Scope and Scale of Physics",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/1-1-the-scope-and-scale-of-physics"
+    },
+    {
+     "n": "1.2",
+     "t": "Units and Standards",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/1-2-units-and-standards"
+    },
+    {
+     "n": "1.3",
+     "t": "Unit Conversion",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/1-3-unit-conversion"
+    },
+    {
+     "n": "1.4",
+     "t": "Dimensional Analysis",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/1-4-dimensional-analysis"
+    },
+    {
+     "n": "1.5",
+     "t": "Estimates and Fermi Calculations",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/1-5-estimates-and-fermi-calculations"
+    },
+    {
+     "n": "1.6",
+     "t": "Significant Figures",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/1-6-significant-figures"
+    },
+    {
+     "n": "1.7",
+     "t": "Solving Problems in Physics",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/1-7-solving-problems-in-physics"
+    }
+   ]
+  },
+  {
+   "n": "2",
+   "t": "Vectors",
+   "secciones": [
+    {
+     "n": "2.1",
+     "t": "Scalars and Vectors",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/2-1-scalars-and-vectors"
+    },
+    {
+     "n": "2.2",
+     "t": "Coordinate Systems and Components of a Vector",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/2-2-coordinate-systems-and-components-of-a-vector"
+    },
+    {
+     "n": "2.3",
+     "t": "Algebra of Vectors",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/2-3-algebra-of-vectors"
+    },
+    {
+     "n": "2.4",
+     "t": "Products of Vectors",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/2-4-products-of-vectors"
+    }
+   ]
+  },
+  {
+   "n": "3",
+   "t": "Motion Along a Straight Line",
+   "secciones": [
+    {
+     "n": "3.1",
+     "t": "Position, Displacement, and Average Velocity",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/3-1-position-displacement-and-average-velocity"
+    },
+    {
+     "n": "3.2",
+     "t": "Instantaneous Velocity and Speed",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/3-2-instantaneous-velocity-and-speed"
+    },
+    {
+     "n": "3.3",
+     "t": "Average and Instantaneous Acceleration",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/3-3-average-and-instantaneous-acceleration"
+    },
+    {
+     "n": "3.4",
+     "t": "Motion with Constant Acceleration",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration"
+    },
+    {
+     "n": "3.5",
+     "t": "Free Fall",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/3-5-free-fall"
+    },
+    {
+     "n": "3.6",
+     "t": "Finding Velocity and Displacement from Acceleration",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/3-6-finding-velocity-and-displacement-from-acceleration"
+    }
+   ]
+  },
+  {
+   "n": "4",
+   "t": "Motion in Two and Three Dimensions",
+   "secciones": [
+    {
+     "n": "4.1",
+     "t": "Displacement and Velocity Vectors",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/4-1-displacement-and-velocity-vectors"
+    },
+    {
+     "n": "4.2",
+     "t": "Acceleration Vector",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/4-2-acceleration-vector"
+    },
+    {
+     "n": "4.3",
+     "t": "Projectile Motion",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion"
+    },
+    {
+     "n": "4.4",
+     "t": "Uniform and Nonuniform Circular Motion",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion"
+    },
+    {
+     "n": "4.5",
+     "t": "Relative Motion in One and Two Dimensions",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/4-5-relative-motion-in-one-and-two-dimensions"
+    }
+   ]
+  },
+  {
+   "n": "5",
+   "t": "Newton's Laws of Motion",
+   "secciones": [
+    {
+     "n": "5.1",
+     "t": "Forces",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/5-1-forces"
+    },
+    {
+     "n": "5.2",
+     "t": "Newton's First Law",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/5-2-newtons-first-law"
+    },
+    {
+     "n": "5.3",
+     "t": "Newton's Second Law",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law"
+    },
+    {
+     "n": "5.4",
+     "t": "Mass and Weight",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/5-4-mass-and-weight"
+    },
+    {
+     "n": "5.5",
+     "t": "Newton’s Third Law",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/5-5-newtons-third-law"
+    },
+    {
+     "n": "5.6",
+     "t": "Common Forces",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/5-6-common-forces"
+    },
+    {
+     "n": "5.7",
+     "t": "Drawing Free-Body Diagrams",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/5-7-drawing-free-body-diagrams"
+    }
+   ]
+  },
+  {
+   "n": "6",
+   "t": "Applications of Newton's Laws",
+   "secciones": [
+    {
+     "n": "6.1",
+     "t": "Solving Problems with Newton’s Laws",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/6-1-solving-problems-with-newtons-laws"
+    },
+    {
+     "n": "6.2",
+     "t": "Friction",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction"
+    },
+    {
+     "n": "6.3",
+     "t": "Centripetal Force",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/6-3-centripetal-force"
+    },
+    {
+     "n": "6.4",
+     "t": "Drag Force and Terminal Speed",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/6-4-drag-force-and-terminal-speed"
+    }
+   ]
+  },
+  {
+   "n": "7",
+   "t": "Work and Kinetic Energy",
+   "secciones": [
+    {
+     "n": "7.1",
+     "t": "Work",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/7-1-work"
+    },
+    {
+     "n": "7.2",
+     "t": "Kinetic Energy",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/7-2-kinetic-energy"
+    },
+    {
+     "n": "7.3",
+     "t": "Work-Energy Theorem",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem"
+    },
+    {
+     "n": "7.4",
+     "t": "Power",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/7-4-power"
+    }
+   ]
+  },
+  {
+   "n": "8",
+   "t": "Potential Energy and Conservation of Energy",
+   "secciones": [
+    {
+     "n": "8.1",
+     "t": "Potential Energy of a System",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/8-1-potential-energy-of-a-system"
+    },
+    {
+     "n": "8.2",
+     "t": "Conservative and Non-Conservative Forces",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/8-2-conservative-and-non-conservative-forces"
+    },
+    {
+     "n": "8.3",
+     "t": "Conservation of Energy",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy"
+    },
+    {
+     "n": "8.4",
+     "t": "Potential Energy Diagrams and Stability",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/8-4-potential-energy-diagrams-and-stability"
+    },
+    {
+     "n": "8.5",
+     "t": "Sources of Energy",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/8-5-sources-of-energy"
+    }
+   ]
+  },
+  {
+   "n": "9",
+   "t": "Linear Momentum and Collisions",
+   "secciones": [
+    {
+     "n": "9.1",
+     "t": "Linear Momentum",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/9-1-linear-momentum"
+    },
+    {
+     "n": "9.2",
+     "t": "Impulse and Collisions",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/9-2-impulse-and-collisions"
+    },
+    {
+     "n": "9.3",
+     "t": "Conservation of Linear Momentum",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/9-3-conservation-of-linear-momentum"
+    },
+    {
+     "n": "9.4",
+     "t": "Types of Collisions",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/9-4-types-of-collisions"
+    },
+    {
+     "n": "9.5",
+     "t": "Collisions in Multiple Dimensions",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/9-5-collisions-in-multiple-dimensions"
+    },
+    {
+     "n": "9.6",
+     "t": "Center of Mass",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass"
+    },
+    {
+     "n": "9.7",
+     "t": "Rocket Propulsion",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion"
+    }
+   ]
+  },
+  {
+   "n": "10",
+   "t": "Fixed-Axis Rotation",
+   "secciones": [
+    {
+     "n": "10.1",
+     "t": "Rotational Variables",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/10-1-rotational-variables"
+    },
+    {
+     "n": "10.2",
+     "t": "Rotation with Constant Angular Acceleration",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/10-2-rotation-with-constant-angular-acceleration"
+    },
+    {
+     "n": "10.3",
+     "t": "Relating Angular and Translational Quantities",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities"
+    },
+    {
+     "n": "10.4",
+     "t": "Moment of Inertia and Rotational Kinetic Energy",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy"
+    },
+    {
+     "n": "10.5",
+     "t": "Calculating Moments of Inertia",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/10-5-calculating-moments-of-inertia"
+    },
+    {
+     "n": "10.6",
+     "t": "Torque",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/10-6-torque"
+    },
+    {
+     "n": "10.7",
+     "t": "Newton’s Second Law for Rotation",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/10-7-newtons-second-law-for-rotation"
+    },
+    {
+     "n": "10.8",
+     "t": "Work and Power for Rotational Motion",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/10-8-work-and-power-for-rotational-motion"
+    }
+   ]
+  },
+  {
+   "n": "11",
+   "t": "Angular Momentum",
+   "secciones": [
+    {
+     "n": "11.1",
+     "t": "Rolling Motion",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion"
+    },
+    {
+     "n": "11.2",
+     "t": "Angular Momentum",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/11-2-angular-momentum"
+    },
+    {
+     "n": "11.3",
+     "t": "Conservation of Angular Momentum",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum"
+    },
+    {
+     "n": "11.4",
+     "t": "Precession of a Gyroscope",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/11-4-precession-of-a-gyroscope"
+    }
+   ]
+  },
+  {
+   "n": "12",
+   "t": "Static Equilibrium and Elasticity",
+   "secciones": [
+    {
+     "n": "12.1",
+     "t": "Conditions for Static Equilibrium",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium"
+    },
+    {
+     "n": "12.2",
+     "t": "Examples of Static Equilibrium",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium"
+    },
+    {
+     "n": "12.3",
+     "t": "Stress, Strain, and Elastic Modulus",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"
+    },
+    {
+     "n": "12.4",
+     "t": "Elasticity and Plasticity",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/12-4-elasticity-and-plasticity"
+    }
+   ]
+  },
+  {
+   "n": "13",
+   "t": "Gravitation",
+   "secciones": [
+    {
+     "n": "13.1",
+     "t": "Newton's Law of Universal Gravitation",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/13-1-newtons-law-of-universal-gravitation"
+    },
+    {
+     "n": "13.2",
+     "t": "Gravitation Near Earth's Surface",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/13-2-gravitation-near-earths-surface"
+    },
+    {
+     "n": "13.3",
+     "t": "Gravitational Potential Energy and Total Energy",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/13-3-gravitational-potential-energy-and-total-energy"
+    },
+    {
+     "n": "13.4",
+     "t": "Satellite Orbits and Energy",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/13-4-satellite-orbits-and-energy"
+    },
+    {
+     "n": "13.5",
+     "t": "Kepler's Laws of Planetary Motion",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/13-5-keplers-laws-of-planetary-motion"
+    },
+    {
+     "n": "13.6",
+     "t": "Tidal Forces",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/13-6-tidal-forces"
+    },
+    {
+     "n": "13.7",
+     "t": "Einstein's Theory of Gravity",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/13-7-einsteins-theory-of-gravity"
+    }
+   ]
+  },
+  {
+   "n": "14",
+   "t": "Fluid Mechanics",
+   "secciones": [
+    {
+     "n": "14.1",
+     "t": "Fluids, Density, and Pressure",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure"
+    },
+    {
+     "n": "14.2",
+     "t": "Measuring Pressure",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/14-2-measuring-pressure"
+    },
+    {
+     "n": "14.3",
+     "t": "Pascal's Principle and Hydraulics",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics"
+    },
+    {
+     "n": "14.4",
+     "t": "Archimedes’ Principle and Buoyancy",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy"
+    },
+    {
+     "n": "14.5",
+     "t": "Fluid Dynamics",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics"
+    },
+    {
+     "n": "14.6",
+     "t": "Bernoulli’s Equation",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation"
+    },
+    {
+     "n": "14.7",
+     "t": "Viscosity and Turbulence",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence"
+    }
+   ]
+  },
+  {
+   "n": "15",
+   "t": "Oscillations",
+   "secciones": [
+    {
+     "n": "15.1",
+     "t": "Simple Harmonic Motion",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion"
+    },
+    {
+     "n": "15.2",
+     "t": "Energy in Simple Harmonic Motion",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/15-2-energy-in-simple-harmonic-motion"
+    },
+    {
+     "n": "15.3",
+     "t": "Comparing Simple Harmonic Motion and Circular Motion",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/15-3-comparing-simple-harmonic-motion-and-circular-motion"
+    },
+    {
+     "n": "15.4",
+     "t": "Pendulums",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums"
+    },
+    {
+     "n": "15.5",
+     "t": "Damped Oscillations",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/15-5-damped-oscillations"
+    },
+    {
+     "n": "15.6",
+     "t": "Forced Oscillations",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations"
+    }
+   ]
+  },
+  {
+   "n": "16",
+   "t": "Waves",
+   "secciones": [
+    {
+     "n": "16.1",
+     "t": "Traveling Waves",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/16-1-traveling-waves"
+    },
+    {
+     "n": "16.2",
+     "t": "Mathematics of Waves",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/16-2-mathematics-of-waves"
+    },
+    {
+     "n": "16.3",
+     "t": "Wave Speed on a Stretched String",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/16-3-wave-speed-on-a-stretched-string"
+    },
+    {
+     "n": "16.4",
+     "t": "Energy and Power of a Wave",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/16-4-energy-and-power-of-a-wave"
+    },
+    {
+     "n": "16.5",
+     "t": "Interference of Waves",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/16-5-interference-of-waves"
+    },
+    {
+     "n": "16.6",
+     "t": "Standing Waves and Resonance",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance"
+    }
+   ]
+  },
+  {
+   "n": "17",
+   "t": "Sound",
+   "secciones": [
+    {
+     "n": "17.1",
+     "t": "Sound Waves",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/17-1-sound-waves"
+    },
+    {
+     "n": "17.2",
+     "t": "Speed of Sound",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound"
+    },
+    {
+     "n": "17.3",
+     "t": "Sound Intensity",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/17-3-sound-intensity"
+    },
+    {
+     "n": "17.4",
+     "t": "Normal Modes of a Standing Sound Wave",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/17-4-normal-modes-of-a-standing-sound-wave"
+    },
+    {
+     "n": "17.5",
+     "t": "Sources of Musical Sound",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/17-5-sources-of-musical-sound"
+    },
+    {
+     "n": "17.6",
+     "t": "Beats",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/17-6-beats"
+    },
+    {
+     "n": "17.7",
+     "t": "The Doppler Effect",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect"
+    },
+    {
+     "n": "17.8",
+     "t": "Shock Waves",
+     "url": "https://openstax.org/books/university-physics-volume-1/pages/17-8-shock-waves"
+    }
+   ]
+  }
+ ],
+ "clave": "openstax-uphys1",
+ "fecha": "2026-12-11",
+ "licencia_verificada": true
+}

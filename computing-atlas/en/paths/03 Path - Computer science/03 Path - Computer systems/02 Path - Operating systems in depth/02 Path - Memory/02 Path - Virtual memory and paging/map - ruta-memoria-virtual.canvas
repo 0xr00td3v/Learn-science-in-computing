@@ -1,0 +1,75 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "a52163cd2f53bae1",
+   "type": "file",
+   "file": "paths/03 Path - Computer science/03 Path - Computer systems/02 Path - Operating systems in depth/02 Path - Memory/02 Path - Virtual memory and paging/Path - Virtual memory and paging.md",
+   "x": 38,
+   "y": 138,
+   "width": 358,
+   "height": 50
+  },
+  {
+   "id": "21d7fbaccde5aa36",
+   "type": "text",
+   "text": "1. Concepts of paging, page replacement, thrashing and allocation of pages and frames",
+   "x": 494,
+   "y": 72,
+   "width": 1092,
+   "height": 50
+  },
+  {
+   "id": "dd7a501261fabb53",
+   "type": "text",
+   "text": "2. Impact of memory hierarchy including cache concept, cache lookup, and per-CPU caching on operating system m",
+   "x": 494,
+   "y": 138,
+   "width": 1407,
+   "height": 50
+  },
+  {
+   "id": "b6f9a4adf27fa54e",
+   "type": "text",
+   "text": "3. Virtual memory: leveraging virtual memory hardware for OS services and efficiency",
+   "x": 494,
+   "y": 204,
+   "width": 1079,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "bec73cf1c3475a83",
+   "fromNode": "a52163cd2f53bae1",
+   "fromSide": "right",
+   "toNode": "21d7fbaccde5aa36",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "19a97e54e7c22ff3",
+   "fromNode": "a52163cd2f53bae1",
+   "fromSide": "right",
+   "toNode": "dd7a501261fabb53",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "8e59e88c08152d5e",
+   "fromNode": "a52163cd2f53bae1",
+   "fromSide": "right",
+   "toNode": "b6f9a4adf27fa54e",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

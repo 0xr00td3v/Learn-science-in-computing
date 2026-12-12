@@ -1,0 +1,75 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "0b7ab79271ea9bd0",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/04 Calculus and analysis/Calculus and analysis.md",
+   "x": 38,
+   "y": 138,
+   "width": 304,
+   "height": 50
+  },
+  {
+   "id": "4dc173af9840e127",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/04 Calculus and analysis/SWE 17.12 - Engineering Calculus.md",
+   "x": 436,
+   "y": 72,
+   "width": 411,
+   "height": 50
+  },
+  {
+   "id": "eeaec03b2db529e5",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/04 Calculus and analysis/CAL-02 - Multivariable calculus and optimisation.md",
+   "x": 436,
+   "y": 138,
+   "width": 613,
+   "height": 50
+  },
+  {
+   "id": "8bd348afc3bbf67c",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/04 Calculus and analysis/CAL-03 - Differential equations.md",
+   "x": 436,
+   "y": 204,
+   "width": 399,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "107116fb50026dd2",
+   "fromNode": "0b7ab79271ea9bd0",
+   "fromSide": "right",
+   "toNode": "4dc173af9840e127",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "216d823e69552fba",
+   "fromNode": "0b7ab79271ea9bd0",
+   "fromSide": "right",
+   "toNode": "eeaec03b2db529e5",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "d515fe730c11cb67",
+   "fromNode": "0b7ab79271ea9bd0",
+   "fromSide": "right",
+   "toNode": "8bd348afc3bbf67c",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

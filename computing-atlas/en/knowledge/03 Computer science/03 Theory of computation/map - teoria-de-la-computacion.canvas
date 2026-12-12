@@ -1,0 +1,58 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "b526ec04b7d44e04",
+   "type": "file",
+   "file": "knowledge/03 Computer science/03 Theory of computation/Theory of computation.md",
+   "x": 38,
+   "y": 105,
+   "width": 304,
+   "height": 50
+  },
+  {
+   "id": "5d090d4143e077c7",
+   "type": "file",
+   "file": "knowledge/03 Computer science/03 Theory of computation/AL-Complexity - Complexity.md",
+   "x": 436,
+   "y": 72,
+   "width": 336,
+   "height": 50
+  },
+  {
+   "id": "589cd979beb027e1",
+   "type": "file",
+   "file": "knowledge/03 Computer science/03 Theory of computation/AL-Models - Computational Models and Formal Languages.md",
+   "x": 436,
+   "y": 138,
+   "width": 676,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "93849bd5a9662157",
+   "fromNode": "b526ec04b7d44e04",
+   "fromSide": "right",
+   "toNode": "5d090d4143e077c7",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "443602e7ab2e7c76",
+   "fromNode": "b526ec04b7d44e04",
+   "fromSide": "right",
+   "toNode": "589cd979beb027e1",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

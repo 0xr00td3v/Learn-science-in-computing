@@ -1,0 +1,245 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "268eca277331157f",
+   "type": "file",
+   "file": "knowledge/03 Computer science/11 Data management/Data management.md",
+   "x": 38,
+   "y": 468,
+   "width": 223,
+   "height": 50
+  },
+  {
+   "id": "88ebe4e44c5b0b6f",
+   "type": "file",
+   "file": "knowledge/03 Computer science/11 Data management/DM-Data - The Role of Data and the Data Life Cycle.md",
+   "x": 350,
+   "y": 72,
+   "width": 638,
+   "height": 50
+  },
+  {
+   "id": "9e33e5013617f69c",
+   "type": "file",
+   "file": "knowledge/03 Computer science/11 Data management/DM-Core - Core Database System Concepts.md",
+   "x": 350,
+   "y": 138,
+   "width": 499,
+   "height": 50
+  },
+  {
+   "id": "b43fe624961c0cb9",
+   "type": "file",
+   "file": "knowledge/03 Computer science/11 Data management/DM-Modeling - Data Modeling.md",
+   "x": 350,
+   "y": 204,
+   "width": 348,
+   "height": 50
+  },
+  {
+   "id": "32622a7755ff365c",
+   "type": "file",
+   "file": "knowledge/03 Computer science/11 Data management/DM-Relational - Relational Databases.md",
+   "x": 350,
+   "y": 270,
+   "width": 462,
+   "height": 50
+  },
+  {
+   "id": "9b846906415a96fe",
+   "type": "file",
+   "file": "knowledge/03 Computer science/11 Data management/DM-Querying - Query Construction.md",
+   "x": 350,
+   "y": 336,
+   "width": 411,
+   "height": 50
+  },
+  {
+   "id": "a49d68552a3677c7",
+   "type": "file",
+   "file": "knowledge/03 Computer science/11 Data management/DM-Processing - Query Processing.md",
+   "x": 350,
+   "y": 402,
+   "width": 411,
+   "height": 50
+  },
+  {
+   "id": "d5d818848a0c97bf",
+   "type": "file",
+   "file": "knowledge/03 Computer science/11 Data management/DM-Internals - DBMS Internals.md",
+   "x": 350,
+   "y": 468,
+   "width": 373,
+   "height": 50
+  },
+  {
+   "id": "513967aa6dcd8ff6",
+   "type": "file",
+   "file": "knowledge/03 Computer science/11 Data management/DM-NoSQL - NoSQL Systems.md",
+   "x": 350,
+   "y": 534,
+   "width": 310,
+   "height": 50
+  },
+  {
+   "id": "5d4436e925f8a05b",
+   "type": "file",
+   "file": "knowledge/03 Computer science/11 Data management/DM-Security - Data Security and Privacy.md",
+   "x": 350,
+   "y": 600,
+   "width": 499,
+   "height": 50
+  },
+  {
+   "id": "e3310a94d73c0913",
+   "type": "file",
+   "file": "knowledge/03 Computer science/11 Data management/DM-Analytics - Data Analytics.md",
+   "x": 350,
+   "y": 666,
+   "width": 373,
+   "height": 50
+  },
+  {
+   "id": "cadd258ed73f8b08",
+   "type": "file",
+   "file": "knowledge/03 Computer science/11 Data management/DM-Distributed - Distributed DatabasesCloud Computing.md",
+   "x": 350,
+   "y": 732,
+   "width": 688,
+   "height": 50
+  },
+  {
+   "id": "d4bddf9f38e7ca45",
+   "type": "file",
+   "file": "knowledge/03 Computer science/11 Data management/DM-Unstructured - Semi-structured and Unstructured Databases.md",
+   "x": 350,
+   "y": 798,
+   "width": 764,
+   "height": 50
+  },
+  {
+   "id": "3f15e8b119cfb003",
+   "type": "file",
+   "file": "knowledge/03 Computer science/11 Data management/DM-SEP - Society, Ethics, and the Profession.md",
+   "x": 350,
+   "y": 864,
+   "width": 562,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "667270beb0845c2b",
+   "fromNode": "268eca277331157f",
+   "fromSide": "right",
+   "toNode": "88ebe4e44c5b0b6f",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "71a5be071dd9b122",
+   "fromNode": "268eca277331157f",
+   "fromSide": "right",
+   "toNode": "9e33e5013617f69c",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "baa2a9e5054332e5",
+   "fromNode": "268eca277331157f",
+   "fromSide": "right",
+   "toNode": "b43fe624961c0cb9",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "78d666ce3b41c1dd",
+   "fromNode": "268eca277331157f",
+   "fromSide": "right",
+   "toNode": "32622a7755ff365c",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4ca53634f52defa5",
+   "fromNode": "268eca277331157f",
+   "fromSide": "right",
+   "toNode": "9b846906415a96fe",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "d72a9989e57c00bb",
+   "fromNode": "268eca277331157f",
+   "fromSide": "right",
+   "toNode": "a49d68552a3677c7",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "94cfa5bd5eb4323c",
+   "fromNode": "268eca277331157f",
+   "fromSide": "right",
+   "toNode": "d5d818848a0c97bf",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "21bedeb7d5a30fe0",
+   "fromNode": "268eca277331157f",
+   "fromSide": "right",
+   "toNode": "513967aa6dcd8ff6",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "bd3fc0ed7fb5e6f3",
+   "fromNode": "268eca277331157f",
+   "fromSide": "right",
+   "toNode": "5d4436e925f8a05b",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "5a958392940139c6",
+   "fromNode": "268eca277331157f",
+   "fromSide": "right",
+   "toNode": "e3310a94d73c0913",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6ff475349457f0e3",
+   "fromNode": "268eca277331157f",
+   "fromSide": "right",
+   "toNode": "cadd258ed73f8b08",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "82658497a0394e76",
+   "fromNode": "268eca277331157f",
+   "fromSide": "right",
+   "toNode": "d4bddf9f38e7ca45",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "692c8cd8aec21010",
+   "fromNode": "268eca277331157f",
+   "fromSide": "right",
+   "toNode": "3f15e8b119cfb003",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

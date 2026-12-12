@@ -1,0 +1,109 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "a92ac90cb2c1b0db",
+   "type": "file",
+   "file": "paths/03 Path - Computer science/08 Path - Towards research/Path - Towards research.md",
+   "x": 38,
+   "y": 204,
+   "width": 237,
+   "height": 50
+  },
+  {
+   "id": "02a82d08d9518f30",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/05 Reading, writing and keeping records/LEC-01 - Reading papers and technical documentation.md",
+   "x": 364,
+   "y": 72,
+   "width": 688,
+   "height": 50
+  },
+  {
+   "id": "f3c057d50789b9fd",
+   "type": "file",
+   "file": "knowledge/05 Science, society and history of computing/01 History of computing/HIS-01 - Theoretical foundations (1936-1950).md",
+   "x": 364,
+   "y": 138,
+   "width": 600,
+   "height": 50
+  },
+  {
+   "id": "854ad8015ad36f9a",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/01 Scientific method and empirical research/SWE 18.4 - Empirical Methods and Experimental Techniques.md",
+   "x": 364,
+   "y": 204,
+   "width": 751,
+   "height": 50
+  },
+  {
+   "id": "dfe9cbd852c23113",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/01 Scientific method and empirical research/INV-01 - Literature review and critical reading.md",
+   "x": 364,
+   "y": 270,
+   "width": 638,
+   "height": 50
+  },
+  {
+   "id": "e380afcf49bf587b",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/05 Reading, writing and keeping records/LEC-02 - Writing to think and to communicate.md",
+   "x": 364,
+   "y": 336,
+   "width": 600,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "6fe71ea68cce709c",
+   "fromNode": "a92ac90cb2c1b0db",
+   "fromSide": "right",
+   "toNode": "02a82d08d9518f30",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9aec72362fe46c1b",
+   "fromNode": "a92ac90cb2c1b0db",
+   "fromSide": "right",
+   "toNode": "f3c057d50789b9fd",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "ea374097bb018d38",
+   "fromNode": "a92ac90cb2c1b0db",
+   "fromSide": "right",
+   "toNode": "854ad8015ad36f9a",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "35307fe11a0df87c",
+   "fromNode": "a92ac90cb2c1b0db",
+   "fromSide": "right",
+   "toNode": "dfe9cbd852c23113",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "5e9e82dd98a6a01b",
+   "fromNode": "a92ac90cb2c1b0db",
+   "fromSide": "right",
+   "toNode": "e380afcf49bf587b",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "f28150a1498f7e0b",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/03 Digital design/Digital design.md",
+   "x": 38,
+   "y": 138,
+   "width": 210,
+   "height": 50
+  },
+  {
+   "id": "5dc5130effb9858c",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/03 Digital design/AR-Logic - Digital Logic and Digital Systems.md",
+   "x": 336,
+   "y": 72,
+   "width": 562,
+   "height": 50
+  },
+  {
+   "id": "520410c30cd082bf",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/03 Digital design/DIG-02 - Sequential logic and state machines.md",
+   "x": 336,
+   "y": 138,
+   "width": 562,
+   "height": 50
+  },
+  {
+   "id": "fe16c2a2ec65c955",
+   "type": "file",
+   "file": "knowledge/02 Physics and electronic engineering for computing/03 Digital design/DIG-03 - Hardware description languages and FPGAs.md",
+   "x": 336,
+   "y": 204,
+   "width": 625,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "2dc8407dab046d13",
+   "fromNode": "f28150a1498f7e0b",
+   "fromSide": "right",
+   "toNode": "5dc5130effb9858c",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "f30f70037ff9b206",
+   "fromNode": "f28150a1498f7e0b",
+   "fromSide": "right",
+   "toNode": "520410c30cd082bf",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "26d40684b2484847",
+   "fromNode": "f28150a1498f7e0b",
+   "fromSide": "right",
+   "toNode": "fe16c2a2ec65c955",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

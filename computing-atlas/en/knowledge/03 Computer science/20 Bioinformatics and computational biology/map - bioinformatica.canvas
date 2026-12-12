@@ -1,0 +1,23 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "fc4499a93cd736ad",
+   "type": "file",
+   "file": "knowledge/03 Computer science/20 Bioinformatics and computational biology/Bioinformatics and computational biology.md",
+   "x": 38,
+   "y": 72,
+   "width": 561,
+   "height": 50
+  }
+ ],
+ "edges": []
+}

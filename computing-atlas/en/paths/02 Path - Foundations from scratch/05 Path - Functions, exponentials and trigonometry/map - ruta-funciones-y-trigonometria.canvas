@@ -1,0 +1,109 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "36c50e2a11bbbc3a",
+   "type": "file",
+   "file": "paths/02 Path - Foundations from scratch/05 Path - Functions, exponentials and trigonometry/Path - Functions, exponentials and trigonometry.md",
+   "x": 38,
+   "y": 204,
+   "width": 561,
+   "height": 50
+  },
+  {
+   "id": "a7bd1f5cee108753",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-06 - Functions.md",
+   "x": 710,
+   "y": 72,
+   "width": 273,
+   "height": 50
+  },
+  {
+   "id": "edaae73157f5895f",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-07 - Exponential and logarithmic functions.md",
+   "x": 710,
+   "y": 138,
+   "width": 625,
+   "height": 50
+  },
+  {
+   "id": "4d5c8ec39c4e8f62",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-08 - Trigonometry.md",
+   "x": 710,
+   "y": 204,
+   "width": 310,
+   "height": 50
+  },
+  {
+   "id": "7700a12e128c2b41",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-09 - Geometry and analytic geometry.md",
+   "x": 710,
+   "y": 270,
+   "width": 537,
+   "height": 50
+  },
+  {
+   "id": "cb9cc6a75b290e04",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-10 - Sequences, counting and elementary probability.md",
+   "x": 710,
+   "y": 336,
+   "width": 739,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "185d23e64a92f4d1",
+   "fromNode": "36c50e2a11bbbc3a",
+   "fromSide": "right",
+   "toNode": "a7bd1f5cee108753",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "a2cc133f036ec928",
+   "fromNode": "36c50e2a11bbbc3a",
+   "fromSide": "right",
+   "toNode": "edaae73157f5895f",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "d1de85f106e41600",
+   "fromNode": "36c50e2a11bbbc3a",
+   "fromSide": "right",
+   "toNode": "4d5c8ec39c4e8f62",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6ff9d4895eb1e1af",
+   "fromNode": "36c50e2a11bbbc3a",
+   "fromSide": "right",
+   "toNode": "7700a12e128c2b41",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "debbfbb3e91724d5",
+   "fromNode": "36c50e2a11bbbc3a",
+   "fromSide": "right",
+   "toNode": "cb9cc6a75b290e04",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

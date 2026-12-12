@@ -1,0 +1,126 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "7b48e7b36dfa28fd",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/02 Discrete mathematics/Discrete mathematics.md",
+   "x": 38,
+   "y": 237,
+   "width": 291,
+   "height": 50
+  },
+  {
+   "id": "1664803c13b8c3c9",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/02 Discrete mathematics/MSF-Discrete - Discrete Mathematics.md",
+   "x": 422,
+   "y": 72,
+   "width": 449,
+   "height": 50
+  },
+  {
+   "id": "d0675285b430d0f5",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/02 Discrete mathematics/SWE 17.3 - Set, Relation, Function.md",
+   "x": 422,
+   "y": 138,
+   "width": 436,
+   "height": 50
+  },
+  {
+   "id": "94c0fd445cd217c8",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/02 Discrete mathematics/SWE 17.4 - Graph and Tree.md",
+   "x": 422,
+   "y": 204,
+   "width": 323,
+   "height": 50
+  },
+  {
+   "id": "cc7c99c1f9799611",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/02 Discrete mathematics/SWE 17.7 - Number Theory.md",
+   "x": 422,
+   "y": 270,
+   "width": 310,
+   "height": 50
+  },
+  {
+   "id": "56710e70f0d6a2d7",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/02 Discrete mathematics/SWE 17.8 - Basics of Counting.md",
+   "x": 422,
+   "y": 336,
+   "width": 373,
+   "height": 50
+  },
+  {
+   "id": "d89e6440d0cbc0bd",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/02 Discrete mathematics/SWE 17.11 - Algebraic Structures.md",
+   "x": 422,
+   "y": 402,
+   "width": 411,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "7694e70611d213da",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "1664803c13b8c3c9",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "1d2a8ba17f844539",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "d0675285b430d0f5",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6bdee52668e580f9",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "94c0fd445cd217c8",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9273741dd66f83ba",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "cc7c99c1f9799611",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "a6893b888f0ba247",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "56710e70f0d6a2d7",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "5645cb52cd7d7ff7",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "d89e6440d0cbc0bd",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

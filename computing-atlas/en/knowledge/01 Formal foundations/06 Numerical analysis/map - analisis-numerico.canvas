@@ -1,0 +1,58 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "cf25548ba313062f",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/06 Numerical analysis/Numerical analysis.md",
+   "x": 38,
+   "y": 105,
+   "width": 264,
+   "height": 50
+  },
+  {
+   "id": "297f66f27add4527",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/06 Numerical analysis/SWE 17.10 - Numerical Precision, Accuracy, and Error.md",
+   "x": 393,
+   "y": 72,
+   "width": 663,
+   "height": 50
+  },
+  {
+   "id": "4d9eb54fea501fa8",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/06 Numerical analysis/NUM-02 - Fundamental numerical methods.md",
+   "x": 393,
+   "y": 138,
+   "width": 487,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "f0d55512a2859e9b",
+   "fromNode": "cf25548ba313062f",
+   "fromSide": "right",
+   "toNode": "297f66f27add4527",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9c231354a3942f81",
+   "fromNode": "cf25548ba313062f",
+   "fromSide": "right",
+   "toNode": "4d9eb54fea501fa8",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

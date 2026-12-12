@@ -1,0 +1,160 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "e292ce94949e68e7",
+   "type": "file",
+   "file": "knowledge/03 Computer science/09 Networking and communication/Networking and communication.md",
+   "x": 38,
+   "y": 303,
+   "width": 399,
+   "height": 50
+  },
+  {
+   "id": "2083714c7def7570",
+   "type": "file",
+   "file": "knowledge/03 Computer science/09 Networking and communication/NC-Fundamentals - Fundamentals.md",
+   "x": 537,
+   "y": 72,
+   "width": 386,
+   "height": 50
+  },
+  {
+   "id": "725236acc6152b67",
+   "type": "file",
+   "file": "knowledge/03 Computer science/09 Networking and communication/NC-Applications - Networked Applications.md",
+   "x": 537,
+   "y": 138,
+   "width": 512,
+   "height": 50
+  },
+  {
+   "id": "ed10ed5ab147789d",
+   "type": "file",
+   "file": "knowledge/03 Computer science/09 Networking and communication/NC-Reliability - Reliability Support.md",
+   "x": 537,
+   "y": 204,
+   "width": 462,
+   "height": 50
+  },
+  {
+   "id": "8bde2bdb37d57737",
+   "type": "file",
+   "file": "knowledge/03 Computer science/09 Networking and communication/NC-Routing - Routing and Forwarding.md",
+   "x": 537,
+   "y": 270,
+   "width": 449,
+   "height": 50
+  },
+  {
+   "id": "ba6c3bfd1bcf394e",
+   "type": "file",
+   "file": "knowledge/03 Computer science/09 Networking and communication/NC-SingleHop - Single Hop Communication.md",
+   "x": 537,
+   "y": 336,
+   "width": 499,
+   "height": 50
+  },
+  {
+   "id": "1f7c52aedb259fa8",
+   "type": "file",
+   "file": "knowledge/03 Computer science/09 Networking and communication/NC-Security - Network Security.md",
+   "x": 537,
+   "y": 402,
+   "width": 386,
+   "height": 50
+  },
+  {
+   "id": "4a75136486c076cf",
+   "type": "file",
+   "file": "knowledge/03 Computer science/09 Networking and communication/NC-Mobility - Mobility.md",
+   "x": 537,
+   "y": 468,
+   "width": 285,
+   "height": 50
+  },
+  {
+   "id": "92735ee29846491b",
+   "type": "file",
+   "file": "knowledge/03 Computer science/09 Networking and communication/NC-Emerging - Emerging Topics.md",
+   "x": 537,
+   "y": 534,
+   "width": 373,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "8b6f74dbcf3909be",
+   "fromNode": "e292ce94949e68e7",
+   "fromSide": "right",
+   "toNode": "2083714c7def7570",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9a86b2aa573dd1cd",
+   "fromNode": "e292ce94949e68e7",
+   "fromSide": "right",
+   "toNode": "725236acc6152b67",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "da99107d0e4187fa",
+   "fromNode": "e292ce94949e68e7",
+   "fromSide": "right",
+   "toNode": "ed10ed5ab147789d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "61e1b57c328dfbb8",
+   "fromNode": "e292ce94949e68e7",
+   "fromSide": "right",
+   "toNode": "8bde2bdb37d57737",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "61dba07796619d66",
+   "fromNode": "e292ce94949e68e7",
+   "fromSide": "right",
+   "toNode": "ba6c3bfd1bcf394e",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "21be6f8275c9e09d",
+   "fromNode": "e292ce94949e68e7",
+   "fromSide": "right",
+   "toNode": "1f7c52aedb259fa8",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9e1658ed0b1fa08a",
+   "fromNode": "e292ce94949e68e7",
+   "fromSide": "right",
+   "toNode": "4a75136486c076cf",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "3c9924d3dd1db201",
+   "fromNode": "e292ce94949e68e7",
+   "fromSide": "right",
+   "toNode": "92735ee29846491b",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

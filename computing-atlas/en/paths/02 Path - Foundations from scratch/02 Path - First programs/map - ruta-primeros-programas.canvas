@@ -1,0 +1,58 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "ba7de5c1624e31ed",
+   "type": "file",
+   "file": "paths/02 Path - Foundations from scratch/02 Path - First programs/Path - First programs.md",
+   "x": 38,
+   "y": 105,
+   "width": 210,
+   "height": 50
+  },
+  {
+   "id": "0bc50c99a95e566c",
+   "type": "file",
+   "file": "knowledge/03 Computer science/01 Programming fundamentals/SDF-Fundamentals - Fundamental Programming Concepts and Practices.md",
+   "x": 336,
+   "y": 72,
+   "width": 865,
+   "height": 50
+  },
+  {
+   "id": "b8952aa49d41b2af",
+   "type": "file",
+   "file": "knowledge/03 Computer science/01 Programming fundamentals/SDF-Practices - Software Development Practices.md",
+   "x": 336,
+   "y": 138,
+   "width": 625,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "543f11da11a5cf9f",
+   "fromNode": "ba7de5c1624e31ed",
+   "fromSide": "right",
+   "toNode": "0bc50c99a95e566c",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9142e044e5b51d9e",
+   "fromNode": "ba7de5c1624e31ed",
+   "fromSide": "right",
+   "toNode": "b8952aa49d41b2af",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

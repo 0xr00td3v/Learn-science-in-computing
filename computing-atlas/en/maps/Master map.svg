@@ -1,0 +1,713 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1639" height="6512" viewBox="0 0 1639 6512" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">
+<!-- generado-por-motor/roadmap.py -->
+<title>Computing Atlas</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="30" font-size="12">Root: OECD FORD fields. Deep: mathematics, computer science, software engineering; basic: physics and electronics, history, learning; skeleton (dashed border): areas still to be developed. Dashed unit = not verbatim from a source.</text>
+<g fill="none" stroke="#000000" stroke-width="1">
+<path d="M173.0,3424.5 H196.0 V405.0 H219.0"/>
+<path d="M173.0,3424.5 H196.0 V911.0 H219.0"/>
+<path d="M173.0,3424.5 H196.0 V2522.5 H219.0"/>
+<path d="M173.0,3424.5 H196.0 V4865.5 H219.0"/>
+<path d="M173.0,3424.5 H196.0 V5899.5 H219.0"/>
+<path d="M173.0,3424.5 H196.0 V6251.5 H219.0"/>
+<path d="M173.0,3424.5 H196.0 V6444.0 H219.0"/>
+<path d="M384.2,405.0 H533.2 V163.0 H682.2"/>
+<path d="M384.2,405.0 H533.2 V295.0 H682.2"/>
+<path d="M384.2,405.0 H533.2 V383.0 H682.2"/>
+<path d="M384.2,405.0 H533.2 V460.0 H682.2"/>
+<path d="M384.2,405.0 H533.2 V504.0 H682.2"/>
+<path d="M384.2,405.0 H533.2 V581.0 H682.2"/>
+<path d="M384.2,405.0 H533.2 V647.0 H682.2"/>
+<path d="M854.6,163.0 H946.0 V64.0 H1037.4"/>
+<path d="M854.6,163.0 H946.0 V86.0 H1037.4"/>
+<path d="M854.6,163.0 H946.0 V108.0 H1037.4"/>
+<path d="M854.6,163.0 H946.0 V130.0 H1037.4"/>
+<path d="M854.6,163.0 H946.0 V152.0 H1037.4"/>
+<path d="M854.6,163.0 H946.0 V174.0 H1037.4"/>
+<path d="M854.6,163.0 H946.0 V196.0 H1037.4"/>
+<path d="M854.6,163.0 H946.0 V218.0 H1037.4"/>
+<path d="M854.6,163.0 H946.0 V240.0 H1037.4"/>
+<path d="M854.6,163.0 H946.0 V262.0 H1037.4"/>
+<path d="M804.2,295.0 H920.8 V284.0 H1037.4"/>
+<path d="M804.2,295.0 H920.8 V306.0 H1037.4"/>
+<path d="M840.2,383.0 H938.8 V328.0 H1037.4"/>
+<path d="M840.2,383.0 H938.8 V350.0 H1037.4"/>
+<path d="M840.2,383.0 H938.8 V372.0 H1037.4"/>
+<path d="M840.2,383.0 H938.8 V394.0 H1037.4"/>
+<path d="M840.2,383.0 H938.8 V416.0 H1037.4"/>
+<path d="M840.2,383.0 H938.8 V438.0 H1037.4"/>
+<path d="M797.0,460.0 H917.2 V460.0 H1037.4"/>
+<path d="M847.4,504.0 H942.4 V482.0 H1037.4"/>
+<path d="M847.4,504.0 H942.4 V504.0 H1037.4"/>
+<path d="M847.4,504.0 H942.4 V526.0 H1037.4"/>
+<path d="M883.4,581.0 H960.4 V548.0 H1037.4"/>
+<path d="M883.4,581.0 H960.4 V570.0 H1037.4"/>
+<path d="M883.4,581.0 H960.4 V592.0 H1037.4"/>
+<path d="M883.4,581.0 H960.4 V614.0 H1037.4"/>
+<path d="M825.8,647.0 H931.6 V636.0 H1037.4"/>
+<path d="M825.8,647.0 H931.6 V658.0 H1037.4"/>
+<path d="M636.2,911.0 H659.2 V713.0 H682.2"/>
+<path d="M636.2,911.0 H659.2 V812.0 H682.2"/>
+<path d="M636.2,911.0 H659.2 V900.0 H682.2"/>
+<path d="M636.2,911.0 H659.2 V966.0 H682.2"/>
+<path d="M636.2,911.0 H659.2 V1043.0 H682.2"/>
+<path d="M636.2,911.0 H659.2 V1065.0 H682.2"/>
+<path d="M636.2,911.0 H659.2 V1087.0 H682.2"/>
+<path d="M636.2,911.0 H659.2 V1109.0 H682.2"/>
+<path d="M847.4,713.0 H942.4 V680.0 H1037.4"/>
+<path d="M847.4,713.0 H942.4 V702.0 H1037.4"/>
+<path d="M847.4,713.0 H942.4 V724.0 H1037.4"/>
+<path d="M847.4,713.0 H942.4 V746.0 H1037.4"/>
+<path d="M869.0,812.0 H953.2 V768.0 H1037.4"/>
+<path d="M869.0,812.0 H953.2 V790.0 H1037.4"/>
+<path d="M869.0,812.0 H953.2 V812.0 H1037.4"/>
+<path d="M869.0,812.0 H953.2 V834.0 H1037.4"/>
+<path d="M869.0,812.0 H953.2 V856.0 H1037.4"/>
+<path d="M797.0,900.0 H917.2 V878.0 H1037.4"/>
+<path d="M797.0,900.0 H917.2 V900.0 H1037.4"/>
+<path d="M797.0,900.0 H917.2 V922.0 H1037.4"/>
+<path d="M833.0,966.0 H935.2 V944.0 H1037.4"/>
+<path d="M833.0,966.0 H935.2 V966.0 H1037.4"/>
+<path d="M833.0,966.0 H935.2 V988.0 H1037.4"/>
+<path d="M912.2,1043.0 H974.8 V1010.0 H1037.4"/>
+<path d="M912.2,1043.0 H974.8 V1032.0 H1037.4"/>
+<path d="M912.2,1043.0 H974.8 V1054.0 H1037.4"/>
+<path d="M912.2,1043.0 H974.8 V1076.0 H1037.4"/>
+<path d="M367.4,2522.5 H524.8 V1131.0 H682.2"/>
+<path d="M367.4,2522.5 H524.8 V1208.0 H682.2"/>
+<path d="M367.4,2522.5 H524.8 V1263.0 H682.2"/>
+<path d="M367.4,2522.5 H524.8 V1406.0 H682.2"/>
+<path d="M367.4,2522.5 H524.8 V1626.0 H682.2"/>
+<path d="M367.4,2522.5 H524.8 V1824.0 H682.2"/>
+<path d="M367.4,2522.5 H524.8 V2022.0 H682.2"/>
+<path d="M367.4,2522.5 H524.8 V2253.0 H682.2"/>
+<path d="M367.4,2522.5 H524.8 V2473.0 H682.2"/>
+<path d="M367.4,2522.5 H524.8 V2616.0 H682.2"/>
+<path d="M367.4,2522.5 H524.8 V2814.0 H682.2"/>
+<path d="M367.4,2522.5 H524.8 V3089.0 H682.2"/>
+<path d="M367.4,2522.5 H524.8 V3353.0 H682.2"/>
+<path d="M367.4,2522.5 H524.8 V3551.0 H682.2"/>
+<path d="M367.4,2522.5 H524.8 V3694.0 H682.2"/>
+<path d="M367.4,2522.5 H524.8 V3826.0 H682.2"/>
+<path d="M367.4,2522.5 H524.8 V3848.0 H682.2"/>
+<path d="M367.4,2522.5 H524.8 V3870.0 H682.2"/>
+<path d="M367.4,2522.5 H524.8 V3892.0 H682.2"/>
+<path d="M367.4,2522.5 H524.8 V3914.0 H682.2"/>
+<path d="M869.0,1131.0 H953.2 V1098.0 H1037.4"/>
+<path d="M869.0,1131.0 H953.2 V1120.0 H1037.4"/>
+<path d="M869.0,1131.0 H953.2 V1142.0 H1037.4"/>
+<path d="M869.0,1131.0 H953.2 V1164.0 H1037.4"/>
+<path d="M912.2,1208.0 H974.8 V1186.0 H1037.4"/>
+<path d="M912.2,1208.0 H974.8 V1208.0 H1037.4"/>
+<path d="M912.2,1208.0 H974.8 V1230.0 H1037.4"/>
+<path d="M847.4,1263.0 H942.4 V1252.0 H1037.4"/>
+<path d="M847.4,1263.0 H942.4 V1274.0 H1037.4"/>
+<path d="M948.2,1406.0 H992.8 V1296.0 H1037.4"/>
+<path d="M948.2,1406.0 H992.8 V1318.0 H1037.4"/>
+<path d="M948.2,1406.0 H992.8 V1340.0 H1037.4"/>
+<path d="M948.2,1406.0 H992.8 V1362.0 H1037.4"/>
+<path d="M948.2,1406.0 H992.8 V1384.0 H1037.4"/>
+<path d="M948.2,1406.0 H992.8 V1406.0 H1037.4"/>
+<path d="M948.2,1406.0 H992.8 V1428.0 H1037.4"/>
+<path d="M948.2,1406.0 H992.8 V1450.0 H1037.4"/>
+<path d="M948.2,1406.0 H992.8 V1472.0 H1037.4"/>
+<path d="M948.2,1406.0 H992.8 V1494.0 H1037.4"/>
+<path d="M948.2,1406.0 H992.8 V1516.0 H1037.4"/>
+<path d="M962.6,1626.0 H1000.0 V1538.0 H1037.4"/>
+<path d="M962.6,1626.0 H1000.0 V1560.0 H1037.4"/>
+<path d="M962.6,1626.0 H1000.0 V1582.0 H1037.4"/>
+<path d="M962.6,1626.0 H1000.0 V1604.0 H1037.4"/>
+<path d="M962.6,1626.0 H1000.0 V1626.0 H1037.4"/>
+<path d="M962.6,1626.0 H1000.0 V1648.0 H1037.4"/>
+<path d="M962.6,1626.0 H1000.0 V1670.0 H1037.4"/>
+<path d="M962.6,1626.0 H1000.0 V1692.0 H1037.4"/>
+<path d="M962.6,1626.0 H1000.0 V1714.0 H1037.4"/>
+<path d="M847.4,1824.0 H942.4 V1736.0 H1037.4"/>
+<path d="M847.4,1824.0 H942.4 V1758.0 H1037.4"/>
+<path d="M847.4,1824.0 H942.4 V1780.0 H1037.4"/>
+<path d="M847.4,1824.0 H942.4 V1802.0 H1037.4"/>
+<path d="M847.4,1824.0 H942.4 V1824.0 H1037.4"/>
+<path d="M847.4,1824.0 H942.4 V1846.0 H1037.4"/>
+<path d="M847.4,1824.0 H942.4 V1868.0 H1037.4"/>
+<path d="M847.4,1824.0 H942.4 V1890.0 H1037.4"/>
+<path d="M847.4,1824.0 H942.4 V1912.0 H1037.4"/>
+<path d="M840.2,2022.0 H938.8 V1934.0 H1037.4"/>
+<path d="M840.2,2022.0 H938.8 V1956.0 H1037.4"/>
+<path d="M840.2,2022.0 H938.8 V1978.0 H1037.4"/>
+<path d="M840.2,2022.0 H938.8 V2000.0 H1037.4"/>
+<path d="M840.2,2022.0 H938.8 V2022.0 H1037.4"/>
+<path d="M840.2,2022.0 H938.8 V2044.0 H1037.4"/>
+<path d="M840.2,2022.0 H938.8 V2066.0 H1037.4"/>
+<path d="M840.2,2022.0 H938.8 V2088.0 H1037.4"/>
+<path d="M840.2,2022.0 H938.8 V2110.0 H1037.4"/>
+<path d="M818.6,2253.0 H928.0 V2132.0 H1037.4"/>
+<path d="M818.6,2253.0 H928.0 V2154.0 H1037.4"/>
+<path d="M818.6,2253.0 H928.0 V2176.0 H1037.4"/>
+<path d="M818.6,2253.0 H928.0 V2198.0 H1037.4"/>
+<path d="M818.6,2253.0 H928.0 V2220.0 H1037.4"/>
+<path d="M818.6,2253.0 H928.0 V2242.0 H1037.4"/>
+<path d="M818.6,2253.0 H928.0 V2264.0 H1037.4"/>
+<path d="M818.6,2253.0 H928.0 V2286.0 H1037.4"/>
+<path d="M818.6,2253.0 H928.0 V2308.0 H1037.4"/>
+<path d="M818.6,2253.0 H928.0 V2330.0 H1037.4"/>
+<path d="M818.6,2253.0 H928.0 V2352.0 H1037.4"/>
+<path d="M818.6,2253.0 H928.0 V2374.0 H1037.4"/>
+<path d="M897.8,2473.0 H967.6 V2396.0 H1037.4"/>
+<path d="M897.8,2473.0 H967.6 V2418.0 H1037.4"/>
+<path d="M897.8,2473.0 H967.6 V2440.0 H1037.4"/>
+<path d="M897.8,2473.0 H967.6 V2462.0 H1037.4"/>
+<path d="M897.8,2473.0 H967.6 V2484.0 H1037.4"/>
+<path d="M897.8,2473.0 H967.6 V2506.0 H1037.4"/>
+<path d="M897.8,2473.0 H967.6 V2528.0 H1037.4"/>
+<path d="M897.8,2473.0 H967.6 V2550.0 H1037.4"/>
+<path d="M941.0,2616.0 H989.2 V2572.0 H1037.4"/>
+<path d="M941.0,2616.0 H989.2 V2594.0 H1037.4"/>
+<path d="M941.0,2616.0 H989.2 V2616.0 H1037.4"/>
+<path d="M941.0,2616.0 H989.2 V2638.0 H1037.4"/>
+<path d="M941.0,2616.0 H989.2 V2660.0 H1037.4"/>
+<path d="M804.2,2814.0 H920.8 V2682.0 H1037.4"/>
+<path d="M804.2,2814.0 H920.8 V2704.0 H1037.4"/>
+<path d="M804.2,2814.0 H920.8 V2726.0 H1037.4"/>
+<path d="M804.2,2814.0 H920.8 V2748.0 H1037.4"/>
+<path d="M804.2,2814.0 H920.8 V2770.0 H1037.4"/>
+<path d="M804.2,2814.0 H920.8 V2792.0 H1037.4"/>
+<path d="M804.2,2814.0 H920.8 V2814.0 H1037.4"/>
+<path d="M804.2,2814.0 H920.8 V2836.0 H1037.4"/>
+<path d="M804.2,2814.0 H920.8 V2858.0 H1037.4"/>
+<path d="M804.2,2814.0 H920.8 V2880.0 H1037.4"/>
+<path d="M804.2,2814.0 H920.8 V2902.0 H1037.4"/>
+<path d="M804.2,2814.0 H920.8 V2924.0 H1037.4"/>
+<path d="M804.2,2814.0 H920.8 V2946.0 H1037.4"/>
+<path d="M861.8,3089.0 H949.6 V2968.0 H1037.4"/>
+<path d="M861.8,3089.0 H949.6 V2990.0 H1037.4"/>
+<path d="M861.8,3089.0 H949.6 V3012.0 H1037.4"/>
+<path d="M861.8,3089.0 H949.6 V3034.0 H1037.4"/>
+<path d="M861.8,3089.0 H949.6 V3056.0 H1037.4"/>
+<path d="M861.8,3089.0 H949.6 V3078.0 H1037.4"/>
+<path d="M861.8,3089.0 H949.6 V3100.0 H1037.4"/>
+<path d="M861.8,3089.0 H949.6 V3122.0 H1037.4"/>
+<path d="M861.8,3089.0 H949.6 V3144.0 H1037.4"/>
+<path d="M861.8,3089.0 H949.6 V3166.0 H1037.4"/>
+<path d="M861.8,3089.0 H949.6 V3188.0 H1037.4"/>
+<path d="M861.8,3089.0 H949.6 V3210.0 H1037.4"/>
+<path d="M948.2,3353.0 H992.8 V3232.0 H1037.4"/>
+<path d="M948.2,3353.0 H992.8 V3254.0 H1037.4"/>
+<path d="M948.2,3353.0 H992.8 V3276.0 H1037.4"/>
+<path d="M948.2,3353.0 H992.8 V3298.0 H1037.4"/>
+<path d="M948.2,3353.0 H992.8 V3320.0 H1037.4"/>
+<path d="M948.2,3353.0 H992.8 V3342.0 H1037.4"/>
+<path d="M948.2,3353.0 H992.8 V3364.0 H1037.4"/>
+<path d="M948.2,3353.0 H992.8 V3386.0 H1037.4"/>
+<path d="M948.2,3353.0 H992.8 V3408.0 H1037.4"/>
+<path d="M948.2,3353.0 H992.8 V3430.0 H1037.4"/>
+<path d="M948.2,3353.0 H992.8 V3452.0 H1037.4"/>
+<path d="M948.2,3353.0 H992.8 V3474.0 H1037.4"/>
+<path d="M883.4,3551.0 H960.4 V3496.0 H1037.4"/>
+<path d="M883.4,3551.0 H960.4 V3518.0 H1037.4"/>
+<path d="M883.4,3551.0 H960.4 V3540.0 H1037.4"/>
+<path d="M883.4,3551.0 H960.4 V3562.0 H1037.4"/>
+<path d="M883.4,3551.0 H960.4 V3584.0 H1037.4"/>
+<path d="M883.4,3551.0 H960.4 V3606.0 H1037.4"/>
+<path d="M753.8,3694.0 H895.6 V3628.0 H1037.4"/>
+<path d="M753.8,3694.0 H895.6 V3650.0 H1037.4"/>
+<path d="M753.8,3694.0 H895.6 V3672.0 H1037.4"/>
+<path d="M753.8,3694.0 H895.6 V3694.0 H1037.4"/>
+<path d="M753.8,3694.0 H895.6 V3716.0 H1037.4"/>
+<path d="M753.8,3694.0 H895.6 V3738.0 H1037.4"/>
+<path d="M753.8,3694.0 H895.6 V3760.0 H1037.4"/>
+<path d="M847.4,3826.0 H942.4 V3782.0 H1037.4"/>
+<path d="M847.4,3826.0 H942.4 V3804.0 H1037.4"/>
+<path d="M847.4,3826.0 H942.4 V3826.0 H1037.4"/>
+<path d="M847.4,3826.0 H942.4 V3848.0 H1037.4"/>
+<path d="M847.4,3826.0 H942.4 V3870.0 H1037.4"/>
+<path d="M401.0,4865.5 H541.6 V3969.0 H682.2"/>
+<path d="M401.0,4865.5 H541.6 V4167.0 H682.2"/>
+<path d="M401.0,4865.5 H541.6 V4332.0 H682.2"/>
+<path d="M401.0,4865.5 H541.6 V4519.0 H682.2"/>
+<path d="M401.0,4865.5 H541.6 V4849.0 H682.2"/>
+<path d="M401.0,4865.5 H541.6 V5201.0 H682.2"/>
+<path d="M401.0,4865.5 H541.6 V5465.0 H682.2"/>
+<path d="M401.0,4865.5 H541.6 V5641.0 H682.2"/>
+<path d="M401.0,4865.5 H541.6 V5740.0 H682.2"/>
+<path d="M401.0,4865.5 H541.6 V5762.0 H682.2"/>
+<path d="M782.6,3969.0 H910.0 V3892.0 H1037.4"/>
+<path d="M782.6,3969.0 H910.0 V3914.0 H1037.4"/>
+<path d="M782.6,3969.0 H910.0 V3936.0 H1037.4"/>
+<path d="M782.6,3969.0 H910.0 V3958.0 H1037.4"/>
+<path d="M782.6,3969.0 H910.0 V3980.0 H1037.4"/>
+<path d="M782.6,3969.0 H910.0 V4002.0 H1037.4"/>
+<path d="M782.6,3969.0 H910.0 V4024.0 H1037.4"/>
+<path d="M782.6,3969.0 H910.0 V4046.0 H1037.4"/>
+<path d="M926.6,4167.0 H982.0 V4068.0 H1037.4"/>
+<path d="M926.6,4167.0 H982.0 V4090.0 H1037.4"/>
+<path d="M926.6,4167.0 H982.0 V4112.0 H1037.4"/>
+<path d="M926.6,4167.0 H982.0 V4134.0 H1037.4"/>
+<path d="M926.6,4167.0 H982.0 V4156.0 H1037.4"/>
+<path d="M926.6,4167.0 H982.0 V4178.0 H1037.4"/>
+<path d="M926.6,4167.0 H982.0 V4200.0 H1037.4"/>
+<path d="M926.6,4167.0 H982.0 V4222.0 H1037.4"/>
+<path d="M926.6,4167.0 H982.0 V4244.0 H1037.4"/>
+<path d="M926.6,4167.0 H982.0 V4266.0 H1037.4"/>
+<path d="M847.4,4332.0 H942.4 V4288.0 H1037.4"/>
+<path d="M847.4,4332.0 H942.4 V4310.0 H1037.4"/>
+<path d="M847.4,4332.0 H942.4 V4332.0 H1037.4"/>
+<path d="M847.4,4332.0 H942.4 V4354.0 H1037.4"/>
+<path d="M847.4,4332.0 H942.4 V4376.0 H1037.4"/>
+<path d="M833.0,4519.0 H935.2 V4398.0 H1037.4"/>
+<path d="M833.0,4519.0 H935.2 V4420.0 H1037.4"/>
+<path d="M833.0,4519.0 H935.2 V4442.0 H1037.4"/>
+<path d="M833.0,4519.0 H935.2 V4464.0 H1037.4"/>
+<path d="M833.0,4519.0 H935.2 V4486.0 H1037.4"/>
+<path d="M833.0,4519.0 H935.2 V4508.0 H1037.4"/>
+<path d="M833.0,4519.0 H935.2 V4530.0 H1037.4"/>
+<path d="M833.0,4519.0 H935.2 V4552.0 H1037.4"/>
+<path d="M833.0,4519.0 H935.2 V4574.0 H1037.4"/>
+<path d="M833.0,4519.0 H935.2 V4596.0 H1037.4"/>
+<path d="M833.0,4519.0 H935.2 V4618.0 H1037.4"/>
+<path d="M833.0,4519.0 H935.2 V4640.0 H1037.4"/>
+<path d="M991.4,4849.0 H1014.4 V4662.0 H1037.4"/>
+<path d="M991.4,4849.0 H1014.4 V4684.0 H1037.4"/>
+<path d="M991.4,4849.0 H1014.4 V4706.0 H1037.4"/>
+<path d="M991.4,4849.0 H1014.4 V4728.0 H1037.4"/>
+<path d="M991.4,4849.0 H1014.4 V4750.0 H1037.4"/>
+<path d="M991.4,4849.0 H1014.4 V4772.0 H1037.4"/>
+<path d="M991.4,4849.0 H1014.4 V4794.0 H1037.4"/>
+<path d="M991.4,4849.0 H1014.4 V4816.0 H1037.4"/>
+<path d="M991.4,4849.0 H1014.4 V4838.0 H1037.4"/>
+<path d="M991.4,4849.0 H1014.4 V4860.0 H1037.4"/>
+<path d="M991.4,4849.0 H1014.4 V4882.0 H1037.4"/>
+<path d="M991.4,4849.0 H1014.4 V4904.0 H1037.4"/>
+<path d="M991.4,4849.0 H1014.4 V4926.0 H1037.4"/>
+<path d="M991.4,4849.0 H1014.4 V4948.0 H1037.4"/>
+<path d="M991.4,4849.0 H1014.4 V4970.0 H1037.4"/>
+<path d="M991.4,4849.0 H1014.4 V4992.0 H1037.4"/>
+<path d="M991.4,4849.0 H1014.4 V5014.0 H1037.4"/>
+<path d="M991.4,4849.0 H1014.4 V5036.0 H1037.4"/>
+<path d="M926.6,5201.0 H982.0 V5058.0 H1037.4"/>
+<path d="M926.6,5201.0 H982.0 V5080.0 H1037.4"/>
+<path d="M926.6,5201.0 H982.0 V5102.0 H1037.4"/>
+<path d="M926.6,5201.0 H982.0 V5124.0 H1037.4"/>
+<path d="M926.6,5201.0 H982.0 V5146.0 H1037.4"/>
+<path d="M926.6,5201.0 H982.0 V5168.0 H1037.4"/>
+<path d="M926.6,5201.0 H982.0 V5190.0 H1037.4"/>
+<path d="M926.6,5201.0 H982.0 V5212.0 H1037.4"/>
+<path d="M926.6,5201.0 H982.0 V5234.0 H1037.4"/>
+<path d="M926.6,5201.0 H982.0 V5256.0 H1037.4"/>
+<path d="M926.6,5201.0 H982.0 V5278.0 H1037.4"/>
+<path d="M926.6,5201.0 H982.0 V5300.0 H1037.4"/>
+<path d="M926.6,5201.0 H982.0 V5322.0 H1037.4"/>
+<path d="M926.6,5201.0 H982.0 V5344.0 H1037.4"/>
+<path d="M912.2,5465.0 H974.8 V5366.0 H1037.4"/>
+<path d="M912.2,5465.0 H974.8 V5388.0 H1037.4"/>
+<path d="M912.2,5465.0 H974.8 V5410.0 H1037.4"/>
+<path d="M912.2,5465.0 H974.8 V5432.0 H1037.4"/>
+<path d="M912.2,5465.0 H974.8 V5454.0 H1037.4"/>
+<path d="M912.2,5465.0 H974.8 V5476.0 H1037.4"/>
+<path d="M912.2,5465.0 H974.8 V5498.0 H1037.4"/>
+<path d="M912.2,5465.0 H974.8 V5520.0 H1037.4"/>
+<path d="M912.2,5465.0 H974.8 V5542.0 H1037.4"/>
+<path d="M912.2,5465.0 H974.8 V5564.0 H1037.4"/>
+<path d="M818.6,5641.0 H928.0 V5586.0 H1037.4"/>
+<path d="M818.6,5641.0 H928.0 V5608.0 H1037.4"/>
+<path d="M818.6,5641.0 H928.0 V5630.0 H1037.4"/>
+<path d="M818.6,5641.0 H928.0 V5652.0 H1037.4"/>
+<path d="M818.6,5641.0 H928.0 V5674.0 H1037.4"/>
+<path d="M818.6,5641.0 H928.0 V5696.0 H1037.4"/>
+<path d="M847.4,5740.0 H942.4 V5718.0 H1037.4"/>
+<path d="M847.4,5740.0 H942.4 V5740.0 H1037.4"/>
+<path d="M847.4,5740.0 H942.4 V5762.0 H1037.4"/>
+<path d="M577.4,5899.5 H629.8 V5828.0 H682.2"/>
+<path d="M577.4,5899.5 H629.8 V5971.0 H682.2"/>
+<path d="M840.2,5828.0 H938.8 V5784.0 H1037.4"/>
+<path d="M840.2,5828.0 H938.8 V5806.0 H1037.4"/>
+<path d="M840.2,5828.0 H938.8 V5828.0 H1037.4"/>
+<path d="M840.2,5828.0 H938.8 V5850.0 H1037.4"/>
+<path d="M840.2,5828.0 H938.8 V5872.0 H1037.4"/>
+<path d="M861.8,5971.0 H949.6 V5894.0 H1037.4"/>
+<path d="M861.8,5971.0 H949.6 V5916.0 H1037.4"/>
+<path d="M861.8,5971.0 H949.6 V5938.0 H1037.4"/>
+<path d="M861.8,5971.0 H949.6 V5960.0 H1037.4"/>
+<path d="M861.8,5971.0 H949.6 V5982.0 H1037.4"/>
+<path d="M861.8,5971.0 H949.6 V6004.0 H1037.4"/>
+<path d="M861.8,5971.0 H949.6 V6026.0 H1037.4"/>
+<path d="M861.8,5971.0 H949.6 V6048.0 H1037.4"/>
+<path d="M518.6,6251.5 H600.4 V6103.0 H682.2"/>
+<path d="M518.6,6251.5 H600.4 V6202.0 H682.2"/>
+<path d="M518.6,6251.5 H600.4 V6224.0 H682.2"/>
+<path d="M518.6,6251.5 H600.4 V6312.0 H682.2"/>
+<path d="M518.6,6251.5 H600.4 V6400.0 H682.2"/>
+<path d="M984.2,6103.0 H1010.8 V6070.0 H1037.4"/>
+<path d="M984.2,6103.0 H1010.8 V6092.0 H1037.4"/>
+<path d="M984.2,6103.0 H1010.8 V6114.0 H1037.4"/>
+<path d="M984.2,6103.0 H1010.8 V6136.0 H1037.4"/>
+<path d="M890.6,6202.0 H964.0 V6158.0 H1037.4"/>
+<path d="M890.6,6202.0 H964.0 V6180.0 H1037.4"/>
+<path d="M890.6,6202.0 H964.0 V6202.0 H1037.4"/>
+<path d="M890.6,6202.0 H964.0 V6224.0 H1037.4"/>
+<path d="M890.6,6202.0 H964.0 V6246.0 H1037.4"/>
+<path d="M847.4,6312.0 H942.4 V6268.0 H1037.4"/>
+<path d="M847.4,6312.0 H942.4 V6290.0 H1037.4"/>
+<path d="M847.4,6312.0 H942.4 V6312.0 H1037.4"/>
+<path d="M847.4,6312.0 H942.4 V6334.0 H1037.4"/>
+<path d="M847.4,6312.0 H942.4 V6356.0 H1037.4"/>
+<path d="M955.4,6400.0 H996.4 V6378.0 H1037.4"/>
+<path d="M955.4,6400.0 H996.4 V6400.0 H1037.4"/>
+<path d="M955.4,6400.0 H996.4 V6422.0 H1037.4"/>
+<path d="M485.0,6444.0 H583.6 V6422.0 H682.2"/>
+<path d="M485.0,6444.0 H583.6 V6444.0 H682.2"/>
+<path d="M485.0,6444.0 H583.6 V6466.0 H682.2"/>
+</g>
+<g data-id="raiz"><rect x="24.0" y="3415.5" width="149.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="1.6"/><text x="31.0" y="3428.5" font-size="15" font-weight="bold">Computing Atlas</text></g>
+<g data-id="fundamentos-formales"><rect x="219.0" y="396.0" width="165.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="1.6"/><text x="226.0" y="409.0" font-size="14" font-weight="bold">Formal foundations</text></g>
+<g data-id="matematicas-elementales"><rect x="682.2" y="154.0" width="172.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="167.0" font-size="12" font-weight="bold">Elementary mathematics</text></g>
+<g data-id="own-mel-01"><rect x="1037.4" y="55.0" width="212.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="68.0" font-size="11" font-weight="normal">MEL-01  Numbers and operations</text></g>
+<g data-id="own-mel-02"><rect x="1037.4" y="77.0" width="324.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="90.0" font-size="11" font-weight="normal">MEL-02  Algebraic language and linear equations</text></g>
+<g data-id="own-mel-03"><rect x="1037.4" y="99.0" width="317.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="112.0" font-size="11" font-weight="normal">MEL-03  Graphs and systems of linear equations</text></g>
+<g data-id="own-mel-04"><rect x="1037.4" y="121.0" width="377.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="134.0" font-size="11" font-weight="normal">MEL-04  Polynomials, factoring and rational expressions</text></g>
+<g data-id="own-mel-05"><rect x="1037.4" y="143.0" width="258.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="156.0" font-size="11" font-weight="normal">MEL-05  Roots and quadratic equations</text></g>
+<g data-id="own-mel-06"><rect x="1037.4" y="165.0" width="126.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="178.0" font-size="11" font-weight="normal">MEL-06  Functions</text></g>
+<g data-id="own-mel-07"><rect x="1037.4" y="187.0" width="311.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="200.0" font-size="11" font-weight="normal">MEL-07  Exponential and logarithmic functions</text></g>
+<g data-id="own-mel-08"><rect x="1037.4" y="209.0" width="146.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="222.0" font-size="11" font-weight="normal">MEL-08  Trigonometry</text></g>
+<g data-id="own-mel-09"><rect x="1037.4" y="231.0" width="264.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="244.0" font-size="11" font-weight="normal">MEL-09  Geometry and analytic geometry</text></g>
+<g data-id="own-mel-10"><rect x="1037.4" y="253.0" width="370.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="266.0" font-size="11" font-weight="normal">MEL-10  Sequences, counting and elementary probability</text></g>
+<g data-id="logica-y-demostracion"><rect x="682.2" y="286.0" width="122.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="299.0" font-size="12" font-weight="bold">Logic and proof</text></g>
+<g data-id="swe-17-1"><rect x="1037.4" y="275.0" width="152.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="288.0" font-size="11" font-weight="normal">SWE 17.1  Basic Logic</text></g>
+<g data-id="swe-17-2"><rect x="1037.4" y="297.0" width="185.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="310.0" font-size="11" font-weight="normal">SWE 17.2  Proof Techniques</text></g>
+<g data-id="matematicas-discretas"><rect x="682.2" y="374.0" width="158.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="387.0" font-size="12" font-weight="bold">Discrete mathematics</text></g>
+<g data-id="cs-msf-discrete"><rect x="1037.4" y="319.0" width="238.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="332.0" font-size="11" font-weight="normal">MSF-Discrete  Discrete Mathematics</text></g>
+<g data-id="swe-17-3"><rect x="1037.4" y="341.0" width="231.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="354.0" font-size="11" font-weight="normal">SWE 17.3  Set, Relation, Function</text></g>
+<g data-id="swe-17-4"><rect x="1037.4" y="363.0" width="172.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="376.0" font-size="11" font-weight="normal">SWE 17.4  Graph and Tree</text></g>
+<g data-id="swe-17-7"><rect x="1037.4" y="385.0" width="165.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="398.0" font-size="11" font-weight="normal">SWE 17.7  Number Theory</text></g>
+<g data-id="swe-17-8"><rect x="1037.4" y="407.0" width="198.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="420.0" font-size="11" font-weight="normal">SWE 17.8  Basics of Counting</text></g>
+<g data-id="swe-17-11"><rect x="1037.4" y="429.0" width="218.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="442.0" font-size="11" font-weight="normal">SWE 17.11  Algebraic Structures</text></g>
+<g data-id="algebra-lineal"><rect x="682.2" y="451.0" width="114.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="464.0" font-size="12" font-weight="bold">Linear algebra</text></g>
+<g data-id="cs-msf-linear"><rect x="1037.4" y="451.0" width="185.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="464.0" font-size="11" font-weight="normal">MSF-Linear  Linear Algebra</text></g>
+<g data-id="calculo-y-analisis"><rect x="682.2" y="495.0" width="165.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="508.0" font-size="12" font-weight="bold">Calculus and analysis</text></g>
+<g data-id="swe-17-12"><rect x="1037.4" y="473.0" width="218.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="486.0" font-size="11" font-weight="normal">SWE 17.12  Engineering Calculus</text></g>
+<g data-id="own-cal-02"><rect x="1037.4" y="495.0" width="324.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="508.0" font-size="11" font-weight="normal">CAL-02  Multivariable calculus and optimisation</text></g>
+<g data-id="own-cal-03"><rect x="1037.4" y="517.0" width="212.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="530.0" font-size="11" font-weight="normal">CAL-03  Differential equations</text></g>
+<g data-id="probabilidad-y-estadistica"><rect x="682.2" y="572.0" width="201.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="585.0" font-size="12" font-weight="bold">Probability and statistics</text></g>
+<g data-id="cs-msf-probability"><rect x="1037.4" y="539.0" width="198.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="552.0" font-size="11" font-weight="normal">MSF-Probability  Probability</text></g>
+<g data-id="cs-msf-statistics"><rect x="1037.4" y="561.0" width="185.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="574.0" font-size="11" font-weight="normal">MSF-Statistics  Statistics</text></g>
+<g data-id="swe-17-9"><rect x="1037.4" y="583.0" width="212.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="596.0" font-size="11" font-weight="normal">SWE 17.9  Discrete Probability</text></g>
+<g data-id="swe-18-5"><rect x="1037.4" y="605.0" width="212.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="618.0" font-size="11" font-weight="normal">SWE 18.5  Statistical Analysis</text></g>
+<g data-id="analisis-numerico"><rect x="682.2" y="638.0" width="143.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="651.0" font-size="12" font-weight="bold">Numerical analysis</text></g>
+<g data-id="swe-17-10"><rect x="1037.4" y="627.0" width="350.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="640.0" font-size="11" font-weight="normal">SWE 17.10  Numerical Precision, Accuracy, and Error</text></g>
+<g data-id="own-num-02"><rect x="1037.4" y="649.0" width="258.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="662.0" font-size="11" font-weight="normal">NUM-02  Fundamental numerical methods</text></g>
+<g data-id="fisica-y-electronica"><rect x="219.0" y="902.0" width="417.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="1.6"/><text x="226.0" y="915.0" font-size="14" font-weight="bold">Physics and electronic engineering for computing</text></g>
+<g data-id="fisica-para-computacion"><rect x="682.2" y="704.0" width="165.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="717.0" font-size="12" font-weight="bold">Physics for computing</text></g>
+<g data-id="own-fis-01"><rect x="1037.4" y="671.0" width="231.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="684.0" font-size="11" font-weight="normal">FIS-01  Electricity and magnetism</text></g>
+<g data-id="own-fis-02"><rect x="1037.4" y="693.0" width="251.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="706.0" font-size="11" font-weight="normal">FIS-02  Waves and signal propagation</text></g>
+<g data-id="own-fis-03"><rect x="1037.4" y="715.0" width="205.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="728.0" font-size="11" font-weight="normal">FIS-03  Semiconductor physics</text></g>
+<g data-id="own-fis-04"><rect x="1037.4" y="737.0" width="390.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="750.0" font-size="11" font-weight="normal">FIS-04  Thermodynamics and physical limits of computation</text></g>
+<g data-id="circuitos-y-electronica"><rect x="682.2" y="803.0" width="186.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="816.0" font-size="12" font-weight="bold">Circuits and electronics</text></g>
+<g data-id="ce-cae1"><rect x="1037.4" y="759.0" width="205.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="772.0" font-size="11" font-weight="normal">CE-CAE1  History and Overview</text></g>
+<g data-id="ce-cae2"><rect x="1037.4" y="781.0" width="449.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="794.0" font-size="11" font-weight="normal">CE-CAE2  Relevant tools, standards, and/or engineering constraints</text></g>
+<g data-id="ce-cae3"><rect x="1037.4" y="803.0" width="337.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="816.0" font-size="11" font-weight="normal">CE-CAE3  Electrical quantities and basic elements</text></g>
+<g data-id="own-ele-04"><rect x="1037.4" y="825.0" width="172.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="838.0" font-size="11" font-weight="normal">ELE-04  Circuit analysis</text></g>
+<g data-id="own-ele-05"><rect x="1037.4" y="847.0" width="337.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="860.0" font-size="11" font-weight="normal">ELE-05  Semiconductor devices and analog circuits</text></g>
+<g data-id="diseno-digital"><rect x="682.2" y="891.0" width="114.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="904.0" font-size="12" font-weight="bold">Digital design</text></g>
+<g data-id="cs-ar-logic"><rect x="1037.4" y="869.0" width="297.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="882.0" font-size="11" font-weight="normal">AR-Logic  Digital Logic and Digital Systems</text></g>
+<g data-id="own-dig-02"><rect x="1037.4" y="891.0" width="297.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="904.0" font-size="11" font-weight="normal">DIG-02  Sequential logic and state machines</text></g>
+<g data-id="own-dig-03"><rect x="1037.4" y="913.0" width="330.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="926.0" font-size="11" font-weight="normal">DIG-03  Hardware description languages and FPGAs</text></g>
+<g data-id="senales-y-sistemas"><rect x="682.2" y="957.0" width="150.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="970.0" font-size="12" font-weight="bold">Signals and systems</text></g>
+<g data-id="own-sen-01"><rect x="1037.4" y="935.0" width="238.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="948.0" font-size="11" font-weight="normal">SEN-01  Signals and linear systems</text></g>
+<g data-id="own-sen-02"><rect x="1037.4" y="957.0" width="231.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="970.0" font-size="11" font-weight="normal">SEN-02  Sampling and quantization</text></g>
+<g data-id="own-sen-03"><rect x="1037.4" y="979.0" width="278.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="992.0" font-size="11" font-weight="normal">SEN-03  Frequency analysis and filtering</text></g>
+<g data-id="sistemas-embebidos"><rect x="682.2" y="1034.0" width="230.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="1047.0" font-size="12" font-weight="bold">Embedded and real-time systems</text></g>
+<g data-id="cs-spd-embedded"><rect x="1037.4" y="1001.0" width="225.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1014.0" font-size="11" font-weight="normal">SPD-Embedded  Embedded Platforms</text></g>
+<g data-id="cs-spd-robot"><rect x="1037.4" y="1023.0" width="185.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1036.0" font-size="11" font-weight="normal">SPD-Robot  Robot Platforms</text></g>
+<g data-id="own-emb-01"><rect x="1037.4" y="1045.0" width="278.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="1058.0" font-size="11" font-weight="normal">EMB-01  Microcontrollers and peripherals</text></g>
+<g data-id="own-emb-02"><rect x="1037.4" y="1067.0" width="245.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="1080.0" font-size="11" font-weight="normal">EMB-02  Real-time operating systems</text></g>
+<g data-id="telecomunicaciones-e-informacion"><rect x="682.2" y="1056.0" width="309.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="689.2" y="1069.0" font-size="12" font-weight="bold">Telecommunications and information theory</text></g>
+<g data-id="control-y-automatizacion"><rect x="682.2" y="1078.0" width="172.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="689.2" y="1091.0" font-size="12" font-weight="bold">Control and automation</text></g>
+<g data-id="robotica"><rect x="682.2" y="1100.0" width="71.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="689.2" y="1113.0" font-size="12" font-weight="bold">Robotics</text></g>
+<g data-id="ciencias-de-la-computacion"><rect x="219.0" y="2513.5" width="148.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="1.6"/><text x="226.0" y="2526.5" font-size="14" font-weight="bold">Computer science</text></g>
+<g data-id="fundamentos-de-programacion"><rect x="682.2" y="1122.0" width="186.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="1135.0" font-size="12" font-weight="bold">Programming fundamentals</text></g>
+<g data-id="cs-sdf-fundamentals"><rect x="1037.4" y="1089.0" width="436.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1102.0" font-size="11" font-weight="normal">SDF-Fundamentals  Fundamental Programming Concepts and Practices</text></g>
+<g data-id="cs-sdf-algorithms"><rect x="1037.4" y="1111.0" width="185.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1124.0" font-size="11" font-weight="normal">SDF-Algorithms  Algorithms</text></g>
+<g data-id="cs-sdf-practices"><rect x="1037.4" y="1133.0" width="311.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1146.0" font-size="11" font-weight="normal">SDF-Practices  Software Development Practices</text></g>
+<g data-id="cs-sdf-sep"><rect x="1037.4" y="1155.0" width="304.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1168.0" font-size="11" font-weight="normal">SDF-SEP  Society, Ethics, and the Profession</text></g>
+<g data-id="algoritmos-y-estructuras-de-datos"><rect x="682.2" y="1199.0" width="230.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="1212.0" font-size="12" font-weight="bold">Algorithms and data structures</text></g>
+<g data-id="cs-al-foundational"><rect x="1037.4" y="1177.0" width="410.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1190.0" font-size="11" font-weight="normal">AL-Foundational  Foundational Data Structures and Algorithms</text></g>
+<g data-id="cs-al-strategies"><rect x="1037.4" y="1199.0" width="258.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1212.0" font-size="11" font-weight="normal">AL-Strategies  Algorithmic Strategies</text></g>
+<g data-id="cs-al-sep"><rect x="1037.4" y="1221.0" width="297.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1234.0" font-size="11" font-weight="normal">AL-SEP  Society, Ethics, and the Profession</text></g>
+<g data-id="teoria-de-la-computacion"><rect x="682.2" y="1254.0" width="165.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="1267.0" font-size="12" font-weight="bold">Theory of computation</text></g>
+<g data-id="cs-al-complexity"><rect x="1037.4" y="1243.0" width="179.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1256.0" font-size="11" font-weight="normal">AL-Complexity  Complexity</text></g>
+<g data-id="cs-al-models"><rect x="1037.4" y="1265.0" width="357.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1278.0" font-size="11" font-weight="normal">AL-Models  Computational Models and Formal Languages</text></g>
+<g data-id="paradigmas-y-lenguajes"><rect x="682.2" y="1397.0" width="266.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="1410.0" font-size="12" font-weight="bold">Programming paradigms and languages</text></g>
+<g data-id="cs-fpl-oop"><rect x="1037.4" y="1287.0" width="251.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1300.0" font-size="11" font-weight="normal">FPL-OOP  Object-Oriented Programming</text></g>
+<g data-id="cs-fpl-functional"><rect x="1037.4" y="1309.0" width="264.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1322.0" font-size="11" font-weight="normal">FPL-Functional  Functional Programming</text></g>
+<g data-id="cs-fpl-logic"><rect x="1037.4" y="1331.0" width="198.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1344.0" font-size="11" font-weight="normal">FPL-Logic  Logic Programming</text></g>
+<g data-id="cs-fpl-scripting"><rect x="1037.4" y="1353.0" width="212.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1366.0" font-size="11" font-weight="normal">FPL-Scripting  Shell Scripting</text></g>
+<g data-id="cs-fpl-parallel"><rect x="1037.4" y="1375.0" width="330.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1388.0" font-size="11" font-weight="normal">FPL-Parallel  Parallel and Distributed Computing</text></g>
+<g data-id="cs-fpl-aspect"><rect x="1037.4" y="1397.0" width="271.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1410.0" font-size="11" font-weight="normal">FPL-Aspect  Aspect-Oriented Programming</text></g>
+<g data-id="cs-fpl-types"><rect x="1037.4" y="1419.0" width="165.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1432.0" font-size="11" font-weight="normal">FPL-Types  Type Systems</text></g>
+<g data-id="cs-fpl-constructs"><rect x="1037.4" y="1441.0" width="324.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1454.0" font-size="11" font-weight="normal">FPL-Constructs  Advanced Programming Constructs</text></g>
+<g data-id="cs-fpl-pragmatics"><rect x="1037.4" y="1463.0" width="245.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1476.0" font-size="11" font-weight="normal">FPL-Pragmatics  Language Pragmatics</text></g>
+<g data-id="cs-fpl-design"><rect x="1037.4" y="1485.0" width="370.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1498.0" font-size="11" font-weight="normal">FPL-Design  Design Principles of Programming Languages</text></g>
+<g data-id="cs-fpl-sep"><rect x="1037.4" y="1507.0" width="304.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1520.0" font-size="11" font-weight="normal">FPL-SEP  Society, Ethics, and the Profession</text></g>
+<g data-id="compiladores-e-implementacion"><rect x="682.2" y="1617.0" width="280.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="1630.0" font-size="12" font-weight="bold">Compilers and language implementation</text></g>
+<g data-id="cs-fpl-translation"><rect x="1037.4" y="1529.0" width="350.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1542.0" font-size="11" font-weight="normal">FPL-Translation  Language Translation and Execution</text></g>
+<g data-id="cs-fpl-abstraction"><rect x="1037.4" y="1551.0" width="377.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1564.0" font-size="11" font-weight="normal">FPL-Abstraction  Program Abstraction and Representation</text></g>
+<g data-id="cs-fpl-syntax"><rect x="1037.4" y="1573.0" width="192.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1586.0" font-size="11" font-weight="normal">FPL-Syntax  Syntax Analysis</text></g>
+<g data-id="cs-fpl-semantics"><rect x="1037.4" y="1595.0" width="284.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1608.0" font-size="11" font-weight="normal">FPL-Semantics  Compiler Semantic Analysis</text></g>
+<g data-id="cs-fpl-analysis"><rect x="1037.4" y="1617.0" width="304.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1630.0" font-size="11" font-weight="normal">FPL-Analysis  Program Analysis and Analyzers</text></g>
+<g data-id="cs-fpl-code"><rect x="1037.4" y="1639.0" width="179.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1652.0" font-size="11" font-weight="normal">FPL-Code  Code Generation</text></g>
+<g data-id="cs-fpl-systems"><rect x="1037.4" y="1661.0" width="324.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1674.0" font-size="11" font-weight="normal">FPL-Systems  Systems Execution and Memory Model</text></g>
+<g data-id="cs-fpl-formalism"><rect x="1037.4" y="1683.0" width="218.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1696.0" font-size="11" font-weight="normal">FPL-Formalism  Formal Semantics</text></g>
+<g data-id="cs-fpl-methodologies"><rect x="1037.4" y="1705.0" width="350.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1718.0" font-size="11" font-weight="normal">FPL-Methodologies  Formal Development Methodologies</text></g>
+<g data-id="arquitectura-de-computadores"><rect x="682.2" y="1815.0" width="165.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="1828.0" font-size="12" font-weight="bold">Computer architecture</text></g>
+<g data-id="cs-ar-representation"><rect x="1037.4" y="1727.0" width="357.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1740.0" font-size="11" font-weight="normal">AR-Representation  Machine-Level Data Representation</text></g>
+<g data-id="cs-ar-assembly"><rect x="1037.4" y="1749.0" width="330.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1762.0" font-size="11" font-weight="normal">AR-Assembly  Assembly Level Machine Organization</text></g>
+<g data-id="cs-ar-memory"><rect x="1037.4" y="1771.0" width="192.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1784.0" font-size="11" font-weight="normal">AR-Memory  Memory Hierarchy</text></g>
+<g data-id="cs-ar-io"><rect x="1037.4" y="1793.0" width="251.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1806.0" font-size="11" font-weight="normal">AR-IO  Interfacing and Communication</text></g>
+<g data-id="cs-ar-organization"><rect x="1037.4" y="1815.0" width="278.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1828.0" font-size="11" font-weight="normal">AR-Organization  Functional Organization</text></g>
+<g data-id="cs-ar-heterogeneity"><rect x="1037.4" y="1837.0" width="311.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1850.0" font-size="11" font-weight="normal">AR-Heterogeneity  Heterogeneous Architectures</text></g>
+<g data-id="cs-ar-security"><rect x="1037.4" y="1859.0" width="297.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1872.0" font-size="11" font-weight="normal">AR-Security  Secure Processor Architectures</text></g>
+<g data-id="cs-ar-quantum"><rect x="1037.4" y="1881.0" width="231.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1894.0" font-size="11" font-weight="normal">AR-Quantum  Quantum Architectures</text></g>
+<g data-id="cs-ar-sep"><rect x="1037.4" y="1903.0" width="205.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1916.0" font-size="11" font-weight="normal">AR-SEP  Sustainability Issues</text></g>
+<g data-id="fundamentos-de-sistemas"><rect x="682.2" y="2013.0" width="158.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="2026.0" font-size="12" font-weight="bold">Systems fundamentals</text></g>
+<g data-id="cs-sf-overview"><rect x="1037.4" y="1925.0" width="284.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1938.0" font-size="11" font-weight="normal">SF-Overview  Overview of Computer Systems</text></g>
+<g data-id="cs-sf-foundations"><rect x="1037.4" y="1947.0" width="212.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1960.0" font-size="11" font-weight="normal">SF-Foundations  Basic Concepts</text></g>
+<g data-id="cs-sf-resource"><rect x="1037.4" y="1969.0" width="225.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="1982.0" font-size="11" font-weight="normal">SF-Resource  Resource Management</text></g>
+<g data-id="cs-sf-performance"><rect x="1037.4" y="1991.0" width="238.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2004.0" font-size="11" font-weight="normal">SF-Performance  System Performance</text></g>
+<g data-id="cs-sf-evaluation"><rect x="1037.4" y="2013.0" width="258.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2026.0" font-size="11" font-weight="normal">SF-Evaluation  Performance Evaluation</text></g>
+<g data-id="cs-sf-reliability"><rect x="1037.4" y="2035.0" width="238.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2048.0" font-size="11" font-weight="normal">SF-Reliability  System Reliability</text></g>
+<g data-id="cs-sf-security"><rect x="1037.4" y="2057.0" width="198.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2070.0" font-size="11" font-weight="normal">SF-Security  System Security</text></g>
+<g data-id="cs-sf-design"><rect x="1037.4" y="2079.0" width="172.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2092.0" font-size="11" font-weight="normal">SF-Design  System Design</text></g>
+<g data-id="cs-sf-sep"><rect x="1037.4" y="2101.0" width="297.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2114.0" font-size="11" font-weight="normal">SF-SEP  Society, Ethics, and the Profession</text></g>
+<g data-id="sistemas-operativos"><rect x="682.2" y="2244.0" width="136.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="2257.0" font-size="12" font-weight="bold">Operating systems</text></g>
+<g data-id="cs-os-purpose"><rect x="1037.4" y="2123.0" width="337.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2136.0" font-size="11" font-weight="normal">OS-Purpose  Role and Purpose of Operating Systems</text></g>
+<g data-id="cs-os-principles"><rect x="1037.4" y="2145.0" width="311.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2158.0" font-size="11" font-weight="normal">OS-Principles  Principles of Operating System</text></g>
+<g data-id="cs-os-concurrency"><rect x="1037.4" y="2167.0" width="192.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2180.0" font-size="11" font-weight="normal">OS-Concurrency  Concurrency</text></g>
+<g data-id="cs-os-protection"><rect x="1037.4" y="2189.0" width="251.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2202.0" font-size="11" font-weight="normal">OS-Protection  Protection and Safety</text></g>
+<g data-id="cs-os-scheduling"><rect x="1037.4" y="2211.0" width="179.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2224.0" font-size="11" font-weight="normal">OS-Scheduling  Scheduling</text></g>
+<g data-id="cs-os-process"><rect x="1037.4" y="2233.0" width="179.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2246.0" font-size="11" font-weight="normal">OS-Process  Process Model</text></g>
+<g data-id="cs-os-memory"><rect x="1037.4" y="2255.0" width="198.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2268.0" font-size="11" font-weight="normal">OS-Memory  Memory Management</text></g>
+<g data-id="cs-os-devices"><rect x="1037.4" y="2277.0" width="205.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2290.0" font-size="11" font-weight="normal">OS-Devices  Device management</text></g>
+<g data-id="cs-os-files"><rect x="1037.4" y="2299.0" width="311.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2312.0" font-size="11" font-weight="normal">OS-Files  File Systems API and Implementation</text></g>
+<g data-id="cs-os-virtualization"><rect x="1037.4" y="2321.0" width="231.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2334.0" font-size="11" font-weight="normal">OS-Virtualization  Virtualization</text></g>
+<g data-id="cs-os-faults"><rect x="1037.4" y="2343.0" width="185.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2356.0" font-size="11" font-weight="normal">OS-Faults  Fault tolerance</text></g>
+<g data-id="cs-os-sep"><rect x="1037.4" y="2365.0" width="297.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2378.0" font-size="11" font-weight="normal">OS-SEP  Society, Ethics, and the Profession</text></g>
+<g data-id="redes-y-comunicaciones"><rect x="682.2" y="2464.0" width="215.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="2477.0" font-size="12" font-weight="bold">Networking and communication</text></g>
+<g data-id="cs-nc-fundamentals"><rect x="1037.4" y="2387.0" width="205.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2400.0" font-size="11" font-weight="normal">NC-Fundamentals  Fundamentals</text></g>
+<g data-id="cs-nc-applications"><rect x="1037.4" y="2409.0" width="271.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2422.0" font-size="11" font-weight="normal">NC-Applications  Networked Applications</text></g>
+<g data-id="cs-nc-reliability"><rect x="1037.4" y="2431.0" width="245.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2444.0" font-size="11" font-weight="normal">NC-Reliability  Reliability Support</text></g>
+<g data-id="cs-nc-routing"><rect x="1037.4" y="2453.0" width="238.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2466.0" font-size="11" font-weight="normal">NC-Routing  Routing and Forwarding</text></g>
+<g data-id="cs-nc-singlehop"><rect x="1037.4" y="2475.0" width="264.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2488.0" font-size="11" font-weight="normal">NC-SingleHop  Single Hop Communication</text></g>
+<g data-id="cs-nc-security"><rect x="1037.4" y="2497.0" width="205.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2510.0" font-size="11" font-weight="normal">NC-Security  Network Security</text></g>
+<g data-id="cs-nc-mobility"><rect x="1037.4" y="2519.0" width="152.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2532.0" font-size="11" font-weight="normal">NC-Mobility  Mobility</text></g>
+<g data-id="cs-nc-emerging"><rect x="1037.4" y="2541.0" width="198.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2554.0" font-size="11" font-weight="normal">NC-Emerging  Emerging Topics</text></g>
+<g data-id="computacion-paralela-y-distribuida"><rect x="682.2" y="2607.0" width="258.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="2620.0" font-size="12" font-weight="bold">Parallel and distributed computing</text></g>
+<g data-id="cs-pdc-programs"><rect x="1037.4" y="2563.0" width="159.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2576.0" font-size="11" font-weight="normal">PDC-Programs  Programs</text></g>
+<g data-id="cs-pdc-communication"><rect x="1037.4" y="2585.0" width="225.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2598.0" font-size="11" font-weight="normal">PDC-Communication  Communication</text></g>
+<g data-id="cs-pdc-coordination"><rect x="1037.4" y="2607.0" width="212.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2620.0" font-size="11" font-weight="normal">PDC-Coordination  Coordination</text></g>
+<g data-id="cs-pdc-evaluation"><rect x="1037.4" y="2629.0" width="185.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2642.0" font-size="11" font-weight="normal">PDC-Evaluation  Evaluation</text></g>
+<g data-id="cs-pdc-algorithms"><rect x="1037.4" y="2651.0" width="185.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2664.0" font-size="11" font-weight="normal">PDC-Algorithms  Algorithms</text></g>
+<g data-id="gestion-de-datos"><rect x="682.2" y="2805.0" width="122.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="2818.0" font-size="12" font-weight="bold">Data management</text></g>
+<g data-id="cs-dm-data"><rect x="1037.4" y="2673.0" width="337.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2686.0" font-size="11" font-weight="normal">DM-Data  The Role of Data and the Data Life Cycle</text></g>
+<g data-id="cs-dm-core"><rect x="1037.4" y="2695.0" width="264.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2708.0" font-size="11" font-weight="normal">DM-Core  Core Database System Concepts</text></g>
+<g data-id="cs-dm-modeling"><rect x="1037.4" y="2717.0" width="185.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2730.0" font-size="11" font-weight="normal">DM-Modeling  Data Modeling</text></g>
+<g data-id="cs-dm-relational"><rect x="1037.4" y="2739.0" width="245.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2752.0" font-size="11" font-weight="normal">DM-Relational  Relational Databases</text></g>
+<g data-id="cs-dm-querying"><rect x="1037.4" y="2761.0" width="218.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2774.0" font-size="11" font-weight="normal">DM-Querying  Query Construction</text></g>
+<g data-id="cs-dm-processing"><rect x="1037.4" y="2783.0" width="218.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2796.0" font-size="11" font-weight="normal">DM-Processing  Query Processing</text></g>
+<g data-id="cs-dm-internals"><rect x="1037.4" y="2805.0" width="198.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2818.0" font-size="11" font-weight="normal">DM-Internals  DBMS Internals</text></g>
+<g data-id="cs-dm-nosql"><rect x="1037.4" y="2827.0" width="165.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2840.0" font-size="11" font-weight="normal">DM-NoSQL  NoSQL Systems</text></g>
+<g data-id="cs-dm-security"><rect x="1037.4" y="2849.0" width="264.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2862.0" font-size="11" font-weight="normal">DM-Security  Data Security and Privacy</text></g>
+<g data-id="cs-dm-analytics"><rect x="1037.4" y="2871.0" width="198.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2884.0" font-size="11" font-weight="normal">DM-Analytics  Data Analytics</text></g>
+<g data-id="cs-dm-distributed"><rect x="1037.4" y="2893.0" width="363.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2906.0" font-size="11" font-weight="normal">DM-Distributed  Distributed Databases/Cloud Computing</text></g>
+<g data-id="cs-dm-unstructured"><rect x="1037.4" y="2915.0" width="403.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2928.0" font-size="11" font-weight="normal">DM-Unstructured  Semi-structured and Unstructured Databases</text></g>
+<g data-id="cs-dm-sep"><rect x="1037.4" y="2937.0" width="297.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2950.0" font-size="11" font-weight="normal">DM-SEP  Society, Ethics, and the Profession</text></g>
+<g data-id="inteligencia-artificial"><rect x="682.2" y="3080.0" width="179.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="3093.0" font-size="12" font-weight="bold">Artificial intelligence</text></g>
+<g data-id="cs-ai-introduction"><rect x="1037.4" y="2959.0" width="245.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2972.0" font-size="11" font-weight="normal">AI-Introduction  Fundamental Issues</text></g>
+<g data-id="cs-ai-search"><rect x="1037.4" y="2981.0" width="126.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="2994.0" font-size="11" font-weight="normal">AI-Search  Search</text></g>
+<g data-id="cs-ai-krr"><rect x="1037.4" y="3003.0" width="396.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3016.0" font-size="11" font-weight="normal">AI-KRR  Fundamental Knowledge Representation and Reasoning</text></g>
+<g data-id="cs-ai-lrr"><rect x="1037.4" y="3025.0" width="304.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3038.0" font-size="11" font-weight="normal">AI-LRR  Logical Representation and Reasoning</text></g>
+<g data-id="cs-ai-probability"><rect x="1037.4" y="3047.0" width="396.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3060.0" font-size="11" font-weight="normal">AI-Probability  Probabilistic Representation and Reasoning</text></g>
+<g data-id="cs-ai-ml"><rect x="1037.4" y="3069.0" width="165.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3082.0" font-size="11" font-weight="normal">AI-ML  Machine Learning</text></g>
+<g data-id="cs-ai-planning"><rect x="1037.4" y="3091.0" width="152.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3104.0" font-size="11" font-weight="normal">AI-Planning  Planning</text></g>
+<g data-id="cs-ai-agents"><rect x="1037.4" y="3113.0" width="271.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3126.0" font-size="11" font-weight="normal">AI-Agents  Agents and Cognitive Systems</text></g>
+<g data-id="cs-ai-nlp"><rect x="1037.4" y="3135.0" width="245.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3148.0" font-size="11" font-weight="normal">AI-NLP  Natural Language Processing</text></g>
+<g data-id="cs-ai-robotics"><rect x="1037.4" y="3157.0" width="152.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3170.0" font-size="11" font-weight="normal">AI-Robotics  Robotics</text></g>
+<g data-id="cs-ai-vision"><rect x="1037.4" y="3179.0" width="284.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3192.0" font-size="11" font-weight="normal">AI-Vision  Perception and Computer Vision</text></g>
+<g data-id="cs-ai-sep"><rect x="1037.4" y="3201.0" width="278.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3214.0" font-size="11" font-weight="normal">AI-SEP  Applications and Societal Impact</text></g>
+<g data-id="graficos-y-tecnicas-interactivas"><rect x="682.2" y="3344.0" width="266.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="3357.0" font-size="12" font-weight="bold">Graphics and interactive techniques</text></g>
+<g data-id="cs-git-fundamentals"><rect x="1037.4" y="3223.0" width="264.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3236.0" font-size="11" font-weight="normal">GIT-Fundamentals  Fundamental Concepts</text></g>
+<g data-id="cs-git-visualization"><rect x="1037.4" y="3245.0" width="225.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3258.0" font-size="11" font-weight="normal">GIT-Visualization  Visualization</text></g>
+<g data-id="cs-git-rendering"><rect x="1037.4" y="3267.0" width="324.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3280.0" font-size="11" font-weight="normal">GIT-Rendering  Applied Rendering and Techniques</text></g>
+<g data-id="cs-git-modeling"><rect x="1037.4" y="3289.0" width="225.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3302.0" font-size="11" font-weight="normal">GIT-Modeling  Geometric Modeling</text></g>
+<g data-id="cs-git-shading"><rect x="1037.4" y="3311.0" width="297.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3324.0" font-size="11" font-weight="normal">GIT-Shading  Shading and Advanced Rendering</text></g>
+<g data-id="cs-git-animation"><rect x="1037.4" y="3333.0" width="231.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3346.0" font-size="11" font-weight="normal">GIT-Animation  Computer Animation</text></g>
+<g data-id="cs-git-simulation"><rect x="1037.4" y="3355.0" width="185.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3368.0" font-size="11" font-weight="normal">GIT-Simulation  Simulation</text></g>
+<g data-id="cs-git-immersion"><rect x="1037.4" y="3377.0" width="172.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3390.0" font-size="11" font-weight="normal">GIT-Immersion  Immersion</text></g>
+<g data-id="cs-git-interaction"><rect x="1037.4" y="3399.0" width="198.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3412.0" font-size="11" font-weight="normal">GIT-Interaction  Interaction</text></g>
+<g data-id="cs-git-image"><rect x="1037.4" y="3421.0" width="192.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3434.0" font-size="11" font-weight="normal">GIT-Image  Image Processing</text></g>
+<g data-id="cs-git-physical"><rect x="1037.4" y="3443.0" width="284.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3456.0" font-size="11" font-weight="normal">GIT-Physical  Tangible/Physical Computing</text></g>
+<g data-id="cs-git-sep"><rect x="1037.4" y="3465.0" width="304.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3478.0" font-size="11" font-weight="normal">GIT-SEP  Society, Ethics, and the Profession</text></g>
+<g data-id="interaccion-persona-computador"><rect x="682.2" y="3542.0" width="201.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="3555.0" font-size="12" font-weight="bold">Human-computer interaction</text></g>
+<g data-id="cs-hci-user"><rect x="1037.4" y="3487.0" width="535.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3500.0" font-size="11" font-weight="normal">HCI-User  Understanding the User: Individual goals and interactions with others</text></g>
+<g data-id="cs-hci-accountability"><rect x="1037.4" y="3509.0" width="429.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3522.0" font-size="11" font-weight="normal">HCI-Accountability  Accountability and Responsibility in Design</text></g>
+<g data-id="cs-hci-accessibility"><rect x="1037.4" y="3531.0" width="363.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3544.0" font-size="11" font-weight="normal">HCI-Accessibility  Accessibility and Inclusive Design</text></g>
+<g data-id="cs-hci-evaluation"><rect x="1037.4" y="3553.0" width="258.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3566.0" font-size="11" font-weight="normal">HCI-Evaluation  Evaluating the Design</text></g>
+<g data-id="cs-hci-design"><rect x="1037.4" y="3575.0" width="192.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3588.0" font-size="11" font-weight="normal">HCI-Design  System Design �</text></g>
+<g data-id="cs-hci-sep"><rect x="1037.4" y="3597.0" width="304.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3610.0" font-size="11" font-weight="normal">HCI-SEP  Society, Ethics, and the Profession</text></g>
+<g data-id="seguridad"><rect x="682.2" y="3685.0" width="71.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="3698.0" font-size="12" font-weight="bold">Security</text></g>
+<g data-id="cs-sec-foundations"><rect x="1037.4" y="3619.0" width="264.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3632.0" font-size="11" font-weight="normal">SEC-Foundations  Foundational Security</text></g>
+<g data-id="cs-sec-coding"><rect x="1037.4" y="3641.0" width="179.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3654.0" font-size="11" font-weight="normal">SEC-Coding  Secure Coding</text></g>
+<g data-id="cs-sec-crypto"><rect x="1037.4" y="3663.0" width="172.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3676.0" font-size="11" font-weight="normal">SEC-Crypto  Cryptography</text></g>
+<g data-id="cs-sec-engineering"><rect x="1037.4" y="3685.0" width="403.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3698.0" font-size="11" font-weight="normal">SEC-Engineering  Security Analysis, Design, and Engineering</text></g>
+<g data-id="cs-sec-forensics"><rect x="1037.4" y="3707.0" width="225.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3720.0" font-size="11" font-weight="normal">SEC-Forensics  Digital Forensics</text></g>
+<g data-id="cs-sec-governance"><rect x="1037.4" y="3729.0" width="245.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3742.0" font-size="11" font-weight="normal">SEC-Governance  Security Governance</text></g>
+<g data-id="cs-sec-sep"><rect x="1037.4" y="3751.0" width="304.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3764.0" font-size="11" font-weight="normal">SEC-SEP  Society, Ethics, and the Profession</text></g>
+<g data-id="plataformas-especializadas"><rect x="682.2" y="3817.0" width="165.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="3830.0" font-size="12" font-weight="bold">Specialized platforms</text></g>
+<g data-id="cs-spd-common"><rect x="1037.4" y="3773.0" width="291.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3786.0" font-size="11" font-weight="normal">SPD-Common  Common Aspects/Shared Concerns</text></g>
+<g data-id="cs-spd-web"><rect x="1037.4" y="3795.0" width="159.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3808.0" font-size="11" font-weight="normal">SPD-Web  Web Platforms</text></g>
+<g data-id="cs-spd-mobile"><rect x="1037.4" y="3817.0" width="198.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3830.0" font-size="11" font-weight="normal">SPD-Mobile  Mobile Platforms</text></g>
+<g data-id="cs-spd-game"><rect x="1037.4" y="3839.0" width="172.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3852.0" font-size="11" font-weight="normal">SPD-Game  Game Platforms</text></g>
+<g data-id="cs-spd-interactive"><rect x="1037.4" y="3861.0" width="330.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3874.0" font-size="11" font-weight="normal">SPD-Interactive  Interactive Computing Platforms</text></g>
+<g data-id="computacion-cientifica"><rect x="682.2" y="3839.0" width="158.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="689.2" y="3852.0" font-size="12" font-weight="bold">Scientific computing</text></g>
+<g data-id="computacion-cuantica"><rect x="682.2" y="3861.0" width="136.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="689.2" y="3874.0" font-size="12" font-weight="bold">Quantum computing</text></g>
+<g data-id="ciencia-de-datos"><rect x="682.2" y="3883.0" width="100.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="689.2" y="3896.0" font-size="12" font-weight="bold">Data science</text></g>
+<g data-id="bioinformatica"><rect x="682.2" y="3905.0" width="302.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="689.2" y="3918.0" font-size="12" font-weight="bold">Bioinformatics and computational biology</text></g>
+<g data-id="ingenieria-de-software"><rect x="219.0" y="4856.5" width="182.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="1.6"/><text x="226.0" y="4869.5" font-size="14" font-weight="bold">Software engineering</text></g>
+<g data-id="requisitos"><rect x="682.2" y="3960.0" width="100.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="3973.0" font-size="12" font-weight="bold">Requirements</text></g>
+<g data-id="swe-1-1"><rect x="1037.4" y="3883.0" width="297.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3896.0" font-size="11" font-weight="normal">SWE 1.1  Software Requirements Fundamentals</text></g>
+<g data-id="swe-1-2"><rect x="1037.4" y="3905.0" width="231.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3918.0" font-size="11" font-weight="normal">SWE 1.2  Requirements Elicitation</text></g>
+<g data-id="swe-1-3"><rect x="1037.4" y="3927.0" width="212.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3940.0" font-size="11" font-weight="normal">SWE 1.3  Requirements Analysis</text></g>
+<g data-id="swe-1-4"><rect x="1037.4" y="3949.0" width="245.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3962.0" font-size="11" font-weight="normal">SWE 1.4  Requirements Specification</text></g>
+<g data-id="swe-1-5"><rect x="1037.4" y="3971.0" width="225.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="3984.0" font-size="11" font-weight="normal">SWE 1.5  Requirements Validation</text></g>
+<g data-id="swe-1-6"><rect x="1037.4" y="3993.0" width="297.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4006.0" font-size="11" font-weight="normal">SWE 1.6  Requirements Management Activities</text></g>
+<g data-id="swe-1-7"><rect x="1037.4" y="4015.0" width="231.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4028.0" font-size="11" font-weight="normal">SWE 1.7  Practical Considerations</text></g>
+<g data-id="swe-1-8"><rect x="1037.4" y="4037.0" width="251.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4050.0" font-size="11" font-weight="normal">SWE 1.8  Software Requirements Tools</text></g>
+<g data-id="arquitectura-y-diseno-de-software"><rect x="682.2" y="4158.0" width="244.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="4171.0" font-size="12" font-weight="bold">Software architecture and design</text></g>
+<g data-id="swe-2-1"><rect x="1037.4" y="4059.0" width="297.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4072.0" font-size="11" font-weight="normal">SWE 2.1  Software Architecture Fundamentals</text></g>
+<g data-id="swe-2-2"><rect x="1037.4" y="4081.0" width="291.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4094.0" font-size="11" font-weight="normal">SWE 2.2  Software Architecture Description</text></g>
+<g data-id="swe-2-3"><rect x="1037.4" y="4103.0" width="264.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4116.0" font-size="11" font-weight="normal">SWE 2.3  Software Architecture Process</text></g>
+<g data-id="swe-2-4"><rect x="1037.4" y="4125.0" width="284.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4138.0" font-size="11" font-weight="normal">SWE 2.4  Software Architecture Evaluation</text></g>
+<g data-id="swe-3-1"><rect x="1037.4" y="4147.0" width="258.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4160.0" font-size="11" font-weight="normal">SWE 3.1  Software Design Fundamentals</text></g>
+<g data-id="swe-3-2"><rect x="1037.4" y="4169.0" width="238.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4182.0" font-size="11" font-weight="normal">SWE 3.2  Software Design Processes</text></g>
+<g data-id="swe-3-3"><rect x="1037.4" y="4191.0" width="238.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4204.0" font-size="11" font-weight="normal">SWE 3.3  Software Design Qualities</text></g>
+<g data-id="swe-3-4"><rect x="1037.4" y="4213.0" width="245.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4226.0" font-size="11" font-weight="normal">SWE 3.4  Recording Software Designs</text></g>
+<g data-id="swe-3-5"><rect x="1037.4" y="4235.0" width="324.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4248.0" font-size="11" font-weight="normal">SWE 3.5  Software Design Strategies and Methods</text></g>
+<g data-id="swe-3-6"><rect x="1037.4" y="4257.0" width="383.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4270.0" font-size="11" font-weight="normal">SWE 3.6  Software Design Quality Analysis and Evaluation</text></g>
+<g data-id="construccion-de-software"><rect x="682.2" y="4323.0" width="165.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="4336.0" font-size="12" font-weight="bold">Software construction</text></g>
+<g data-id="swe-4-1"><rect x="1037.4" y="4279.0" width="297.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4292.0" font-size="11" font-weight="normal">SWE 4.1  Software Construction Fundamentals</text></g>
+<g data-id="swe-4-2"><rect x="1037.4" y="4301.0" width="212.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4314.0" font-size="11" font-weight="normal">SWE 4.2  Managing Construction</text></g>
+<g data-id="swe-4-3"><rect x="1037.4" y="4323.0" width="231.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4336.0" font-size="11" font-weight="normal">SWE 4.3  Practical Considerations</text></g>
+<g data-id="swe-4-4"><rect x="1037.4" y="4345.0" width="238.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4358.0" font-size="11" font-weight="normal">SWE 4.4  Construction Technologies</text></g>
+<g data-id="swe-4-5"><rect x="1037.4" y="4367.0" width="251.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4380.0" font-size="11" font-weight="normal">SWE 4.5  Software Construction Tools</text></g>
+<g data-id="pruebas-y-calidad"><rect x="682.2" y="4510.0" width="150.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="4523.0" font-size="12" font-weight="bold">Testing and quality</text></g>
+<g data-id="swe-5-1"><rect x="1037.4" y="4389.0" width="264.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4402.0" font-size="11" font-weight="normal">SWE 5.1  Software Testing Fundamentals</text></g>
+<g data-id="swe-5-2"><rect x="1037.4" y="4411.0" width="146.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4424.0" font-size="11" font-weight="normal">SWE 5.2  Test Levels</text></g>
+<g data-id="swe-5-3"><rect x="1037.4" y="4433.0" width="172.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4446.0" font-size="11" font-weight="normal">SWE 5.3  Test Techniques</text></g>
+<g data-id="swe-5-4"><rect x="1037.4" y="4455.0" width="212.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4468.0" font-size="11" font-weight="normal">SWE 5.4  Test-Related Measures</text></g>
+<g data-id="swe-5-5"><rect x="1037.4" y="4477.0" width="152.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4490.0" font-size="11" font-weight="normal">SWE 5.5  Test Process</text></g>
+<g data-id="swe-5-6"><rect x="1037.4" y="4499.0" width="555.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4512.0" font-size="11" font-weight="normal">SWE 5.6  Software Testing in the Development Processes and the Application Domains</text></g>
+<g data-id="swe-5-7"><rect x="1037.4" y="4521.0" width="416.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4534.0" font-size="11" font-weight="normal">SWE 5.7  Testing of and Testing Through Emerging Technologies</text></g>
+<g data-id="swe-5-8"><rect x="1037.4" y="4543.0" width="218.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4556.0" font-size="11" font-weight="normal">SWE 5.8  Software Testing Tools</text></g>
+<g data-id="swe-12-1"><rect x="1037.4" y="4565.0" width="271.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4578.0" font-size="11" font-weight="normal">SWE 12.1  Software Quality Fundamentals</text></g>
+<g data-id="swe-12-2"><rect x="1037.4" y="4587.0" width="311.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4600.0" font-size="11" font-weight="normal">SWE 12.2  Software Quality Management Process</text></g>
+<g data-id="swe-12-3"><rect x="1037.4" y="4609.0" width="304.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4622.0" font-size="11" font-weight="normal">SWE 12.3  Software Quality Assurance Process</text></g>
+<g data-id="swe-12-4"><rect x="1037.4" y="4631.0" width="225.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4644.0" font-size="11" font-weight="normal">SWE 12.4  Software Quality Tools</text></g>
+<g data-id="operaciones-y-mantenimiento"><rect x="682.2" y="4840.0" width="309.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="4853.0" font-size="12" font-weight="bold">Operations, maintenance and configuration</text></g>
+<g data-id="swe-6-1"><rect x="1037.4" y="4653.0" width="363.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4666.0" font-size="11" font-weight="normal">SWE 6.1  Software Engineering Operations Fundamentals</text></g>
+<g data-id="swe-6-2"><rect x="1037.4" y="4675.0" width="337.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4688.0" font-size="11" font-weight="normal">SWE 6.2  Software Engineering Operations Planning</text></g>
+<g data-id="swe-6-3"><rect x="1037.4" y="4697.0" width="337.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4710.0" font-size="11" font-weight="normal">SWE 6.3  Software Engineering Operations Delivery</text></g>
+<g data-id="swe-6-4"><rect x="1037.4" y="4719.0" width="330.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4732.0" font-size="11" font-weight="normal">SWE 6.4  Software Engineering Operations Control</text></g>
+<g data-id="swe-6-5"><rect x="1037.4" y="4741.0" width="231.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4754.0" font-size="11" font-weight="normal">SWE 6.5  Practical Considerations</text></g>
+<g data-id="swe-6-6"><rect x="1037.4" y="4763.0" width="317.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4776.0" font-size="11" font-weight="normal">SWE 6.6  Software Engineering Operations Tools</text></g>
+<g data-id="swe-7-1"><rect x="1037.4" y="4785.0" width="291.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4798.0" font-size="11" font-weight="normal">SWE 7.1  Software Maintenance Fundamentals</text></g>
+<g data-id="swe-7-2"><rect x="1037.4" y="4807.0" width="297.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4820.0" font-size="11" font-weight="normal">SWE 7.2  Key Issues in Software Maintenance</text></g>
+<g data-id="swe-7-3"><rect x="1037.4" y="4829.0" width="271.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4842.0" font-size="11" font-weight="normal">SWE 7.3  Software Maintenance Processes</text></g>
+<g data-id="swe-7-4"><rect x="1037.4" y="4851.0" width="278.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4864.0" font-size="11" font-weight="normal">SWE 7.4  Software Maintenance Techniques</text></g>
+<g data-id="swe-7-5"><rect x="1037.4" y="4873.0" width="245.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4886.0" font-size="11" font-weight="normal">SWE 7.5  Software Maintenance Tools</text></g>
+<g data-id="swe-8-1"><rect x="1037.4" y="4895.0" width="264.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4908.0" font-size="11" font-weight="normal">SWE 8.1  Management of the SCM Process</text></g>
+<g data-id="swe-8-2"><rect x="1037.4" y="4917.0" width="317.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4930.0" font-size="11" font-weight="normal">SWE 8.2  Software Configuration Identification</text></g>
+<g data-id="swe-8-3"><rect x="1037.4" y="4939.0" width="317.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4952.0" font-size="11" font-weight="normal">SWE 8.3  Software Configuration Change Control</text></g>
+<g data-id="swe-8-4"><rect x="1037.4" y="4961.0" width="337.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4974.0" font-size="11" font-weight="normal">SWE 8.4  Software Configuration Status Accounting</text></g>
+<g data-id="swe-8-5"><rect x="1037.4" y="4983.0" width="278.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="4996.0" font-size="11" font-weight="normal">SWE 8.5  Software Configuration Auditing</text></g>
+<g data-id="swe-8-6"><rect x="1037.4" y="5005.0" width="337.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5018.0" font-size="11" font-weight="normal">SWE 8.6  Software Release Management and Delivery</text></g>
+<g data-id="swe-8-7"><rect x="1037.4" y="5027.0" width="330.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5040.0" font-size="11" font-weight="normal">SWE 8.7  Software Configuration Management Tools</text></g>
+<g data-id="gestion-procesos-y-modelos"><rect x="682.2" y="5192.0" width="244.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="5205.0" font-size="12" font-weight="bold">Management, processes and models</text></g>
+<g data-id="swe-9-1"><rect x="1037.4" y="5049.0" width="278.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5062.0" font-size="11" font-weight="normal">SWE 9.1  Initiation and Scope Definition</text></g>
+<g data-id="swe-9-2"><rect x="1037.4" y="5071.0" width="238.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5084.0" font-size="11" font-weight="normal">SWE 9.2  Software Project Planning</text></g>
+<g data-id="swe-9-3"><rect x="1037.4" y="5093.0" width="245.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5106.0" font-size="11" font-weight="normal">SWE 9.3  Software Project Execution</text></g>
+<g data-id="swe-9-4"><rect x="1037.4" y="5115.0" width="212.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5128.0" font-size="11" font-weight="normal">SWE 9.4  Review and Evaluation</text></g>
+<g data-id="swe-9-5"><rect x="1037.4" y="5137.0" width="119.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5150.0" font-size="11" font-weight="normal">SWE 9.5  Closure</text></g>
+<g data-id="swe-9-6"><rect x="1037.4" y="5159.0" width="284.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5172.0" font-size="11" font-weight="normal">SWE 9.6  Software Engineering Measurement</text></g>
+<g data-id="swe-9-7"><rect x="1037.4" y="5181.0" width="317.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5194.0" font-size="11" font-weight="normal">SWE 9.7  Software Engineering Management Tools</text></g>
+<g data-id="swe-10-1"><rect x="1037.4" y="5203.0" width="350.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5216.0" font-size="11" font-weight="normal">SWE 10.1  Software Engineering Process Fundamentals</text></g>
+<g data-id="swe-10-2"><rect x="1037.4" y="5225.0" width="152.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5238.0" font-size="11" font-weight="normal">SWE 10.2  Life Cycles</text></g>
+<g data-id="swe-10-3"><rect x="1037.4" y="5247.0" width="363.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5260.0" font-size="11" font-weight="normal">SWE 10.3  Software Process Assessment and Improvement</text></g>
+<g data-id="swe-11-1"><rect x="1037.4" y="5269.0" width="132.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5282.0" font-size="11" font-weight="normal">SWE 11.1  Modeling</text></g>
+<g data-id="swe-11-2"><rect x="1037.4" y="5291.0" width="179.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5304.0" font-size="11" font-weight="normal">SWE 11.2  Types of Models</text></g>
+<g data-id="swe-11-3"><rect x="1037.4" y="5313.0" width="198.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5326.0" font-size="11" font-weight="normal">SWE 11.3  Analysis of Models</text></g>
+<g data-id="swe-11-4"><rect x="1037.4" y="5335.0" width="264.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5348.0" font-size="11" font-weight="normal">SWE 11.4  Software Engineering Methods</text></g>
+<g data-id="economia-de-la-ingenieria"><rect x="682.2" y="5456.0" width="230.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="5469.0" font-size="12" font-weight="bold">Software engineering economics</text></g>
+<g data-id="swe-15-1"><rect x="1037.4" y="5357.0" width="363.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5370.0" font-size="11" font-weight="normal">SWE 15.1  Software Engineering Economics Fundamentals</text></g>
+<g data-id="swe-15-2"><rect x="1037.4" y="5379.0" width="337.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5392.0" font-size="11" font-weight="normal">SWE 15.2  The Engineering Decision-Making Process</text></g>
+<g data-id="swe-15-3"><rect x="1037.4" y="5401.0" width="251.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5414.0" font-size="11" font-weight="normal">SWE 15.3  For-Profit Decision-Making</text></g>
+<g data-id="swe-15-4"><rect x="1037.4" y="5423.0" width="245.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5436.0" font-size="11" font-weight="normal">SWE 15.4  Nonprofit Decision-Making</text></g>
+<g data-id="swe-15-5"><rect x="1037.4" y="5445.0" width="284.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5458.0" font-size="11" font-weight="normal">SWE 15.5  Present Economy Decision-Making</text></g>
+<g data-id="swe-15-6"><rect x="1037.4" y="5467.0" width="304.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5480.0" font-size="11" font-weight="normal">SWE 15.6  Multiple-Attribute Decision-Making</text></g>
+<g data-id="swe-15-7"><rect x="1037.4" y="5489.0" width="396.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5502.0" font-size="11" font-weight="normal">SWE 15.7  Identifying and Characterizing Intangible Assets</text></g>
+<g data-id="swe-15-8"><rect x="1037.4" y="5511.0" width="146.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5524.0" font-size="11" font-weight="normal">SWE 15.8  Estimation</text></g>
+<g data-id="swe-15-9"><rect x="1037.4" y="5533.0" width="238.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5546.0" font-size="11" font-weight="normal">SWE 15.9  Practical Considerations</text></g>
+<g data-id="swe-15-10"><rect x="1037.4" y="5555.0" width="192.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5568.0" font-size="11" font-weight="normal">SWE 15.10  Related Concepts</text></g>
+<g data-id="seguridad-del-software"><rect x="682.2" y="5632.0" width="136.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="5645.0" font-size="12" font-weight="bold">Software security</text></g>
+<g data-id="swe-13-1"><rect x="1037.4" y="5577.0" width="278.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5590.0" font-size="11" font-weight="normal">SWE 13.1  Software Security Fundamentals</text></g>
+<g data-id="swe-13-2"><rect x="1037.4" y="5599.0" width="317.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5612.0" font-size="11" font-weight="normal">SWE 13.2  Security Management and Organization</text></g>
+<g data-id="swe-13-3"><rect x="1037.4" y="5621.0" width="363.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5634.0" font-size="11" font-weight="normal">SWE 13.3  Software Security Engineering and Processes</text></g>
+<g data-id="swe-13-4"><rect x="1037.4" y="5643.0" width="350.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5656.0" font-size="11" font-weight="normal">SWE 13.4  Security Engineering for Software Systems</text></g>
+<g data-id="swe-13-5"><rect x="1037.4" y="5665.0" width="231.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5678.0" font-size="11" font-weight="normal">SWE 13.5  Software Security Tools</text></g>
+<g data-id="swe-13-6"><rect x="1037.4" y="5687.0" width="297.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5700.0" font-size="11" font-weight="normal">SWE 13.6  Domain-Specific Software Security</text></g>
+<g data-id="practica-profesional"><rect x="682.2" y="5731.0" width="165.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="5744.0" font-size="12" font-weight="bold">Professional practice</text></g>
+<g data-id="swe-14-1"><rect x="1037.4" y="5709.0" width="179.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5722.0" font-size="11" font-weight="normal">SWE 14.1  Professionalism</text></g>
+<g data-id="swe-14-2"><rect x="1037.4" y="5731.0" width="271.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5744.0" font-size="11" font-weight="normal">SWE 14.2  Group Dynamics and Psychology</text></g>
+<g data-id="swe-14-3"><rect x="1037.4" y="5753.0" width="212.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5766.0" font-size="11" font-weight="normal">SWE 14.3  Communication Skills</text></g>
+<g data-id="ingenieria-de-sistemas"><rect x="682.2" y="5753.0" width="150.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="689.2" y="5766.0" font-size="12" font-weight="bold">Systems engineering</text></g>
+<g data-id="ciencia-sociedad-y-profesion"><rect x="219.0" y="5890.5" width="358.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="1.6"/><text x="226.0" y="5903.5" font-size="14" font-weight="bold">Science, society and history of computing</text></g>
+<g data-id="historia-de-la-computacion"><rect x="682.2" y="5819.0" width="158.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="5832.0" font-size="12" font-weight="bold">History of computing</text></g>
+<g data-id="cs-sep-history"><rect x="1037.4" y="5775.0" width="212.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5788.0" font-size="11" font-weight="normal">SEP-History  Computing History</text></g>
+<g data-id="own-his-01"><rect x="1037.4" y="5797.0" width="297.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="5810.0" font-size="11" font-weight="normal">HIS-01  Theoretical foundations (1936-1950)</text></g>
+<g data-id="own-his-02"><rect x="1037.4" y="5819.0" width="502.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="5832.0" font-size="11" font-weight="normal">HIS-02  Languages, operating systems and the software industry (1950-1975)</text></g>
+<g data-id="own-his-03"><rect x="1037.4" y="5841.0" width="489.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="5854.0" font-size="11" font-weight="normal">HIS-03  Microprocessors, personal computing and the Internet (1970-1995)</text></g>
+<g data-id="own-his-04"><rect x="1037.4" y="5863.0" width="383.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="5876.0" font-size="11" font-weight="normal">HIS-04  Web, mobile, cloud and deep learning (1990-2026)</text></g>
+<g data-id="etica-sociedad-y-derecho"><rect x="682.2" y="5962.0" width="179.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="5975.0" font-size="12" font-weight="bold">Ethics, society and law</text></g>
+<g data-id="cs-sep-context"><rect x="1037.4" y="5885.0" width="192.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5898.0" font-size="11" font-weight="normal">SEP-Context  Social Context</text></g>
+<g data-id="cs-sep-ip"><rect x="1037.4" y="5907.0" width="205.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5920.0" font-size="11" font-weight="normal">SEP-IP  Intellectual Property</text></g>
+<g data-id="cs-sep-privacy"><rect x="1037.4" y="5929.0" width="278.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5942.0" font-size="11" font-weight="normal">SEP-Privacy  Privacy and Civil Liberties</text></g>
+<g data-id="cs-sep-sustainability"><rect x="1037.4" y="5951.0" width="238.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5964.0" font-size="11" font-weight="normal">SEP-Sustainability  Sustainability</text></g>
+<g data-id="cs-sep-economies"><rect x="1037.4" y="5973.0" width="258.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="5986.0" font-size="11" font-weight="normal">SEP-Economies  Economies of Computing</text></g>
+<g data-id="cs-sep-security"><rect x="1037.4" y="5995.0" width="390.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="6008.0" font-size="11" font-weight="normal">SEP-Security  Security Policies, Laws and Computer Crimes</text></g>
+<g data-id="cs-sep-deia"><rect x="1037.4" y="6017.0" width="390.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="6030.0" font-size="11" font-weight="normal">SEP-DEIA  Diversity, Equity, Inclusion, and Accessibility</text></g>
+<g data-id="cs-sep-communication"><rect x="1037.4" y="6039.0" width="225.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="6052.0" font-size="11" font-weight="normal">SEP-Communication  Communication</text></g>
+<g data-id="investigacion-y-aprendizaje"><rect x="219.0" y="6242.5" width="299.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="1.6"/><text x="226.0" y="6255.5" font-size="14" font-weight="bold">Research, engineering and learning</text></g>
+<g data-id="metodo-cientifico-y-empirico"><rect x="682.2" y="6094.0" width="302.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="6107.0" font-size="12" font-weight="bold">Scientific method and empirical research</text></g>
+<g data-id="swe-18-4"><rect x="1037.4" y="6061.0" width="377.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="6074.0" font-size="11" font-weight="normal">SWE 18.4  Empirical Methods and Experimental Techniques</text></g>
+<g data-id="swe-18-7"><rect x="1037.4" y="6083.0" width="152.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="6096.0" font-size="11" font-weight="normal">SWE 18.7  Measurement</text></g>
+<g data-id="swe-18-9"><rect x="1037.4" y="6105.0" width="205.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="6118.0" font-size="11" font-weight="normal">SWE 18.9  Root Cause Analysis</text></g>
+<g data-id="own-inv-01"><rect x="1037.4" y="6127.0" width="317.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="6140.0" font-size="11" font-weight="normal">INV-01  Literature review and critical reading</text></g>
+<g data-id="ingenieria-como-disciplina"><rect x="682.2" y="6193.0" width="208.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="6206.0" font-size="12" font-weight="bold">Engineering as a discipline</text></g>
+<g data-id="swe-18-1"><rect x="1037.4" y="6149.0" width="231.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="6162.0" font-size="11" font-weight="normal">SWE 18.1  The Engineering Process</text></g>
+<g data-id="swe-18-2"><rect x="1037.4" y="6171.0" width="198.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="6184.0" font-size="11" font-weight="normal">SWE 18.2  Engineering Design</text></g>
+<g data-id="swe-18-3"><rect x="1037.4" y="6193.0" width="271.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="6206.0" font-size="11" font-weight="normal">SWE 18.3  Abstraction and Encapsulation</text></g>
+<g data-id="swe-18-6"><rect x="1037.4" y="6215.0" width="324.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="6228.0" font-size="11" font-weight="normal">SWE 18.6  Modeling, Simulation, and Prototyping</text></g>
+<g data-id="swe-18-8"><rect x="1037.4" y="6237.0" width="139.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="6250.0" font-size="11" font-weight="normal">SWE 18.8  Standards</text></g>
+<g data-id="filosofia-de-la-ciencia"><rect x="682.2" y="6215.0" width="251.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="689.2" y="6228.0" font-size="12" font-weight="bold">Philosophy and history of science</text></g>
+<g data-id="aprender-a-aprender"><rect x="682.2" y="6303.0" width="165.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="6316.0" font-size="12" font-weight="bold">Learning how to learn</text></g>
+<g data-id="own-apr-01"><rect x="1037.4" y="6259.0" width="258.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="6272.0" font-size="11" font-weight="normal">APR-01  Retrieval and spaced practice</text></g>
+<g data-id="own-apr-02"><rect x="1037.4" y="6281.0" width="185.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="6294.0" font-size="11" font-weight="normal">APR-02  Deep understanding</text></g>
+<g data-id="own-apr-03"><rect x="1037.4" y="6303.0" width="377.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="6316.0" font-size="11" font-weight="normal">APR-03  Guidance, cognitive load and productive failure</text></g>
+<g data-id="own-apr-04"><rect x="1037.4" y="6325.0" width="311.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="6338.0" font-size="11" font-weight="normal">APR-04  Metacognition and deliberate practice</text></g>
+<g data-id="own-apr-05"><rect x="1037.4" y="6347.0" width="363.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1044.4" y="6360.0" font-size="11" font-weight="normal">APR-05  Learning with AI without delegating reasoning</text></g>
+<g data-id="lectura-escritura-y-registro"><rect x="682.2" y="6391.0" width="273.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="689.2" y="6404.0" font-size="12" font-weight="bold">Reading, writing and keeping records</text></g>
+<g data-id="own-lec-01"><rect x="1037.4" y="6369.0" width="344.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="6382.0" font-size="11" font-weight="normal">LEC-01  Reading papers and technical documentation</text></g>
+<g data-id="own-lec-02"><rect x="1037.4" y="6391.0" width="297.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="6404.0" font-size="11" font-weight="normal">LEC-02  Writing to think and to communicate</text></g>
+<g data-id="own-lec-03"><rect x="1037.4" y="6413.0" width="363.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="1044.4" y="6426.0" font-size="11" font-weight="normal">LEC-03  Research notebook, error log and own diagrams</text></g>
+<g data-id="ciencias-naturales-y-cognitivas"><rect x="219.0" y="6435.0" width="266.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="1.6"/><text x="226.0" y="6448.0" font-size="14" font-weight="bold">Natural and cognitive sciences</text></g>
+<g data-id="quimica"><rect x="682.2" y="6413.0" width="78.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="689.2" y="6426.0" font-size="12" font-weight="bold">Chemistry</text></g>
+<g data-id="biologia"><rect x="682.2" y="6435.0" width="64.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="689.2" y="6448.0" font-size="12" font-weight="bold">Biology</text></g>
+<g data-id="ciencias-cognitivas"><rect x="682.2" y="6457.0" width="136.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="689.2" y="6470.0" font-size="12" font-weight="bold">Cognitive science</text></g>
+</svg>

@@ -1,0 +1,14 @@
+{
+ "doi": "10.1109/tit.1976.1055638",
+ "titulo": "New directions in cryptography",
+ "autores": [
+  "W. Diffie",
+  "M. Hellman"
+ ],
+ "anio": 1976,
+ "publicacion": "IEEE Transactions on Information Theory",
+ "tipo": "journal-article",
+ "resumen": "Two kinds of contemporary developments in cryptography are examined. Widening applications of teleprocessing have given rise to a need for new types of cryptographic systems, which minimize the need for secure key distribution channels and supply the equivalent of a written signature. This paper suggests ways to solve these currently open problems. It also discusses how the theories of communication and computation are beginning to provide the tools to solve cryptographic problems of long standing.",
+ "acceso_abierto": null,
+ "citas_openalex": 17722
+}

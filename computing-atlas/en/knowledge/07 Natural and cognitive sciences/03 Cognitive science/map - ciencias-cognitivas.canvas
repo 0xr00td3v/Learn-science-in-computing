@@ -1,0 +1,23 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "0d9f8aa69275a030",
+   "type": "file",
+   "file": "knowledge/07 Natural and cognitive sciences/03 Cognitive science/Cognitive science.md",
+   "x": 38,
+   "y": 72,
+   "width": 250,
+   "height": 50
+  }
+ ],
+ "edges": []
+}

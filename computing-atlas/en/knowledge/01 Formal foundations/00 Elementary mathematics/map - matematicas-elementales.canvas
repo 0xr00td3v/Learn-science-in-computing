@@ -1,0 +1,194 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "cd2a3e3c57f8060a",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/Elementary mathematics.md",
+   "x": 38,
+   "y": 369,
+   "width": 318,
+   "height": 50
+  },
+  {
+   "id": "c2f2bab058d6b78e",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-01 - Numbers and operations.md",
+   "x": 451,
+   "y": 72,
+   "width": 399,
+   "height": 50
+  },
+  {
+   "id": "3688d39e3191c143",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-02 - Algebraic language and linear equations.md",
+   "x": 451,
+   "y": 138,
+   "width": 613,
+   "height": 50
+  },
+  {
+   "id": "06479b4e56b5b6c6",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-03 - Graphs and systems of linear equations.md",
+   "x": 451,
+   "y": 204,
+   "width": 600,
+   "height": 50
+  },
+  {
+   "id": "55c4092adab79056",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-04 - Polynomials, factoring and rational expressions.md",
+   "x": 451,
+   "y": 270,
+   "width": 714,
+   "height": 50
+  },
+  {
+   "id": "9b81a09cc1b71875",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-05 - Roots and quadratic equations.md",
+   "x": 451,
+   "y": 336,
+   "width": 487,
+   "height": 50
+  },
+  {
+   "id": "b312afcfa65bde8a",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-06 - Functions.md",
+   "x": 451,
+   "y": 402,
+   "width": 235,
+   "height": 50
+  },
+  {
+   "id": "c58d38ed2ed3c33b",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-07 - Exponential and logarithmic functions.md",
+   "x": 451,
+   "y": 468,
+   "width": 588,
+   "height": 50
+  },
+  {
+   "id": "693a3a7f5b9917de",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-08 - Trigonometry.md",
+   "x": 451,
+   "y": 534,
+   "width": 273,
+   "height": 50
+  },
+  {
+   "id": "f2349dd4780abf13",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-09 - Geometry and analytic geometry.md",
+   "x": 451,
+   "y": 600,
+   "width": 499,
+   "height": 50
+  },
+  {
+   "id": "23e4179e9606b118",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/00 Elementary mathematics/MEL-10 - Sequences, counting and elementary probability.md",
+   "x": 451,
+   "y": 666,
+   "width": 701,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "dbea884faa15e526",
+   "fromNode": "cd2a3e3c57f8060a",
+   "fromSide": "right",
+   "toNode": "c2f2bab058d6b78e",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "b440a1caa786f33d",
+   "fromNode": "cd2a3e3c57f8060a",
+   "fromSide": "right",
+   "toNode": "3688d39e3191c143",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "5b7d37c77b6e95d6",
+   "fromNode": "cd2a3e3c57f8060a",
+   "fromSide": "right",
+   "toNode": "06479b4e56b5b6c6",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "c09e5e69a567ebb5",
+   "fromNode": "cd2a3e3c57f8060a",
+   "fromSide": "right",
+   "toNode": "55c4092adab79056",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "0b96b9e13510d8bd",
+   "fromNode": "cd2a3e3c57f8060a",
+   "fromSide": "right",
+   "toNode": "9b81a09cc1b71875",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "85f161f8ef98bb47",
+   "fromNode": "cd2a3e3c57f8060a",
+   "fromSide": "right",
+   "toNode": "b312afcfa65bde8a",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "15dda114a37f03d4",
+   "fromNode": "cd2a3e3c57f8060a",
+   "fromSide": "right",
+   "toNode": "c58d38ed2ed3c33b",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6c2f4c7440a13700",
+   "fromNode": "cd2a3e3c57f8060a",
+   "fromSide": "right",
+   "toNode": "693a3a7f5b9917de",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "428a57246dfd969d",
+   "fromNode": "cd2a3e3c57f8060a",
+   "fromSide": "right",
+   "toNode": "f2349dd4780abf13",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4a0963af0757c27d",
+   "fromNode": "cd2a3e3c57f8060a",
+   "fromSide": "right",
+   "toNode": "23e4179e9606b118",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

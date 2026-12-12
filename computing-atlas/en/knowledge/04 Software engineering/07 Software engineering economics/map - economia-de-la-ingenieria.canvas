@@ -1,0 +1,194 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "0de2533163c1e445",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/07 Software engineering economics/Software engineering economics.md",
+   "x": 38,
+   "y": 369,
+   "width": 426,
+   "height": 50
+  },
+  {
+   "id": "17a68ea7d15adb9b",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/07 Software engineering economics/SWE 15.1 - Software Engineering Economics Fundamentals.md",
+   "x": 566,
+   "y": 72,
+   "width": 688,
+   "height": 50
+  },
+  {
+   "id": "d1fa1c6d01f72f25",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/07 Software engineering economics/SWE 15.2 - The Engineering Decision-Making Process.md",
+   "x": 566,
+   "y": 138,
+   "width": 638,
+   "height": 50
+  },
+  {
+   "id": "c19b5fe57e89401a",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/07 Software engineering economics/SWE 15.3 - For-Profit Decision-Making.md",
+   "x": 566,
+   "y": 204,
+   "width": 474,
+   "height": 50
+  },
+  {
+   "id": "d27b20ffdb42c41b",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/07 Software engineering economics/SWE 15.4 - Nonprofit Decision-Making.md",
+   "x": 566,
+   "y": 270,
+   "width": 462,
+   "height": 50
+  },
+  {
+   "id": "cb0e3fffcee48620",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/07 Software engineering economics/SWE 15.5 - Present Economy Decision-Making.md",
+   "x": 566,
+   "y": 336,
+   "width": 537,
+   "height": 50
+  },
+  {
+   "id": "5fd55087777038a1",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/07 Software engineering economics/SWE 15.6 - Multiple-Attribute Decision-Making.md",
+   "x": 566,
+   "y": 402,
+   "width": 575,
+   "height": 50
+  },
+  {
+   "id": "00f87d992106d113",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/07 Software engineering economics/SWE 15.7 - Identifying and Characterizing Intangible Assets.md",
+   "x": 566,
+   "y": 468,
+   "width": 751,
+   "height": 50
+  },
+  {
+   "id": "f064cf18efbed162",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/07 Software engineering economics/SWE 15.8 - Estimation.md",
+   "x": 566,
+   "y": 534,
+   "width": 273,
+   "height": 50
+  },
+  {
+   "id": "ee13e7da7d856fc6",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/07 Software engineering economics/SWE 15.9 - Practical Considerations.md",
+   "x": 566,
+   "y": 600,
+   "width": 449,
+   "height": 50
+  },
+  {
+   "id": "00d217d0db8a1529",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/07 Software engineering economics/SWE 15.10 - Related Concepts.md",
+   "x": 566,
+   "y": 666,
+   "width": 361,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "88816601396122ae",
+   "fromNode": "0de2533163c1e445",
+   "fromSide": "right",
+   "toNode": "17a68ea7d15adb9b",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "58c40baf721848e0",
+   "fromNode": "0de2533163c1e445",
+   "fromSide": "right",
+   "toNode": "d1fa1c6d01f72f25",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4089869775c6c202",
+   "fromNode": "0de2533163c1e445",
+   "fromSide": "right",
+   "toNode": "c19b5fe57e89401a",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "ad3611f5303325eb",
+   "fromNode": "0de2533163c1e445",
+   "fromSide": "right",
+   "toNode": "d27b20ffdb42c41b",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9af071178c220e4d",
+   "fromNode": "0de2533163c1e445",
+   "fromSide": "right",
+   "toNode": "cb0e3fffcee48620",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9a2cc46bc358f261",
+   "fromNode": "0de2533163c1e445",
+   "fromSide": "right",
+   "toNode": "5fd55087777038a1",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "c0e55d2dfd913949",
+   "fromNode": "0de2533163c1e445",
+   "fromSide": "right",
+   "toNode": "00f87d992106d113",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "34bc349f75b57115",
+   "fromNode": "0de2533163c1e445",
+   "fromSide": "right",
+   "toNode": "f064cf18efbed162",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "e148a11795219df7",
+   "fromNode": "0de2533163c1e445",
+   "fromSide": "right",
+   "toNode": "ee13e7da7d856fc6",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7f83126af18f6f9c",
+   "fromNode": "0de2533163c1e445",
+   "fromSide": "right",
+   "toNode": "00d217d0db8a1529",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

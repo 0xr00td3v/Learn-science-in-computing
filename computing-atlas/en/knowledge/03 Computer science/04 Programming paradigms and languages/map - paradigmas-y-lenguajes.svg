@@ -1,0 +1,250 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2384" height="2468" viewBox="0 0 2384 2468" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">
+<!-- generado-por-motor/roadmap.py -->
+<title>Programming paradigms and languages</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g fill="none" stroke="#000000" stroke-width="1">
+<path d="M353.0,1261.5 H376.0 V145.0 H399.0"/>
+<path d="M353.0,1261.5 H376.0 V387.0 H399.0"/>
+<path d="M353.0,1261.5 H376.0 V651.0 H399.0"/>
+<path d="M353.0,1261.5 H376.0 V904.0 H399.0"/>
+<path d="M353.0,1261.5 H376.0 V1146.0 H399.0"/>
+<path d="M353.0,1261.5 H376.0 V1355.0 H399.0"/>
+<path d="M353.0,1261.5 H376.0 V1597.0 H399.0"/>
+<path d="M353.0,1261.5 H376.0 V1905.0 H399.0"/>
+<path d="M353.0,1261.5 H376.0 V2114.0 H399.0"/>
+<path d="M353.0,1261.5 H376.0 V2257.0 H399.0"/>
+<path d="M353.0,1261.5 H376.0 V2378.0 H399.0"/>
+<path d="M715.4,145.0 H814.0 V24.0 H912.6"/>
+<path d="M715.4,145.0 H814.0 V46.0 H912.6"/>
+<path d="M715.4,145.0 H814.0 V68.0 H912.6"/>
+<path d="M715.4,145.0 H814.0 V90.0 H912.6"/>
+<path d="M715.4,145.0 H814.0 V112.0 H912.6"/>
+<path d="M715.4,145.0 H814.0 V134.0 H912.6"/>
+<path d="M715.4,145.0 H814.0 V156.0 H912.6"/>
+<path d="M715.4,145.0 H814.0 V178.0 H912.6"/>
+<path d="M715.4,145.0 H814.0 V200.0 H912.6"/>
+<path d="M715.4,145.0 H814.0 V222.0 H912.6"/>
+<path d="M715.4,145.0 H814.0 V244.0 H912.6"/>
+<path d="M715.4,145.0 H814.0 V266.0 H912.6"/>
+<path d="M732.2,387.0 H822.4 V288.0 H912.6"/>
+<path d="M732.2,387.0 H822.4 V310.0 H912.6"/>
+<path d="M732.2,387.0 H822.4 V332.0 H912.6"/>
+<path d="M732.2,387.0 H822.4 V354.0 H912.6"/>
+<path d="M732.2,387.0 H822.4 V376.0 H912.6"/>
+<path d="M732.2,387.0 H822.4 V398.0 H912.6"/>
+<path d="M732.2,387.0 H822.4 V420.0 H912.6"/>
+<path d="M732.2,387.0 H822.4 V442.0 H912.6"/>
+<path d="M732.2,387.0 H822.4 V464.0 H912.6"/>
+<path d="M732.2,387.0 H822.4 V486.0 H912.6"/>
+<path d="M648.2,651.0 H780.4 V508.0 H912.6"/>
+<path d="M648.2,651.0 H780.4 V530.0 H912.6"/>
+<path d="M648.2,651.0 H780.4 V552.0 H912.6"/>
+<path d="M648.2,651.0 H780.4 V574.0 H912.6"/>
+<path d="M648.2,651.0 H780.4 V596.0 H912.6"/>
+<path d="M648.2,651.0 H780.4 V618.0 H912.6"/>
+<path d="M648.2,651.0 H780.4 V640.0 H912.6"/>
+<path d="M648.2,651.0 H780.4 V662.0 H912.6"/>
+<path d="M648.2,651.0 H780.4 V684.0 H912.6"/>
+<path d="M648.2,651.0 H780.4 V706.0 H912.6"/>
+<path d="M648.2,651.0 H780.4 V728.0 H912.6"/>
+<path d="M648.2,651.0 H780.4 V750.0 H912.6"/>
+<path d="M648.2,651.0 H780.4 V772.0 H912.6"/>
+<path d="M648.2,651.0 H780.4 V794.0 H912.6"/>
+<path d="M665.0,904.0 H788.8 V816.0 H912.6"/>
+<path d="M665.0,904.0 H788.8 V838.0 H912.6"/>
+<path d="M665.0,904.0 H788.8 V860.0 H912.6"/>
+<path d="M665.0,904.0 H788.8 V882.0 H912.6"/>
+<path d="M665.0,904.0 H788.8 V904.0 H912.6"/>
+<path d="M665.0,904.0 H788.8 V926.0 H912.6"/>
+<path d="M665.0,904.0 H788.8 V948.0 H912.6"/>
+<path d="M665.0,904.0 H788.8 V970.0 H912.6"/>
+<path d="M665.0,904.0 H788.8 V992.0 H912.6"/>
+<path d="M816.2,1146.0 H864.4 V1014.0 H912.6"/>
+<path d="M816.2,1146.0 H864.4 V1036.0 H912.6"/>
+<path d="M816.2,1146.0 H864.4 V1058.0 H912.6"/>
+<path d="M816.2,1146.0 H864.4 V1080.0 H912.6"/>
+<path d="M816.2,1146.0 H864.4 V1102.0 H912.6"/>
+<path d="M816.2,1146.0 H864.4 V1124.0 H912.6"/>
+<path d="M816.2,1146.0 H864.4 V1146.0 H912.6"/>
+<path d="M816.2,1146.0 H864.4 V1168.0 H912.6"/>
+<path d="M816.2,1146.0 H864.4 V1190.0 H912.6"/>
+<path d="M816.2,1146.0 H864.4 V1212.0 H912.6"/>
+<path d="M816.2,1146.0 H864.4 V1234.0 H912.6"/>
+<path d="M816.2,1146.0 H864.4 V1256.0 H912.6"/>
+<path d="M816.2,1146.0 H864.4 V1278.0 H912.6"/>
+<path d="M740.6,1355.0 H826.6 V1300.0 H912.6"/>
+<path d="M740.6,1355.0 H826.6 V1322.0 H912.6"/>
+<path d="M740.6,1355.0 H826.6 V1344.0 H912.6"/>
+<path d="M740.6,1355.0 H826.6 V1366.0 H912.6"/>
+<path d="M740.6,1355.0 H826.6 V1388.0 H912.6"/>
+<path d="M740.6,1355.0 H826.6 V1410.0 H912.6"/>
+<path d="M606.2,1597.0 H759.4 V1432.0 H912.6"/>
+<path d="M606.2,1597.0 H759.4 V1454.0 H912.6"/>
+<path d="M606.2,1597.0 H759.4 V1476.0 H912.6"/>
+<path d="M606.2,1597.0 H759.4 V1498.0 H912.6"/>
+<path d="M606.2,1597.0 H759.4 V1520.0 H912.6"/>
+<path d="M606.2,1597.0 H759.4 V1542.0 H912.6"/>
+<path d="M606.2,1597.0 H759.4 V1564.0 H912.6"/>
+<path d="M606.2,1597.0 H759.4 V1586.0 H912.6"/>
+<path d="M606.2,1597.0 H759.4 V1608.0 H912.6"/>
+<path d="M606.2,1597.0 H759.4 V1630.0 H912.6"/>
+<path d="M606.2,1597.0 H759.4 V1652.0 H912.6"/>
+<path d="M606.2,1597.0 H759.4 V1674.0 H912.6"/>
+<path d="M606.2,1597.0 H759.4 V1696.0 H912.6"/>
+<path d="M606.2,1597.0 H759.4 V1718.0 H912.6"/>
+<path d="M606.2,1597.0 H759.4 V1740.0 H912.6"/>
+<path d="M606.2,1597.0 H759.4 V1762.0 H912.6"/>
+<path d="M807.8,1905.0 H860.2 V1784.0 H912.6"/>
+<path d="M807.8,1905.0 H860.2 V1806.0 H912.6"/>
+<path d="M807.8,1905.0 H860.2 V1828.0 H912.6"/>
+<path d="M807.8,1905.0 H860.2 V1850.0 H912.6"/>
+<path d="M807.8,1905.0 H860.2 V1872.0 H912.6"/>
+<path d="M807.8,1905.0 H860.2 V1894.0 H912.6"/>
+<path d="M807.8,1905.0 H860.2 V1916.0 H912.6"/>
+<path d="M807.8,1905.0 H860.2 V1938.0 H912.6"/>
+<path d="M807.8,1905.0 H860.2 V1960.0 H912.6"/>
+<path d="M807.8,1905.0 H860.2 V1982.0 H912.6"/>
+<path d="M807.8,1905.0 H860.2 V2004.0 H912.6"/>
+<path d="M807.8,1905.0 H860.2 V2026.0 H912.6"/>
+<path d="M707.0,2114.0 H809.8 V2048.0 H912.6"/>
+<path d="M707.0,2114.0 H809.8 V2070.0 H912.6"/>
+<path d="M707.0,2114.0 H809.8 V2092.0 H912.6"/>
+<path d="M707.0,2114.0 H809.8 V2114.0 H912.6"/>
+<path d="M707.0,2114.0 H809.8 V2136.0 H912.6"/>
+<path d="M707.0,2114.0 H809.8 V2158.0 H912.6"/>
+<path d="M707.0,2114.0 H809.8 V2180.0 H912.6"/>
+<path d="M866.6,2257.0 H889.6 V2202.0 H912.6"/>
+<path d="M866.6,2257.0 H889.6 V2224.0 H912.6"/>
+<path d="M866.6,2257.0 H889.6 V2246.0 H912.6"/>
+<path d="M866.6,2257.0 H889.6 V2268.0 H912.6"/>
+<path d="M866.6,2257.0 H889.6 V2290.0 H912.6"/>
+<path d="M866.6,2257.0 H889.6 V2312.0 H912.6"/>
+<path d="M782.6,2378.0 H847.6 V2334.0 H912.6"/>
+<path d="M782.6,2378.0 H847.6 V2356.0 H912.6"/>
+<path d="M782.6,2378.0 H847.6 V2378.0 H912.6"/>
+<path d="M782.6,2378.0 H847.6 V2400.0 H912.6"/>
+<path d="M782.6,2378.0 H847.6 V2422.0 H912.6"/>
+</g>
+<g data-id="paradigmas-y-lenguajes"><rect x="24.0" y="1252.5" width="329.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="31.0" y="1265.5" font-size="15" font-weight="bold">Programming paradigms and languages</text></g>
+<g data-id="cs-fpl-oop"><rect x="399.0" y="136.0" width="316.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="406.0" y="149.0" font-size="14" font-weight="normal">FPL-OOP  Object-Oriented Programming</text></g>
+<g data-id="cs-fpl-oop#t01"><text x="919.6" y="28.0" font-size="12" font-weight="normal" font-style="italic">Imperative programming as a subset of object-oriented programming.</text></g>
+<g data-id="cs-fpl-oop#t02"><text x="919.6" y="50.0" font-size="12" font-weight="normal" font-style="italic">Object-oriented design</text></g>
+<g data-id="cs-fpl-oop#t03"><text x="919.6" y="72.0" font-size="12" font-weight="normal" font-style="italic">Definition of classes: fields, methods, and constructors.</text></g>
+<g data-id="cs-fpl-oop#t04"><text x="919.6" y="94.0" font-size="12" font-weight="normal" font-style="italic">Subclasses, inheritance (including multiple inheritance), and method overriding.</text></g>
+<g data-id="cs-fpl-oop#t05"><text x="919.6" y="116.0" font-size="12" font-weight="normal" font-style="italic">Dynamic dispatch: definition of method-call.</text></g>
+<g data-id="cs-fpl-oop#t06"><text x="919.6" y="138.0" font-size="12" font-weight="normal" font-style="italic">Exception handling.</text></g>
+<g data-id="cs-fpl-oop#t07"><text x="919.6" y="160.0" font-size="12" font-weight="normal" font-style="italic">Object-oriented idioms for encapsulation</text></g>
+<g data-id="cs-fpl-oop#t08"><text x="919.6" y="182.0" font-size="12" font-weight="normal" font-style="italic">Dynamic vs static properties.</text></g>
+<g data-id="cs-fpl-oop#t09"><text x="919.6" y="204.0" font-size="12" font-weight="normal" font-style="italic">Composition vs inheritance.</text></g>
+<g data-id="cs-fpl-oop#t10"><text x="919.6" y="226.0" font-size="12" font-weight="normal" font-style="italic">Subtyping</text></g>
+<g data-id="cs-fpl-oop#t11"><text x="919.6" y="248.0" font-size="12" font-weight="normal" font-style="italic">Collection classes, iterators, and other common library components.</text></g>
+<g data-id="cs-fpl-oop#t12"><text x="919.6" y="270.0" font-size="12" font-weight="normal" font-style="italic">Metaprogramming and reflection.</text></g>
+<g data-id="cs-fpl-functional"><rect x="399.0" y="378.0" width="333.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="406.0" y="391.0" font-size="14" font-weight="normal">FPL-Functional  Functional Programming</text></g>
+<g data-id="cs-fpl-functional#t01"><text x="919.6" y="292.0" font-size="12" font-weight="normal" font-style="italic">Lambda expressions and evaluation</text></g>
+<g data-id="cs-fpl-functional#t02"><text x="919.6" y="314.0" font-size="12" font-weight="normal" font-style="italic">Effect-free programming</text></g>
+<g data-id="cs-fpl-functional#t03"><text x="919.6" y="336.0" font-size="12" font-weight="normal" font-style="italic">Processing structured data (e.g., trees) via functions with cases for each data variant</text></g>
+<g data-id="cs-fpl-functional#t04"><text x="919.6" y="358.0" font-size="12" font-weight="normal" font-style="italic">Using higher-order functions (taking, returning, and storing functions).</text></g>
+<g data-id="cs-fpl-functional#t05"><text x="919.6" y="380.0" font-size="12" font-weight="normal" font-style="italic">Metaprogramming and reflection.</text></g>
+<g data-id="cs-fpl-functional#t06"><text x="919.6" y="402.0" font-size="12" font-weight="normal" font-style="italic">Function closures (functions using variables in the enclosing lexical environment).</text></g>
+<g data-id="cs-fpl-functional#t07"><text x="919.6" y="424.0" font-size="12" font-weight="normal" font-style="italic">Graph reduction machine and call-by-need.</text></g>
+<g data-id="cs-fpl-functional#t08"><text x="919.6" y="446.0" font-size="12" font-weight="normal" font-style="italic">Implementing delayed evaluation.</text></g>
+<g data-id="cs-fpl-functional#t09"><text x="919.6" y="468.0" font-size="12" font-weight="normal" font-style="italic">Integration with logic programming paradigm using concepts such as equational logic, narrowing, residuation and semantic unification.</text></g>
+<g data-id="cs-fpl-functional#t10"><text x="919.6" y="490.0" font-size="12" font-weight="normal" font-style="italic">Integration with other programming paradigms such as imperative and object-oriented.</text></g>
+<g data-id="cs-fpl-logic"><rect x="399.0" y="642.0" width="249.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="406.0" y="655.0" font-size="14" font-weight="normal">FPL-Logic  Logic Programming</text></g>
+<g data-id="cs-fpl-logic#t01"><text x="919.6" y="512.0" font-size="12" font-weight="normal" font-style="italic">Universal vs existential quantifiers.</text></g>
+<g data-id="cs-fpl-logic#t02"><text x="919.6" y="534.0" font-size="12" font-weight="normal" font-style="italic">First order predicate logic vs higher order logic.</text></g>
+<g data-id="cs-fpl-logic#t03"><text x="919.6" y="556.0" font-size="12" font-weight="normal" font-style="italic">Expressing complex relations using logical connectives and simpler relations.</text></g>
+<g data-id="cs-fpl-logic#t04"><text x="919.6" y="578.0" font-size="12" font-weight="normal" font-style="italic">Definitions of Horn clause, facts, goals and subgoals.</text></g>
+<g data-id="cs-fpl-logic#t05"><text x="919.6" y="600.0" font-size="12" font-weight="normal" font-style="italic">Unification and unification algorithm; unification vs assertion vs expression evaluation.</text></g>
+<g data-id="cs-fpl-logic#t06"><text x="919.6" y="622.0" font-size="12" font-weight="normal" font-style="italic">Mixing relations with functions.</text></g>
+<g data-id="cs-fpl-logic#t07"><text x="919.6" y="644.0" font-size="12" font-weight="normal" font-style="italic">Cuts, backtracking, and non-determinism.</text></g>
+<g data-id="cs-fpl-logic#t08"><text x="919.6" y="666.0" font-size="12" font-weight="normal" font-style="italic">Closed-world vs open-world assumptions.</text></g>
+<g data-id="cs-fpl-logic#t09"><text x="919.6" y="688.0" font-size="12" font-weight="normal" font-style="italic">Memory overhead of variable copying in handling iterative programs.</text></g>
+<g data-id="cs-fpl-logic#t10"><text x="919.6" y="710.0" font-size="12" font-weight="normal" font-style="italic">Programming constructs to store partial computation and pruning search trees.</text></g>
+<g data-id="cs-fpl-logic#t11"><text x="919.6" y="732.0" font-size="12" font-weight="normal" font-style="italic">Mixing functional programming and logic programming using concepts such as equational logic, narrowing, residuation, and semantic unification.</text></g>
+<g data-id="cs-fpl-logic#t12"><text x="919.6" y="754.0" font-size="12" font-weight="normal" font-style="italic">Higher-order, constraint, and inductive logic programming.</text></g>
+<g data-id="cs-fpl-logic#t13"><text x="919.6" y="776.0" font-size="12" font-weight="normal" font-style="italic">Integration with other programming paradigms such as object-oriented programming.</text></g>
+<g data-id="cs-fpl-logic#t14"><text x="919.6" y="798.0" font-size="12" font-weight="normal" font-style="italic">Advance programming constructs such as difference-lists, creating user defined data structures, set of, etc.</text></g>
+<g data-id="cs-fpl-scripting"><rect x="399.0" y="895.0" width="266.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="406.0" y="908.0" font-size="14" font-weight="normal">FPL-Scripting  Shell Scripting</text></g>
+<g data-id="cs-fpl-scripting#t01"><text x="919.6" y="820.0" font-size="12" font-weight="normal" font-style="italic">Error/exception handling</text></g>
+<g data-id="cs-fpl-scripting#t02"><text x="919.6" y="842.0" font-size="12" font-weight="normal" font-style="italic">Piping</text></g>
+<g data-id="cs-fpl-scripting#t03"><text x="919.6" y="864.0" font-size="12" font-weight="normal" font-style="italic">System commands</text></g>
+<g data-id="cs-fpl-scripting#t04"><text x="919.6" y="886.0" font-size="12" font-weight="normal" font-style="italic">Environment variables</text></g>
+<g data-id="cs-fpl-scripting#t05"><text x="919.6" y="908.0" font-size="12" font-weight="normal" font-style="italic">File abstraction and operators</text></g>
+<g data-id="cs-fpl-scripting#t06"><text x="919.6" y="930.0" font-size="12" font-weight="normal" font-style="italic">Data structures, such as arrays and lists.</text></g>
+<g data-id="cs-fpl-scripting#t07"><text x="919.6" y="952.0" font-size="12" font-weight="normal" font-style="italic">Regular expressions</text></g>
+<g data-id="cs-fpl-scripting#t08"><text x="919.6" y="974.0" font-size="12" font-weight="normal" font-style="italic">Programs and processes</text></g>
+<g data-id="cs-fpl-scripting#t09"><text x="919.6" y="996.0" font-size="12" font-weight="normal" font-style="italic">Workflow</text></g>
+<g data-id="cs-fpl-parallel"><rect x="399.0" y="1137.0" width="417.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="406.0" y="1150.0" font-size="14" font-weight="normal">FPL-Parallel  Parallel and Distributed Computing</text></g>
+<g data-id="cs-fpl-parallel#t01"><text x="919.6" y="1018.0" font-size="12" font-weight="normal" font-style="italic">Safety and liveness</text></g>
+<g data-id="cs-fpl-parallel#t02"><text x="919.6" y="1040.0" font-size="12" font-weight="normal" font-style="italic">Programming models One or more of the following</text></g>
+<g data-id="cs-fpl-parallel#t03"><text x="919.6" y="1062.0" font-size="12" font-weight="normal" font-style="italic">Properties</text></g>
+<g data-id="cs-fpl-parallel#t04"><text x="919.6" y="1084.0" font-size="12" font-weight="normal" font-style="italic">Execution control</text></g>
+<g data-id="cs-fpl-parallel#t05"><text x="919.6" y="1106.0" font-size="12" font-weight="normal" font-style="italic">Communication and coordination</text></g>
+<g data-id="cs-fpl-parallel#t06"><text x="919.6" y="1128.0" font-size="12" font-weight="normal" font-style="italic">Futures</text></g>
+<g data-id="cs-fpl-parallel#t07"><text x="919.6" y="1150.0" font-size="12" font-weight="normal" font-style="italic">Language support for data parallelism such as forall, loop unrolling, map/reduce</text></g>
+<g data-id="cs-fpl-parallel#t08"><text x="919.6" y="1172.0" font-size="12" font-weight="normal" font-style="italic">Effect of memory-consistency models on language semantics and correct code generation</text></g>
+<g data-id="cs-fpl-parallel#t09"><text x="919.6" y="1194.0" font-size="12" font-weight="normal" font-style="italic">Representational State Transfer Application Programming Interfaces (REST APIs)</text></g>
+<g data-id="cs-fpl-parallel#t10"><text x="919.6" y="1216.0" font-size="12" font-weight="normal" font-style="italic">Technologies and approaches: cloud computing, high performance computing, quantum computing, ubiquitous computing</text></g>
+<g data-id="cs-fpl-parallel#t11"><text x="919.6" y="1238.0" font-size="12" font-weight="normal" font-style="italic">Overheads of message-passing</text></g>
+<g data-id="cs-fpl-parallel#t12"><text x="919.6" y="1260.0" font-size="12" font-weight="normal" font-style="italic">Granularity of program for efficient exploitation of concurrency</text></g>
+<g data-id="cs-fpl-parallel#t13"><text x="919.6" y="1282.0" font-size="12" font-weight="normal" font-style="italic">Concurrency and other programming paradigms (e.g., functional)</text></g>
+<g data-id="cs-fpl-aspect"><rect x="399.0" y="1346.0" width="341.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="406.0" y="1359.0" font-size="14" font-weight="normal">FPL-Aspect  Aspect-Oriented Programming</text></g>
+<g data-id="cs-fpl-aspect#t01"><text x="919.6" y="1304.0" font-size="12" font-weight="normal" font-style="italic">Aspects</text></g>
+<g data-id="cs-fpl-aspect#t02"><text x="919.6" y="1326.0" font-size="12" font-weight="normal" font-style="italic">Join points</text></g>
+<g data-id="cs-fpl-aspect#t03"><text x="919.6" y="1348.0" font-size="12" font-weight="normal" font-style="italic">Advice</text></g>
+<g data-id="cs-fpl-aspect#t04"><text x="919.6" y="1370.0" font-size="12" font-weight="normal" font-style="italic">Point cuts</text></g>
+<g data-id="cs-fpl-aspect#t05"><text x="919.6" y="1392.0" font-size="12" font-weight="normal" font-style="italic">Weaving static and dynamic</text></g>
+<g data-id="cs-fpl-aspect#t06"><text x="919.6" y="1414.0" font-size="12" font-weight="normal" font-style="italic">Alternatives including annotations and IDEs</text></g>
+<g data-id="cs-fpl-types"><rect x="399.0" y="1588.0" width="207.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="406.0" y="1601.0" font-size="14" font-weight="normal">FPL-Types  Type Systems</text></g>
+<g data-id="cs-fpl-types#t01"><text x="919.6" y="1436.0" font-size="12" font-weight="normal" font-style="italic">A type as a set of values together with a set of operations Primitive types (e.g., numbers, Booleans) Compound types built from other types (e.g., records/structs, unions, arrays, lists, functions</text></g>
+<g data-id="cs-fpl-types#t02"><text x="919.6" y="1458.0" font-size="12" font-weight="normal" font-style="italic">Association of types to variables, arguments, results, and fields</text></g>
+<g data-id="cs-fpl-types#t03"><text x="919.6" y="1480.0" font-size="12" font-weight="normal" font-style="italic">Type safety as an aspect of program correctness</text></g>
+<g data-id="cs-fpl-types#t04"><text x="919.6" y="1502.0" font-size="12" font-weight="normal" font-style="italic">Type safety and errors caused by using values inconsistently given their intended types</text></g>
+<g data-id="cs-fpl-types#t05"><text x="919.6" y="1524.0" font-size="12" font-weight="normal" font-style="italic">Goals and limitations of static and dynamic typing: detecting and eliminating errors as early as possible.</text></g>
+<g data-id="cs-fpl-types#t06"><text x="919.6" y="1546.0" font-size="12" font-weight="normal" font-style="italic">Generic types (parametric polymorphism)</text></g>
+<g data-id="cs-fpl-types#t07"><text x="919.6" y="1568.0" font-size="12" font-weight="normal" font-style="italic">Type equivalence: structural vs name equivalence</text></g>
+<g data-id="cs-fpl-types#t08"><text x="919.6" y="1590.0" font-size="12" font-weight="normal" font-style="italic">Complementary benefits of static and dynamic typing</text></g>
+<g data-id="cs-fpl-types#t09"><text x="919.6" y="1612.0" font-size="12" font-weight="normal" font-style="italic">Compositional type constructors, such as product types (for aggregates), sum types (for unions), function types, quantified types, and recursive types</text></g>
+<g data-id="cs-fpl-types#t10"><text x="919.6" y="1634.0" font-size="12" font-weight="normal" font-style="italic">Type checking</text></g>
+<g data-id="cs-fpl-types#t11"><text x="919.6" y="1656.0" font-size="12" font-weight="normal" font-style="italic">Subtyping</text></g>
+<g data-id="cs-fpl-types#t12"><text x="919.6" y="1678.0" font-size="12" font-weight="normal" font-style="italic">Type safety as preservation plus progress</text></g>
+<g data-id="cs-fpl-types#t13"><text x="919.6" y="1700.0" font-size="12" font-weight="normal" font-style="italic">Type inference</text></g>
+<g data-id="cs-fpl-types#t14"><text x="919.6" y="1722.0" font-size="12" font-weight="normal" font-style="italic">Static overloading</text></g>
+<g data-id="cs-fpl-types#t15"><text x="919.6" y="1744.0" font-size="12" font-weight="normal" font-style="italic">Propositions as types (implication as a function, conjunction as a product, disjunction as a sum)</text></g>
+<g data-id="cs-fpl-types#t16"><text x="919.6" y="1766.0" font-size="12" font-weight="normal" font-style="italic">Dependent types (universal quantification as dependent function, existential quantification as dependent product).</text></g>
+<g data-id="cs-fpl-constructs"><rect x="399.0" y="1896.0" width="408.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="406.0" y="1909.0" font-size="14" font-weight="normal">FPL-Constructs  Advanced Programming Constructs</text></g>
+<g data-id="cs-fpl-constructs#t01"><text x="919.6" y="1788.0" font-size="12" font-weight="normal" font-style="italic">Encapsulation mechanisms</text></g>
+<g data-id="cs-fpl-constructs#t02"><text x="919.6" y="1810.0" font-size="12" font-weight="normal" font-style="italic">Delayed evaluation and infinite streams</text></g>
+<g data-id="cs-fpl-constructs#t03"><text x="919.6" y="1832.0" font-size="12" font-weight="normal" font-style="italic">Compare and contrast delayed evaluation vs eager evaluation</text></g>
+<g data-id="cs-fpl-constructs#t04"><text x="919.6" y="1854.0" font-size="12" font-weight="normal" font-style="italic">Unification vs assertion vs expression evaluation</text></g>
+<g data-id="cs-fpl-constructs#t05"><text x="919.6" y="1876.0" font-size="12" font-weight="normal" font-style="italic">Control abstractions: exception handling, continuations, monads.</text></g>
+<g data-id="cs-fpl-constructs#t06"><text x="919.6" y="1898.0" font-size="12" font-weight="normal" font-style="italic">Object-oriented abstractions: multiple inheritance, mixins, traits, multimethods</text></g>
+<g data-id="cs-fpl-constructs#t07"><text x="919.6" y="1920.0" font-size="12" font-weight="normal" font-style="italic">Metaprogramming: macros, generative programming, model-based development</text></g>
+<g data-id="cs-fpl-constructs#t08"><text x="919.6" y="1942.0" font-size="12" font-weight="normal" font-style="italic">String manipulation via pattern-matching (regular expressions)</text></g>
+<g data-id="cs-fpl-constructs#t09"><text x="919.6" y="1964.0" font-size="12" font-weight="normal" font-style="italic">Dynamic code evaluation (&quot;eval&quot;)</text></g>
+<g data-id="cs-fpl-constructs#t10"><text x="919.6" y="1986.0" font-size="12" font-weight="normal" font-style="italic">Language support for checking assertions, invariants, and pre/post-conditions</text></g>
+<g data-id="cs-fpl-constructs#t11"><text x="919.6" y="2008.0" font-size="12" font-weight="normal" font-style="italic">Domain specific languages, such as database languages, data science languages, embedded computing languages, synchronous languages, hardware interface languages</text></g>
+<g data-id="cs-fpl-constructs#t12"><text x="919.6" y="2030.0" font-size="12" font-weight="normal" font-style="italic">Massive parallel high performance computing models and languages</text></g>
+<g data-id="cs-fpl-pragmatics"><rect x="399.0" y="2105.0" width="308.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="406.0" y="2118.0" font-size="14" font-weight="normal">FPL-Pragmatics  Language Pragmatics</text></g>
+<g data-id="cs-fpl-pragmatics#t01"><text x="919.6" y="2052.0" font-size="12" font-weight="normal" font-style="italic">Effect of technology needs and software requirements on programming language development and evolution</text></g>
+<g data-id="cs-fpl-pragmatics#t02"><text x="919.6" y="2074.0" font-size="12" font-weight="normal" font-style="italic">Problem domains and programming paradigm</text></g>
+<g data-id="cs-fpl-pragmatics#t03"><text x="919.6" y="2096.0" font-size="12" font-weight="normal" font-style="italic">Criteria for good programming language design</text></g>
+<g data-id="cs-fpl-pragmatics#t04"><text x="919.6" y="2118.0" font-size="12" font-weight="normal" font-style="italic">Evaluation order, precedence, and associativity</text></g>
+<g data-id="cs-fpl-pragmatics#t05"><text x="919.6" y="2140.0" font-size="12" font-weight="normal" font-style="italic">Eager vs delayed evaluation</text></g>
+<g data-id="cs-fpl-pragmatics#t06"><text x="919.6" y="2162.0" font-size="12" font-weight="normal" font-style="italic">Defining control and iteration constructs</text></g>
+<g data-id="cs-fpl-pragmatics#t07"><text x="919.6" y="2184.0" font-size="12" font-weight="normal" font-style="italic">External calls and system libraries</text></g>
+<g data-id="cs-fpl-design"><rect x="399.0" y="2248.0" width="467.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="406.0" y="2261.0" font-size="14" font-weight="normal">FPL-Design  Design Principles of Programming Languages</text></g>
+<g data-id="cs-fpl-design#t01"><text x="919.6" y="2206.0" font-size="12" font-weight="normal" font-style="italic">Language design principles</text></g>
+<g data-id="cs-fpl-design#t02"><text x="919.6" y="2228.0" font-size="12" font-weight="normal" font-style="italic">Designing a language to fit a specific domain or problem</text></g>
+<g data-id="cs-fpl-design#t03"><text x="919.6" y="2250.0" font-size="12" font-weight="normal" font-style="italic">Interoperability between programming languages</text></g>
+<g data-id="cs-fpl-design#t04"><text x="919.6" y="2272.0" font-size="12" font-weight="normal" font-style="italic">Language portability</text></g>
+<g data-id="cs-fpl-design#t05"><text x="919.6" y="2294.0" font-size="12" font-weight="normal" font-style="italic">Formal description of a programming language</text></g>
+<g data-id="cs-fpl-design#t06"><text x="919.6" y="2316.0" font-size="12" font-weight="normal" font-style="italic">Green computing principles</text></g>
+<g data-id="cs-fpl-sep"><rect x="399.0" y="2369.0" width="383.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="406.0" y="2382.0" font-size="14" font-weight="normal">FPL-SEP  Society, Ethics, and the Profession</text></g>
+<g data-id="cs-fpl-sep#t01"><text x="919.6" y="2338.0" font-size="12" font-weight="normal" font-style="italic">Impact of English-centric programming languages</text></g>
+<g data-id="cs-fpl-sep#t02"><text x="919.6" y="2360.0" font-size="12" font-weight="normal" font-style="italic">Enhancing accessibility and inclusivity for people with disabilities Supporting assistive technologies</text></g>
+<g data-id="cs-fpl-sep#t03"><text x="919.6" y="2382.0" font-size="12" font-weight="normal" font-style="italic">Human factors related to programming languages and usability</text></g>
+<g data-id="cs-fpl-sep#t04"><text x="919.6" y="2404.0" font-size="12" font-weight="normal" font-style="italic">Etymology of terms such as class, master, and slave in programming languages</text></g>
+<g data-id="cs-fpl-sep#t05"><text x="919.6" y="2426.0" font-size="12" font-weight="normal" font-style="italic">Increasing accessibility by supporting multiple languages within applications (UTF)</text></g>
+</svg>

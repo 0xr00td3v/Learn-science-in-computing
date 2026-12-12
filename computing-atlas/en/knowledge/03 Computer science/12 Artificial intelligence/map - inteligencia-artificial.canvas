@@ -1,0 +1,228 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "1edf16bd34e195e7",
+   "type": "file",
+   "file": "knowledge/03 Computer science/12 Artificial intelligence/Artificial intelligence.md",
+   "x": 38,
+   "y": 435,
+   "width": 331,
+   "height": 50
+  },
+  {
+   "id": "e23883e0cc032297",
+   "type": "file",
+   "file": "knowledge/03 Computer science/12 Artificial intelligence/AI-Introduction - Fundamental Issues.md",
+   "x": 465,
+   "y": 72,
+   "width": 462,
+   "height": 50
+  },
+  {
+   "id": "1fa146c9dc2d2879",
+   "type": "file",
+   "file": "knowledge/03 Computer science/12 Artificial intelligence/AI-Search - Search.md",
+   "x": 465,
+   "y": 138,
+   "width": 235,
+   "height": 50
+  },
+  {
+   "id": "e58693be3d0d3543",
+   "type": "file",
+   "file": "knowledge/03 Computer science/12 Artificial intelligence/AI-KRR - Fundamental Knowledge Representation and Reasoning.md",
+   "x": 465,
+   "y": 204,
+   "width": 751,
+   "height": 50
+  },
+  {
+   "id": "ee189aea608116d2",
+   "type": "file",
+   "file": "knowledge/03 Computer science/12 Artificial intelligence/AI-LRR - Logical Representation and Reasoning.md",
+   "x": 465,
+   "y": 270,
+   "width": 575,
+   "height": 50
+  },
+  {
+   "id": "96eaacc5af728f5a",
+   "type": "file",
+   "file": "knowledge/03 Computer science/12 Artificial intelligence/AI-Probability - Probabilistic Representation and Reasoning.md",
+   "x": 465,
+   "y": 336,
+   "width": 751,
+   "height": 50
+  },
+  {
+   "id": "3bf0995877c73db8",
+   "type": "file",
+   "file": "knowledge/03 Computer science/12 Artificial intelligence/AI-ML - Machine Learning.md",
+   "x": 465,
+   "y": 402,
+   "width": 310,
+   "height": 50
+  },
+  {
+   "id": "f956d241620d299a",
+   "type": "file",
+   "file": "knowledge/03 Computer science/12 Artificial intelligence/AI-Planning - Planning.md",
+   "x": 465,
+   "y": 468,
+   "width": 285,
+   "height": 50
+  },
+  {
+   "id": "892779b78f8788e3",
+   "type": "file",
+   "file": "knowledge/03 Computer science/12 Artificial intelligence/AI-Agents - Agents and Cognitive Systems.md",
+   "x": 465,
+   "y": 534,
+   "width": 512,
+   "height": 50
+  },
+  {
+   "id": "a976a8c95a61e63f",
+   "type": "file",
+   "file": "knowledge/03 Computer science/12 Artificial intelligence/AI-NLP - Natural Language Processing.md",
+   "x": 465,
+   "y": 600,
+   "width": 462,
+   "height": 50
+  },
+  {
+   "id": "95147c078ceddda4",
+   "type": "file",
+   "file": "knowledge/03 Computer science/12 Artificial intelligence/AI-Robotics - Robotics.md",
+   "x": 465,
+   "y": 666,
+   "width": 285,
+   "height": 50
+  },
+  {
+   "id": "684d403c9b745f6b",
+   "type": "file",
+   "file": "knowledge/03 Computer science/12 Artificial intelligence/AI-Vision - Perception and Computer Vision.md",
+   "x": 465,
+   "y": 732,
+   "width": 537,
+   "height": 50
+  },
+  {
+   "id": "960c713332315a9c",
+   "type": "file",
+   "file": "knowledge/03 Computer science/12 Artificial intelligence/AI-SEP - Applications and Societal Impact.md",
+   "x": 465,
+   "y": 798,
+   "width": 525,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "ccc5a97f93a534dd",
+   "fromNode": "1edf16bd34e195e7",
+   "fromSide": "right",
+   "toNode": "e23883e0cc032297",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "ce027ff02741b873",
+   "fromNode": "1edf16bd34e195e7",
+   "fromSide": "right",
+   "toNode": "1fa146c9dc2d2879",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "b43b3c8e8e0a0ae0",
+   "fromNode": "1edf16bd34e195e7",
+   "fromSide": "right",
+   "toNode": "e58693be3d0d3543",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6539a806d5799438",
+   "fromNode": "1edf16bd34e195e7",
+   "fromSide": "right",
+   "toNode": "ee189aea608116d2",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "8191e3a31606ca09",
+   "fromNode": "1edf16bd34e195e7",
+   "fromSide": "right",
+   "toNode": "96eaacc5af728f5a",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "080cbe4ce294b2fd",
+   "fromNode": "1edf16bd34e195e7",
+   "fromSide": "right",
+   "toNode": "3bf0995877c73db8",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "caa0927e58f4de2e",
+   "fromNode": "1edf16bd34e195e7",
+   "fromSide": "right",
+   "toNode": "f956d241620d299a",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "ed522232d82010cd",
+   "fromNode": "1edf16bd34e195e7",
+   "fromSide": "right",
+   "toNode": "892779b78f8788e3",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "bdfae61c1cdaf8d4",
+   "fromNode": "1edf16bd34e195e7",
+   "fromSide": "right",
+   "toNode": "a976a8c95a61e63f",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "746dd2e36e3175c5",
+   "fromNode": "1edf16bd34e195e7",
+   "fromSide": "right",
+   "toNode": "95147c078ceddda4",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "a41e80c9999c7ccc",
+   "fromNode": "1edf16bd34e195e7",
+   "fromSide": "right",
+   "toNode": "684d403c9b745f6b",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7668dd1f7efdc047",
+   "fromNode": "1edf16bd34e195e7",
+   "fromSide": "right",
+   "toNode": "960c713332315a9c",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

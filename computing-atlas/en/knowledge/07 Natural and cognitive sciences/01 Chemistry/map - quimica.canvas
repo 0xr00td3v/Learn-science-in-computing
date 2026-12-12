@@ -1,0 +1,23 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "80fcecd1b419840f",
+   "type": "file",
+   "file": "knowledge/07 Natural and cognitive sciences/01 Chemistry/Chemistry.md",
+   "x": 38,
+   "y": 72,
+   "width": 160,
+   "height": 50
+  }
+ ],
+ "edges": []
+}

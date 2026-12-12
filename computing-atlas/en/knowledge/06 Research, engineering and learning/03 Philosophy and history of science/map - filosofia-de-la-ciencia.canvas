@@ -1,0 +1,23 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "9b2d9a2449baca13",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/03 Philosophy and history of science/Philosophy and history of science.md",
+   "x": 38,
+   "y": 72,
+   "width": 466,
+   "height": 50
+  }
+ ],
+ "edges": []
+}

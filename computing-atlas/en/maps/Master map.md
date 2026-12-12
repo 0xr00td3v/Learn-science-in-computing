@@ -1,0 +1,381 @@
+---
+id: mapa-maestro-indice
+tipo: indice
+generado: true
+---
+
+# Master map
+
+*Generated index (generado-por-motor/roadmap.py). It mirrors the folder structure: if you add or move nodes, run the engine again.*
+
+![[Master map.svg]]
+
+With all topics: [[Complete master map.svg]] · Prerequisites between areas: [[Prerequisites.svg]]
+
+
+## What you can start
+
+> [!tip] Want to learn in order? Use the [[Paths]]. This base is for reference.
+
+*Layers computed only from 'requires' prerequisites (what you need to start). 'Recommends' and 'completes' never block a start. Dashed border = skeleton coverage.*
+
+**Layer 0:** [[Elementary mathematics]] · [[Logic and proof]] · [[Discrete mathematics]] · [[Digital design]] · [[Programming fundamentals]] · [[Systems fundamentals]] · [[Networking and communication]] · [[Data management]] · [[Human-computer interaction]] · [[Security]] · [[Requirements]] · [[Software architecture and design]] · [[Management, processes and models]] · [[Software engineering economics]] · [[Professional practice]] · [[Systems engineering]] *(skeleton)* · [[History of computing]] · [[Ethics, society and law]] · [[Scientific method and empirical research]] · [[Engineering as a discipline]] · [[Philosophy and history of science]] *(skeleton)* · [[Learning how to learn]] · [[Reading, writing and keeping records]] · [[Chemistry]] *(skeleton)* · [[Biology]] *(skeleton)* · [[Cognitive science]] *(skeleton)*
+
+**Layer 1:** [[Linear algebra]] · [[Calculus and analysis]] · [[Physics for computing]] · [[Probability and statistics]] · [[Theory of computation]] · [[Algorithms and data structures]] · [[Computer architecture]] · [[Software construction]] · [[Programming paradigms and languages]] · [[Specialized platforms]]
+
+**Layer 2:** [[Quantum computing]] *(skeleton)* · [[Graphics and interactive techniques]] · [[Robotics]] *(skeleton)* · [[Numerical analysis]] · [[Control and automation]] *(skeleton)* · [[Signals and systems]] · [[Circuits and electronics]] · [[Data science]] *(skeleton)* · [[Telecommunications and information theory]] *(skeleton)* · [[Bioinformatics and computational biology]] *(skeleton)* · [[Artificial intelligence]] · [[Embedded and real-time systems]] · [[Operating systems]] · [[Operations, maintenance and configuration]] · [[Testing and quality]] · [[Software security]] · [[Compilers and language implementation]]
+
+**Layer 3:** [[Scientific computing]] *(skeleton)* · [[Parallel and distributed computing]]
+
+- [[Formal foundations|Formal foundations]]
+  - [[Elementary mathematics|Elementary mathematics]]
+    - [[MEL-01 - Numbers and operations|MEL-01  Numbers and operations]] — 34 topics
+    - [[MEL-02 - Algebraic language and linear equations|MEL-02  Algebraic language and linear equations]] — 22 topics
+    - [[MEL-03 - Graphs and systems of linear equations|MEL-03  Graphs and systems of linear equations]] — 13 topics
+    - [[MEL-04 - Polynomials, factoring and rational expressions|MEL-04  Polynomials, factoring and rational expressions]] — 22 topics
+    - [[MEL-05 - Roots and quadratic equations|MEL-05  Roots and quadratic equations]] — 13 topics
+    - [[MEL-06 - Functions|MEL-06  Functions]] — 20 topics
+    - [[MEL-07 - Exponential and logarithmic functions|MEL-07  Exponential and logarithmic functions]] — 8 topics
+    - [[MEL-08 - Trigonometry|MEL-08  Trigonometry]] — 21 topics
+    - [[MEL-09 - Geometry and analytic geometry|MEL-09  Geometry and analytic geometry]] — 12 topics
+    - [[MEL-10 - Sequences, counting and elementary probability|MEL-10  Sequences, counting and elementary probability]] — 7 topics
+  - [[Logic and proof|Logic and proof]]
+    - [[SWE 17.1 - Basic Logic|SWE 17.1  Basic Logic]] — 2 topics
+    - [[SWE 17.2 - Proof Techniques|SWE 17.2  Proof Techniques]] — 4 topics
+  - [[Discrete mathematics|Discrete mathematics]]
+    - [[MSF-Discrete - Discrete Mathematics|MSF-Discrete  Discrete Mathematics]] — 8 topics
+    - [[SWE 17.3 - Set, Relation, Function|SWE 17.3  Set, Relation, Function]] — 3 topics
+    - [[SWE 17.4 - Graph and Tree|SWE 17.4  Graph and Tree]] — 2 topics
+    - [[SWE 17.7 - Number Theory|SWE 17.7  Number Theory]] — 4 topics
+    - [[SWE 17.8 - Basics of Counting|SWE 17.8  Basics of Counting]]
+    - [[SWE 17.11 - Algebraic Structures|SWE 17.11  Algebraic Structures]] — 2 topics
+  - [[Linear algebra|Linear algebra]]
+    - [[MSF-Linear - Linear Algebra|MSF-Linear  Linear Algebra]] — 8 topics
+  - [[Calculus and analysis|Calculus and analysis]]
+    - [[SWE 17.12 - Engineering Calculus|SWE 17.12  Engineering Calculus]]
+    - [[CAL-02 - Multivariable calculus and optimisation|CAL-02  Multivariable calculus and optimisation]] — 4 topics
+    - [[CAL-03 - Differential equations|CAL-03  Differential equations]] — 4 topics
+  - [[Probability and statistics|Probability and statistics]]
+    - [[MSF-Probability - Probability|MSF-Probability  Probability]] — 6 topics
+    - [[MSF-Statistics - Statistics|MSF-Statistics  Statistics]] — 6 topics
+    - [[SWE 17.9 - Discrete Probability|SWE 17.9  Discrete Probability]]
+    - [[SWE 18.5 - Statistical Analysis|SWE 18.5  Statistical Analysis]] — 2 topics
+  - [[Numerical analysis|Numerical analysis]]
+    - [[SWE 17.10 - Numerical Precision, Accuracy, and Error|SWE 17.10  Numerical Precision, Accuracy, and Error]]
+    - [[NUM-02 - Fundamental numerical methods|NUM-02  Fundamental numerical methods]] — 5 topics
+- [[Physics and electronic engineering for computing|Physics and electronic engineering for computing]]
+  - [[Physics for computing|Physics for computing]]
+    - [[FIS-01 - Electricity and magnetism|FIS-01  Electricity and magnetism]] — 4 topics
+    - [[FIS-02 - Waves and signal propagation|FIS-02  Waves and signal propagation]] — 3 topics
+    - [[FIS-03 - Semiconductor physics|FIS-03  Semiconductor physics]] — 4 topics
+    - [[FIS-04 - Thermodynamics and physical limits of computation|FIS-04  Thermodynamics and physical limits of computation]] — 3 topics
+  - [[Circuits and electronics|Circuits and electronics]]
+    - [[CE-CAE1 - History and Overview|CE-CAE1  History and Overview]]
+    - [[CE-CAE2 - Relevant tools, standards, andor engineering constraints|CE-CAE2  Relevant tools, standards, and/or engineering constraints]]
+    - [[CE-CAE3 - Electrical quantities and basic elements|CE-CAE3  Electrical quantities and basic elements]]
+    - [[ELE-04 - Circuit analysis|ELE-04  Circuit analysis]] — 4 topics
+    - [[ELE-05 - Semiconductor devices and analog circuits|ELE-05  Semiconductor devices and analog circuits]] — 4 topics
+  - [[Digital design|Digital design]]
+    - [[AR-Logic - Digital Logic and Digital Systems|AR-Logic  Digital Logic and Digital Systems]] — 5 topics
+    - [[DIG-02 - Sequential logic and state machines|DIG-02  Sequential logic and state machines]] — 4 topics
+    - [[DIG-03 - Hardware description languages and FPGAs|DIG-03  Hardware description languages and FPGAs]] — 3 topics
+  - [[Signals and systems|Signals and systems]]
+    - [[SEN-01 - Signals and linear systems|SEN-01  Signals and linear systems]] — 3 topics
+    - [[SEN-02 - Sampling and quantization|SEN-02  Sampling and quantization]] — 3 topics
+    - [[SEN-03 - Frequency analysis and filtering|SEN-03  Frequency analysis and filtering]] — 4 topics
+  - [[Embedded and real-time systems|Embedded and real-time systems]]
+    - [[SPD-Embedded - Embedded Platforms|SPD-Embedded  Embedded Platforms]] — 11 topics
+    - [[SPD-Robot - Robot Platforms|SPD-Robot  Robot Platforms]] — 8 topics
+    - [[EMB-01 - Microcontrollers and peripherals|EMB-01  Microcontrollers and peripherals]] — 4 topics
+    - [[EMB-02 - Real-time operating systems|EMB-02  Real-time operating systems]] — 3 topics
+  - [[Telecommunications and information theory|Telecommunications and information theory]]
+  - [[Control and automation|Control and automation]]
+  - [[Robotics|Robotics]]
+- [[Computer science|Computer science]]
+  - [[Programming fundamentals|Programming fundamentals]]
+    - [[SDF-Fundamentals - Fundamental Programming Concepts and Practices|SDF-Fundamentals  Fundamental Programming Concepts and Practices]] — 12 topics
+    - [[SDF-Algorithms - Algorithms|SDF-Algorithms  Algorithms]] — 3 topics
+    - [[SDF-Practices - Software Development Practices|SDF-Practices  Software Development Practices]] — 4 topics
+    - [[SDF-SEP - Society, Ethics, and the Profession|SDF-SEP  Society, Ethics, and the Profession]] — 4 topics
+  - [[Algorithms and data structures|Algorithms and data structures]]
+    - [[AL-Foundational - Foundational Data Structures and Algorithms|AL-Foundational  Foundational Data Structures and Algorithms]] — 22 topics
+    - [[AL-Strategies - Algorithmic Strategies|AL-Strategies  Algorithmic Strategies]] — 5 topics
+    - [[AL-SEP - Society, Ethics, and the Profession|AL-SEP  Society, Ethics, and the Profession]] — 8 topics
+  - [[Theory of computation|Theory of computation]]
+    - [[AL-Complexity - Complexity|AL-Complexity  Complexity]] — 9 topics
+    - [[AL-Models - Computational Models and Formal Languages|AL-Models  Computational Models and Formal Languages]] — 14 topics
+  - [[Programming paradigms and languages|Programming paradigms and languages]]
+    - [[FPL-OOP - Object-Oriented Programming|FPL-OOP  Object-Oriented Programming]] — 12 topics
+    - [[FPL-Functional - Functional Programming|FPL-Functional  Functional Programming]] — 10 topics
+    - [[FPL-Logic - Logic Programming|FPL-Logic  Logic Programming]] — 14 topics
+    - [[FPL-Scripting - Shell Scripting|FPL-Scripting  Shell Scripting]] — 9 topics
+    - [[FPL-Parallel - Parallel and Distributed Computing|FPL-Parallel  Parallel and Distributed Computing]] — 13 topics
+    - [[FPL-Aspect - Aspect-Oriented Programming|FPL-Aspect  Aspect-Oriented Programming]] — 6 topics
+    - [[FPL-Types - Type Systems|FPL-Types  Type Systems]] — 16 topics
+    - [[FPL-Constructs - Advanced Programming Constructs|FPL-Constructs  Advanced Programming Constructs]] — 12 topics
+    - [[FPL-Pragmatics - Language Pragmatics|FPL-Pragmatics  Language Pragmatics]] — 7 topics
+    - [[FPL-Design - Design Principles of Programming Languages|FPL-Design  Design Principles of Programming Languages]] — 6 topics
+    - [[FPL-SEP - Society, Ethics, and the Profession|FPL-SEP  Society, Ethics, and the Profession]] — 5 topics
+  - [[Compilers and language implementation|Compilers and language implementation]]
+    - [[FPL-Translation - Language Translation and Execution|FPL-Translation  Language Translation and Execution]] — 10 topics
+    - [[FPL-Abstraction - Program Abstraction and Representation|FPL-Abstraction  Program Abstraction and Representation]] — 17 topics
+    - [[FPL-Syntax - Syntax Analysis|FPL-Syntax  Syntax Analysis]] — 8 topics
+    - [[FPL-Semantics - Compiler Semantic Analysis|FPL-Semantics  Compiler Semantic Analysis]] — 8 topics
+    - [[FPL-Analysis - Program Analysis and Analyzers|FPL-Analysis  Program Analysis and Analyzers]] — 9 topics
+    - [[FPL-Code - Code Generation|FPL-Code  Code Generation]] — 10 topics
+    - [[FPL-Systems - Systems Execution and Memory Model|FPL-Systems  Systems Execution and Memory Model]] — 7 topics
+    - [[FPL-Formalism - Formal Semantics|FPL-Formalism  Formal Semantics]] — 7 topics
+    - [[FPL-Methodologies - Formal Development Methodologies|FPL-Methodologies  Formal Development Methodologies]]
+  - [[Computer architecture|Computer architecture]]
+    - [[AR-Representation - Machine-Level Data Representation|AR-Representation  Machine-Level Data Representation]] — 6 topics
+    - [[AR-Assembly - Assembly Level Machine Organization|AR-Assembly  Assembly Level Machine Organization]] — 8 topics
+    - [[AR-Memory - Memory Hierarchy|AR-Memory  Memory Hierarchy]] — 10 topics
+    - [[AR-IO - Interfacing and Communication|AR-IO  Interfacing and Communication]] — 5 topics
+    - [[AR-Organization - Functional Organization|AR-Organization  Functional Organization]] — 4 topics
+    - [[AR-Heterogeneity - Heterogeneous Architectures|AR-Heterogeneity  Heterogeneous Architectures]] — 5 topics
+    - [[AR-Security - Secure Processor Architectures|AR-Security  Secure Processor Architectures]] — 6 topics
+    - [[AR-Quantum - Quantum Architectures|AR-Quantum  Quantum Architectures]] — 8 topics
+    - [[AR-SEP - Sustainability Issues|AR-SEP  Sustainability Issues]] — 1 topics
+  - [[Systems fundamentals|Systems fundamentals]]
+    - [[SF-Overview - Overview of Computer Systems|SF-Overview  Overview of Computer Systems]] — 6 topics
+    - [[SF-Foundations - Basic Concepts|SF-Foundations  Basic Concepts]] — 10 topics
+    - [[SF-Resource - Resource Management|SF-Resource  Resource Management]] — 3 topics
+    - [[SF-Performance - System Performance|SF-Performance  System Performance]] — 8 topics
+    - [[SF-Evaluation - Performance Evaluation|SF-Evaluation  Performance Evaluation]] — 10 topics
+    - [[SF-Reliability - System Reliability|SF-Reliability  System Reliability]] — 4 topics
+    - [[SF-Security - System Security|SF-Security  System Security]] — 3 topics
+    - [[SF-Design - System Design|SF-Design  System Design]] — 2 topics
+    - [[SF-SEP - Society, Ethics, and the Profession|SF-SEP  Society, Ethics, and the Profession]] — 3 topics
+  - [[Operating systems|Operating systems]]
+    - [[OS-Purpose - Role and Purpose of Operating Systems|OS-Purpose  Role and Purpose of Operating Systems]] — 7 topics
+    - [[OS-Principles - Principles of Operating System|OS-Principles  Principles of Operating System]] — 9 topics
+    - [[OS-Concurrency - Concurrency|OS-Concurrency  Concurrency]] — 11 topics
+    - [[OS-Protection - Protection and Safety|OS-Protection  Protection and Safety]] — 7 topics
+    - [[OS-Scheduling - Scheduling|OS-Scheduling  Scheduling]] — 7 topics
+    - [[OS-Process - Process Model|OS-Process  Process Model]] — 5 topics
+    - [[OS-Memory - Memory Management|OS-Memory  Memory Management]] — 8 topics
+    - [[OS-Devices - Device management|OS-Devices  Device management]] — 6 topics
+    - [[OS-Files - File Systems API and Implementation|OS-Files  File Systems API and Implementation]] — 9 topics
+    - [[OS-Virtualization - Virtualization|OS-Virtualization  Virtualization]] — 10 topics
+    - [[OS-Faults - Fault tolerance|OS-Faults  Fault tolerance]] — 9 topics
+    - [[OS-SEP - Society, Ethics, and the Profession|OS-SEP  Society, Ethics, and the Profession]] — 2 topics
+  - [[Networking and communication|Networking and communication]]
+    - [[NC-Fundamentals - Fundamentals|NC-Fundamentals  Fundamentals]] — 7 topics
+    - [[NC-Applications - Networked Applications|NC-Applications  Networked Applications]] — 5 topics
+    - [[NC-Reliability - Reliability Support|NC-Reliability  Reliability Support]] — 6 topics
+    - [[NC-Routing - Routing and Forwarding|NC-Routing  Routing and Forwarding]] — 3 topics
+    - [[NC-SingleHop - Single Hop Communication|NC-SingleHop  Single Hop Communication]] — 6 topics
+    - [[NC-Security - Network Security|NC-Security  Network Security]] — 3 topics
+    - [[NC-Mobility - Mobility|NC-Mobility  Mobility]] — 4 topics
+    - [[NC-Emerging - Emerging Topics|NC-Emerging  Emerging Topics]] — 4 topics
+  - [[Parallel and distributed computing|Parallel and distributed computing]]
+    - [[PDC-Programs - Programs|PDC-Programs  Programs]] — 5 topics
+    - [[PDC-Communication - Communication|PDC-Communication  Communication]] — 5 topics
+    - [[PDC-Coordination - Coordination|PDC-Coordination  Coordination]] — 4 topics
+    - [[PDC-Evaluation - Evaluation|PDC-Evaluation  Evaluation]] — 6 topics
+    - [[PDC-Algorithms - Algorithms|PDC-Algorithms  Algorithms]] — 3 topics
+  - [[Data management|Data management]]
+    - [[DM-Data - The Role of Data and the Data Life Cycle|DM-Data  The Role of Data and the Data Life Cycle]] — 1 topics
+    - [[DM-Core - Core Database System Concepts|DM-Core  Core Database System Concepts]] — 12 topics
+    - [[DM-Modeling - Data Modeling|DM-Modeling  Data Modeling]] — 8 topics
+    - [[DM-Relational - Relational Databases|DM-Relational  Relational Databases]] — 8 topics
+    - [[DM-Querying - Query Construction|DM-Querying  Query Construction]] — 8 topics
+    - [[DM-Processing - Query Processing|DM-Processing  Query Processing]] — 8 topics
+    - [[DM-Internals - DBMS Internals|DM-Internals  DBMS Internals]] — 6 topics
+    - [[DM-NoSQL - NoSQL Systems|DM-NoSQL  NoSQL Systems]] — 8 topics
+    - [[DM-Security - Data Security and Privacy|DM-Security  Data Security and Privacy]] — 10 topics
+    - [[DM-Analytics - Data Analytics|DM-Analytics  Data Analytics]] — 8 topics
+    - [[DM-Distributed - Distributed DatabasesCloud Computing|DM-Distributed  Distributed Databases/Cloud Computing]] — 2 topics
+    - [[DM-Unstructured - Semi-structured and Unstructured Databases|DM-Unstructured  Semi-structured and Unstructured Databases]] — 2 topics
+    - [[DM-SEP - Society, Ethics, and the Profession|DM-SEP  Society, Ethics, and the Profession]] — 8 topics
+  - [[Artificial intelligence|Artificial intelligence]]
+    - [[AI-Introduction - Fundamental Issues|AI-Introduction  Fundamental Issues]] — 11 topics
+    - [[AI-Search - Search|AI-Search  Search]] — 17 topics
+    - [[AI-KRR - Fundamental Knowledge Representation and Reasoning|AI-KRR  Fundamental Knowledge Representation and Reasoning]] — 8 topics
+    - [[AI-LRR - Logical Representation and Reasoning|AI-LRR  Logical Representation and Reasoning]] — 12 topics
+    - [[AI-Probability - Probabilistic Representation and Reasoning|AI-Probability  Probabilistic Representation and Reasoning]] — 3 topics
+    - [[AI-ML - Machine Learning|AI-ML  Machine Learning]] — 35 topics
+    - [[AI-Planning - Planning|AI-Planning  Planning]] — 10 topics
+    - [[AI-Agents - Agents and Cognitive Systems|AI-Agents  Agents and Cognitive Systems]] — 8 topics
+    - [[AI-NLP - Natural Language Processing|AI-NLP  Natural Language Processing]] — 12 topics
+    - [[AI-Robotics - Robotics|AI-Robotics  Robotics]] — 15 topics
+    - [[AI-Vision - Perception and Computer Vision|AI-Vision  Perception and Computer Vision]] — 6 topics
+    - [[AI-SEP - Applications and Societal Impact|AI-SEP  Applications and Societal Impact]] — 6 topics
+  - [[Graphics and interactive techniques|Graphics and interactive techniques]]
+    - [[GIT-Fundamentals - Fundamental Concepts|GIT-Fundamentals  Fundamental Concepts]] — 11 topics
+    - [[GIT-Visualization - Visualization|GIT-Visualization  Visualization]] — 7 topics
+    - [[GIT-Rendering - Applied Rendering and Techniques|GIT-Rendering  Applied Rendering and Techniques]] — 4 topics
+    - [[GIT-Modeling - Geometric Modeling|GIT-Modeling  Geometric Modeling]] — 6 topics
+    - [[GIT-Shading - Shading and Advanced Rendering|GIT-Shading  Shading and Advanced Rendering]] — 13 topics
+    - [[GIT-Animation - Computer Animation|GIT-Animation  Computer Animation]] — 6 topics
+    - [[GIT-Simulation - Simulation|GIT-Simulation  Simulation]] — 6 topics
+    - [[GIT-Immersion - Immersion|GIT-Immersion  Immersion]] — 11 topics
+    - [[GIT-Interaction - Interaction|GIT-Interaction  Interaction]] — 8 topics
+    - [[GIT-Image - Image Processing|GIT-Image  Image Processing]] — 6 topics
+    - [[GIT-Physical - TangiblePhysical Computing|GIT-Physical  Tangible/Physical Computing]] — 3 topics
+    - [[GIT-SEP - Society, Ethics, and the Profession|GIT-SEP  Society, Ethics, and the Profession]] — 4 topics
+  - [[Human-computer interaction|Human-computer interaction]]
+    - [[HCI-User - Understanding the User Individual goals and interactions with others|HCI-User  Understanding the User: Individual goals and interactions with others]] — 6 topics
+    - [[HCI-Accountability - Accountability and Responsibility in Design|HCI-Accountability  Accountability and Responsibility in Design]] — 5 topics
+    - [[HCI-Accessibility - Accessibility and Inclusive Design|HCI-Accessibility  Accessibility and Inclusive Design]] — 13 topics
+    - [[HCI-Evaluation - Evaluating the Design|HCI-Evaluation  Evaluating the Design]] — 6 topics
+    - [[HCI-Design - System Design �|HCI-Design  System Design �]] — 12 topics
+    - [[HCI-SEP - Society, Ethics, and the Profession|HCI-SEP  Society, Ethics, and the Profession]] — 8 topics
+  - [[Security|Security]]
+    - [[SEC-Foundations - Foundational Security|SEC-Foundations  Foundational Security]] — 16 topics
+    - [[SEC-Coding - Secure Coding|SEC-Coding  Secure Coding]] — 17 topics
+    - [[SEC-Crypto - Cryptography|SEC-Crypto  Cryptography]] — 15 topics
+    - [[SEC-Engineering - Security Analysis, Design, and Engineering|SEC-Engineering  Security Analysis, Design, and Engineering]] — 11 topics
+    - [[SEC-Forensics - Digital Forensics|SEC-Forensics  Digital Forensics]] — 7 topics
+    - [[SEC-Governance - Security Governance|SEC-Governance  Security Governance]] — 6 topics
+    - [[SEC-SEP - Society, Ethics, and the Profession|SEC-SEP  Society, Ethics, and the Profession]] — 8 topics
+  - [[Specialized platforms|Specialized platforms]]
+    - [[SPD-Common - Common AspectsShared Concerns|SPD-Common  Common Aspects/Shared Concerns]] — 5 topics
+    - [[SPD-Web - Web Platforms|SPD-Web  Web Platforms]] — 10 topics
+    - [[SPD-Mobile - Mobile Platforms|SPD-Mobile  Mobile Platforms]] — 8 topics
+    - [[SPD-Game - Game Platforms|SPD-Game  Game Platforms]] — 5 topics
+    - [[SPD-Interactive - Interactive Computing Platforms|SPD-Interactive  Interactive Computing Platforms]] — 3 topics
+  - [[Scientific computing|Scientific computing]]
+  - [[Quantum computing|Quantum computing]]
+  - [[Data science|Data science]]
+  - [[Bioinformatics and computational biology|Bioinformatics and computational biology]]
+- [[Software engineering|Software engineering]]
+  - [[Requirements|Requirements]]
+    - [[SWE 1.1 - Software Requirements Fundamentals|SWE 1.1  Software Requirements Fundamentals]] — 11 topics
+    - [[SWE 1.2 - Requirements Elicitation|SWE 1.2  Requirements Elicitation]] — 2 topics
+    - [[SWE 1.3 - Requirements Analysis|SWE 1.3  Requirements Analysis]] — 4 topics
+    - [[SWE 1.4 - Requirements Specification|SWE 1.4  Requirements Specification]] — 6 topics
+    - [[SWE 1.5 - Requirements Validation|SWE 1.5  Requirements Validation]] — 3 topics
+    - [[SWE 1.6 - Requirements Management Activities|SWE 1.6  Requirements Management Activities]] — 3 topics
+    - [[SWE 1.7 - Practical Considerations|SWE 1.7  Practical Considerations]] — 6 topics
+    - [[SWE 1.8 - Software Requirements Tools|SWE 1.8  Software Requirements Tools]] — 3 topics
+  - [[Software architecture and design|Software architecture and design]]
+    - [[SWE 2.1 - Software Architecture Fundamentals|SWE 2.1  Software Architecture Fundamentals]] — 3 topics
+    - [[SWE 2.2 - Software Architecture Description|SWE 2.2  Software Architecture Description]] — 4 topics
+    - [[SWE 2.3 - Software Architecture Process|SWE 2.3  Software Architecture Process]] — 4 topics
+    - [[SWE 2.4 - Software Architecture Evaluation|SWE 2.4  Software Architecture Evaluation]] — 4 topics
+    - [[SWE 3.1 - Software Design Fundamentals|SWE 3.1  Software Design Fundamentals]] — 4 topics
+    - [[SWE 3.2 - Software Design Processes|SWE 3.2  Software Design Processes]] — 2 topics
+    - [[SWE 3.3 - Software Design Qualities|SWE 3.3  Software Design Qualities]] — 8 topics
+    - [[SWE 3.4 - Recording Software Designs|SWE 3.4  Recording Software Designs]] — 6 topics
+    - [[SWE 3.5 - Software Design Strategies and Methods|SWE 3.5  Software Design Strategies and Methods]] — 10 topics
+    - [[SWE 3.6 - Software Design Quality Analysis and Evaluation|SWE 3.6  Software Design Quality Analysis and Evaluation]] — 5 topics
+  - [[Software construction|Software construction]]
+    - [[SWE 4.1 - Software Construction Fundamentals|SWE 4.1  Software Construction Fundamentals]] — 5 topics
+    - [[SWE 4.2 - Managing Construction|SWE 4.2  Managing Construction]] — 4 topics
+    - [[SWE 4.3 - Practical Considerations|SWE 4.3  Practical Considerations]] — 8 topics
+    - [[SWE 4.4 - Construction Technologies|SWE 4.4  Construction Technologies]] — 17 topics
+    - [[SWE 4.5 - Software Construction Tools|SWE 4.5  Software Construction Tools]] — 4 topics
+  - [[Testing and quality|Testing and quality]]
+    - [[SWE 5.1 - Software Testing Fundamentals|SWE 5.1  Software Testing Fundamentals]] — 1 topics
+    - [[SWE 5.2 - Test Levels|SWE 5.2  Test Levels]] — 1 topics
+    - [[SWE 5.3 - Test Techniques|SWE 5.3  Test Techniques]] — 6 topics
+    - [[SWE 5.4 - Test-Related Measures|SWE 5.4  Test-Related Measures]]
+    - [[SWE 5.5 - Test Process|SWE 5.5  Test Process]] — 1 topics
+    - [[SWE 5.6 - Software Testing in the Development Processes and the Application Domains|SWE 5.6  Software Testing in the Development Processes and the Application Domains]] — 2 topics
+    - [[SWE 5.7 - Testing of and Testing Through Emerging Technologies|SWE 5.7  Testing of and Testing Through Emerging Technologies]] — 2 topics
+    - [[SWE 5.8 - Software Testing Tools|SWE 5.8  Software Testing Tools]] — 2 topics
+    - [[SWE 12.1 - Software Quality Fundamentals|SWE 12.1  Software Quality Fundamentals]] — 4 topics
+    - [[SWE 12.2 - Software Quality Management Process|SWE 12.2  Software Quality Management Process]] — 4 topics
+    - [[SWE 12.3 - Software Quality Assurance Process|SWE 12.3  Software Quality Assurance Process]] — 3 topics
+    - [[SWE 12.4 - Software Quality Tools|SWE 12.4  Software Quality Tools]]
+  - [[Operations, maintenance and configuration|Operations, maintenance and configuration]]
+    - [[SWE 6.1 - Software Engineering Operations Fundamentals|SWE 6.1  Software Engineering Operations Fundamentals]] — 6 topics
+    - [[SWE 6.2 - Software Engineering Operations Planning|SWE 6.2  Software Engineering Operations Planning]] — 6 topics
+    - [[SWE 6.3 - Software Engineering Operations Delivery|SWE 6.3  Software Engineering Operations Delivery]] — 5 topics
+    - [[SWE 6.4 - Software Engineering Operations Control|SWE 6.4  Software Engineering Operations Control]] — 4 topics
+    - [[SWE 6.5 - Practical Considerations|SWE 6.5  Practical Considerations]] — 4 topics
+    - [[SWE 6.6 - Software Engineering Operations Tools|SWE 6.6  Software Engineering Operations Tools]] — 4 topics
+    - [[SWE 7.1 - Software Maintenance Fundamentals|SWE 7.1  Software Maintenance Fundamentals]] — 6 topics
+    - [[SWE 7.2 - Key Issues in Software Maintenance|SWE 7.2  Key Issues in Software Maintenance]] — 3 topics
+    - [[SWE 7.3 - Software Maintenance Processes|SWE 7.3  Software Maintenance Processes]] — 1 topics
+    - [[SWE 7.4 - Software Maintenance Techniques|SWE 7.4  Software Maintenance Techniques]] — 5 topics
+    - [[SWE 7.5 - Software Maintenance Tools|SWE 7.5  Software Maintenance Tools]]
+    - [[SWE 8.1 - Management of the SCM Process|SWE 8.1  Management of the SCM Process]] — 4 topics
+    - [[SWE 8.2 - Software Configuration Identification|SWE 8.2  Software Configuration Identification]] — 6 topics
+    - [[SWE 8.3 - Software Configuration Change Control|SWE 8.3  Software Configuration Change Control]] — 2 topics
+    - [[SWE 8.4 - Software Configuration Status Accounting|SWE 8.4  Software Configuration Status Accounting]] — 2 topics
+    - [[SWE 8.5 - Software Configuration Auditing|SWE 8.5  Software Configuration Auditing]] — 3 topics
+    - [[SWE 8.6 - Software Release Management and Delivery|SWE 8.6  Software Release Management and Delivery]] — 2 topics
+    - [[SWE 8.7 - Software Configuration Management Tools|SWE 8.7  Software Configuration Management Tools]]
+  - [[Management, processes and models|Management, processes and models]]
+    - [[SWE 9.1 - Initiation and Scope Definition|SWE 9.1  Initiation and Scope Definition]] — 3 topics
+    - [[SWE 9.2 - Software Project Planning|SWE 9.2  Software Project Planning]] — 7 topics
+    - [[SWE 9.3 - Software Project Execution|SWE 9.3  Software Project Execution]] — 6 topics
+    - [[SWE 9.4 - Review and Evaluation|SWE 9.4  Review and Evaluation]] — 2 topics
+    - [[SWE 9.5 - Closure|SWE 9.5  Closure]] — 2 topics
+    - [[SWE 9.6 - Software Engineering Measurement|SWE 9.6  Software Engineering Measurement]] — 4 topics
+    - [[SWE 9.7 - Software Engineering Management Tools|SWE 9.7  Software Engineering Management Tools]]
+    - [[SWE 10.1 - Software Engineering Process Fundamentals|SWE 10.1  Software Engineering Process Fundamentals]] — 2 topics
+    - [[SWE 10.2 - Life Cycles|SWE 10.2  Life Cycles]] — 11 topics
+    - [[SWE 10.3 - Software Process Assessment and Improvement|SWE 10.3  Software Process Assessment and Improvement]] — 4 topics
+    - [[SWE 11.1 - Modeling|SWE 11.1  Modeling]] — 4 topics
+    - [[SWE 11.2 - Types of Models|SWE 11.2  Types of Models]] — 2 topics
+    - [[SWE 11.3 - Analysis of Models|SWE 11.3  Analysis of Models]] — 5 topics
+    - [[SWE 11.4 - Software Engineering Methods|SWE 11.4  Software Engineering Methods]] — 4 topics
+  - [[Software engineering economics|Software engineering economics]]
+    - [[SWE 15.1 - Software Engineering Economics Fundamentals|SWE 15.1  Software Engineering Economics Fundamentals]] — 8 topics
+    - [[SWE 15.2 - The Engineering Decision-Making Process|SWE 15.2  The Engineering Decision-Making Process]] — 7 topics
+    - [[SWE 15.3 - For-Profit Decision-Making|SWE 15.3  For-Profit Decision-Making]] — 6 topics
+    - [[SWE 15.4 - Nonprofit Decision-Making|SWE 15.4  Nonprofit Decision-Making]] — 2 topics
+    - [[SWE 15.5 - Present Economy Decision-Making|SWE 15.5  Present Economy Decision-Making]] — 2 topics
+    - [[SWE 15.6 - Multiple-Attribute Decision-Making|SWE 15.6  Multiple-Attribute Decision-Making]] — 2 topics
+    - [[SWE 15.7 - Identifying and Characterizing Intangible Assets|SWE 15.7  Identifying and Characterizing Intangible Assets]] — 7 topics
+    - [[SWE 15.8 - Estimation|SWE 15.8  Estimation]] — 5 topics
+    - [[SWE 15.9 - Practical Considerations|SWE 15.9  Practical Considerations]] — 3 topics
+    - [[SWE 15.10 - Related Concepts|SWE 15.10  Related Concepts]] — 14 topics
+  - [[Software security|Software security]]
+    - [[SWE 13.1 - Software Security Fundamentals|SWE 13.1  Software Security Fundamentals]] — 3 topics
+    - [[SWE 13.2 - Security Management and Organization|SWE 13.2  Security Management and Organization]] — 3 topics
+    - [[SWE 13.3 - Software Security Engineering and Processes|SWE 13.3  Software Security Engineering and Processes]] — 2 topics
+    - [[SWE 13.4 - Security Engineering for Software Systems|SWE 13.4  Security Engineering for Software Systems]] — 6 topics
+    - [[SWE 13.5 - Software Security Tools|SWE 13.5  Software Security Tools]] — 2 topics
+    - [[SWE 13.6 - Domain-Specific Software Security|SWE 13.6  Domain-Specific Software Security]] — 3 topics
+  - [[Professional practice|Professional practice]]
+    - [[SWE 14.1 - Professionalism|SWE 14.1  Professionalism]] — 8 topics
+    - [[SWE 14.2 - Group Dynamics and Psychology|SWE 14.2  Group Dynamics and Psychology]] — 6 topics
+    - [[SWE 14.3 - Communication Skills|SWE 14.3  Communication Skills]] — 4 topics
+  - [[Systems engineering|Systems engineering]]
+- [[Science, society and history of computing|Science, society and history of computing]]
+  - [[History of computing|History of computing]]
+    - [[SEP-History - Computing History|SEP-History  Computing History]] — 8 topics
+    - [[HIS-01 - Theoretical foundations (1936-1950)|HIS-01  Theoretical foundations (1936-1950)]] — 4 topics
+    - [[HIS-02 - Languages, operating systems and the software industry (1950-1975)|HIS-02  Languages, operating systems and the software industry (1950-1975)]] — 4 topics
+    - [[HIS-03 - Microprocessors, personal computing and the Internet (1970-1995)|HIS-03  Microprocessors, personal computing and the Internet (1970-1995)]] — 4 topics
+    - [[HIS-04 - Web, mobile, cloud and deep learning (1990-2026)|HIS-04  Web, mobile, cloud and deep learning (1990-2026)]] — 4 topics
+  - [[Ethics, society and law|Ethics, society and law]]
+    - [[SEP-Context - Social Context|SEP-Context  Social Context]] — 8 topics
+    - [[SEP-IP - Intellectual Property|SEP-IP  Intellectual Property]] — 12 topics
+    - [[SEP-Privacy - Privacy and Civil Liberties|SEP-Privacy  Privacy and Civil Liberties]] — 10 topics
+    - [[SEP-Sustainability - Sustainability|SEP-Sustainability  Sustainability]] — 6 topics
+    - [[SEP-Economies - Economies of Computing|SEP-Economies  Economies of Computing]] — 5 topics
+    - [[SEP-Security - Security Policies, Laws and Computer Crimes|SEP-Security  Security Policies, Laws and Computer Crimes]] — 10 topics
+    - [[SEP-DEIA - Diversity, Equity, Inclusion, and Accessibility|SEP-DEIA  Diversity, Equity, Inclusion, and Accessibility]] — 9 topics
+    - [[SEP-Communication - Communication|SEP-Communication  Communication]] — 8 topics
+- [[Research, engineering and learning|Research, engineering and learning]]
+  - [[Scientific method and empirical research|Scientific method and empirical research]]
+    - [[SWE 18.4 - Empirical Methods and Experimental Techniques|SWE 18.4  Empirical Methods and Experimental Techniques]] — 3 topics
+    - [[SWE 18.7 - Measurement|SWE 18.7  Measurement]] — 6 topics
+    - [[SWE 18.9 - Root Cause Analysis|SWE 18.9  Root Cause Analysis]] — 2 topics
+    - [[INV-01 - Literature review and critical reading|INV-01  Literature review and critical reading]] — 4 topics
+  - [[Engineering as a discipline|Engineering as a discipline]]
+    - [[SWE 18.1 - The Engineering Process|SWE 18.1  The Engineering Process]]
+    - [[SWE 18.2 - Engineering Design|SWE 18.2  Engineering Design]] — 2 topics
+    - [[SWE 18.3 - Abstraction and Encapsulation|SWE 18.3  Abstraction and Encapsulation]] — 4 topics
+    - [[SWE 18.6 - Modeling, Simulation, and Prototyping|SWE 18.6  Modeling, Simulation, and Prototyping]] — 3 topics
+    - [[SWE 18.8 - Standards|SWE 18.8  Standards]]
+  - [[Philosophy and history of science|Philosophy and history of science]]
+  - [[Learning how to learn|Learning how to learn]]
+    - [[APR-01 - Retrieval and spaced practice|APR-01  Retrieval and spaced practice]] — 3 topics
+    - [[APR-02 - Deep understanding|APR-02  Deep understanding]] — 3 topics
+    - [[APR-03 - Guidance, cognitive load and productive failure|APR-03  Guidance, cognitive load and productive failure]] — 3 topics
+    - [[APR-04 - Metacognition and deliberate practice|APR-04  Metacognition and deliberate practice]] — 3 topics
+    - [[APR-05 - Learning with AI without delegating reasoning|APR-05  Learning with AI without delegating reasoning]] — 4 topics
+  - [[Reading, writing and keeping records|Reading, writing and keeping records]]
+    - [[LEC-01 - Reading papers and technical documentation|LEC-01  Reading papers and technical documentation]] — 3 topics
+    - [[LEC-02 - Writing to think and to communicate|LEC-02  Writing to think and to communicate]] — 3 topics
+    - [[LEC-03 - Research notebook, error log and own diagrams|LEC-03  Research notebook, error log and own diagrams]] — 4 topics
+- [[Natural and cognitive sciences|Natural and cognitive sciences]]
+  - [[Chemistry|Chemistry]]
+  - [[Biology|Biology]]
+  - [[Cognitive science|Cognitive science]]

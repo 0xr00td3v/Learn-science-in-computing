@@ -1,0 +1,109 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "b4e0020ddb1d1da2",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/03 Software construction/Software construction.md",
+   "x": 38,
+   "y": 204,
+   "width": 304,
+   "height": 50
+  },
+  {
+   "id": "e5a82c2949bfb814",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/03 Software construction/SWE 4.1 - Software Construction Fundamentals.md",
+   "x": 436,
+   "y": 72,
+   "width": 562,
+   "height": 50
+  },
+  {
+   "id": "391381d75f02fdf8",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/03 Software construction/SWE 4.2 - Managing Construction.md",
+   "x": 436,
+   "y": 138,
+   "width": 399,
+   "height": 50
+  },
+  {
+   "id": "fc96966fafd0aa23",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/03 Software construction/SWE 4.3 - Practical Considerations.md",
+   "x": 436,
+   "y": 204,
+   "width": 436,
+   "height": 50
+  },
+  {
+   "id": "29621bafde5a6961",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/03 Software construction/SWE 4.4 - Construction Technologies.md",
+   "x": 436,
+   "y": 270,
+   "width": 449,
+   "height": 50
+  },
+  {
+   "id": "e9414ab29a5cfc50",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/03 Software construction/SWE 4.5 - Software Construction Tools.md",
+   "x": 436,
+   "y": 336,
+   "width": 474,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "d55ef0a3876e0263",
+   "fromNode": "b4e0020ddb1d1da2",
+   "fromSide": "right",
+   "toNode": "e5a82c2949bfb814",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "e35b55c3c0b3e0cb",
+   "fromNode": "b4e0020ddb1d1da2",
+   "fromSide": "right",
+   "toNode": "391381d75f02fdf8",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "680cbb7a5d019990",
+   "fromNode": "b4e0020ddb1d1da2",
+   "fromSide": "right",
+   "toNode": "fc96966fafd0aa23",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "164503b1a6544e5f",
+   "fromNode": "b4e0020ddb1d1da2",
+   "fromSide": "right",
+   "toNode": "29621bafde5a6961",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "40bdc30f939d5a00",
+   "fromNode": "b4e0020ddb1d1da2",
+   "fromSide": "right",
+   "toNode": "e9414ab29a5cfc50",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

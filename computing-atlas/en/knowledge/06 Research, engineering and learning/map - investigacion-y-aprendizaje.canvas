@@ -1,0 +1,398 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "eedd50b1eec71962",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/Research, engineering and learning.md",
+   "x": 38,
+   "y": 616,
+   "width": 480,
+   "height": 50
+  },
+  {
+   "id": "949eab93fd8ebc5b",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/01 Scientific method and empirical research/Scientific method and empirical research.md",
+   "x": 624,
+   "y": 171,
+   "width": 525,
+   "height": 50
+  },
+  {
+   "id": "3141d105dcba5759",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/01 Scientific method and empirical research/SWE 18.4 - Empirical Methods and Experimental Techniques.md",
+   "x": 1257,
+   "y": 72,
+   "width": 615,
+   "height": 50
+  },
+  {
+   "id": "2fe4aac2c3482579",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/01 Scientific method and empirical research/SWE 18.7 - Measurement.md",
+   "x": 1257,
+   "y": 138,
+   "width": 247,
+   "height": 50
+  },
+  {
+   "id": "871bd62b744b1052",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/01 Scientific method and empirical research/SWE 18.9 - Root Cause Analysis.md",
+   "x": 1257,
+   "y": 204,
+   "width": 334,
+   "height": 50
+  },
+  {
+   "id": "fa4f3cfff0dfb9f4",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/01 Scientific method and empirical research/INV-01 - Literature review and critical reading.md",
+   "x": 1257,
+   "y": 270,
+   "width": 517,
+   "height": 50
+  },
+  {
+   "id": "d51bfbaf4e9f7e73",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/02 Engineering as a discipline/Engineering as a discipline.md",
+   "x": 624,
+   "y": 468,
+   "width": 361,
+   "height": 50
+  },
+  {
+   "id": "7becbdd56b054b6d",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/02 Engineering as a discipline/SWE 18.1 - The Engineering Process.md",
+   "x": 1257,
+   "y": 336,
+   "width": 377,
+   "height": 50
+  },
+  {
+   "id": "91eec0fed159261e",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/02 Engineering as a discipline/SWE 18.2 - Engineering Design.md",
+   "x": 1257,
+   "y": 402,
+   "width": 323,
+   "height": 50
+  },
+  {
+   "id": "6a2f2f765f3b2e16",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/02 Engineering as a discipline/SWE 18.3 - Abstraction and Encapsulation.md",
+   "x": 1257,
+   "y": 468,
+   "width": 442,
+   "height": 50
+  },
+  {
+   "id": "d4d716ef4d246294",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/02 Engineering as a discipline/SWE 18.6 - Modeling, Simulation, and Prototyping.md",
+   "x": 1257,
+   "y": 534,
+   "width": 528,
+   "height": 50
+  },
+  {
+   "id": "1815de969de25c7e",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/02 Engineering as a discipline/SWE 18.8 - Standards.md",
+   "x": 1257,
+   "y": 600,
+   "width": 226,
+   "height": 50
+  },
+  {
+   "id": "9b2d9a2449baca13",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/03 Philosophy and history of science/Philosophy and history of science.md",
+   "x": 624,
+   "y": 534,
+   "width": 436,
+   "height": 50
+  },
+  {
+   "id": "ba8818f5e93e5dff",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/04 Learning how to learn/Learning how to learn.md",
+   "x": 624,
+   "y": 798,
+   "width": 285,
+   "height": 50
+  },
+  {
+   "id": "04255e07d7019599",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/04 Learning how to learn/APR-01 - Retrieval and spaced practice.md",
+   "x": 1257,
+   "y": 666,
+   "width": 420,
+   "height": 50
+  },
+  {
+   "id": "3aadf8dad29160a9",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/04 Learning how to learn/APR-02 - Deep understanding.md",
+   "x": 1257,
+   "y": 732,
+   "width": 301,
+   "height": 50
+  },
+  {
+   "id": "3c2a41bf0daf6413",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/04 Learning how to learn/APR-03 - Guidance, cognitive load and productive failure.md",
+   "x": 1257,
+   "y": 798,
+   "width": 615,
+   "height": 50
+  },
+  {
+   "id": "ad4e3a2a18fa88d8",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/04 Learning how to learn/APR-04 - Metacognition and deliberate practice.md",
+   "x": 1257,
+   "y": 864,
+   "width": 507,
+   "height": 50
+  },
+  {
+   "id": "10ebdf19f02f743d",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/04 Learning how to learn/APR-05 - Learning with AI without delegating reasoning.md",
+   "x": 1257,
+   "y": 930,
+   "width": 593,
+   "height": 50
+  },
+  {
+   "id": "d4dea743322628c8",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/05 Reading, writing and keeping records/Reading, writing and keeping records.md",
+   "x": 624,
+   "y": 1062,
+   "width": 474,
+   "height": 50
+  },
+  {
+   "id": "96bdea6b0d5cb193",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/05 Reading, writing and keeping records/LEC-01 - Reading papers and technical documentation.md",
+   "x": 1257,
+   "y": 996,
+   "width": 561,
+   "height": 50
+  },
+  {
+   "id": "0429db9f5275a44e",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/05 Reading, writing and keeping records/LEC-02 - Writing to think and to communicate.md",
+   "x": 1257,
+   "y": 1062,
+   "width": 485,
+   "height": 50
+  },
+  {
+   "id": "e229d290b1cc7b5a",
+   "type": "file",
+   "file": "knowledge/06 Research, engineering and learning/05 Reading, writing and keeping records/LEC-03 - Research notebook, error log and own diagrams.md",
+   "x": 1257,
+   "y": 1128,
+   "width": 593,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "cc589e9a3b15edf3",
+   "fromNode": "eedd50b1eec71962",
+   "fromSide": "right",
+   "toNode": "949eab93fd8ebc5b",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "5528ecef94db3c24",
+   "fromNode": "eedd50b1eec71962",
+   "fromSide": "right",
+   "toNode": "d51bfbaf4e9f7e73",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "e14c95f0854376b8",
+   "fromNode": "eedd50b1eec71962",
+   "fromSide": "right",
+   "toNode": "9b2d9a2449baca13",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "ab354908a8be3f5f",
+   "fromNode": "eedd50b1eec71962",
+   "fromSide": "right",
+   "toNode": "ba8818f5e93e5dff",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "08529733d3f3cd96",
+   "fromNode": "eedd50b1eec71962",
+   "fromSide": "right",
+   "toNode": "d4dea743322628c8",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "e3836c2306f29092",
+   "fromNode": "949eab93fd8ebc5b",
+   "fromSide": "right",
+   "toNode": "3141d105dcba5759",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "5827137fe3161e93",
+   "fromNode": "949eab93fd8ebc5b",
+   "fromSide": "right",
+   "toNode": "2fe4aac2c3482579",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "998fead2fe4aaa85",
+   "fromNode": "949eab93fd8ebc5b",
+   "fromSide": "right",
+   "toNode": "871bd62b744b1052",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "cbc15d2ae4bd74ab",
+   "fromNode": "949eab93fd8ebc5b",
+   "fromSide": "right",
+   "toNode": "fa4f3cfff0dfb9f4",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "2e2ad4098a1f0a9e",
+   "fromNode": "d51bfbaf4e9f7e73",
+   "fromSide": "right",
+   "toNode": "7becbdd56b054b6d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4701250348ec9f73",
+   "fromNode": "d51bfbaf4e9f7e73",
+   "fromSide": "right",
+   "toNode": "91eec0fed159261e",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "fa55584b84151d1b",
+   "fromNode": "d51bfbaf4e9f7e73",
+   "fromSide": "right",
+   "toNode": "6a2f2f765f3b2e16",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "1151690130aabc82",
+   "fromNode": "d51bfbaf4e9f7e73",
+   "fromSide": "right",
+   "toNode": "d4d716ef4d246294",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4fbd143dbd5a4e4d",
+   "fromNode": "d51bfbaf4e9f7e73",
+   "fromSide": "right",
+   "toNode": "1815de969de25c7e",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "f66e8c5a2b9a147a",
+   "fromNode": "ba8818f5e93e5dff",
+   "fromSide": "right",
+   "toNode": "04255e07d7019599",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "23a371f4a4b6c4b9",
+   "fromNode": "ba8818f5e93e5dff",
+   "fromSide": "right",
+   "toNode": "3aadf8dad29160a9",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7ecf0dbbbee0ade1",
+   "fromNode": "ba8818f5e93e5dff",
+   "fromSide": "right",
+   "toNode": "3c2a41bf0daf6413",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "2b5f8aa25f386165",
+   "fromNode": "ba8818f5e93e5dff",
+   "fromSide": "right",
+   "toNode": "ad4e3a2a18fa88d8",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "753f0e38408c4953",
+   "fromNode": "ba8818f5e93e5dff",
+   "fromSide": "right",
+   "toNode": "10ebdf19f02f743d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "2ebb0dbe87c6d0ad",
+   "fromNode": "d4dea743322628c8",
+   "fromSide": "right",
+   "toNode": "96bdea6b0d5cb193",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "baae5f72f1bb6a10",
+   "fromNode": "d4dea743322628c8",
+   "fromSide": "right",
+   "toNode": "0429db9f5275a44e",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "3192e95279743386",
+   "fromNode": "d4dea743322628c8",
+   "fromSide": "right",
+   "toNode": "e229d290b1cc7b5a",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

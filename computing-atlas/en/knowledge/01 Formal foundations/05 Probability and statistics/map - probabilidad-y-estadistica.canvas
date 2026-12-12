@@ -1,0 +1,92 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "b8818306cb6046b7",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/05 Probability and statistics/Probability and statistics.md",
+   "x": 38,
+   "y": 171,
+   "width": 372,
+   "height": 50
+  },
+  {
+   "id": "fb5f4c93ebc7c660",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/05 Probability and statistics/MSF-Probability - Probability.md",
+   "x": 508,
+   "y": 72,
+   "width": 373,
+   "height": 50
+  },
+  {
+   "id": "5b1bdc56cb9536cc",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/05 Probability and statistics/MSF-Statistics - Statistics.md",
+   "x": 508,
+   "y": 138,
+   "width": 348,
+   "height": 50
+  },
+  {
+   "id": "1601e8c15ac95385",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/05 Probability and statistics/SWE 17.9 - Discrete Probability.md",
+   "x": 508,
+   "y": 204,
+   "width": 399,
+   "height": 50
+  },
+  {
+   "id": "760b349ad8fbfa27",
+   "type": "file",
+   "file": "knowledge/01 Formal foundations/05 Probability and statistics/SWE 18.5 - Statistical Analysis.md",
+   "x": 508,
+   "y": 270,
+   "width": 399,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "606e455a5abd6124",
+   "fromNode": "b8818306cb6046b7",
+   "fromSide": "right",
+   "toNode": "fb5f4c93ebc7c660",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "d9e5a47489196dc4",
+   "fromNode": "b8818306cb6046b7",
+   "fromSide": "right",
+   "toNode": "5b1bdc56cb9536cc",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "252f192c95120ea2",
+   "fromNode": "b8818306cb6046b7",
+   "fromSide": "right",
+   "toNode": "1601e8c15ac95385",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "f668dc16a094d0d4",
+   "fromNode": "b8818306cb6046b7",
+   "fromSide": "right",
+   "toNode": "760b349ad8fbfa27",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

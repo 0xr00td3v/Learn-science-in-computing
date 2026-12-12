@@ -1,0 +1,262 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "5aea434613239002",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/Management, processes and models.md",
+   "x": 38,
+   "y": 501,
+   "width": 453,
+   "height": 50
+  },
+  {
+   "id": "c6d570e0ab7cc1d9",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 9.1 - Initiation and Scope Definition.md",
+   "x": 595,
+   "y": 72,
+   "width": 525,
+   "height": 50
+  },
+  {
+   "id": "46b95deda810cf2d",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 9.2 - Software Project Planning.md",
+   "x": 595,
+   "y": 138,
+   "width": 449,
+   "height": 50
+  },
+  {
+   "id": "232a5fcde466277a",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 9.3 - Software Project Execution.md",
+   "x": 595,
+   "y": 204,
+   "width": 462,
+   "height": 50
+  },
+  {
+   "id": "725945c1213821f0",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 9.4 - Review and Evaluation.md",
+   "x": 595,
+   "y": 270,
+   "width": 399,
+   "height": 50
+  },
+  {
+   "id": "bb089c919565b3e9",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 9.5 - Closure.md",
+   "x": 595,
+   "y": 336,
+   "width": 222,
+   "height": 50
+  },
+  {
+   "id": "2f66073ef35b31d1",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 9.6 - Software Engineering Measurement.md",
+   "x": 595,
+   "y": 402,
+   "width": 537,
+   "height": 50
+  },
+  {
+   "id": "85fa3f787db370d6",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 9.7 - Software Engineering Management Tools.md",
+   "x": 595,
+   "y": 468,
+   "width": 600,
+   "height": 50
+  },
+  {
+   "id": "6e7d1a9249feb7b0",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 10.1 - Software Engineering Process Fundamentals.md",
+   "x": 595,
+   "y": 534,
+   "width": 663,
+   "height": 50
+  },
+  {
+   "id": "e698170380c37e26",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 10.2 - Life Cycles.md",
+   "x": 595,
+   "y": 600,
+   "width": 285,
+   "height": 50
+  },
+  {
+   "id": "a70da7e84ccf2d0c",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 10.3 - Software Process Assessment and Improvement.md",
+   "x": 595,
+   "y": 666,
+   "width": 688,
+   "height": 50
+  },
+  {
+   "id": "61a9031866082e13",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 11.1 - Modeling.md",
+   "x": 595,
+   "y": 732,
+   "width": 247,
+   "height": 50
+  },
+  {
+   "id": "de7caae2713a43bf",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 11.2 - Types of Models.md",
+   "x": 595,
+   "y": 798,
+   "width": 336,
+   "height": 50
+  },
+  {
+   "id": "4936a70bb1bd1812",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 11.3 - Analysis of Models.md",
+   "x": 595,
+   "y": 864,
+   "width": 373,
+   "height": 50
+  },
+  {
+   "id": "020cbc36cfdd4b70",
+   "type": "file",
+   "file": "knowledge/04 Software engineering/06 Management, processes and models/SWE 11.4 - Software Engineering Methods.md",
+   "x": 595,
+   "y": 930,
+   "width": 499,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "8d7e1ea0d5be3ce6",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "c6d570e0ab7cc1d9",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7519dcd892b2c2f5",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "46b95deda810cf2d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "701ef160fca5ef21",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "232a5fcde466277a",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "2e6a32e8bb8223e1",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "725945c1213821f0",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "215b1cbf2aa955dd",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "bb089c919565b3e9",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "2e0ef5511d896aef",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "2f66073ef35b31d1",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "2f5e8af06927392e",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "85fa3f787db370d6",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "19bbe0e66c351bf7",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "6e7d1a9249feb7b0",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "21f35dc921fc5880",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "e698170380c37e26",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "1b1950892ee20360",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "a70da7e84ccf2d0c",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "b797fe62805d2618",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "61a9031866082e13",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "81e16c64683c4c84",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "de7caae2713a43bf",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "71ace3ef451ba4fd",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "4936a70bb1bd1812",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "cdc0fbc0dbf849ca",
+   "fromNode": "5aea434613239002",
+   "fromSide": "right",
+   "toNode": "020cbc36cfdd4b70",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

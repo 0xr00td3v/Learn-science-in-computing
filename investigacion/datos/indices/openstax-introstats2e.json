@@ -1,0 +1,490 @@
+{
+ "titulo": "Introductory Statistics 2e",
+ "licencia": "Creative Commons Attribution-NonCommercial-ShareAlike License",
+ "licencia_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "url": "https://openstax.org/details/books/introductory-statistics-2e",
+ "metodo": "archivo OpenStax /apps/archive/20260604.144757 c4b474e4-4e3b-4232-b35c-2c3535bfae73@1f6a358",
+ "capitulos": [
+  {
+   "n": "1",
+   "t": "Sampling and Data",
+   "secciones": [
+    {
+     "n": "1.1",
+     "t": "Definitions of Statistics, Probability, and Key Terms",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-1-definitions-of-statistics-probability-and-key-terms"
+    },
+    {
+     "n": "1.2",
+     "t": "Data, Sampling, and Variation in Data and Sampling",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-2-data-sampling-and-variation-in-data-and-sampling"
+    },
+    {
+     "n": "1.3",
+     "t": "Frequency, Frequency Tables, and Levels of Measurement",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement"
+    },
+    {
+     "n": "1.4",
+     "t": "Experimental Design and Ethics",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics"
+    },
+    {
+     "n": "1.5",
+     "t": "Data Collection Experiment",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-5-data-collection-experiment"
+    },
+    {
+     "n": "1.6",
+     "t": "Sampling Experiment",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-6-sampling-experiment"
+    }
+   ]
+  },
+  {
+   "n": "2",
+   "t": "Descriptive Statistics",
+   "secciones": [
+    {
+     "n": "2.1",
+     "t": "Stem-and-Leaf Graphs (Stemplots), Line Graphs, and Bar Graphs",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-1-stem-and-leaf-graphs-stemplots-line-graphs-and-bar-graphs"
+    },
+    {
+     "n": "2.2",
+     "t": "Histograms, Frequency Polygons, and Time Series Graphs",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-2-histograms-frequency-polygons-and-time-series-graphs"
+    },
+    {
+     "n": "2.3",
+     "t": "Measures of the Location of the Data",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-3-measures-of-the-location-of-the-data"
+    },
+    {
+     "n": "2.4",
+     "t": "Box Plots",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-4-box-plots"
+    },
+    {
+     "n": "2.5",
+     "t": "Measures of the Center of the Data",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data"
+    },
+    {
+     "n": "2.6",
+     "t": "Skewness and the Mean, Median, and Mode",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-6-skewness-and-the-mean-median-and-mode"
+    },
+    {
+     "n": "2.7",
+     "t": "Measures of the Spread of the Data",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-7-measures-of-the-spread-of-the-data"
+    },
+    {
+     "n": "2.8",
+     "t": "Descriptive Statistics",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-8-descriptive-statistics"
+    }
+   ]
+  },
+  {
+   "n": "3",
+   "t": "Probability Topics",
+   "secciones": [
+    {
+     "n": "3.1",
+     "t": "Terminology",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology"
+    },
+    {
+     "n": "3.2",
+     "t": "Independent and Mutually Exclusive Events",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-2-independent-and-mutually-exclusive-events"
+    },
+    {
+     "n": "3.3",
+     "t": "Two Basic Rules of Probability",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-3-two-basic-rules-of-probability"
+    },
+    {
+     "n": "3.4",
+     "t": "Contingency Tables",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-4-contingency-tables"
+    },
+    {
+     "n": "3.5",
+     "t": "Tree and Venn Diagrams",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-5-tree-and-venn-diagrams"
+    },
+    {
+     "n": "3.6",
+     "t": "Probability Topics",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-6-probability-topics"
+    }
+   ]
+  },
+  {
+   "n": "4",
+   "t": "Discrete Random Variables",
+   "secciones": [
+    {
+     "n": "4.1",
+     "t": "Probability Distribution Function (PDF) for a Discrete Random Variable",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/4-1-probability-distribution-function-pdf-for-a-discrete-random-variable"
+    },
+    {
+     "n": "4.2",
+     "t": "Mean or Expected Value and Standard Deviation",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/4-2-mean-or-expected-value-and-standard-deviation"
+    },
+    {
+     "n": "4.3",
+     "t": "Binomial Distribution",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/4-3-binomial-distribution"
+    },
+    {
+     "n": "4.4",
+     "t": "Geometric Distribution",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/4-4-geometric-distribution"
+    },
+    {
+     "n": "4.5",
+     "t": "Hypergeometric Distribution",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/4-5-hypergeometric-distribution"
+    },
+    {
+     "n": "4.6",
+     "t": "Poisson Distribution",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/4-6-poisson-distribution"
+    },
+    {
+     "n": "4.7",
+     "t": "Discrete Distribution (Playing Card Experiment)",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/4-7-discrete-distribution-playing-card-experiment"
+    },
+    {
+     "n": "4.8",
+     "t": "Discrete Distribution (Dice Experiment Using Three Regular Dice)",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/4-8-discrete-distribution-dice-experiment-using-three-regular-dice"
+    }
+   ]
+  },
+  {
+   "n": "5",
+   "t": "Continuous Random Variables",
+   "secciones": [
+    {
+     "n": "5.1",
+     "t": "Continuous Probability Functions",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/5-1-continuous-probability-functions"
+    },
+    {
+     "n": "5.2",
+     "t": "The Uniform Distribution",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/5-2-the-uniform-distribution"
+    },
+    {
+     "n": "5.3",
+     "t": "The Exponential Distribution",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/5-3-the-exponential-distribution"
+    },
+    {
+     "n": "5.4",
+     "t": "Continuous Distribution",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/5-4-continuous-distribution"
+    }
+   ]
+  },
+  {
+   "n": "6",
+   "t": "The Normal Distribution",
+   "secciones": [
+    {
+     "n": "6.1",
+     "t": "The Standard Normal Distribution",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/6-1-the-standard-normal-distribution"
+    },
+    {
+     "n": "6.2",
+     "t": "Using the Normal Distribution",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/6-2-using-the-normal-distribution"
+    },
+    {
+     "n": "6.3",
+     "t": "Normal Distribution (Lap Times)",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/6-3-normal-distribution-lap-times"
+    },
+    {
+     "n": "6.4",
+     "t": "Normal Distribution (Pinkie Length)",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/6-4-normal-distribution-pinkie-length"
+    }
+   ]
+  },
+  {
+   "n": "7",
+   "t": "The Central Limit Theorem",
+   "secciones": [
+    {
+     "n": "7.1",
+     "t": "The Central Limit Theorem for Sample Means (Averages)",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/7-1-the-central-limit-theorem-for-sample-means-averages"
+    },
+    {
+     "n": "7.2",
+     "t": "The Central Limit Theorem for Sums",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/7-2-the-central-limit-theorem-for-sums"
+    },
+    {
+     "n": "7.3",
+     "t": "Using the Central Limit Theorem",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/7-3-using-the-central-limit-theorem"
+    },
+    {
+     "n": "7.4",
+     "t": "Central Limit Theorem (Pocket Change)",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/7-4-central-limit-theorem-pocket-change"
+    },
+    {
+     "n": "7.5",
+     "t": "Central Limit Theorem (Cookie Recipes)",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/7-5-central-limit-theorem-cookie-recipes"
+    }
+   ]
+  },
+  {
+   "n": "8",
+   "t": "Confidence Intervals",
+   "secciones": [
+    {
+     "n": "8.1",
+     "t": "A Single Population Mean using the Normal Distribution",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/8-1-a-single-population-mean-using-the-normal-distribution"
+    },
+    {
+     "n": "8.2",
+     "t": "A Single Population Mean using the Student t Distribution",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/8-2-a-single-population-mean-using-the-student-t-distribution"
+    },
+    {
+     "n": "8.3",
+     "t": "A Population Proportion",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/8-3-a-population-proportion"
+    },
+    {
+     "n": "8.4",
+     "t": "Confidence Interval (Home Costs)",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/8-4-confidence-interval-home-costs"
+    },
+    {
+     "n": "8.5",
+     "t": "Confidence Interval (Place of Birth)",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/8-5-confidence-interval-place-of-birth"
+    },
+    {
+     "n": "8.6",
+     "t": "Confidence Interval (Women's Heights)",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/8-6-confidence-interval-womens-heights"
+    }
+   ]
+  },
+  {
+   "n": "9",
+   "t": "Hypothesis Testing with One Sample",
+   "secciones": [
+    {
+     "n": "9.1",
+     "t": "Null and Alternative Hypotheses",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/9-1-null-and-alternative-hypotheses"
+    },
+    {
+     "n": "9.2",
+     "t": "Outcomes and the Type I and Type II Errors",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/9-2-outcomes-and-the-type-i-and-type-ii-errors"
+    },
+    {
+     "n": "9.3",
+     "t": "Probability Distribution Needed for Hypothesis Testing",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/9-3-probability-distribution-needed-for-hypothesis-testing"
+    },
+    {
+     "n": "9.4",
+     "t": "Rare Events, the Sample, Decision and Conclusion",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/9-4-rare-events-the-sample-decision-and-conclusion"
+    },
+    {
+     "n": "9.5",
+     "t": "Additional Information and Full Hypothesis Test Examples",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/9-5-additional-information-and-full-hypothesis-test-examples"
+    },
+    {
+     "n": "9.6",
+     "t": "Hypothesis Testing of a Single Mean and Single Proportion",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/9-6-hypothesis-testing-of-a-single-mean-and-single-proportion"
+    }
+   ]
+  },
+  {
+   "n": "10",
+   "t": "Hypothesis Testing with Two Samples",
+   "secciones": [
+    {
+     "n": "10.1",
+     "t": "Two Population Means with Unknown Standard Deviations",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/10-1-two-population-means-with-unknown-standard-deviations"
+    },
+    {
+     "n": "10.2",
+     "t": "Two Population Means with Known Standard Deviations",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/10-2-two-population-means-with-known-standard-deviations"
+    },
+    {
+     "n": "10.3",
+     "t": "Comparing Two Independent Population Proportions",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/10-3-comparing-two-independent-population-proportions"
+    },
+    {
+     "n": "10.4",
+     "t": "Matched or Paired Samples",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/10-4-matched-or-paired-samples"
+    },
+    {
+     "n": "10.5",
+     "t": "Hypothesis Testing for Two Means and Two Proportions",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/10-5-hypothesis-testing-for-two-means-and-two-proportions"
+    }
+   ]
+  },
+  {
+   "n": "11",
+   "t": "The Chi-Square Distribution",
+   "secciones": [
+    {
+     "n": "11.1",
+     "t": "Facts About the Chi-Square Distribution",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/11-1-facts-about-the-chi-square-distribution"
+    },
+    {
+     "n": "11.2",
+     "t": "Goodness-of-Fit Test",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/11-2-goodness-of-fit-test"
+    },
+    {
+     "n": "11.3",
+     "t": "Test of Independence",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/11-3-test-of-independence"
+    },
+    {
+     "n": "11.4",
+     "t": "Test for Homogeneity",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/11-4-test-for-homogeneity"
+    },
+    {
+     "n": "11.5",
+     "t": "Comparison of the Chi-Square Tests",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/11-5-comparison-of-the-chi-square-tests"
+    },
+    {
+     "n": "11.6",
+     "t": "Test of a Single Variance",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/11-6-test-of-a-single-variance"
+    },
+    {
+     "n": "11.7",
+     "t": "Lab 1: Chi-Square Goodness-of-Fit",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/11-7-lab-1-chi-square-goodness-of-fit"
+    },
+    {
+     "n": "11.8",
+     "t": "Lab 2: Chi-Square Test of Independence",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/11-8-lab-2-chi-square-test-of-independence"
+    }
+   ]
+  },
+  {
+   "n": "12",
+   "t": "Linear Regression and Correlation",
+   "secciones": [
+    {
+     "n": "12.1",
+     "t": "Linear Equations",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-1-linear-equations"
+    },
+    {
+     "n": "12.2",
+     "t": "Scatter Plots",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-2-scatter-plots"
+    },
+    {
+     "n": "12.3",
+     "t": "The Regression Equation",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-3-the-regression-equation"
+    },
+    {
+     "n": "12.4",
+     "t": "Testing the Significance of the Correlation Coefficient",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-4-testing-the-significance-of-the-correlation-coefficient"
+    },
+    {
+     "n": "12.5",
+     "t": "Prediction",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-5-prediction"
+    },
+    {
+     "n": "12.6",
+     "t": "Outliers",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-6-outliers"
+    },
+    {
+     "n": "12.7",
+     "t": "Regression (Distance from School)",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-7-regression-distance-from-school"
+    },
+    {
+     "n": "12.8",
+     "t": "Regression (Textbook Cost)",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-8-regression-textbook-cost"
+    },
+    {
+     "n": "12.9",
+     "t": "Regression (Fuel Efficiency)",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-9-regression-fuel-efficiency"
+    }
+   ]
+  },
+  {
+   "n": "13",
+   "t": "F Distribution and One-Way ANOVA",
+   "secciones": [
+    {
+     "n": "13.1",
+     "t": "One-Way ANOVA",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/13-1-one-way-anova"
+    },
+    {
+     "n": "13.2",
+     "t": "The F Distribution and the F-Ratio",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/13-2-the-f-distribution-and-the-f-ratio"
+    },
+    {
+     "n": "13.3",
+     "t": "Facts About the F Distribution",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/13-3-facts-about-the-f-distribution"
+    },
+    {
+     "n": "13.4",
+     "t": "Test of Two Variances",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/13-4-test-of-two-variances"
+    },
+    {
+     "n": "13.5",
+     "t": "Lab: One-Way ANOVA",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/13-5-lab-one-way-anova"
+    }
+   ]
+  }
+ ],
+ "clave": "openstax-introstats2e",
+ "fecha": "2026-12-11",
+ "licencia_verificada": true
+}

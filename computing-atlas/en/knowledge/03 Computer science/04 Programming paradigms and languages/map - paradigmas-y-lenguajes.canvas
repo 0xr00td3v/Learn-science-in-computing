@@ -1,0 +1,211 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "1bb1f49323bae295",
+   "type": "file",
+   "file": "knowledge/03 Computer science/04 Programming paradigms and languages/Programming paradigms and languages.md",
+   "x": 38,
+   "y": 402,
+   "width": 493,
+   "height": 50
+  },
+  {
+   "id": "99b58f4cd21ec557",
+   "type": "file",
+   "file": "knowledge/03 Computer science/04 Programming paradigms and languages/FPL-OOP - Object-Oriented Programming.md",
+   "x": 638,
+   "y": 72,
+   "width": 474,
+   "height": 50
+  },
+  {
+   "id": "0d6b7bac29dff974",
+   "type": "file",
+   "file": "knowledge/03 Computer science/04 Programming paradigms and languages/FPL-Functional - Functional Programming.md",
+   "x": 638,
+   "y": 138,
+   "width": 499,
+   "height": 50
+  },
+  {
+   "id": "59cbfc516aa5eb91",
+   "type": "file",
+   "file": "knowledge/03 Computer science/04 Programming paradigms and languages/FPL-Logic - Logic Programming.md",
+   "x": 638,
+   "y": 204,
+   "width": 373,
+   "height": 50
+  },
+  {
+   "id": "b5773d61ce1b29e2",
+   "type": "file",
+   "file": "knowledge/03 Computer science/04 Programming paradigms and languages/FPL-Scripting - Shell Scripting.md",
+   "x": 638,
+   "y": 270,
+   "width": 399,
+   "height": 50
+  },
+  {
+   "id": "fe7d75e045b87be2",
+   "type": "file",
+   "file": "knowledge/03 Computer science/04 Programming paradigms and languages/FPL-Parallel - Parallel and Distributed Computing.md",
+   "x": 638,
+   "y": 336,
+   "width": 625,
+   "height": 50
+  },
+  {
+   "id": "15fe10d080d9af47",
+   "type": "file",
+   "file": "knowledge/03 Computer science/04 Programming paradigms and languages/FPL-Aspect - Aspect-Oriented Programming.md",
+   "x": 638,
+   "y": 402,
+   "width": 512,
+   "height": 50
+  },
+  {
+   "id": "e7b7056581cb839c",
+   "type": "file",
+   "file": "knowledge/03 Computer science/04 Programming paradigms and languages/FPL-Types - Type Systems.md",
+   "x": 638,
+   "y": 468,
+   "width": 310,
+   "height": 50
+  },
+  {
+   "id": "ba1e1faf073dba17",
+   "type": "file",
+   "file": "knowledge/03 Computer science/04 Programming paradigms and languages/FPL-Constructs - Advanced Programming Constructs.md",
+   "x": 638,
+   "y": 534,
+   "width": 613,
+   "height": 50
+  },
+  {
+   "id": "1f6fe731aeca6114",
+   "type": "file",
+   "file": "knowledge/03 Computer science/04 Programming paradigms and languages/FPL-Pragmatics - Language Pragmatics.md",
+   "x": 638,
+   "y": 600,
+   "width": 462,
+   "height": 50
+  },
+  {
+   "id": "ff7dc27fba1fde6b",
+   "type": "file",
+   "file": "knowledge/03 Computer science/04 Programming paradigms and languages/FPL-Design - Design Principles of Programming Languages.md",
+   "x": 638,
+   "y": 666,
+   "width": 701,
+   "height": 50
+  },
+  {
+   "id": "48477c14bcdfd32b",
+   "type": "file",
+   "file": "knowledge/03 Computer science/04 Programming paradigms and languages/FPL-SEP - Society, Ethics, and the Profession.md",
+   "x": 638,
+   "y": 732,
+   "width": 575,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "7c186cfffc170c53",
+   "fromNode": "1bb1f49323bae295",
+   "fromSide": "right",
+   "toNode": "99b58f4cd21ec557",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "5c84e2b387010ee6",
+   "fromNode": "1bb1f49323bae295",
+   "fromSide": "right",
+   "toNode": "0d6b7bac29dff974",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "0f8b847584f0ec13",
+   "fromNode": "1bb1f49323bae295",
+   "fromSide": "right",
+   "toNode": "59cbfc516aa5eb91",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7e696c1fb0a34717",
+   "fromNode": "1bb1f49323bae295",
+   "fromSide": "right",
+   "toNode": "b5773d61ce1b29e2",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "2ba952d8a56e8f61",
+   "fromNode": "1bb1f49323bae295",
+   "fromSide": "right",
+   "toNode": "fe7d75e045b87be2",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "e9953462366a91ea",
+   "fromNode": "1bb1f49323bae295",
+   "fromSide": "right",
+   "toNode": "15fe10d080d9af47",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "00202aec9dea7a65",
+   "fromNode": "1bb1f49323bae295",
+   "fromSide": "right",
+   "toNode": "e7b7056581cb839c",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6a506bd6327c53ae",
+   "fromNode": "1bb1f49323bae295",
+   "fromSide": "right",
+   "toNode": "ba1e1faf073dba17",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9a6033ab77c291b2",
+   "fromNode": "1bb1f49323bae295",
+   "fromSide": "right",
+   "toNode": "1f6fe731aeca6114",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "8cfee53a16cc52db",
+   "fromNode": "1bb1f49323bae295",
+   "fromSide": "right",
+   "toNode": "ff7dc27fba1fde6b",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "91002b8bf1a95f66",
+   "fromNode": "1bb1f49323bae295",
+   "fromSide": "right",
+   "toNode": "48477c14bcdfd32b",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

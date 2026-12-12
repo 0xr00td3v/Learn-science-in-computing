@@ -1,0 +1,75 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "c1a3a1888fb28168",
+   "type": "file",
+   "file": "paths/03 Path - Computer science/03 Path - Computer systems/02 Path - Operating systems in depth/01 Path - Processes and scheduling/Path - Processes and scheduling.md",
+   "x": 38,
+   "y": 138,
+   "width": 345,
+   "height": 50
+  },
+  {
+   "id": "1ef8dd48cfa5be32",
+   "type": "file",
+   "file": "knowledge/03 Computer science/08 Operating systems/OS-Purpose - Role and Purpose of Operating Systems.md",
+   "x": 480,
+   "y": 72,
+   "width": 676,
+   "height": 50
+  },
+  {
+   "id": "a1b2a8af10438362",
+   "type": "file",
+   "file": "knowledge/03 Computer science/08 Operating systems/OS-Process - Process Model.md",
+   "x": 480,
+   "y": 138,
+   "width": 373,
+   "height": 50
+  },
+  {
+   "id": "8b84bde3e5383752",
+   "type": "file",
+   "file": "knowledge/03 Computer science/08 Operating systems/OS-Scheduling - Scheduling.md",
+   "x": 480,
+   "y": 204,
+   "width": 373,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "015faead2d9d67a9",
+   "fromNode": "c1a3a1888fb28168",
+   "fromSide": "right",
+   "toNode": "1ef8dd48cfa5be32",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "bfa67143e0b1bd68",
+   "fromNode": "c1a3a1888fb28168",
+   "fromSide": "right",
+   "toNode": "a1b2a8af10438362",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "cc9c3c9f9dd87421",
+   "fromNode": "c1a3a1888fb28168",
+   "fromSide": "right",
+   "toNode": "8b84bde3e5383752",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

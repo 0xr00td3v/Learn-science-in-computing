@@ -1,0 +1,75 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Generated map (generado-por-motor/roadmap.py). For your own diagram, duplicate this file into your work folder."
+  },
+  {
+   "id": "5331e1e5fcb620cd",
+   "type": "file",
+   "file": "paths/03 Path - Computer science/03 Path - Computer systems/02 Path - Operating systems in depth/04 Path - Persistence/Path - Persistence.md",
+   "x": 38,
+   "y": 138,
+   "width": 169,
+   "height": 50
+  },
+  {
+   "id": "df51329be7d62d34",
+   "type": "file",
+   "file": "knowledge/03 Computer science/08 Operating systems/OS-Devices - Device management.md",
+   "x": 292,
+   "y": 72,
+   "width": 424,
+   "height": 50
+  },
+  {
+   "id": "5a5f5aafc42440d9",
+   "type": "file",
+   "file": "knowledge/03 Computer science/08 Operating systems/OS-Files - File Systems API and Implementation.md",
+   "x": 292,
+   "y": 138,
+   "width": 625,
+   "height": 50
+  },
+  {
+   "id": "4d7f0792aaee0286",
+   "type": "file",
+   "file": "knowledge/03 Computer science/08 Operating systems/OS-Faults - Fault tolerance.md",
+   "x": 292,
+   "y": 204,
+   "width": 386,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "72e7a1c40aa81f26",
+   "fromNode": "5331e1e5fcb620cd",
+   "fromSide": "right",
+   "toNode": "df51329be7d62d34",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "a213e60ccc59aabc",
+   "fromNode": "5331e1e5fcb620cd",
+   "fromSide": "right",
+   "toNode": "5a5f5aafc42440d9",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "29a1526ac4da8131",
+   "fromNode": "5331e1e5fcb620cd",
+   "fromSide": "right",
+   "toNode": "4d7f0792aaee0286",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}
