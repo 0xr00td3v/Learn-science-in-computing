@@ -1,0 +1,109 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "1b507837abd8588c",
+   "type": "file",
+   "file": "rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/01 Ruta - Del programa a la máquina/Ruta - Del programa a la máquina.md",
+   "x": 38,
+   "y": 204,
+   "width": 358,
+   "height": 50
+  },
+  {
+   "id": "2e4bf6a865552245",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/AR-Representation - Representación de datos a nivel de máquina.md",
+   "x": 494,
+   "y": 72,
+   "width": 827,
+   "height": 50
+  },
+  {
+   "id": "85ad8f69723fcd6b",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/03 Diseño digital/AR-Logic - Lógica digital y sistemas digitales.md",
+   "x": 494,
+   "y": 138,
+   "width": 625,
+   "height": 50
+  },
+  {
+   "id": "1fc6891367c78020",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/AR-Assembly - Organización de la máquina a nivel de ensamblador.md",
+   "x": 494,
+   "y": 204,
+   "width": 840,
+   "height": 50
+  },
+  {
+   "id": "c1e18e4074b6860d",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/AR-Organization - Organización funcional.md",
+   "x": 494,
+   "y": 270,
+   "width": 550,
+   "height": 50
+  },
+  {
+   "id": "571b331e93254281",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/AR-Memory - Jerarquía de memoria.md",
+   "x": 494,
+   "y": 336,
+   "width": 449,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "819bd4041a254331",
+   "fromNode": "1b507837abd8588c",
+   "fromSide": "right",
+   "toNode": "2e4bf6a865552245",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "35990336f79ca287",
+   "fromNode": "1b507837abd8588c",
+   "fromSide": "right",
+   "toNode": "85ad8f69723fcd6b",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "187387324700e586",
+   "fromNode": "1b507837abd8588c",
+   "fromSide": "right",
+   "toNode": "1fc6891367c78020",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7344ec59acda396f",
+   "fromNode": "1b507837abd8588c",
+   "fromSide": "right",
+   "toNode": "c1e18e4074b6860d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "ce26bc5bd090ca23",
+   "fromNode": "1b507837abd8588c",
+   "fromSide": "right",
+   "toNode": "571b331e93254281",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

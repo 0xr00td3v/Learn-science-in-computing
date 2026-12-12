@@ -1,0 +1,92 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "26d67d75b7106686",
+   "type": "file",
+   "file": "rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/03 Ruta - Redes/Ruta - Redes.md",
+   "x": 38,
+   "y": 171,
+   "width": 160,
+   "height": 50
+  },
+  {
+   "id": "8c7d14790bf44345",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/NC-Fundamentals - Fundamentos de redes.md",
+   "x": 206,
+   "y": 72,
+   "width": 525,
+   "height": 50
+  },
+  {
+   "id": "e2e992128610233e",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/NC-Reliability - Soporte de fiabilidad.md",
+   "x": 206,
+   "y": 138,
+   "width": 525,
+   "height": 50
+  },
+  {
+   "id": "314be538e946b664",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/NC-Routing - Encaminamiento y reenvío.md",
+   "x": 206,
+   "y": 204,
+   "width": 512,
+   "height": 50
+  },
+  {
+   "id": "80b43ef1cd4c7ede",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/NC-Applications - Aplicaciones en red.md",
+   "x": 206,
+   "y": 270,
+   "width": 512,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "90eece890ec6d87d",
+   "fromNode": "26d67d75b7106686",
+   "fromSide": "right",
+   "toNode": "8c7d14790bf44345",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6ba4b7ef6b08f99a",
+   "fromNode": "26d67d75b7106686",
+   "fromSide": "right",
+   "toNode": "e2e992128610233e",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "13e6e01d16d472f2",
+   "fromNode": "26d67d75b7106686",
+   "fromSide": "right",
+   "toNode": "314be538e946b664",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "55b3c4a8c03973eb",
+   "fromNode": "26d67d75b7106686",
+   "fromSide": "right",
+   "toNode": "80b43ef1cd4c7ede",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

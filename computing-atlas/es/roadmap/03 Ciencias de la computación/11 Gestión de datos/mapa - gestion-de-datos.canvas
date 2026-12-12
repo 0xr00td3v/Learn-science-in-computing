@@ -1,0 +1,245 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "268eca277331157f",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/11 Gestión de datos/Gestión de datos.md",
+   "x": 38,
+   "y": 468,
+   "width": 237,
+   "height": 50
+  },
+  {
+   "id": "88ebe4e44c5b0b6f",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-Data - Papel de los datos y ciclo de vida.md",
+   "x": 364,
+   "y": 72,
+   "width": 562,
+   "height": 50
+  },
+  {
+   "id": "9e33e5013617f69c",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-Core - Conceptos básicos de sistemas de bases de datos.md",
+   "x": 364,
+   "y": 138,
+   "width": 726,
+   "height": 50
+  },
+  {
+   "id": "b43fe624961c0cb9",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-Modeling - Modelado de datos.md",
+   "x": 364,
+   "y": 204,
+   "width": 399,
+   "height": 50
+  },
+  {
+   "id": "32622a7755ff365c",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-Relational - Bases de datos relacionales.md",
+   "x": 364,
+   "y": 270,
+   "width": 550,
+   "height": 50
+  },
+  {
+   "id": "9b846906415a96fe",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-Querying - Construcción de consultas.md",
+   "x": 364,
+   "y": 336,
+   "width": 499,
+   "height": 50
+  },
+  {
+   "id": "a49d68552a3677c7",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-Processing - Procesamiento de consultas.md",
+   "x": 364,
+   "y": 402,
+   "width": 537,
+   "height": 50
+  },
+  {
+   "id": "d5d818848a0c97bf",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-Internals - Funcionamiento interno del SGBD.md",
+   "x": 364,
+   "y": 468,
+   "width": 588,
+   "height": 50
+  },
+  {
+   "id": "513967aa6dcd8ff6",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-NoSQL - Sistemas NoSQL.md",
+   "x": 364,
+   "y": 534,
+   "width": 323,
+   "height": 50
+  },
+  {
+   "id": "5d4436e925f8a05b",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-Security - Seguridad y privacidad de datos.md",
+   "x": 364,
+   "y": 600,
+   "width": 575,
+   "height": 50
+  },
+  {
+   "id": "e3310a94d73c0913",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-Analytics - Analítica de datos.md",
+   "x": 364,
+   "y": 666,
+   "width": 424,
+   "height": 50
+  },
+  {
+   "id": "cadd258ed73f8b08",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-Distributed - Bases de datos distribuidas y nube.md",
+   "x": 364,
+   "y": 732,
+   "width": 651,
+   "height": 50
+  },
+  {
+   "id": "d4bddf9f38e7ca45",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-Unstructured - Datos semiestructurados y no estructurados.md",
+   "x": 364,
+   "y": 798,
+   "width": 764,
+   "height": 50
+  },
+  {
+   "id": "3f15e8b119cfb003",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-SEP - Sociedad, ética y profesión en datos.md",
+   "x": 364,
+   "y": 864,
+   "width": 575,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "667270beb0845c2b",
+   "fromNode": "268eca277331157f",
+   "fromSide": "right",
+   "toNode": "88ebe4e44c5b0b6f",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "71a5be071dd9b122",
+   "fromNode": "268eca277331157f",
+   "fromSide": "right",
+   "toNode": "9e33e5013617f69c",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "baa2a9e5054332e5",
+   "fromNode": "268eca277331157f",
+   "fromSide": "right",
+   "toNode": "b43fe624961c0cb9",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "78d666ce3b41c1dd",
+   "fromNode": "268eca277331157f",
+   "fromSide": "right",
+   "toNode": "32622a7755ff365c",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4ca53634f52defa5",
+   "fromNode": "268eca277331157f",
+   "fromSide": "right",
+   "toNode": "9b846906415a96fe",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "d72a9989e57c00bb",
+   "fromNode": "268eca277331157f",
+   "fromSide": "right",
+   "toNode": "a49d68552a3677c7",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "94cfa5bd5eb4323c",
+   "fromNode": "268eca277331157f",
+   "fromSide": "right",
+   "toNode": "d5d818848a0c97bf",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "21bedeb7d5a30fe0",
+   "fromNode": "268eca277331157f",
+   "fromSide": "right",
+   "toNode": "513967aa6dcd8ff6",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "bd3fc0ed7fb5e6f3",
+   "fromNode": "268eca277331157f",
+   "fromSide": "right",
+   "toNode": "5d4436e925f8a05b",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "5a958392940139c6",
+   "fromNode": "268eca277331157f",
+   "fromSide": "right",
+   "toNode": "e3310a94d73c0913",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6ff475349457f0e3",
+   "fromNode": "268eca277331157f",
+   "fromSide": "right",
+   "toNode": "cadd258ed73f8b08",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "82658497a0394e76",
+   "fromNode": "268eca277331157f",
+   "fromSide": "right",
+   "toNode": "d4bddf9f38e7ca45",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "692c8cd8aec21010",
+   "fromNode": "268eca277331157f",
+   "fromSide": "right",
+   "toNode": "3f15e8b119cfb003",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

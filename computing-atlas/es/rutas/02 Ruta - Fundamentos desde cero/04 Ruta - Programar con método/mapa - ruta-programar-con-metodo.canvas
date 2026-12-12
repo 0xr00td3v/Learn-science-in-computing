@@ -1,0 +1,75 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "f0026b454228df2f",
+   "type": "file",
+   "file": "rutas/02 Ruta - Fundamentos desde cero/04 Ruta - Programar con método/Ruta - Programar con método.md",
+   "x": 38,
+   "y": 138,
+   "width": 291,
+   "height": 50
+  },
+  {
+   "id": "8b973a7a3d085793",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/01 Fundamentos de programación/SDF-Algorithms - Algoritmos en la programación básica.md",
+   "x": 422,
+   "y": 72,
+   "width": 714,
+   "height": 50
+  },
+  {
+   "id": "75ecc2a558f440d9",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/01 Fundamentos de programación/SDF-Practices - Prácticas de desarrollo de software.md",
+   "x": 422,
+   "y": 138,
+   "width": 688,
+   "height": 50
+  },
+  {
+   "id": "33cb85a25da30770",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/04 Paradigmas y lenguajes de programación/FPL-OOP - Programación orientada a objetos.md",
+   "x": 422,
+   "y": 204,
+   "width": 575,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "9647c65d0b05533e",
+   "fromNode": "f0026b454228df2f",
+   "fromSide": "right",
+   "toNode": "8b973a7a3d085793",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "0b431fe8950f97b8",
+   "fromNode": "f0026b454228df2f",
+   "fromSide": "right",
+   "toNode": "75ecc2a558f440d9",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "577d2271ebe7aac4",
+   "fromNode": "f0026b454228df2f",
+   "fromSide": "right",
+   "toNode": "33cb85a25da30770",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

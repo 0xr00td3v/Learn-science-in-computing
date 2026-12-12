@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1466" height="499" viewBox="0 0 1466 499" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">
+<!-- generado por sistema/motor/roadmap.py — no editar a mano: se regenera desde la estructura del vault -->
+<title>Física e ingeniería electrónica para la computación</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g fill="none" stroke="#000000" stroke-width="1">
+<path d="M497.0,255.0 H520.0 V57.0 H543.0"/>
+<path d="M497.0,255.0 H520.0 V156.0 H543.0"/>
+<path d="M497.0,255.0 H520.0 V244.0 H543.0"/>
+<path d="M497.0,255.0 H520.0 V310.0 H543.0"/>
+<path d="M497.0,255.0 H520.0 V387.0 H543.0"/>
+<path d="M497.0,255.0 H520.0 V409.0 H543.0"/>
+<path d="M497.0,255.0 H520.0 V431.0 H543.0"/>
+<path d="M497.0,255.0 H520.0 V453.0 H543.0"/>
+<path d="M775.4,57.0 H878.2 V24.0 H981.0"/>
+<path d="M775.4,57.0 H878.2 V46.0 H981.0"/>
+<path d="M775.4,57.0 H878.2 V68.0 H981.0"/>
+<path d="M775.4,57.0 H878.2 V90.0 H981.0"/>
+<path d="M750.2,156.0 H865.6 V112.0 H981.0"/>
+<path d="M750.2,156.0 H865.6 V134.0 H981.0"/>
+<path d="M750.2,156.0 H865.6 V156.0 H981.0"/>
+<path d="M750.2,156.0 H865.6 V178.0 H981.0"/>
+<path d="M750.2,156.0 H865.6 V200.0 H981.0"/>
+<path d="M674.6,244.0 H827.8 V222.0 H981.0"/>
+<path d="M674.6,244.0 H827.8 V244.0 H981.0"/>
+<path d="M674.6,244.0 H827.8 V266.0 H981.0"/>
+<path d="M708.2,310.0 H844.6 V288.0 H981.0"/>
+<path d="M708.2,310.0 H844.6 V310.0 H981.0"/>
+<path d="M708.2,310.0 H844.6 V332.0 H981.0"/>
+<path d="M825.8,387.0 H903.4 V354.0 H981.0"/>
+<path d="M825.8,387.0 H903.4 V376.0 H981.0"/>
+<path d="M825.8,387.0 H903.4 V398.0 H981.0"/>
+<path d="M825.8,387.0 H903.4 V420.0 H981.0"/>
+</g>
+<g data-id="fisica-y-electronica"><rect x="24.0" y="246.0" width="473.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="1.6"/><text x="31.0" y="259.0" font-size="15" font-weight="bold">Física e ingeniería electrónica para la computación</text></g>
+<g data-id="fisica-para-computacion"><rect x="543.0" y="48.0" width="232.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="550.0" y="61.0" font-size="14" font-weight="bold">Física para la computación</text></g>
+<g data-id="own-fis-01"><rect x="981.0" y="15.0" width="251.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="988.0" y="28.0" font-size="12" font-weight="normal">FIS-01  Electricidad y magnetismo</text></g>
+<g data-id="own-fis-02"><rect x="981.0" y="37.0" width="287.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="988.0" y="50.0" font-size="12" font-weight="normal">FIS-02  Ondas y propagación de señales</text></g>
+<g data-id="own-fis-03"><rect x="981.0" y="59.0" width="251.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="988.0" y="72.0" font-size="12" font-weight="normal">FIS-03  Física de semiconductores</text></g>
+<g data-id="own-fis-04"><rect x="981.0" y="81.0" width="424.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="988.0" y="94.0" font-size="12" font-weight="normal">FIS-04  Termodinámica y límites físicos de la computación</text></g>
+<g data-id="circuitos-y-electronica"><rect x="543.0" y="147.0" width="207.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="550.0" y="160.0" font-size="14" font-weight="bold">Circuitos y electrónica</text></g>
+<g data-id="ce-cae1"><rect x="981.0" y="103.0" width="410.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="988.0" y="116.0" font-size="12" font-weight="normal">CE-CAE1  Historia y panorama de circuitos y electrónica</text></g>
+<g data-id="ce-cae2"><rect x="981.0" y="125.0" width="438.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="988.0" y="138.0" font-size="12" font-weight="normal">CE-CAE2  Herramientas, normas y restricciones de ingeniería</text></g>
+<g data-id="ce-cae3"><rect x="981.0" y="147.0" width="374.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="988.0" y="160.0" font-size="12" font-weight="normal">CE-CAE3  Magnitudes eléctricas y elementos básicos</text></g>
+<g data-id="own-ele-04"><rect x="981.0" y="169.0" width="222.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="988.0" y="182.0" font-size="12" font-weight="normal">ELE-04  Análisis de circuitos</text></g>
+<g data-id="own-ele-05"><rect x="981.0" y="191.0" width="438.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="988.0" y="204.0" font-size="12" font-weight="normal">ELE-05  Dispositivos semiconductores y circuitos analógicos</text></g>
+<g data-id="diseno-digital"><rect x="543.0" y="235.0" width="131.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="550.0" y="248.0" font-size="14" font-weight="bold">Diseño digital</text></g>
+<g data-id="cs-ar-logic"><rect x="981.0" y="213.0" width="338.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="988.0" y="226.0" font-size="12" font-weight="normal">AR-Logic  Lógica digital y sistemas digitales</text></g>
+<g data-id="own-dig-02"><rect x="981.0" y="235.0" width="352.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="988.0" y="248.0" font-size="12" font-weight="normal">DIG-02  Lógica secuencial y máquinas de estados</text></g>
+<g data-id="own-dig-03"><rect x="981.0" y="257.0" width="381.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="988.0" y="270.0" font-size="12" font-weight="normal">DIG-03  Lenguajes de descripción de hardware y FPGA</text></g>
+<g data-id="senales-y-sistemas"><rect x="543.0" y="301.0" width="165.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="550.0" y="314.0" font-size="14" font-weight="bold">Señales y sistemas</text></g>
+<g data-id="own-sen-01"><rect x="981.0" y="279.0" width="266.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="988.0" y="292.0" font-size="12" font-weight="normal">SEN-01  Señales y sistemas lineales</text></g>
+<g data-id="own-sen-02"><rect x="981.0" y="301.0" width="251.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="988.0" y="314.0" font-size="12" font-weight="normal">SEN-02  Muestreo y cuantificación</text></g>
+<g data-id="own-sen-03"><rect x="981.0" y="323.0" width="309.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="988.0" y="336.0" font-size="12" font-weight="normal">SEN-03  Análisis en frecuencia y filtrado</text></g>
+<g data-id="sistemas-embebidos"><rect x="543.0" y="378.0" width="282.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="550.0" y="391.0" font-size="14" font-weight="bold">Sistemas embebidos y tiempo real</text></g>
+<g data-id="cs-spd-embedded"><rect x="981.0" y="345.0" width="266.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="988.0" y="358.0" font-size="12" font-weight="normal">SPD-Embedded  Plataformas embebidas</text></g>
+<g data-id="cs-spd-robot"><rect x="981.0" y="367.0" width="244.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="988.0" y="380.0" font-size="12" font-weight="normal">SPD-Robot  Plataformas robóticas</text></g>
+<g data-id="own-emb-01"><rect x="981.0" y="389.0" width="302.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="988.0" y="402.0" font-size="12" font-weight="normal">EMB-01  Microcontroladores y periféricos</text></g>
+<g data-id="own-emb-02"><rect x="981.0" y="411.0" width="316.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="988.0" y="424.0" font-size="12" font-weight="normal">EMB-02  Sistemas operativos de tiempo real</text></g>
+<g data-id="telecomunicaciones-e-informacion"><rect x="543.0" y="400.0" width="392.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="550.0" y="413.0" font-size="14" font-weight="bold">Telecomunicaciones y teoría de la información</text></g>
+<g data-id="control-y-automatizacion"><rect x="543.0" y="422.0" width="215.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="550.0" y="435.0" font-size="14" font-weight="bold">Control y automatización</text></g>
+<g data-id="robotica"><rect x="543.0" y="444.0" width="81.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="550.0" y="457.0" font-size="14" font-weight="bold">Robótica</text></g>
+</svg>

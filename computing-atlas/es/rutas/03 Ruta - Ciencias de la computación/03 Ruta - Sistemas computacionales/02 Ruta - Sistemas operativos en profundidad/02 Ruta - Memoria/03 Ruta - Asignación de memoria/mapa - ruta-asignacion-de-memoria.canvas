@@ -1,0 +1,58 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "c041004a83766844",
+   "type": "file",
+   "file": "rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/02 Ruta - Memoria/03 Ruta - Asignación de memoria/Ruta - Asignación de memoria.md",
+   "x": 38,
+   "y": 105,
+   "width": 304,
+   "height": 50
+  },
+  {
+   "id": "74aac94304c8f656",
+   "type": "text",
+   "text": "1. Allocation/deallocation/storage techniques (algorithms and data structure) performance and flexibility Exam",
+   "x": 436,
+   "y": 72,
+   "width": 1407,
+   "height": 50
+  },
+  {
+   "id": "9d47531f9c69f14e",
+   "type": "text",
+   "text": "2. Security mechanisms and concepts in memory management including sandboxing, protection, isolation, and rele",
+   "x": 436,
+   "y": 138,
+   "width": 1407,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "32b15422e0c9734e",
+   "fromNode": "c041004a83766844",
+   "fromSide": "right",
+   "toNode": "74aac94304c8f656",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "b1c71e3daea165c3",
+   "fromNode": "c041004a83766844",
+   "fromSide": "right",
+   "toNode": "9d47531f9c69f14e",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "8eb8dd31eeeeb48f",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/Arquitectura de computadores.md",
+   "x": 38,
+   "y": 336,
+   "width": 399,
+   "height": 50
+  },
+  {
+   "id": "4c38e8a867bbcc3d",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/AR-Representation - Representación de datos a nivel de máquina.md",
+   "x": 537,
+   "y": 72,
+   "width": 789,
+   "height": 50
+  },
+  {
+   "id": "8208c5702175fbd1",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/AR-Assembly - Organización de la máquina a nivel de ensamblador.md",
+   "x": 537,
+   "y": 138,
+   "width": 802,
+   "height": 50
+  },
+  {
+   "id": "789f8f2810a46237",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/AR-Memory - Jerarquía de memoria.md",
+   "x": 537,
+   "y": 204,
+   "width": 411,
+   "height": 50
+  },
+  {
+   "id": "538383c31df07554",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/AR-IO - Interfaces y comunicación.md",
+   "x": 537,
+   "y": 270,
+   "width": 424,
+   "height": 50
+  },
+  {
+   "id": "0d7f6d279c66c6ba",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/AR-Organization - Organización funcional.md",
+   "x": 537,
+   "y": 336,
+   "width": 512,
+   "height": 50
+  },
+  {
+   "id": "91b7c9eae26d2974",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/AR-Heterogeneity - Arquitecturas heterogéneas.md",
+   "x": 537,
+   "y": 402,
+   "width": 575,
+   "height": 50
+  },
+  {
+   "id": "160f9d28d638d382",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/AR-Security - Arquitecturas de procesador seguras.md",
+   "x": 537,
+   "y": 468,
+   "width": 625,
+   "height": 50
+  },
+  {
+   "id": "709d02c0e0b5c16c",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/AR-Quantum - Arquitecturas cuánticas.md",
+   "x": 537,
+   "y": 534,
+   "width": 462,
+   "height": 50
+  },
+  {
+   "id": "57bbe263237af797",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/AR-SEP - Sostenibilidad del hardware.md",
+   "x": 537,
+   "y": 600,
+   "width": 462,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "34a104afd2f05411",
+   "fromNode": "8eb8dd31eeeeb48f",
+   "fromSide": "right",
+   "toNode": "4c38e8a867bbcc3d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "3efd9e4bbf4b2731",
+   "fromNode": "8eb8dd31eeeeb48f",
+   "fromSide": "right",
+   "toNode": "8208c5702175fbd1",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "8117f712c717a2ed",
+   "fromNode": "8eb8dd31eeeeb48f",
+   "fromSide": "right",
+   "toNode": "789f8f2810a46237",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "f029b6fce56fc7dd",
+   "fromNode": "8eb8dd31eeeeb48f",
+   "fromSide": "right",
+   "toNode": "538383c31df07554",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "db4d99ab497f28a5",
+   "fromNode": "8eb8dd31eeeeb48f",
+   "fromSide": "right",
+   "toNode": "0d7f6d279c66c6ba",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "bdd2370a0b21e116",
+   "fromNode": "8eb8dd31eeeeb48f",
+   "fromSide": "right",
+   "toNode": "91b7c9eae26d2974",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "e6bfe1de050be256",
+   "fromNode": "8eb8dd31eeeeb48f",
+   "fromSide": "right",
+   "toNode": "160f9d28d638d382",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "e2b9b1fb16970530",
+   "fromNode": "8eb8dd31eeeeb48f",
+   "fromSide": "right",
+   "toNode": "709d02c0e0b5c16c",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "3ca5efbc6c494302",
+   "fromNode": "8eb8dd31eeeeb48f",
+   "fromSide": "right",
+   "toNode": "57bbe263237af797",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

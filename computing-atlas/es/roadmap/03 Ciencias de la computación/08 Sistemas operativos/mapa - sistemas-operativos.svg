@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2381" height="2028" viewBox="0 0 2381 2028" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">
+<!-- generado por sistema/motor/roadmap.py — no editar a mano: se regenera desde la estructura del vault -->
+<title>Sistemas operativos</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g fill="none" stroke="#000000" stroke-width="1">
+<path d="M209.0,1030.5 H232.0 V90.0 H255.0"/>
+<path d="M209.0,1030.5 H232.0 V266.0 H255.0"/>
+<path d="M209.0,1030.5 H232.0 V486.0 H255.0"/>
+<path d="M209.0,1030.5 H232.0 V684.0 H255.0"/>
+<path d="M209.0,1030.5 H232.0 V838.0 H255.0"/>
+<path d="M209.0,1030.5 H232.0 V970.0 H255.0"/>
+<path d="M209.0,1030.5 H232.0 V1113.0 H255.0"/>
+<path d="M209.0,1030.5 H232.0 V1267.0 H255.0"/>
+<path d="M209.0,1030.5 H232.0 V1432.0 H255.0"/>
+<path d="M209.0,1030.5 H232.0 V1641.0 H255.0"/>
+<path d="M209.0,1030.5 H232.0 V1850.0 H255.0"/>
+<path d="M209.0,1030.5 H232.0 V1971.0 H255.0"/>
+<path d="M739.4,90.0 H770.8 V24.0 H802.2"/>
+<path d="M739.4,90.0 H770.8 V46.0 H802.2"/>
+<path d="M739.4,90.0 H770.8 V68.0 H802.2"/>
+<path d="M739.4,90.0 H770.8 V90.0 H802.2"/>
+<path d="M739.4,90.0 H770.8 V112.0 H802.2"/>
+<path d="M739.4,90.0 H770.8 V134.0 H802.2"/>
+<path d="M739.4,90.0 H770.8 V156.0 H802.2"/>
+<path d="M705.8,266.0 H754.0 V178.0 H802.2"/>
+<path d="M705.8,266.0 H754.0 V200.0 H802.2"/>
+<path d="M705.8,266.0 H754.0 V222.0 H802.2"/>
+<path d="M705.8,266.0 H754.0 V244.0 H802.2"/>
+<path d="M705.8,266.0 H754.0 V266.0 H802.2"/>
+<path d="M705.8,266.0 H754.0 V288.0 H802.2"/>
+<path d="M705.8,266.0 H754.0 V310.0 H802.2"/>
+<path d="M705.8,266.0 H754.0 V332.0 H802.2"/>
+<path d="M705.8,266.0 H754.0 V354.0 H802.2"/>
+<path d="M504.2,486.0 H653.2 V376.0 H802.2"/>
+<path d="M504.2,486.0 H653.2 V398.0 H802.2"/>
+<path d="M504.2,486.0 H653.2 V420.0 H802.2"/>
+<path d="M504.2,486.0 H653.2 V442.0 H802.2"/>
+<path d="M504.2,486.0 H653.2 V464.0 H802.2"/>
+<path d="M504.2,486.0 H653.2 V486.0 H802.2"/>
+<path d="M504.2,486.0 H653.2 V508.0 H802.2"/>
+<path d="M504.2,486.0 H653.2 V530.0 H802.2"/>
+<path d="M504.2,486.0 H653.2 V552.0 H802.2"/>
+<path d="M504.2,486.0 H653.2 V574.0 H802.2"/>
+<path d="M504.2,486.0 H653.2 V596.0 H802.2"/>
+<path d="M579.8,684.0 H691.0 V618.0 H802.2"/>
+<path d="M579.8,684.0 H691.0 V640.0 H802.2"/>
+<path d="M579.8,684.0 H691.0 V662.0 H802.2"/>
+<path d="M579.8,684.0 H691.0 V684.0 H802.2"/>
+<path d="M579.8,684.0 H691.0 V706.0 H802.2"/>
+<path d="M579.8,684.0 H691.0 V728.0 H802.2"/>
+<path d="M579.8,684.0 H691.0 V750.0 H802.2"/>
+<path d="M504.2,838.0 H653.2 V772.0 H802.2"/>
+<path d="M504.2,838.0 H653.2 V794.0 H802.2"/>
+<path d="M504.2,838.0 H653.2 V816.0 H802.2"/>
+<path d="M504.2,838.0 H653.2 V838.0 H802.2"/>
+<path d="M504.2,838.0 H653.2 V860.0 H802.2"/>
+<path d="M504.2,838.0 H653.2 V882.0 H802.2"/>
+<path d="M504.2,838.0 H653.2 V904.0 H802.2"/>
+<path d="M521.0,970.0 H661.6 V926.0 H802.2"/>
+<path d="M521.0,970.0 H661.6 V948.0 H802.2"/>
+<path d="M521.0,970.0 H661.6 V970.0 H802.2"/>
+<path d="M521.0,970.0 H661.6 V992.0 H802.2"/>
+<path d="M521.0,970.0 H661.6 V1014.0 H802.2"/>
+<path d="M512.6,1113.0 H657.4 V1036.0 H802.2"/>
+<path d="M512.6,1113.0 H657.4 V1058.0 H802.2"/>
+<path d="M512.6,1113.0 H657.4 V1080.0 H802.2"/>
+<path d="M512.6,1113.0 H657.4 V1102.0 H802.2"/>
+<path d="M512.6,1113.0 H657.4 V1124.0 H802.2"/>
+<path d="M512.6,1113.0 H657.4 V1146.0 H802.2"/>
+<path d="M512.6,1113.0 H657.4 V1168.0 H802.2"/>
+<path d="M512.6,1113.0 H657.4 V1190.0 H802.2"/>
+<path d="M563.0,1267.0 H682.6 V1212.0 H802.2"/>
+<path d="M563.0,1267.0 H682.6 V1234.0 H802.2"/>
+<path d="M563.0,1267.0 H682.6 V1256.0 H802.2"/>
+<path d="M563.0,1267.0 H682.6 V1278.0 H802.2"/>
+<path d="M563.0,1267.0 H682.6 V1300.0 H802.2"/>
+<path d="M563.0,1267.0 H682.6 V1322.0 H802.2"/>
+<path d="M521.0,1432.0 H661.6 V1344.0 H802.2"/>
+<path d="M521.0,1432.0 H661.6 V1366.0 H802.2"/>
+<path d="M521.0,1432.0 H661.6 V1388.0 H802.2"/>
+<path d="M521.0,1432.0 H661.6 V1410.0 H802.2"/>
+<path d="M521.0,1432.0 H661.6 V1432.0 H802.2"/>
+<path d="M521.0,1432.0 H661.6 V1454.0 H802.2"/>
+<path d="M521.0,1432.0 H661.6 V1476.0 H802.2"/>
+<path d="M521.0,1432.0 H661.6 V1498.0 H802.2"/>
+<path d="M521.0,1432.0 H661.6 V1520.0 H802.2"/>
+<path d="M546.2,1641.0 H674.2 V1542.0 H802.2"/>
+<path d="M546.2,1641.0 H674.2 V1564.0 H802.2"/>
+<path d="M546.2,1641.0 H674.2 V1586.0 H802.2"/>
+<path d="M546.2,1641.0 H674.2 V1608.0 H802.2"/>
+<path d="M546.2,1641.0 H674.2 V1630.0 H802.2"/>
+<path d="M546.2,1641.0 H674.2 V1652.0 H802.2"/>
+<path d="M546.2,1641.0 H674.2 V1674.0 H802.2"/>
+<path d="M546.2,1641.0 H674.2 V1696.0 H802.2"/>
+<path d="M546.2,1641.0 H674.2 V1718.0 H802.2"/>
+<path d="M546.2,1641.0 H674.2 V1740.0 H802.2"/>
+<path d="M521.0,1850.0 H661.6 V1762.0 H802.2"/>
+<path d="M521.0,1850.0 H661.6 V1784.0 H802.2"/>
+<path d="M521.0,1850.0 H661.6 V1806.0 H802.2"/>
+<path d="M521.0,1850.0 H661.6 V1828.0 H802.2"/>
+<path d="M521.0,1850.0 H661.6 V1850.0 H802.2"/>
+<path d="M521.0,1850.0 H661.6 V1872.0 H802.2"/>
+<path d="M521.0,1850.0 H661.6 V1894.0 H802.2"/>
+<path d="M521.0,1850.0 H661.6 V1916.0 H802.2"/>
+<path d="M521.0,1850.0 H661.6 V1938.0 H802.2"/>
+<path d="M756.2,1971.0 H779.2 V1960.0 H802.2"/>
+<path d="M756.2,1971.0 H779.2 V1982.0 H802.2"/>
+</g>
+<g data-id="sistemas-operativos"><rect x="24.0" y="1021.5" width="185.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="31.0" y="1034.5" font-size="15" font-weight="bold">Sistemas operativos</text></g>
+<g data-id="cs-os-purpose"><rect x="255.0" y="81.0" width="484.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="262.0" y="94.0" font-size="14" font-weight="normal">OS-Purpose  Papel y propósito de los sistemas operativos</text></g>
+<g data-id="cs-os-purpose#t01"><text x="809.2" y="28.0" font-size="12" font-weight="normal" font-style="italic">Operating systems mediate between general purpose hardware and application-specific software.</text></g>
+<g data-id="cs-os-purpose#t02"><text x="809.2" y="50.0" font-size="12" font-weight="normal" font-style="italic">Universal operating system functions (e.g., process, user and device interfaces, persistence of data)</text></g>
+<g data-id="cs-os-purpose#t03"><text x="809.2" y="72.0" font-size="12" font-weight="normal" font-style="italic">Extended and/or specialized operating system functions (e.g., embedded systems, server types such as file, web, multimedia, boot loaders and boot security)</text></g>
+<g data-id="cs-os-purpose#t04"><text x="809.2" y="94.0" font-size="12" font-weight="normal" font-style="italic">Design issues (e.g., efficiency, robustness, flexibility, portability, security, compatibility, power, safety, tradeoffs between error checking and performance, flexibility and performance, and</text></g>
+<g data-id="cs-os-purpose#t05"><text x="809.2" y="116.0" font-size="12" font-weight="normal" font-style="italic">Influences of security, networking, multimedia, parallel and distributed computing</text></g>
+<g data-id="cs-os-purpose#t06"><text x="809.2" y="138.0" font-size="12" font-weight="normal" font-style="italic">Overarching concern of security/protection: Neglecting to consider security at every layer creates an opportunity to inappropriately access resources. Example concepts</text></g>
+<g data-id="cs-os-purpose#t07"><text x="809.2" y="160.0" font-size="12" font-weight="normal" font-style="italic">Exposure of operating systems functions in shells and systems programming.</text></g>
+<g data-id="cs-os-principles"><rect x="255.0" y="257.0" width="450.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="262.0" y="270.0" font-size="14" font-weight="normal">OS-Principles  Principios de los sistemas operativos</text></g>
+<g data-id="cs-os-principles#t01"><text x="809.2" y="182.0" font-size="12" font-weight="normal" font-style="italic">Operating system software design and approaches (e.g., monolithic, layered, modular, micro-kernel, unikernel)</text></g>
+<g data-id="cs-os-principles#t02"><text x="809.2" y="204.0" font-size="12" font-weight="normal" font-style="italic">Abstractions, processes, and resources</text></g>
+<g data-id="cs-os-principles#t03"><text x="809.2" y="226.0" font-size="12" font-weight="normal" font-style="italic">Concept of system calls and links to application program interfaces (e.g., Win32, Java, Posix).</text></g>
+<g data-id="cs-os-principles#t04"><text x="809.2" y="248.0" font-size="12" font-weight="normal" font-style="italic">The evolution of the link between hardware architecture and the operating system functions</text></g>
+<g data-id="cs-os-principles#t05"><text x="809.2" y="270.0" font-size="12" font-weight="normal" font-style="italic">Protection of resources means protecting some machine instructions/functions Example concepts: Applications cannot arbitrarily access memory locations or file storage device addresses.</text></g>
+<g data-id="cs-os-principles#t06"><text x="809.2" y="292.0" font-size="12" font-weight="normal" font-style="italic">Leveraging interrupts from hardware level: service routines and implementations. Example concepts: Timer interrupts for implementing time slices</text></g>
+<g data-id="cs-os-principles#t07"><text x="809.2" y="314.0" font-size="12" font-weight="normal" font-style="italic">Concept of user/system state and protection, transition to kernel mode using system calls</text></g>
+<g data-id="cs-os-principles#t08"><text x="809.2" y="336.0" font-size="12" font-weight="normal" font-style="italic">Mechanism for invoking system calls, the corresponding mode and context switch and return from interrupt</text></g>
+<g data-id="cs-os-principles#t09"><text x="809.2" y="358.0" font-size="12" font-weight="normal" font-style="italic">Performance costs of context switches and associated cache flushes when performing process switches in Spectre-mitigated environments.</text></g>
+<g data-id="cs-os-concurrency"><rect x="255.0" y="477.0" width="249.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="262.0" y="490.0" font-size="14" font-weight="normal">OS-Concurrency  Concurrencia</text></g>
+<g data-id="cs-os-concurrency#t01"><text x="809.2" y="380.0" font-size="12" font-weight="normal" font-style="italic">Thread abstraction relative to concurrency</text></g>
+<g data-id="cs-os-concurrency#t02"><text x="809.2" y="402.0" font-size="12" font-weight="normal" font-style="italic">Race conditions, critical regions (role of interrupts, if needed)</text></g>
+<g data-id="cs-os-concurrency#t03"><text x="809.2" y="424.0" font-size="12" font-weight="normal" font-style="italic">Deadlocks and starvation</text></g>
+<g data-id="cs-os-concurrency#t04"><text x="809.2" y="446.0" font-size="12" font-weight="normal" font-style="italic">Multiprocessor issues (spin-locks, reentrancy).</text></g>
+<g data-id="cs-os-concurrency#t05"><text x="809.2" y="468.0" font-size="12" font-weight="normal" font-style="italic">Multiprocess concurrency vs multithreading</text></g>
+<g data-id="cs-os-concurrency#t06"><text x="809.2" y="490.0" font-size="12" font-weight="normal" font-style="italic">Thread creation, states, structures</text></g>
+<g data-id="cs-os-concurrency#t07"><text x="809.2" y="512.0" font-size="12" font-weight="normal" font-style="italic">Thread APIs</text></g>
+<g data-id="cs-os-concurrency#t08"><text x="809.2" y="534.0" font-size="12" font-weight="normal" font-style="italic">Deadlocks and starvation (necessary conditions/mitigations)</text></g>
+<g data-id="cs-os-concurrency#t09"><text x="809.2" y="556.0" font-size="12" font-weight="normal" font-style="italic">Implementing thread safe code (semaphores, mutex locks, condition variables).</text></g>
+<g data-id="cs-os-concurrency#t10"><text x="809.2" y="578.0" font-size="12" font-weight="normal" font-style="italic">Race conditions in shared memory</text></g>
+<g data-id="cs-os-concurrency#t11"><text x="809.2" y="600.0" font-size="12" font-weight="normal" font-style="italic">Managing atomic access to OS objects (e.g., big kernel lock vs many small locks vs lockless data structures like lists)</text></g>
+<g data-id="cs-os-protection"><rect x="255.0" y="675.0" width="324.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="262.0" y="688.0" font-size="14" font-weight="normal">OS-Protection  Protección y seguridad</text></g>
+<g data-id="cs-os-protection#t01"><text x="809.2" y="622.0" font-size="12" font-weight="normal" font-style="italic">Overview of operating system security mechanisms</text></g>
+<g data-id="cs-os-protection#t02"><text x="809.2" y="644.0" font-size="12" font-weight="normal" font-style="italic">Attacks and antagonism (scheduling, etc.)</text></g>
+<g data-id="cs-os-protection#t03"><text x="809.2" y="666.0" font-size="12" font-weight="normal" font-style="italic">Review of major vulnerabilities in real operating systems</text></g>
+<g data-id="cs-os-protection#t04"><text x="809.2" y="688.0" font-size="12" font-weight="normal" font-style="italic">Operating systems mitigation strategies such as backups</text></g>
+<g data-id="cs-os-protection#t05"><text x="809.2" y="710.0" font-size="12" font-weight="normal" font-style="italic">Policy/mechanism separation</text></g>
+<g data-id="cs-os-protection#t06"><text x="809.2" y="732.0" font-size="12" font-weight="normal" font-style="italic">Security methods and devices Example concepts: Rings of protection (history from Multics to virtualized x86) x86_64 rings -1 and -2 (hypervisor and ME/PSP)</text></g>
+<g data-id="cs-os-protection#t07"><text x="809.2" y="754.0" font-size="12" font-weight="normal" font-style="italic">Protection, access control, and authentication</text></g>
+<g data-id="cs-os-scheduling"><rect x="255.0" y="829.0" width="249.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="262.0" y="842.0" font-size="14" font-weight="normal">OS-Scheduling  Planificación</text></g>
+<g data-id="cs-os-scheduling#t01"><text x="809.2" y="776.0" font-size="12" font-weight="normal" font-style="italic">Preemptive and non-preemptive scheduling</text></g>
+<g data-id="cs-os-scheduling#t02"><text x="809.2" y="798.0" font-size="12" font-weight="normal" font-style="italic">Schedulers and policies (e.g., first come, first serve, shortest job first, priority, round robin, multilevel)</text></g>
+<g data-id="cs-os-scheduling#t03"><text x="809.2" y="820.0" font-size="12" font-weight="normal" font-style="italic">Concepts of Symmetric Multi-Processor (SMP) scheduling and cache coherence</text></g>
+<g data-id="cs-os-scheduling#t04"><text x="809.2" y="842.0" font-size="12" font-weight="normal" font-style="italic">Timers (e.g., building many timers out of finite hardware timers)</text></g>
+<g data-id="cs-os-scheduling#t05"><text x="809.2" y="864.0" font-size="12" font-weight="normal" font-style="italic">Fairness and starvation</text></g>
+<g data-id="cs-os-scheduling#t06"><text x="809.2" y="886.0" font-size="12" font-weight="normal" font-style="italic">Subtopics of operating systems such as energy-aware scheduling and real-time scheduling</text></g>
+<g data-id="cs-os-scheduling#t07"><text x="809.2" y="908.0" font-size="12" font-weight="normal" font-style="italic">Cooperative scheduling, such as Linux futexes and userland scheduling.</text></g>
+<g data-id="cs-os-process"><rect x="255.0" y="961.0" width="266.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="262.0" y="974.0" font-size="14" font-weight="normal">OS-Process  Modelo de procesos</text></g>
+<g data-id="cs-os-process#t01"><text x="809.2" y="930.0" font-size="12" font-weight="normal" font-style="italic">Processes and threads relative to virtualization protected memory, process state, memory isolation, etc.</text></g>
+<g data-id="cs-os-process#t02"><text x="809.2" y="952.0" font-size="12" font-weight="normal" font-style="italic">Memory footprint/segmentation (e.g., stack, heap, etc.)</text></g>
+<g data-id="cs-os-process#t03"><text x="809.2" y="974.0" font-size="12" font-weight="normal" font-style="italic">Creating and loading executables, shared libraries, and dynamic linking</text></g>
+<g data-id="cs-os-process#t04"><text x="809.2" y="996.0" font-size="12" font-weight="normal" font-style="italic">Dispatching and context switching</text></g>
+<g data-id="cs-os-process#t05"><text x="809.2" y="1018.0" font-size="12" font-weight="normal" font-style="italic">Interprocess communication (e.g., shared memory, message passing, signals, environment variables)</text></g>
+<g data-id="cs-os-memory"><rect x="255.0" y="1104.0" width="257.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="262.0" y="1117.0" font-size="14" font-weight="normal">OS-Memory  Gestión de memoria</text></g>
+<g data-id="cs-os-memory#t01"><text x="809.2" y="1040.0" font-size="12" font-weight="normal" font-style="italic">Review of physical memory, address translation and memory management hardware</text></g>
+<g data-id="cs-os-memory#t02"><text x="809.2" y="1062.0" font-size="12" font-weight="normal" font-style="italic">Impact of memory hierarchy including cache concept, cache lookup, and per-CPU caching on operating system mechanisms and policy</text></g>
+<g data-id="cs-os-memory#t03"><text x="809.2" y="1084.0" font-size="12" font-weight="normal" font-style="italic">Logical and physical addressing, address space virtualization</text></g>
+<g data-id="cs-os-memory#t04"><text x="809.2" y="1106.0" font-size="12" font-weight="normal" font-style="italic">Concepts of paging, page replacement, thrashing and allocation of pages and frames</text></g>
+<g data-id="cs-os-memory#t05"><text x="809.2" y="1128.0" font-size="12" font-weight="normal" font-style="italic">Allocation/deallocation/storage techniques (algorithms and data structure) performance and flexibility Example concept: Arenas, slab allocators, free lists, size classes, heterogeneously sized pages (huge pages)</text></g>
+<g data-id="cs-os-memory#t06"><text x="809.2" y="1150.0" font-size="12" font-weight="normal" font-style="italic">Memory caching and cache coherence and the effect of flushing the cache to avoid speculative execution vulnerabilities</text></g>
+<g data-id="cs-os-memory#t07"><text x="809.2" y="1172.0" font-size="12" font-weight="normal" font-style="italic">Security mechanisms and concepts in memory management including sandboxing, protection, isolation, and relevant vectors of attack</text></g>
+<g data-id="cs-os-memory#t08"><text x="809.2" y="1194.0" font-size="12" font-weight="normal" font-style="italic">Virtual memory: leveraging virtual memory hardware for OS services and efficiency</text></g>
+<g data-id="cs-os-devices"><rect x="255.0" y="1258.0" width="308.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="262.0" y="1271.0" font-size="14" font-weight="normal">OS-Devices  Gestión de dispositivos</text></g>
+<g data-id="cs-os-devices#t01"><text x="809.2" y="1216.0" font-size="12" font-weight="normal" font-style="italic">Buffering strategies</text></g>
+<g data-id="cs-os-devices#t02"><text x="809.2" y="1238.0" font-size="12" font-weight="normal" font-style="italic">Direct Memory Access (DMA) and polled I/O, Memory-mapped I/O Example concept: DMA communication protocols (e.g., ring buffers etc.)</text></g>
+<g data-id="cs-os-devices#t03"><text x="809.2" y="1260.0" font-size="12" font-weight="normal" font-style="italic">Historical and contextual - Persistent storage device management (e.g., magnetic, Solid State Device (SSD))</text></g>
+<g data-id="cs-os-devices#t04"><text x="809.2" y="1282.0" font-size="12" font-weight="normal" font-style="italic">Device interface abstractions, hardware abstraction layer</text></g>
+<g data-id="cs-os-devices#t05"><text x="809.2" y="1304.0" font-size="12" font-weight="normal" font-style="italic">Device driver purpose, abstraction, implementation, and testing challenges</text></g>
+<g data-id="cs-os-devices#t06"><text x="809.2" y="1326.0" font-size="12" font-weight="normal" font-style="italic">High-level fault tolerance in device communication</text></g>
+<g data-id="cs-os-files"><rect x="255.0" y="1423.0" width="266.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="262.0" y="1436.0" font-size="14" font-weight="normal">OS-Files  Sistemas de archivos</text></g>
+<g data-id="cs-os-files#t01"><text x="809.2" y="1348.0" font-size="12" font-weight="normal" font-style="italic">Concept of a file including data, metadata, operations, and access-mode</text></g>
+<g data-id="cs-os-files#t02"><text x="809.2" y="1370.0" font-size="12" font-weight="normal" font-style="italic">File system mounting</text></g>
+<g data-id="cs-os-files#t03"><text x="809.2" y="1392.0" font-size="12" font-weight="normal" font-style="italic">File access control</text></g>
+<g data-id="cs-os-files#t04"><text x="809.2" y="1414.0" font-size="12" font-weight="normal" font-style="italic">File sharing</text></g>
+<g data-id="cs-os-files#t05"><text x="809.2" y="1436.0" font-size="12" font-weight="normal" font-style="italic">Basic file allocation methods, including linked allocation table</text></g>
+<g data-id="cs-os-files#t06"><text x="809.2" y="1458.0" font-size="12" font-weight="normal" font-style="italic">File system structures comprising file allocation including various directory structures and methods for uniquely identifying files (e.g., name, identified or metadata storage location)</text></g>
+<g data-id="cs-os-files#t07"><text x="809.2" y="1480.0" font-size="12" font-weight="normal" font-style="italic">Allocation/deallocation/storage techniques (algorithms and data structure) impact on performance and flexibility (i.e., internal and external fragmentation and compaction)</text></g>
+<g data-id="cs-os-files#t08"><text x="809.2" y="1502.0" font-size="12" font-weight="normal" font-style="italic">Free space management such as using bit tables vs linking</text></g>
+<g data-id="cs-os-files#t09"><text x="809.2" y="1524.0" font-size="12" font-weight="normal" font-style="italic">Implementation of directories to segment and track file location</text></g>
+<g data-id="cs-os-virtualization"><rect x="255.0" y="1632.0" width="291.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="262.0" y="1645.0" font-size="14" font-weight="normal">OS-Virtualization  Virtualización</text></g>
+<g data-id="cs-os-virtualization#t01"><text x="809.2" y="1546.0" font-size="12" font-weight="normal" font-style="italic">Using virtualization and isolation to achieve protection and predictable performance.</text></g>
+<g data-id="cs-os-virtualization#t02"><text x="809.2" y="1568.0" font-size="12" font-weight="normal" font-style="italic">Advanced paging and virtual memory.</text></g>
+<g data-id="cs-os-virtualization#t03"><text x="809.2" y="1590.0" font-size="12" font-weight="normal" font-style="italic">Virtual file systems and virtual devices.</text></g>
+<g data-id="cs-os-virtualization#t04"><text x="809.2" y="1612.0" font-size="12" font-weight="normal" font-style="italic">Containers and their comparison to virtual machines.</text></g>
+<g data-id="cs-os-virtualization#t05"><text x="809.2" y="1634.0" font-size="12" font-weight="normal" font-style="italic">Thrashing (e.g., Popek and Goldberg requirements for recursively virtualizable systems).</text></g>
+<g data-id="cs-os-virtualization#t06"><text x="809.2" y="1656.0" font-size="12" font-weight="normal" font-style="italic">Types of virtualizations (including hardware/software, OS, server, service, network).</text></g>
+<g data-id="cs-os-virtualization#t07"><text x="809.2" y="1678.0" font-size="12" font-weight="normal" font-style="italic">Portable virtualization; emulation vs isolation.</text></g>
+<g data-id="cs-os-virtualization#t08"><text x="809.2" y="1700.0" font-size="12" font-weight="normal" font-style="italic">Cost of virtualization.</text></g>
+<g data-id="cs-os-virtualization#t09"><text x="809.2" y="1722.0" font-size="12" font-weight="normal" font-style="italic">Virtual machines and container escapes, dangers from a security perspective.</text></g>
+<g data-id="cs-os-virtualization#t10"><text x="809.2" y="1744.0" font-size="12" font-weight="normal" font-style="italic">Hypervisors- hardware virtual machine extensions, hosts with kernel support, QEMU KVM</text></g>
+<g data-id="cs-os-faults"><rect x="255.0" y="1841.0" width="266.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="262.0" y="1854.0" font-size="14" font-weight="normal">OS-Faults  Tolerancia a fallos</text></g>
+<g data-id="cs-os-faults#t01"><text x="809.2" y="1766.0" font-size="12" font-weight="normal" font-style="italic">Reliable and available systems.</text></g>
+<g data-id="cs-os-faults#t02"><text x="809.2" y="1788.0" font-size="12" font-weight="normal" font-style="italic">Software and hardware approaches to address tolerance (RAID).</text></g>
+<g data-id="cs-os-faults#t03"><text x="809.2" y="1810.0" font-size="12" font-weight="normal" font-style="italic">Spatial and temporal redundancy.</text></g>
+<g data-id="cs-os-faults#t04"><text x="809.2" y="1832.0" font-size="12" font-weight="normal" font-style="italic">Methods used to implement fault tolerance.</text></g>
+<g data-id="cs-os-faults#t05"><text x="809.2" y="1854.0" font-size="12" font-weight="normal" font-style="italic">Error identification and correction mechanisms, checksums of volatile memory in RAM.</text></g>
+<g data-id="cs-os-faults#t06"><text x="809.2" y="1876.0" font-size="12" font-weight="normal" font-style="italic">File system consistency check and recovery.</text></g>
+<g data-id="cs-os-faults#t07"><text x="809.2" y="1898.0" font-size="12" font-weight="normal" font-style="italic">Journaling and log-structured file systems.</text></g>
+<g data-id="cs-os-faults#t08"><text x="809.2" y="1920.0" font-size="12" font-weight="normal" font-style="italic">Use-cases for fault-tolerance (databases, safety-critical).</text></g>
+<g data-id="cs-os-faults#t09"><text x="809.2" y="1942.0" font-size="12" font-weight="normal" font-style="italic">Examples of OS mechanisms for detection, recovery, restart to implement fault tolerance, use of these techniques for the OS s own services.</text></g>
+<g data-id="cs-os-sep"><rect x="255.0" y="1962.0" width="501.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="262.0" y="1975.0" font-size="14" font-weight="normal">OS-SEP  Sociedad, ética y profesión en sistemas operativos</text></g>
+<g data-id="cs-os-sep#t01"><text x="809.2" y="1964.0" font-size="12" font-weight="normal" font-style="italic">Open source in operating systems. Example concepts</text></g>
+<g data-id="cs-os-sep#t02"><text x="809.2" y="1986.0" font-size="12" font-weight="normal" font-style="italic">End-of-life issues with sunsetting operating systems. Example concept: Privacy implications of using proprietary operating systems/operating environments, including telemetry, automated</text></g>
+</svg>

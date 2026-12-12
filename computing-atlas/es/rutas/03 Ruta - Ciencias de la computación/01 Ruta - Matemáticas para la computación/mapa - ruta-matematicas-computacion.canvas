@@ -1,0 +1,92 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "3509c5de3029e0a3",
+   "type": "file",
+   "file": "rutas/03 Ruta - Ciencias de la computación/01 Ruta - Matemáticas para la computación/Ruta - Matemáticas para la computación.md",
+   "x": 38,
+   "y": 171,
+   "width": 439,
+   "height": 50
+  },
+  {
+   "id": "4fe18d622a073b41",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/02 Matemáticas discretas/MSF-Discrete - Matemáticas discretas (CS2023).md",
+   "x": 580,
+   "y": 72,
+   "width": 613,
+   "height": 50
+  },
+  {
+   "id": "b4e4aa5f93361d1f",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/02 Matemáticas discretas/SWE 17.4 - Grafos y árboles.md",
+   "x": 580,
+   "y": 138,
+   "width": 386,
+   "height": 50
+  },
+  {
+   "id": "992ff21f3e534240",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/05 Probabilidad y estadística/MSF-Probability - Probabilidad.md",
+   "x": 580,
+   "y": 204,
+   "width": 424,
+   "height": 50
+  },
+  {
+   "id": "bfd7e7d1a1264e09",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/03 Álgebra lineal/MSF-Linear - Álgebra lineal (CS2023).md",
+   "x": 580,
+   "y": 270,
+   "width": 499,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "7ad2067d19fae7ec",
+   "fromNode": "3509c5de3029e0a3",
+   "fromSide": "right",
+   "toNode": "4fe18d622a073b41",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "05908db3a6d056d2",
+   "fromNode": "3509c5de3029e0a3",
+   "fromSide": "right",
+   "toNode": "b4e4aa5f93361d1f",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "b65cbd7ced71a8db",
+   "fromNode": "3509c5de3029e0a3",
+   "fromSide": "right",
+   "toNode": "992ff21f3e534240",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "60879dc2c69745aa",
+   "fromNode": "3509c5de3029e0a3",
+   "fromSide": "right",
+   "toNode": "bfd7e7d1a1264e09",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

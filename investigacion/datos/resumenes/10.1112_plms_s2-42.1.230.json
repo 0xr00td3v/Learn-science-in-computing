@@ -1,0 +1,14 @@
+{
+ "doi": "10.1112/plms/s2-42.1.230",
+ "titulo": "On Computable Numbers, with an Application to the Entscheidungsproblem",
+ "autores": [
+  "A. M. Turing"
+ ],
+ "anio": 1937,
+ "publicacion": "Proceedings of the London Mathematical Society",
+ "tipo": "journal-article",
+ "resumen": "",
+ "acceso_abierto": null,
+ "citas_openalex": 10870,
+ "resumen_tldr_s2": "A description of the diagonal process of the universal computing machine, which automates the enumeration of computable sequences and numbers in circle and circle-free numbers."
+}

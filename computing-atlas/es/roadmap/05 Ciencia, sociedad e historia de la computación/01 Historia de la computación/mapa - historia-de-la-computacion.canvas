@@ -1,0 +1,109 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "8dcbad109b1334fb",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/01 Historia de la computación/Historia de la computación.md",
+   "x": 38,
+   "y": 204,
+   "width": 372,
+   "height": 50
+  },
+  {
+   "id": "edb6c828888dbf63",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/01 Historia de la computación/SEP-History - Historia de la computación (CS2023).md",
+   "x": 508,
+   "y": 72,
+   "width": 625,
+   "height": 50
+  },
+  {
+   "id": "72fa9db068399228",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/01 Historia de la computación/HIS-01 - Fundamentos teóricos (1936-1950).md",
+   "x": 508,
+   "y": 138,
+   "width": 525,
+   "height": 50
+  },
+  {
+   "id": "b3e0a6aa758b4d8d",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/01 Historia de la computación/HIS-02 - Lenguajes, sistemas operativos y la industria del software (1950-1975).md",
+   "x": 508,
+   "y": 204,
+   "width": 1003,
+   "height": 50
+  },
+  {
+   "id": "5d8c61f05fa3b77b",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/01 Historia de la computación/HIS-03 - Microprocesadores, computación personal e Internet (1970-1995).md",
+   "x": 508,
+   "y": 270,
+   "width": 903,
+   "height": 50
+  },
+  {
+   "id": "e0898221651ab79d",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/01 Historia de la computación/HIS-04 - Web, móvil, nube y aprendizaje profundo (1990-2026).md",
+   "x": 508,
+   "y": 336,
+   "width": 764,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "4d3c7ea27f83e99c",
+   "fromNode": "8dcbad109b1334fb",
+   "fromSide": "right",
+   "toNode": "edb6c828888dbf63",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "849e3c7a8820b238",
+   "fromNode": "8dcbad109b1334fb",
+   "fromSide": "right",
+   "toNode": "72fa9db068399228",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6d23467586e776d1",
+   "fromNode": "8dcbad109b1334fb",
+   "fromSide": "right",
+   "toNode": "b3e0a6aa758b4d8d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "db5acab2ef8a5e7c",
+   "fromNode": "8dcbad109b1334fb",
+   "fromSide": "right",
+   "toNode": "5d8c61f05fa3b77b",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "762ac01e1d4ad816",
+   "fromNode": "8dcbad109b1334fb",
+   "fromSide": "right",
+   "toNode": "e0898221651ab79d",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

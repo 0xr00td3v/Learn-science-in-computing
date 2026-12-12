@@ -1,0 +1,415 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "ab178b0df74cb0f3",
+   "type": "file",
+   "file": "rutas/02 Ruta - Fundamentos desde cero/Ruta - Fundamentos desde cero.md",
+   "x": 38,
+   "y": 600,
+   "width": 318,
+   "height": 50
+  },
+  {
+   "id": "bd2b872c06e4587c",
+   "type": "file",
+   "file": "rutas/02 Ruta - Fundamentos desde cero/01 Ruta - Números y lenguaje algebraico/Ruta - Números y lenguaje algebraico.md",
+   "x": 451,
+   "y": 105,
+   "width": 424,
+   "height": 50
+  },
+  {
+   "id": "81215b3823c2dc25",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/00 Matemáticas elementales/MEL-01 - Números y operaciones.md",
+   "x": 1192,
+   "y": 72,
+   "width": 388,
+   "height": 50
+  },
+  {
+   "id": "1edb8cd6b997a0eb",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/00 Matemáticas elementales/MEL-02 - Lenguaje algebraico y ecuaciones lineales.md",
+   "x": 1192,
+   "y": 138,
+   "width": 604,
+   "height": 50
+  },
+  {
+   "id": "ba7de5c1624e31ed",
+   "type": "file",
+   "file": "rutas/02 Ruta - Fundamentos desde cero/02 Ruta - Primeros programas/Ruta - Primeros programas.md",
+   "x": 451,
+   "y": 237,
+   "width": 285,
+   "height": 50
+  },
+  {
+   "id": "0bc50c99a95e566c",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/01 Fundamentos de programación/SDF-Fundamentals - Conceptos y prácticas fundamentales de programación.md",
+   "x": 1192,
+   "y": 204,
+   "width": 820,
+   "height": 50
+  },
+  {
+   "id": "b8952aa49d41b2af",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/01 Fundamentos de programación/SDF-Practices - Prácticas de desarrollo de software.md",
+   "x": 1192,
+   "y": 270,
+   "width": 615,
+   "height": 50
+  },
+  {
+   "id": "f16ce883ac3978db",
+   "type": "file",
+   "file": "rutas/02 Ruta - Fundamentos desde cero/03 Ruta - Gráficas, polinomios y ecuaciones cuadráticas/Ruta - Gráficas, polinomios y ecuaciones cuadráticas.md",
+   "x": 451,
+   "y": 402,
+   "width": 625,
+   "height": 50
+  },
+  {
+   "id": "ec0ee9403d35ed9d",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/00 Matemáticas elementales/MEL-03 - Gráficas y sistemas de ecuaciones lineales.md",
+   "x": 1192,
+   "y": 336,
+   "width": 615,
+   "height": 50
+  },
+  {
+   "id": "8da2a3afb3f456b0",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/00 Matemáticas elementales/MEL-04 - Polinomios, factorización y expresiones racionales.md",
+   "x": 1192,
+   "y": 402,
+   "width": 701,
+   "height": 50
+  },
+  {
+   "id": "7a644100e030cdf2",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/00 Matemáticas elementales/MEL-05 - Raíces y ecuaciones cuadráticas.md",
+   "x": 1192,
+   "y": 468,
+   "width": 496,
+   "height": 50
+  },
+  {
+   "id": "f0026b454228df2f",
+   "type": "file",
+   "file": "rutas/02 Ruta - Fundamentos desde cero/04 Ruta - Programar con método/Ruta - Programar con método.md",
+   "x": 451,
+   "y": 600,
+   "width": 310,
+   "height": 50
+  },
+  {
+   "id": "8b973a7a3d085793",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/01 Fundamentos de programación/SDF-Algorithms - Algoritmos en la programación básica.md",
+   "x": 1192,
+   "y": 534,
+   "width": 636,
+   "height": 50
+  },
+  {
+   "id": "75ecc2a558f440d9",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/01 Fundamentos de programación/SDF-Practices - Prácticas de desarrollo de software.md",
+   "x": 1192,
+   "y": 600,
+   "width": 615,
+   "height": 50
+  },
+  {
+   "id": "33cb85a25da30770",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/04 Paradigmas y lenguajes de programación/FPL-OOP - Programación orientada a objetos.md",
+   "x": 1192,
+   "y": 666,
+   "width": 517,
+   "height": 50
+  },
+  {
+   "id": "36c50e2a11bbbc3a",
+   "type": "file",
+   "file": "rutas/02 Ruta - Fundamentos desde cero/05 Ruta - Funciones, exponenciales y trigonometría/Ruta - Funciones, exponenciales y trigonometría.md",
+   "x": 451,
+   "y": 864,
+   "width": 562,
+   "height": 50
+  },
+  {
+   "id": "a7bd1f5cee108753",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/00 Matemáticas elementales/MEL-06 - Funciones.md",
+   "x": 1192,
+   "y": 732,
+   "width": 258,
+   "height": 50
+  },
+  {
+   "id": "edaae73157f5895f",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/00 Matemáticas elementales/MEL-07 - Funciones exponenciales y logarítmicas.md",
+   "x": 1192,
+   "y": 798,
+   "width": 571,
+   "height": 50
+  },
+  {
+   "id": "4d5c8ec39c4e8f62",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/00 Matemáticas elementales/MEL-08 - Trigonometría.md",
+   "x": 1192,
+   "y": 864,
+   "width": 301,
+   "height": 50
+  },
+  {
+   "id": "7700a12e128c2b41",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/00 Matemáticas elementales/MEL-09 - Geometría y geometría analítica.md",
+   "x": 1192,
+   "y": 930,
+   "width": 496,
+   "height": 50
+  },
+  {
+   "id": "cb9cc6a75b290e04",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/00 Matemáticas elementales/MEL-10 - Sucesiones, conteo y probabilidad elemental.md",
+   "x": 1192,
+   "y": 996,
+   "width": 625,
+   "height": 50
+  },
+  {
+   "id": "668d34805b69386d",
+   "type": "file",
+   "file": "rutas/02 Ruta - Fundamentos desde cero/06 Ruta - Razonar y demostrar/Ruta - Razonar y demostrar.md",
+   "x": 451,
+   "y": 1095,
+   "width": 298,
+   "height": 50
+  },
+  {
+   "id": "e91286a5096945d3",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/01 Lógica y demostración/SWE 17.1 - Lógica básica.md",
+   "x": 1192,
+   "y": 1062,
+   "width": 323,
+   "height": 50
+  },
+  {
+   "id": "0affcfacb29fcf4b",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/01 Lógica y demostración/SWE 17.2 - Técnicas de demostración.md",
+   "x": 1192,
+   "y": 1128,
+   "width": 442,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "955c700510421532",
+   "fromNode": "ab178b0df74cb0f3",
+   "fromSide": "right",
+   "toNode": "bd2b872c06e4587c",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "3c74c391e0b4f71e",
+   "fromNode": "ab178b0df74cb0f3",
+   "fromSide": "right",
+   "toNode": "ba7de5c1624e31ed",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "f883b2336b0115c9",
+   "fromNode": "ab178b0df74cb0f3",
+   "fromSide": "right",
+   "toNode": "f16ce883ac3978db",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "1c93905053353e3c",
+   "fromNode": "ab178b0df74cb0f3",
+   "fromSide": "right",
+   "toNode": "f0026b454228df2f",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7f6c0e30c7b2fcef",
+   "fromNode": "ab178b0df74cb0f3",
+   "fromSide": "right",
+   "toNode": "36c50e2a11bbbc3a",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "ab4e106daed02539",
+   "fromNode": "ab178b0df74cb0f3",
+   "fromSide": "right",
+   "toNode": "668d34805b69386d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "d31c14bb6fd24816",
+   "fromNode": "bd2b872c06e4587c",
+   "fromSide": "right",
+   "toNode": "81215b3823c2dc25",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7a1ac7d7c6f831bc",
+   "fromNode": "bd2b872c06e4587c",
+   "fromSide": "right",
+   "toNode": "1edb8cd6b997a0eb",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "543f11da11a5cf9f",
+   "fromNode": "ba7de5c1624e31ed",
+   "fromSide": "right",
+   "toNode": "0bc50c99a95e566c",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9142e044e5b51d9e",
+   "fromNode": "ba7de5c1624e31ed",
+   "fromSide": "right",
+   "toNode": "b8952aa49d41b2af",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7ea32c839bdea48a",
+   "fromNode": "f16ce883ac3978db",
+   "fromSide": "right",
+   "toNode": "ec0ee9403d35ed9d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "accf133ef1c10205",
+   "fromNode": "f16ce883ac3978db",
+   "fromSide": "right",
+   "toNode": "8da2a3afb3f456b0",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "11c846757642cd1d",
+   "fromNode": "f16ce883ac3978db",
+   "fromSide": "right",
+   "toNode": "7a644100e030cdf2",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9647c65d0b05533e",
+   "fromNode": "f0026b454228df2f",
+   "fromSide": "right",
+   "toNode": "8b973a7a3d085793",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "0b431fe8950f97b8",
+   "fromNode": "f0026b454228df2f",
+   "fromSide": "right",
+   "toNode": "75ecc2a558f440d9",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "577d2271ebe7aac4",
+   "fromNode": "f0026b454228df2f",
+   "fromSide": "right",
+   "toNode": "33cb85a25da30770",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "185d23e64a92f4d1",
+   "fromNode": "36c50e2a11bbbc3a",
+   "fromSide": "right",
+   "toNode": "a7bd1f5cee108753",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "a2cc133f036ec928",
+   "fromNode": "36c50e2a11bbbc3a",
+   "fromSide": "right",
+   "toNode": "edaae73157f5895f",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "d1de85f106e41600",
+   "fromNode": "36c50e2a11bbbc3a",
+   "fromSide": "right",
+   "toNode": "4d5c8ec39c4e8f62",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6ff9d4895eb1e1af",
+   "fromNode": "36c50e2a11bbbc3a",
+   "fromSide": "right",
+   "toNode": "7700a12e128c2b41",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "debbfbb3e91724d5",
+   "fromNode": "36c50e2a11bbbc3a",
+   "fromSide": "right",
+   "toNode": "cb9cc6a75b290e04",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "bb2788f4c425b915",
+   "fromNode": "668d34805b69386d",
+   "fromSide": "right",
+   "toNode": "e91286a5096945d3",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "43d2a9257a843e56",
+   "fromNode": "668d34805b69386d",
+   "fromSide": "right",
+   "toNode": "0affcfacb29fcf4b",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

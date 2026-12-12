@@ -1,0 +1,1350 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 0,
+   "y": -120,
+   "width": 620,
+   "height": 80,
+   "text": "Prerrequisitos entre áreas — generado por sistema/motor/roadmap.py. Etiqueta de cada arista: tipo (requiere / recomienda / completa_con)."
+  },
+  {
+   "id": "cd2a3e3c57f8060a",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/00 Matemáticas elementales/Matemáticas elementales.md",
+   "x": 38,
+   "y": 222,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "962372e018be01d2",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/01 Lógica y demostración/Lógica y demostración.md",
+   "x": 38,
+   "y": 366,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "5aea434613239002",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/06 Gestión, procesos y modelos/Gestión, procesos y modelos.md",
+   "x": 38,
+   "y": 510,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "c728300bef2cb936",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/09 Práctica profesional/Práctica profesional.md",
+   "x": 38,
+   "y": 654,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "8dcbad109b1334fb",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/01 Historia de la computación/Historia de la computación.md",
+   "x": 38,
+   "y": 798,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "e077075bc1ee7cde",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/Ética, sociedad y derecho.md",
+   "x": 38,
+   "y": 942,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "d51bfbaf4e9f7e73",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/02 La ingeniería como disciplina/La ingeniería como disciplina.md",
+   "x": 38,
+   "y": 1086,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "ba8818f5e93e5dff",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/03 Aprender a aprender/Aprender a aprender.md",
+   "x": 38,
+   "y": 1230,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "9b2d9a2449baca13",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/03 Filosofía e historia de la ciencia/Filosofía e historia de la ciencia.md",
+   "x": 38,
+   "y": 1374,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "d4dea743322628c8",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/04 Lectura, escritura y registro del trabajo/Lectura, escritura y registro del trabajo.md",
+   "x": 38,
+   "y": 1518,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "80fcecd1b419840f",
+   "type": "file",
+   "file": "roadmap/07 Ciencias naturales y cognitivas/01 Química/Química.md",
+   "x": 38,
+   "y": 1662,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "7d2f10ddf6bced00",
+   "type": "file",
+   "file": "roadmap/07 Ciencias naturales y cognitivas/02 Biología/Biología.md",
+   "x": 38,
+   "y": 1806,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "47c2870d6f46ec36",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/03 Álgebra lineal/Álgebra lineal.md",
+   "x": 614,
+   "y": 222,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "0b7ab79271ea9bd0",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/04 Cálculo y análisis/Cálculo y análisis.md",
+   "x": 614,
+   "y": 366,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "39c0d5fad1aac50f",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/01 Física para la computación/Física para la computación.md",
+   "x": 614,
+   "y": 510,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "7b48e7b36dfa28fd",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/02 Matemáticas discretas/Matemáticas discretas.md",
+   "x": 614,
+   "y": 654,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "0d9f8aa69275a030",
+   "type": "file",
+   "file": "roadmap/07 Ciencias naturales y cognitivas/03 Ciencias cognitivas/Ciencias cognitivas.md",
+   "x": 614,
+   "y": 798,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "cf25548ba313062f",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/06 Análisis numérico/Análisis numérico.md",
+   "x": 1190,
+   "y": 222,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "ba01443a2457e2ee",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/04 Señales y sistemas/Señales y sistemas.md",
+   "x": 1190,
+   "y": 366,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "a5912bc22a011fab",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/02 Circuitos y electrónica/Circuitos y electrónica.md",
+   "x": 1190,
+   "y": 510,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "b8818306cb6046b7",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/05 Probabilidad y estadística/Probabilidad y estadística.md",
+   "x": 1190,
+   "y": 654,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "e0b6688690ca8020",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/01 Fundamentos de programación/Fundamentos de programación.md",
+   "x": 1190,
+   "y": 798,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "b45f36affa8ffb67",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/07 Control y automatización/Control y automatización.md",
+   "x": 1766,
+   "y": 222,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "306cd7d134e910d9",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/06 Telecomunicaciones y teoría de la información/Telecomunicaciones y teoría de la información.md",
+   "x": 1766,
+   "y": 366,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "f28150a1498f7e0b",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/03 Diseño digital/Diseño digital.md",
+   "x": 1766,
+   "y": 510,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "c0750d2c4fe87be2",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/18 Computación cuántica/Computación cuántica.md",
+   "x": 1766,
+   "y": 654,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "0de2533163c1e445",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/07 Economía de la ingeniería de software/Economía de la ingeniería de software.md",
+   "x": 1766,
+   "y": 798,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "af848dbc290b08df",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/Gráficos y técnicas interactivas.md",
+   "x": 1766,
+   "y": 942,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "949eab93fd8ebc5b",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/01 Método científico e investigación empírica/Método científico e investigación empírica.md",
+   "x": 1766,
+   "y": 1086,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "8cd22b21a67df2f9",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/14 Interacción persona-computador/Interacción persona-computador.md",
+   "x": 1766,
+   "y": 1230,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "1bb1f49323bae295",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/04 Paradigmas y lenguajes de programación/Paradigmas y lenguajes de programación.md",
+   "x": 1766,
+   "y": 1374,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "cdbb2516e85b22ab",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/02 Algoritmos y estructuras de datos/Algoritmos y estructuras de datos.md",
+   "x": 1766,
+   "y": 1518,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "b4e0020ddb1d1da2",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/03 Construcción de software/Construcción de software.md",
+   "x": 1766,
+   "y": 1662,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "696f84fec1da5bd0",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/01 Requisitos/Requisitos.md",
+   "x": 1766,
+   "y": 1806,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "372d3e5de932512e",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/Operaciones, mantenimiento y configuración.md",
+   "x": 3494,
+   "y": 222,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "e292ce94949e68e7",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/Redes y comunicaciones.md",
+   "x": 3494,
+   "y": 366,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "4e088ec181038596",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/05 Sistemas embebidos y tiempo real/Sistemas embebidos y tiempo real.md",
+   "x": 3494,
+   "y": 510,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "e60992007eb92b94",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/08 Robótica/Robótica.md",
+   "x": 2342,
+   "y": 222,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "8eb8dd31eeeeb48f",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/Arquitectura de computadores.md",
+   "x": 2342,
+   "y": 366,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "fc4499a93cd736ad",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/20 Bioinformática y biología computacional/Bioinformática y biología computacional.md",
+   "x": 2342,
+   "y": 510,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "268eca277331157f",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/11 Gestión de datos/Gestión de datos.md",
+   "x": 2342,
+   "y": 654,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "1edf16bd34e195e7",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/12 Inteligencia artificial/Inteligencia artificial.md",
+   "x": 2342,
+   "y": 798,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "b526ec04b7d44e04",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/03 Teoría de la computación/Teoría de la computación.md",
+   "x": 2342,
+   "y": 942,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "a74466d82c7ec28b",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/02 Arquitectura y diseño de software/Arquitectura y diseño de software.md",
+   "x": 2342,
+   "y": 1086,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "cf35e1e9c96354c0",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/04 Pruebas y calidad/Pruebas y calidad.md",
+   "x": 2342,
+   "y": 1230,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "4552adb0b7eadad8",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/10 Ingeniería de sistemas/Ingeniería de sistemas.md",
+   "x": 2342,
+   "y": 1374,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "735f468b2f55a283",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/07 Fundamentos de sistemas/Fundamentos de sistemas.md",
+   "x": 2918,
+   "y": 222,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "6e3c52862a7ceb10",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/08 Sistemas operativos/Sistemas operativos.md",
+   "x": 2918,
+   "y": 366,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "aa8574cd0dc758b7",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/19 Ciencia de datos/Ciencia de datos.md",
+   "x": 2918,
+   "y": 510,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "95e5898bc6c13986",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/05 Compiladores e implementación de lenguajes/Compiladores e implementación de lenguajes.md",
+   "x": 2918,
+   "y": 654,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "01e2b4da4069692d",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/10 Computación paralela y distribuida/Computación paralela y distribuida.md",
+   "x": 4070,
+   "y": 222,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "894c096690451f91",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/16 Plataformas especializadas/Plataformas especializadas.md",
+   "x": 4070,
+   "y": 366,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "ffdfe913b44d06a1",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/15 Seguridad/Seguridad.md",
+   "x": 4070,
+   "y": 510,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "57be51dbaa068648",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/17 Computación científica/Computación científica.md",
+   "x": 4646,
+   "y": 222,
+   "width": 380,
+   "height": 60
+  },
+  {
+   "id": "98241f13f9d0bc25",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/08 Seguridad del software/Seguridad del software.md",
+   "x": 4646,
+   "y": 366,
+   "width": 380,
+   "height": 60
+  }
+ ],
+ "edges": [
+  {
+   "id": "d17e1524951784df",
+   "fromNode": "47c2870d6f46ec36",
+   "fromSide": "right",
+   "toNode": "cf25548ba313062f",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "5c46a590351b9381",
+   "fromNode": "47c2870d6f46ec36",
+   "fromSide": "right",
+   "toNode": "8eb8dd31eeeeb48f",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "2a457aeb749aef39",
+   "fromNode": "47c2870d6f46ec36",
+   "fromSide": "right",
+   "toNode": "c0750d2c4fe87be2",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "c414f35f01d9317b",
+   "fromNode": "47c2870d6f46ec36",
+   "fromSide": "right",
+   "toNode": "f28150a1498f7e0b",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "eb8ac89589014e59",
+   "fromNode": "47c2870d6f46ec36",
+   "fromSide": "right",
+   "toNode": "735f468b2f55a283",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "b61273f480662afb",
+   "fromNode": "47c2870d6f46ec36",
+   "fromSide": "right",
+   "toNode": "af848dbc290b08df",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "c03853f60a1dc74f",
+   "fromNode": "47c2870d6f46ec36",
+   "fromSide": "right",
+   "toNode": "1edf16bd34e195e7",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "6e7615e2b2fdd1fc",
+   "fromNode": "47c2870d6f46ec36",
+   "fromSide": "right",
+   "toNode": "e292ce94949e68e7",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "112b7e81948bc235",
+   "fromNode": "47c2870d6f46ec36",
+   "fromSide": "right",
+   "toNode": "e60992007eb92b94",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "567f7b276e20476b",
+   "fromNode": "47c2870d6f46ec36",
+   "fromSide": "right",
+   "toNode": "ba01443a2457e2ee",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "4240f4cb7a628414",
+   "fromNode": "cdbb2516e85b22ab",
+   "fromSide": "right",
+   "toNode": "fc4499a93cd736ad",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "5f82dbd9ffa24872",
+   "fromNode": "cdbb2516e85b22ab",
+   "fromSide": "right",
+   "toNode": "01e2b4da4069692d",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "f24e84bf28a41fce",
+   "fromNode": "cdbb2516e85b22ab",
+   "fromSide": "right",
+   "toNode": "268eca277331157f",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "02279ca1f2d9bfa8",
+   "fromNode": "cdbb2516e85b22ab",
+   "fromSide": "right",
+   "toNode": "1edf16bd34e195e7",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "933380c685428579",
+   "fromNode": "cdbb2516e85b22ab",
+   "fromSide": "right",
+   "toNode": "b526ec04b7d44e04",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "181352c87d26ac47",
+   "fromNode": "cf25548ba313062f",
+   "fromSide": "right",
+   "toNode": "57be51dbaa068648",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "683cc3e4711c8d7e",
+   "fromNode": "ba8818f5e93e5dff",
+   "fromSide": "right",
+   "toNode": "0d9f8aa69275a030",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "43e83f578b881e29",
+   "fromNode": "8eb8dd31eeeeb48f",
+   "fromSide": "right",
+   "toNode": "735f468b2f55a283",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "03850888693dfc00",
+   "fromNode": "8eb8dd31eeeeb48f",
+   "fromSide": "right",
+   "toNode": "4e088ec181038596",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "cdd95bec4c98c072",
+   "fromNode": "8eb8dd31eeeeb48f",
+   "fromSide": "right",
+   "toNode": "6e3c52862a7ceb10",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "7e007d684be914c4",
+   "fromNode": "0b7ab79271ea9bd0",
+   "fromSide": "right",
+   "toNode": "cf25548ba313062f",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "611f002e2020c782",
+   "fromNode": "0b7ab79271ea9bd0",
+   "fromSide": "right",
+   "toNode": "8eb8dd31eeeeb48f",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "4727411159ba8651",
+   "fromNode": "0b7ab79271ea9bd0",
+   "fromSide": "right",
+   "toNode": "a5912bc22a011fab",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "3cf26299d7e8bc47",
+   "fromNode": "0b7ab79271ea9bd0",
+   "fromSide": "right",
+   "toNode": "b45f36affa8ffb67",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "ad5ff5c8c788573e",
+   "fromNode": "0b7ab79271ea9bd0",
+   "fromSide": "right",
+   "toNode": "f28150a1498f7e0b",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "6ebd35d43e3fb6bc",
+   "fromNode": "0b7ab79271ea9bd0",
+   "fromSide": "right",
+   "toNode": "af848dbc290b08df",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "fc65849ba51dc208",
+   "fromNode": "0b7ab79271ea9bd0",
+   "fromSide": "right",
+   "toNode": "1edf16bd34e195e7",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "bb69aa8a45763364",
+   "fromNode": "0b7ab79271ea9bd0",
+   "fromSide": "right",
+   "toNode": "b8818306cb6046b7",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "66b6c9600e8131f5",
+   "fromNode": "0b7ab79271ea9bd0",
+   "fromSide": "right",
+   "toNode": "ba01443a2457e2ee",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "db1626fb117dfcd6",
+   "fromNode": "a5912bc22a011fab",
+   "fromSide": "right",
+   "toNode": "f28150a1498f7e0b",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "5ad053982fc11c40",
+   "fromNode": "01e2b4da4069692d",
+   "fromSide": "right",
+   "toNode": "57be51dbaa068648",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "ac1542f0273fc71d",
+   "fromNode": "b4e0020ddb1d1da2",
+   "fromSide": "right",
+   "toNode": "372d3e5de932512e",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "3f2bcd5822a7fbac",
+   "fromNode": "b4e0020ddb1d1da2",
+   "fromSide": "right",
+   "toNode": "cf35e1e9c96354c0",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "0bbb3758461d225a",
+   "fromNode": "b4e0020ddb1d1da2",
+   "fromSide": "right",
+   "toNode": "98241f13f9d0bc25",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "6d424e2dcb6c6ea2",
+   "fromNode": "b45f36affa8ffb67",
+   "fromSide": "right",
+   "toNode": "e60992007eb92b94",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "f0581a4359d445b7",
+   "fromNode": "f28150a1498f7e0b",
+   "fromSide": "right",
+   "toNode": "8eb8dd31eeeeb48f",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "d4c9c53d84988763",
+   "fromNode": "f28150a1498f7e0b",
+   "fromSide": "right",
+   "toNode": "4e088ec181038596",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "0d94b14278c84b5a",
+   "fromNode": "39c0d5fad1aac50f",
+   "fromSide": "right",
+   "toNode": "a5912bc22a011fab",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "8c44192c8084600e",
+   "fromNode": "e0b6688690ca8020",
+   "fromSide": "right",
+   "toNode": "cdbb2516e85b22ab",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "e3c812dfa93e38ee",
+   "fromNode": "e0b6688690ca8020",
+   "fromSide": "right",
+   "toNode": "8eb8dd31eeeeb48f",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "c1328ba073827d3c",
+   "fromNode": "e0b6688690ca8020",
+   "fromSide": "right",
+   "toNode": "b4e0020ddb1d1da2",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "dc93afe6e323a0b7",
+   "fromNode": "e0b6688690ca8020",
+   "fromSide": "right",
+   "toNode": "8cd22b21a67df2f9",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "ba906348292772f5",
+   "fromNode": "e0b6688690ca8020",
+   "fromSide": "right",
+   "toNode": "1bb1f49323bae295",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "b5bba101365b27df",
+   "fromNode": "e0b6688690ca8020",
+   "fromSide": "right",
+   "toNode": "894c096690451f91",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "0b3f1a4b1d87b9f6",
+   "fromNode": "e0b6688690ca8020",
+   "fromSide": "right",
+   "toNode": "696f84fec1da5bd0",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "fdb10ddbfcfec1f5",
+   "fromNode": "268eca277331157f",
+   "fromSide": "right",
+   "toNode": "aa8574cd0dc758b7",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "511f1a25bfd89775",
+   "fromNode": "962372e018be01d2",
+   "fromSide": "right",
+   "toNode": "f28150a1498f7e0b",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "eb92ae96331a2da3",
+   "fromNode": "962372e018be01d2",
+   "fromSide": "right",
+   "toNode": "7b48e7b36dfa28fd",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "440e42171ebb1627",
+   "fromNode": "962372e018be01d2",
+   "fromSide": "right",
+   "toNode": "b526ec04b7d44e04",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "646ed8897dad9bb3",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "cdbb2516e85b22ab",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "12b1e960fc6fa662",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "8eb8dd31eeeeb48f",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "f27ae92bb2bd3015",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "95e5898bc6c13986",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "a07d25110e61fc36",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "01e2b4da4069692d",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "65d7f99199236614",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "f28150a1498f7e0b",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "23dcb40b36ced12b",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "e0b6688690ca8020",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "1f03512d99c49d2a",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "735f468b2f55a283",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "9fc5bbfbc516afc8",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "268eca277331157f",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "4a95436b82081157",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "af848dbc290b08df",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "edb0695d370fd290",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "1edf16bd34e195e7",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "cfe6042420d6e987",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "1bb1f49323bae295",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "62ebd2d6df03e776",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "894c096690451f91",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "68740bf9382dcb56",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "b8818306cb6046b7",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "2368ed116bfa6d37",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "e292ce94949e68e7",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "6ea4199a52c4d6bc",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "ffdfe913b44d06a1",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "f925d6f672b9b314",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "4e088ec181038596",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "fdd4e8c5c1998a19",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "6e3c52862a7ceb10",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "0585ada1b36cb516",
+   "fromNode": "7b48e7b36dfa28fd",
+   "fromSide": "right",
+   "toNode": "b526ec04b7d44e04",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "0180db49e7ead2a5",
+   "fromNode": "cd2a3e3c57f8060a",
+   "fromSide": "right",
+   "toNode": "47c2870d6f46ec36",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "ce999bbed8fe5271",
+   "fromNode": "cd2a3e3c57f8060a",
+   "fromSide": "right",
+   "toNode": "0b7ab79271ea9bd0",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "44f223a51c1702a9",
+   "fromNode": "cd2a3e3c57f8060a",
+   "fromSide": "right",
+   "toNode": "39c0d5fad1aac50f",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "ce34df4d3584eb70",
+   "fromNode": "cd2a3e3c57f8060a",
+   "fromSide": "right",
+   "toNode": "e0b6688690ca8020",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "b7770ab2089a57ff",
+   "fromNode": "cd2a3e3c57f8060a",
+   "fromSide": "right",
+   "toNode": "7b48e7b36dfa28fd",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "2c380fa604d3b26a",
+   "fromNode": "cd2a3e3c57f8060a",
+   "fromSide": "right",
+   "toNode": "b8818306cb6046b7",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "4646bf61a24fa5ee",
+   "fromNode": "1bb1f49323bae295",
+   "fromSide": "right",
+   "toNode": "a74466d82c7ec28b",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "64aba608ccee20e2",
+   "fromNode": "1bb1f49323bae295",
+   "fromSide": "right",
+   "toNode": "95e5898bc6c13986",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "f0d418f4d5990f22",
+   "fromNode": "b8818306cb6046b7",
+   "fromSide": "right",
+   "toNode": "8eb8dd31eeeeb48f",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "ca3cc682fe549f20",
+   "fromNode": "b8818306cb6046b7",
+   "fromSide": "right",
+   "toNode": "fc4499a93cd736ad",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "b5e5154ba64e32cc",
+   "fromNode": "b8818306cb6046b7",
+   "fromSide": "right",
+   "toNode": "aa8574cd0dc758b7",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "92fd324a1660de0d",
+   "fromNode": "b8818306cb6046b7",
+   "fromSide": "right",
+   "toNode": "95e5898bc6c13986",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "56e8b54efbc035fa",
+   "fromNode": "b8818306cb6046b7",
+   "fromSide": "right",
+   "toNode": "c0750d2c4fe87be2",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "c88b960ee53062b8",
+   "fromNode": "b8818306cb6046b7",
+   "fromSide": "right",
+   "toNode": "f28150a1498f7e0b",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "5285097984c4021f",
+   "fromNode": "b8818306cb6046b7",
+   "fromSide": "right",
+   "toNode": "0de2533163c1e445",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "0c55dbd94163f8dc",
+   "fromNode": "b8818306cb6046b7",
+   "fromSide": "right",
+   "toNode": "735f468b2f55a283",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "19672d767245d00c",
+   "fromNode": "b8818306cb6046b7",
+   "fromSide": "right",
+   "toNode": "af848dbc290b08df",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "cfa234788c31ad8c",
+   "fromNode": "b8818306cb6046b7",
+   "fromSide": "right",
+   "toNode": "1edf16bd34e195e7",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "b62d8f51402168cb",
+   "fromNode": "b8818306cb6046b7",
+   "fromSide": "right",
+   "toNode": "8cd22b21a67df2f9",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "cbfc4aea09947049",
+   "fromNode": "b8818306cb6046b7",
+   "fromSide": "right",
+   "toNode": "949eab93fd8ebc5b",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "93f80fc6d8d603a2",
+   "fromNode": "b8818306cb6046b7",
+   "fromSide": "right",
+   "toNode": "1bb1f49323bae295",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "6e8709c5174c9b7b",
+   "fromNode": "b8818306cb6046b7",
+   "fromSide": "right",
+   "toNode": "e292ce94949e68e7",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "fcddbc8c1cee6cb0",
+   "fromNode": "b8818306cb6046b7",
+   "fromSide": "right",
+   "toNode": "ffdfe913b44d06a1",
+   "toSide": "left",
+   "label": "completa_con"
+  },
+  {
+   "id": "4735e948feaaa855",
+   "fromNode": "b8818306cb6046b7",
+   "fromSide": "right",
+   "toNode": "306cd7d134e910d9",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "85f16f194d3828bf",
+   "fromNode": "e292ce94949e68e7",
+   "fromSide": "right",
+   "toNode": "01e2b4da4069692d",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "edc0b6bb68bc7782",
+   "fromNode": "e292ce94949e68e7",
+   "fromSide": "right",
+   "toNode": "894c096690451f91",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "b7f4f16cdd60cf2c",
+   "fromNode": "e292ce94949e68e7",
+   "fromSide": "right",
+   "toNode": "ffdfe913b44d06a1",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "8b4cdd55e71e7554",
+   "fromNode": "696f84fec1da5bd0",
+   "fromSide": "right",
+   "toNode": "a74466d82c7ec28b",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "0100ef0fadc3ee13",
+   "fromNode": "696f84fec1da5bd0",
+   "fromSide": "right",
+   "toNode": "4552adb0b7eadad8",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "7a5a2f3e6f96ac64",
+   "fromNode": "ffdfe913b44d06a1",
+   "fromSide": "right",
+   "toNode": "98241f13f9d0bc25",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "40b6a657adb2bae0",
+   "fromNode": "ba01443a2457e2ee",
+   "fromSide": "right",
+   "toNode": "b45f36affa8ffb67",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "a8385e27498476b9",
+   "fromNode": "ba01443a2457e2ee",
+   "fromSide": "right",
+   "toNode": "306cd7d134e910d9",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "b1cddaaf6b746a29",
+   "fromNode": "6e3c52862a7ceb10",
+   "fromSide": "right",
+   "toNode": "01e2b4da4069692d",
+   "toSide": "left",
+   "label": "requiere"
+  },
+  {
+   "id": "920105182ba55e33",
+   "fromNode": "6e3c52862a7ceb10",
+   "fromSide": "right",
+   "toNode": "372d3e5de932512e",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "16f54952535bc1bc",
+   "fromNode": "6e3c52862a7ceb10",
+   "fromSide": "right",
+   "toNode": "e292ce94949e68e7",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "b4e7c2e7beacc063",
+   "fromNode": "6e3c52862a7ceb10",
+   "fromSide": "right",
+   "toNode": "ffdfe913b44d06a1",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "199c4bb545b9af7a",
+   "fromNode": "6e3c52862a7ceb10",
+   "fromSide": "right",
+   "toNode": "4e088ec181038596",
+   "toSide": "left",
+   "label": "recomienda"
+  },
+  {
+   "id": "172ae37c057382b4",
+   "fromNode": "b526ec04b7d44e04",
+   "fromSide": "right",
+   "toNode": "95e5898bc6c13986",
+   "toSide": "left",
+   "label": "recomienda"
+  }
+ ]
+}

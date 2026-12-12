@@ -1,0 +1,160 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "e077075bc1ee7cde",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/Ética, sociedad y derecho.md",
+   "x": 38,
+   "y": 303,
+   "width": 358,
+   "height": 50
+  },
+  {
+   "id": "828ea050fad1a176",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/SEP-Context - Contexto social.md",
+   "x": 494,
+   "y": 72,
+   "width": 373,
+   "height": 50
+  },
+  {
+   "id": "8cf5cdadc26000af",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/SEP-IP - Propiedad intelectual.md",
+   "x": 494,
+   "y": 138,
+   "width": 386,
+   "height": 50
+  },
+  {
+   "id": "da2faa29281261ca",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/SEP-Privacy - Privacidad y libertades civiles.md",
+   "x": 494,
+   "y": 204,
+   "width": 575,
+   "height": 50
+  },
+  {
+   "id": "53e2c7879e837eb7",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/SEP-Sustainability - Sostenibilidad.md",
+   "x": 494,
+   "y": 270,
+   "width": 449,
+   "height": 50
+  },
+  {
+   "id": "e1d55ec6ff8790bf",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/SEP-Economies - Economías de la computación.md",
+   "x": 494,
+   "y": 336,
+   "width": 550,
+   "height": 50
+  },
+  {
+   "id": "5fc5b00d59fe8cf2",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/SEP-Security - Políticas de seguridad, leyes y delitos informáticos.md",
+   "x": 494,
+   "y": 402,
+   "width": 852,
+   "height": 50
+  },
+  {
+   "id": "dfe1d839d7f390f8",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/SEP-DEIA - Diversidad, equidad, inclusión y accesibilidad.md",
+   "x": 494,
+   "y": 468,
+   "width": 726,
+   "height": 50
+  },
+  {
+   "id": "52309f5eb20ae1c7",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/SEP-Communication - Comunicación.md",
+   "x": 494,
+   "y": 534,
+   "width": 411,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "721743360da0c5f0",
+   "fromNode": "e077075bc1ee7cde",
+   "fromSide": "right",
+   "toNode": "828ea050fad1a176",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "f5b7a69ccb1edfb1",
+   "fromNode": "e077075bc1ee7cde",
+   "fromSide": "right",
+   "toNode": "8cf5cdadc26000af",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "700e38b6ef632096",
+   "fromNode": "e077075bc1ee7cde",
+   "fromSide": "right",
+   "toNode": "da2faa29281261ca",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6b7bff5e3c7d31ab",
+   "fromNode": "e077075bc1ee7cde",
+   "fromSide": "right",
+   "toNode": "53e2c7879e837eb7",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "86abc2cd60261efa",
+   "fromNode": "e077075bc1ee7cde",
+   "fromSide": "right",
+   "toNode": "e1d55ec6ff8790bf",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "fa0bd1656902f10f",
+   "fromNode": "e077075bc1ee7cde",
+   "fromSide": "right",
+   "toNode": "5fc5b00d59fe8cf2",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9e57b7c15850ccbe",
+   "fromNode": "e077075bc1ee7cde",
+   "fromSide": "right",
+   "toNode": "dfe1d839d7f390f8",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "a7a06e563a3d96d4",
+   "fromNode": "e077075bc1ee7cde",
+   "fromSide": "right",
+   "toNode": "52309f5eb20ae1c7",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

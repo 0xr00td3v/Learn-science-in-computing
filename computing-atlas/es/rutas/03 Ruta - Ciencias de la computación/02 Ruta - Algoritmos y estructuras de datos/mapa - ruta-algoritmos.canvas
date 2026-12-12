@@ -1,0 +1,75 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "f5a6a7af20304edb",
+   "type": "file",
+   "file": "rutas/03 Ruta - Ciencias de la computación/02 Ruta - Algoritmos y estructuras de datos/Ruta - Algoritmos y estructuras de datos.md",
+   "x": 38,
+   "y": 138,
+   "width": 466,
+   "height": 50
+  },
+  {
+   "id": "9ac5de691e5ccec9",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/02 Algoritmos y estructuras de datos/AL-Strategies - Estrategias algorítmicas.md",
+   "x": 609,
+   "y": 72,
+   "width": 550,
+   "height": 50
+  },
+  {
+   "id": "8ef16ad8c09c34e1",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/02 Algoritmos y estructuras de datos/AL-Foundational - Estructuras de datos y algoritmos fundamentales.md",
+   "x": 609,
+   "y": 138,
+   "width": 865,
+   "height": 50
+  },
+  {
+   "id": "250520e2751cda4d",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/03 Teoría de la computación/AL-Complexity - Complejidad.md",
+   "x": 609,
+   "y": 204,
+   "width": 386,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "24b392da283f43e9",
+   "fromNode": "f5a6a7af20304edb",
+   "fromSide": "right",
+   "toNode": "9ac5de691e5ccec9",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "f638f52ad472e758",
+   "fromNode": "f5a6a7af20304edb",
+   "fromSide": "right",
+   "toNode": "8ef16ad8c09c34e1",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4f61c558c52c96b5",
+   "fromNode": "f5a6a7af20304edb",
+   "fromSide": "right",
+   "toNode": "250520e2751cda4d",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

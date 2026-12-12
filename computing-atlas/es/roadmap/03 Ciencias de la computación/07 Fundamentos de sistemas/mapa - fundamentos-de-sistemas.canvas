@@ -1,0 +1,177 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "735f468b2f55a283",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/07 Fundamentos de sistemas/Fundamentos de sistemas.md",
+   "x": 38,
+   "y": 336,
+   "width": 331,
+   "height": 50
+  },
+  {
+   "id": "22db233e859f1f36",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/07 Fundamentos de sistemas/SF-Overview - Panorama de los sistemas informáticos.md",
+   "x": 465,
+   "y": 72,
+   "width": 651,
+   "height": 50
+  },
+  {
+   "id": "aff8c89af80ed504",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/07 Fundamentos de sistemas/SF-Foundations - Conceptos básicos de sistemas.md",
+   "x": 465,
+   "y": 138,
+   "width": 588,
+   "height": 50
+  },
+  {
+   "id": "c1337f01a1f42ca8",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/07 Fundamentos de sistemas/SF-Resource - Gestión de recursos.md",
+   "x": 465,
+   "y": 204,
+   "width": 424,
+   "height": 50
+  },
+  {
+   "id": "167d6754eb858a81",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/07 Fundamentos de sistemas/SF-Performance - Rendimiento del sistema.md",
+   "x": 465,
+   "y": 270,
+   "width": 512,
+   "height": 50
+  },
+  {
+   "id": "35ec46167f45918c",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/07 Fundamentos de sistemas/SF-Evaluation - Evaluación del rendimiento.md",
+   "x": 465,
+   "y": 336,
+   "width": 537,
+   "height": 50
+  },
+  {
+   "id": "3235e75e60bf4fb0",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/07 Fundamentos de sistemas/SF-Reliability - Fiabilidad del sistema.md",
+   "x": 465,
+   "y": 402,
+   "width": 499,
+   "height": 50
+  },
+  {
+   "id": "07323b1775799fd6",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/07 Fundamentos de sistemas/SF-Security - Seguridad del sistema.md",
+   "x": 465,
+   "y": 468,
+   "width": 449,
+   "height": 50
+  },
+  {
+   "id": "e43b020b14d41acd",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/07 Fundamentos de sistemas/SF-Design - Diseño de sistemas.md",
+   "x": 465,
+   "y": 534,
+   "width": 386,
+   "height": 50
+  },
+  {
+   "id": "b1f50579c1c87336",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/07 Fundamentos de sistemas/SF-SEP - Sociedad, ética y profesión en sistemas.md",
+   "x": 465,
+   "y": 600,
+   "width": 613,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "4447cc44f28d1e37",
+   "fromNode": "735f468b2f55a283",
+   "fromSide": "right",
+   "toNode": "22db233e859f1f36",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "d409cd0b7b95afc1",
+   "fromNode": "735f468b2f55a283",
+   "fromSide": "right",
+   "toNode": "aff8c89af80ed504",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9899227759c48006",
+   "fromNode": "735f468b2f55a283",
+   "fromSide": "right",
+   "toNode": "c1337f01a1f42ca8",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7d6de2f64ce2db87",
+   "fromNode": "735f468b2f55a283",
+   "fromSide": "right",
+   "toNode": "167d6754eb858a81",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "87576f90e0851dbe",
+   "fromNode": "735f468b2f55a283",
+   "fromSide": "right",
+   "toNode": "35ec46167f45918c",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4a703b65a078b057",
+   "fromNode": "735f468b2f55a283",
+   "fromSide": "right",
+   "toNode": "3235e75e60bf4fb0",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "5ebc68e979166d73",
+   "fromNode": "735f468b2f55a283",
+   "fromSide": "right",
+   "toNode": "07323b1775799fd6",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "a0c7ef9e70c5c7d5",
+   "fromNode": "735f468b2f55a283",
+   "fromSide": "right",
+   "toNode": "e43b020b14d41acd",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "f8ff16e8908163fc",
+   "fromNode": "735f468b2f55a283",
+   "fromSide": "right",
+   "toNode": "b1f50579c1c87336",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

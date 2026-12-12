@@ -1,0 +1,58 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "e5f734cbe1bc1ece",
+   "type": "file",
+   "file": "rutas/05 Ruta - Especializaciones/05 Ruta - Ciencias formales e investigación teórica/Ruta - Ciencias formales e investigación teórica.md",
+   "x": 38,
+   "y": 105,
+   "width": 736,
+   "height": 50
+  },
+  {
+   "id": "6d445401e20acbc0",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/05 Compiladores e implementación de lenguajes/FPL-Formalism - Semántica formal.md",
+   "x": 897,
+   "y": 72,
+   "width": 449,
+   "height": 50
+  },
+  {
+   "id": "b472f1e6ce28550c",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/04 Paradigmas y lenguajes de programación/FPL-Types - Sistemas de tipos.md",
+   "x": 897,
+   "y": 138,
+   "width": 411,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "435da98823d79f50",
+   "fromNode": "e5f734cbe1bc1ece",
+   "fromSide": "right",
+   "toNode": "6d445401e20acbc0",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "8a6660a788ac5968",
+   "fromNode": "e5f734cbe1bc1ece",
+   "fromSide": "right",
+   "toNode": "b472f1e6ce28550c",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

@@ -1,0 +1,347 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "326e05cb9c5dfcae",
+   "type": "file",
+   "file": "rutas/05 Ruta - Especializaciones/Ruta - Especializaciones.md",
+   "x": 38,
+   "y": 517,
+   "width": 412,
+   "height": 50
+  },
+  {
+   "id": "7fe2b43f3cae0354",
+   "type": "file",
+   "file": "rutas/05 Ruta - Especializaciones/01 Ruta - Sistemas y bajo nivel/Ruta - Sistemas y bajo nivel.md",
+   "x": 552,
+   "y": 138,
+   "width": 474,
+   "height": 50
+  },
+  {
+   "id": "0ee4390581babaae",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/08 Sistemas operativos/OS-Virtualization - Virtualización.md",
+   "x": 1400,
+   "y": 72,
+   "width": 431,
+   "height": 50
+  },
+  {
+   "id": "f85b2ecf6e4a3116",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/07 Fundamentos de sistemas/SF-Performance - Rendimiento del sistema.md",
+   "x": 1400,
+   "y": 138,
+   "width": 496,
+   "height": 50
+  },
+  {
+   "id": "baf87f2cd1a24d8f",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/08 Sistemas operativos/OS-Protection - Protección y seguridad.md",
+   "x": 1400,
+   "y": 204,
+   "width": 474,
+   "height": 50
+  },
+  {
+   "id": "015fa474b4bc4275",
+   "type": "file",
+   "file": "rutas/05 Ruta - Especializaciones/02 Ruta - Seguridad/Ruta - Seguridad.md",
+   "x": 552,
+   "y": 336,
+   "width": 323,
+   "height": 50
+  },
+  {
+   "id": "d296f62bc8beadfa",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/15 Seguridad/SEC-Foundations - Seguridad fundamental.md",
+   "x": 1400,
+   "y": 270,
+   "width": 485,
+   "height": 50
+  },
+  {
+   "id": "6a99845520a5b3cb",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/15 Seguridad/SEC-Crypto - Criptografía.md",
+   "x": 1400,
+   "y": 336,
+   "width": 334,
+   "height": 50
+  },
+  {
+   "id": "487ce5fd886e1b98",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/15 Seguridad/SEC-Coding - Programación segura.md",
+   "x": 1400,
+   "y": 402,
+   "width": 409,
+   "height": 50
+  },
+  {
+   "id": "e177c6aaa2207772",
+   "type": "file",
+   "file": "rutas/05 Ruta - Especializaciones/03 Ruta - Datos y aprendizaje automático/Ruta - Datos y aprendizaje automático.md",
+   "x": 552,
+   "y": 534,
+   "width": 588,
+   "height": 50
+  },
+  {
+   "id": "f77025a8e9e1562e",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/05 Probabilidad y estadística/MSF-Statistics - Estadística.md",
+   "x": 1400,
+   "y": 468,
+   "width": 366,
+   "height": 50
+  },
+  {
+   "id": "26c4461cd3e6142b",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/12 Inteligencia artificial/AI-Introduction - Cuestiones fundamentales.md",
+   "x": 1400,
+   "y": 534,
+   "width": 517,
+   "height": 50
+  },
+  {
+   "id": "7461598b39f7fd59",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/12 Inteligencia artificial/AI-ML - Aprendizaje automático.md",
+   "x": 1400,
+   "y": 600,
+   "width": 388,
+   "height": 50
+  },
+  {
+   "id": "a57d225a9893482b",
+   "type": "file",
+   "file": "rutas/05 Ruta - Especializaciones/04 Ruta - Sistemas distribuidos/Ruta - Sistemas distribuidos.md",
+   "x": 552,
+   "y": 732,
+   "width": 474,
+   "height": 50
+  },
+  {
+   "id": "e12ea13a47afdd0b",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/10 Computación paralela y distribuida/PDC-Communication - Comunicación.md",
+   "x": 1400,
+   "y": 666,
+   "width": 409,
+   "height": 50
+  },
+  {
+   "id": "40dc4caa6ab95ab2",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/10 Computación paralela y distribuida/PDC-Coordination - Coordinación.md",
+   "x": 1400,
+   "y": 732,
+   "width": 399,
+   "height": 50
+  },
+  {
+   "id": "f7968d5e7231d679",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/10 Computación paralela y distribuida/PDC-Algorithms - Algoritmos paralelos y distribuidos.md",
+   "x": 1400,
+   "y": 798,
+   "width": 625,
+   "height": 50
+  },
+  {
+   "id": "e5f734cbe1bc1ece",
+   "type": "file",
+   "file": "rutas/05 Ruta - Especializaciones/05 Ruta - Ciencias formales e investigación teórica/Ruta - Ciencias formales e investigación teórica.md",
+   "x": 552,
+   "y": 897,
+   "width": 726,
+   "height": 50
+  },
+  {
+   "id": "6d445401e20acbc0",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/05 Compiladores e implementación de lenguajes/FPL-Formalism - Semántica formal.md",
+   "x": 1400,
+   "y": 864,
+   "width": 409,
+   "height": 50
+  },
+  {
+   "id": "b472f1e6ce28550c",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/04 Paradigmas y lenguajes de programación/FPL-Types - Sistemas de tipos.md",
+   "x": 1400,
+   "y": 930,
+   "width": 377,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "3b9fc9a2c701fa54",
+   "fromNode": "326e05cb9c5dfcae",
+   "fromSide": "right",
+   "toNode": "7fe2b43f3cae0354",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "566f9c025b388550",
+   "fromNode": "326e05cb9c5dfcae",
+   "fromSide": "right",
+   "toNode": "015fa474b4bc4275",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9e2d6e6a95762c86",
+   "fromNode": "326e05cb9c5dfcae",
+   "fromSide": "right",
+   "toNode": "e177c6aaa2207772",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "48b333058af9dbd6",
+   "fromNode": "326e05cb9c5dfcae",
+   "fromSide": "right",
+   "toNode": "a57d225a9893482b",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "701ba59409ab9b80",
+   "fromNode": "326e05cb9c5dfcae",
+   "fromSide": "right",
+   "toNode": "e5f734cbe1bc1ece",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6a8e030e6bb01ea1",
+   "fromNode": "7fe2b43f3cae0354",
+   "fromSide": "right",
+   "toNode": "0ee4390581babaae",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7abaeaaec6c94e61",
+   "fromNode": "7fe2b43f3cae0354",
+   "fromSide": "right",
+   "toNode": "f85b2ecf6e4a3116",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "805b8a8a9f2024bd",
+   "fromNode": "7fe2b43f3cae0354",
+   "fromSide": "right",
+   "toNode": "baf87f2cd1a24d8f",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4de73fd0429053db",
+   "fromNode": "015fa474b4bc4275",
+   "fromSide": "right",
+   "toNode": "d296f62bc8beadfa",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6c6425faaa6177c1",
+   "fromNode": "015fa474b4bc4275",
+   "fromSide": "right",
+   "toNode": "6a99845520a5b3cb",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "f39429fd5cc0bf58",
+   "fromNode": "015fa474b4bc4275",
+   "fromSide": "right",
+   "toNode": "487ce5fd886e1b98",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "3b5532ae183ab18b",
+   "fromNode": "e177c6aaa2207772",
+   "fromSide": "right",
+   "toNode": "f77025a8e9e1562e",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "c1d6cedc7d550a80",
+   "fromNode": "e177c6aaa2207772",
+   "fromSide": "right",
+   "toNode": "26c4461cd3e6142b",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4b96d28442c9b493",
+   "fromNode": "e177c6aaa2207772",
+   "fromSide": "right",
+   "toNode": "7461598b39f7fd59",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "0903293e4f97a020",
+   "fromNode": "a57d225a9893482b",
+   "fromSide": "right",
+   "toNode": "e12ea13a47afdd0b",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "15279c9e2969c21c",
+   "fromNode": "a57d225a9893482b",
+   "fromSide": "right",
+   "toNode": "40dc4caa6ab95ab2",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "34ec5a3dc86ac638",
+   "fromNode": "a57d225a9893482b",
+   "fromSide": "right",
+   "toNode": "f7968d5e7231d679",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "435da98823d79f50",
+   "fromNode": "e5f734cbe1bc1ece",
+   "fromSide": "right",
+   "toNode": "6d445401e20acbc0",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "8a6660a788ac5968",
+   "fromNode": "e5f734cbe1bc1ece",
+   "fromSide": "right",
+   "toNode": "b472f1e6ce28550c",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

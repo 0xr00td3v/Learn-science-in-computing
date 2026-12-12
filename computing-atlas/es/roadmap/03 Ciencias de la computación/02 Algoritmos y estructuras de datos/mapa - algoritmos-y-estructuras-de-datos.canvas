@@ -1,0 +1,75 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "cdbb2516e85b22ab",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/02 Algoritmos y estructuras de datos/Algoritmos y estructuras de datos.md",
+   "x": 38,
+   "y": 138,
+   "width": 466,
+   "height": 50
+  },
+  {
+   "id": "116f68676d3b2559",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/02 Algoritmos y estructuras de datos/AL-Foundational - Estructuras de datos y algoritmos fundamentales.md",
+   "x": 609,
+   "y": 72,
+   "width": 827,
+   "height": 50
+  },
+  {
+   "id": "969d103f2184652f",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/02 Algoritmos y estructuras de datos/AL-Strategies - Estrategias algorítmicas.md",
+   "x": 609,
+   "y": 138,
+   "width": 512,
+   "height": 50
+  },
+  {
+   "id": "cd8ddc1bf6671107",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/02 Algoritmos y estructuras de datos/AL-SEP - Sociedad, ética y profesión en algoritmia.md",
+   "x": 609,
+   "y": 204,
+   "width": 638,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "2059a151ad8fb78b",
+   "fromNode": "cdbb2516e85b22ab",
+   "fromSide": "right",
+   "toNode": "116f68676d3b2559",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "068bf89ef5da9487",
+   "fromNode": "cdbb2516e85b22ab",
+   "fromSide": "right",
+   "toNode": "969d103f2184652f",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "f25243a361f5a46a",
+   "fromNode": "cdbb2516e85b22ab",
+   "fromSide": "right",
+   "toNode": "cd8ddc1bf6671107",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

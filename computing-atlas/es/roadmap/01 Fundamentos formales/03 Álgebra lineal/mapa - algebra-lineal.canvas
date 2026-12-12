@@ -1,0 +1,41 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "47c2870d6f46ec36",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/03 Álgebra lineal/Álgebra lineal.md",
+   "x": 38,
+   "y": 72,
+   "width": 210,
+   "height": 50
+  },
+  {
+   "id": "a5a17e693b93185e",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/03 Álgebra lineal/MSF-Linear - Álgebra lineal (CS2023).md",
+   "x": 336,
+   "y": 72,
+   "width": 462,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "27f732be53b4836d",
+   "fromNode": "47c2870d6f46ec36",
+   "fromSide": "right",
+   "toNode": "a5a17e693b93185e",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

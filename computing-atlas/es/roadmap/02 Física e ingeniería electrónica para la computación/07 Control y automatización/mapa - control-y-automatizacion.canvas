@@ -1,0 +1,23 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "b45f36affa8ffb67",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/07 Control y automatización/Control y automatización.md",
+   "x": 38,
+   "y": 72,
+   "width": 345,
+   "height": 50
+  }
+ ],
+ "edges": []
+}

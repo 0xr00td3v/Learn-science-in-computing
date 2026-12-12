@@ -1,0 +1,13 @@
+{
+ "doi": "10.1145/367177.367199",
+ "titulo": "Recursive functions of symbolic expressions and their computation by machine, Part I",
+ "autores": [
+  "John McCarthy"
+ ],
+ "anio": 1960,
+ "publicacion": "Communications of the ACM",
+ "tipo": "journal-article",
+ "resumen": "A programming system called LISP (for LISt Processor) has been developed for the IBM 704 computer by the Artificial Intelligence group at M.I.T. The system was designed to facilitate experiments with a proposed system called the Advice Taker, whereby a machine could be instructed to handle declarative",
+ "acceso_abierto": "https://dl.acm.org/doi/pdf/10.1145/367177.367199",
+ "citas_openalex": 1944
+}

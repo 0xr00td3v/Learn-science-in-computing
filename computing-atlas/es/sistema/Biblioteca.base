@@ -1,0 +1,25 @@
+filters:
+  and:
+    - file.inFolder("biblioteca")
+    - 'file.ext == "md"'
+views:
+  - type: table
+    name: Biblioteca
+    groupBy:
+      property: note.tipo
+      direction: ASC
+    order:
+      - file.name
+      - titulo
+      - anio
+      - acceso
+      - lectura
+  - type: table
+    name: Acceso abierto sin leer
+    filters:
+      and:
+        - 'acceso == "abierto"'
+        - 'lectura == "sin-leer"'
+    order:
+      - titulo
+      - anio

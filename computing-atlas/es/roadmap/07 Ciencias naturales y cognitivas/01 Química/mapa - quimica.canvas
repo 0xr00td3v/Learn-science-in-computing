@@ -1,0 +1,23 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "80fcecd1b419840f",
+   "type": "file",
+   "file": "roadmap/07 Ciencias naturales y cognitivas/01 Química/Química.md",
+   "x": 38,
+   "y": 72,
+   "width": 160,
+   "height": 50
+  }
+ ],
+ "edges": []
+}

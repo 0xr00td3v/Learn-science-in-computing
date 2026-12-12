@@ -1,0 +1,483 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "fcaae28ae9469c59",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/Física e ingeniería electrónica para la computación.md",
+   "x": 38,
+   "y": 765,
+   "width": 709,
+   "height": 50
+  },
+  {
+   "id": "39c0d5fad1aac50f",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/01 Física para la computación/Física para la computación.md",
+   "x": 868,
+   "y": 171,
+   "width": 348,
+   "height": 50
+  },
+  {
+   "id": "f24857efc5c0682d",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/01 Física para la computación/FIS-01 - Electricidad y magnetismo.md",
+   "x": 1569,
+   "y": 72,
+   "width": 377,
+   "height": 50
+  },
+  {
+   "id": "c2f41f9162bf33e1",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/01 Física para la computación/FIS-02 - Ondas y propagación de señales.md",
+   "x": 1569,
+   "y": 138,
+   "width": 431,
+   "height": 50
+  },
+  {
+   "id": "cd1295fc7d3bf5c1",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/01 Física para la computación/FIS-03 - Física de semiconductores.md",
+   "x": 1569,
+   "y": 204,
+   "width": 377,
+   "height": 50
+  },
+  {
+   "id": "6287311639b7083a",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/01 Física para la computación/FIS-04 - Termodinámica y límites físicos de la computación.md",
+   "x": 1569,
+   "y": 270,
+   "width": 636,
+   "height": 50
+  },
+  {
+   "id": "a5912bc22a011fab",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/02 Circuitos y electrónica/Circuitos y electrónica.md",
+   "x": 868,
+   "y": 468,
+   "width": 310,
+   "height": 50
+  },
+  {
+   "id": "21f7adaeb682a047",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/02 Circuitos y electrónica/CE-CAE1 - Historia y panorama de circuitos y electrónica.md",
+   "x": 1569,
+   "y": 336,
+   "width": 615,
+   "height": 50
+  },
+  {
+   "id": "c393b93dda8781c0",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/02 Circuitos y electrónica/CE-CAE2 - Herramientas, normas y restricciones de ingeniería.md",
+   "x": 1569,
+   "y": 402,
+   "width": 658,
+   "height": 50
+  },
+  {
+   "id": "b6656039a2744d6f",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/02 Circuitos y electrónica/CE-CAE3 - Magnitudes eléctricas y elementos básicos.md",
+   "x": 1569,
+   "y": 468,
+   "width": 561,
+   "height": 50
+  },
+  {
+   "id": "1bf42622ab35f328",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/02 Circuitos y electrónica/ELE-04 - Análisis de circuitos.md",
+   "x": 1569,
+   "y": 534,
+   "width": 334,
+   "height": 50
+  },
+  {
+   "id": "3f093626fd7c7178",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/02 Circuitos y electrónica/ELE-05 - Dispositivos semiconductores y circuitos analógicos.md",
+   "x": 1569,
+   "y": 600,
+   "width": 658,
+   "height": 50
+  },
+  {
+   "id": "f28150a1498f7e0b",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/03 Diseño digital/Diseño digital.md",
+   "x": 868,
+   "y": 732,
+   "width": 197,
+   "height": 50
+  },
+  {
+   "id": "5dc5130effb9858c",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/03 Diseño digital/AR-Logic - Lógica digital y sistemas digitales.md",
+   "x": 1569,
+   "y": 666,
+   "width": 507,
+   "height": 50
+  },
+  {
+   "id": "520410c30cd082bf",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/03 Diseño digital/DIG-02 - Lógica secuencial y máquinas de estados.md",
+   "x": 1569,
+   "y": 732,
+   "width": 528,
+   "height": 50
+  },
+  {
+   "id": "fe16c2a2ec65c955",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/03 Diseño digital/DIG-03 - Lenguajes de descripción de hardware y FPGA.md",
+   "x": 1569,
+   "y": 798,
+   "width": 571,
+   "height": 50
+  },
+  {
+   "id": "ba01443a2457e2ee",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/04 Señales y sistemas/Señales y sistemas.md",
+   "x": 868,
+   "y": 930,
+   "width": 247,
+   "height": 50
+  },
+  {
+   "id": "7d0e62eb9a561068",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/04 Señales y sistemas/SEN-01 - Señales y sistemas lineales.md",
+   "x": 1569,
+   "y": 864,
+   "width": 399,
+   "height": 50
+  },
+  {
+   "id": "2d8b49e91997ee59",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/04 Señales y sistemas/SEN-02 - Muestreo y cuantificación.md",
+   "x": 1569,
+   "y": 930,
+   "width": 377,
+   "height": 50
+  },
+  {
+   "id": "39bdf5ce69ff8af5",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/04 Señales y sistemas/SEN-03 - Análisis en frecuencia y filtrado.md",
+   "x": 1569,
+   "y": 996,
+   "width": 463,
+   "height": 50
+  },
+  {
+   "id": "4e088ec181038596",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/05 Sistemas embebidos y tiempo real/Sistemas embebidos y tiempo real.md",
+   "x": 868,
+   "y": 1161,
+   "width": 424,
+   "height": 50
+  },
+  {
+   "id": "416df41df5a95943",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/05 Sistemas embebidos y tiempo real/SPD-Embedded - Plataformas embebidas.md",
+   "x": 1569,
+   "y": 1062,
+   "width": 399,
+   "height": 50
+  },
+  {
+   "id": "fb48fa51391a79be",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/05 Sistemas embebidos y tiempo real/SPD-Robot - Plataformas robóticas.md",
+   "x": 1569,
+   "y": 1128,
+   "width": 366,
+   "height": 50
+  },
+  {
+   "id": "dfa43d157d94f708",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/05 Sistemas embebidos y tiempo real/EMB-01 - Microcontroladores y periféricos.md",
+   "x": 1569,
+   "y": 1194,
+   "width": 453,
+   "height": 50
+  },
+  {
+   "id": "8951bc1b16b3c0a2",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/05 Sistemas embebidos y tiempo real/EMB-02 - Sistemas operativos de tiempo real.md",
+   "x": 1569,
+   "y": 1260,
+   "width": 474,
+   "height": 50
+  },
+  {
+   "id": "306cd7d134e910d9",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/06 Telecomunicaciones y teoría de la información/Telecomunicaciones y teoría de la información.md",
+   "x": 868,
+   "y": 1227,
+   "width": 588,
+   "height": 50
+  },
+  {
+   "id": "b45f36affa8ffb67",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/07 Control y automatización/Control y automatización.md",
+   "x": 868,
+   "y": 1293,
+   "width": 323,
+   "height": 50
+  },
+  {
+   "id": "e60992007eb92b94",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/08 Robótica/Robótica.md",
+   "x": 868,
+   "y": 1359,
+   "width": 160,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "ddc9ba271479726f",
+   "fromNode": "fcaae28ae9469c59",
+   "fromSide": "right",
+   "toNode": "39c0d5fad1aac50f",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "af7b1255d0bf72d3",
+   "fromNode": "fcaae28ae9469c59",
+   "fromSide": "right",
+   "toNode": "a5912bc22a011fab",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9d6aaea5405edb67",
+   "fromNode": "fcaae28ae9469c59",
+   "fromSide": "right",
+   "toNode": "f28150a1498f7e0b",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "0a2edf935a616954",
+   "fromNode": "fcaae28ae9469c59",
+   "fromSide": "right",
+   "toNode": "ba01443a2457e2ee",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7bfcf05ccf4e4935",
+   "fromNode": "fcaae28ae9469c59",
+   "fromSide": "right",
+   "toNode": "4e088ec181038596",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "75aed736ecab2512",
+   "fromNode": "fcaae28ae9469c59",
+   "fromSide": "right",
+   "toNode": "306cd7d134e910d9",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "f195e6c4d712b58e",
+   "fromNode": "fcaae28ae9469c59",
+   "fromSide": "right",
+   "toNode": "b45f36affa8ffb67",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "085bb4488c2f174e",
+   "fromNode": "fcaae28ae9469c59",
+   "fromSide": "right",
+   "toNode": "e60992007eb92b94",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "934d047af33ec47a",
+   "fromNode": "39c0d5fad1aac50f",
+   "fromSide": "right",
+   "toNode": "f24857efc5c0682d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "915ed01f7657f83e",
+   "fromNode": "39c0d5fad1aac50f",
+   "fromSide": "right",
+   "toNode": "c2f41f9162bf33e1",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "98ee73322d8fa889",
+   "fromNode": "39c0d5fad1aac50f",
+   "fromSide": "right",
+   "toNode": "cd1295fc7d3bf5c1",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "1d4f3efbe8205982",
+   "fromNode": "39c0d5fad1aac50f",
+   "fromSide": "right",
+   "toNode": "6287311639b7083a",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6d1c6732692a3c59",
+   "fromNode": "a5912bc22a011fab",
+   "fromSide": "right",
+   "toNode": "21f7adaeb682a047",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "24d2d6021055e3f8",
+   "fromNode": "a5912bc22a011fab",
+   "fromSide": "right",
+   "toNode": "c393b93dda8781c0",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "71e05ea33190ebbe",
+   "fromNode": "a5912bc22a011fab",
+   "fromSide": "right",
+   "toNode": "b6656039a2744d6f",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "127b6fa1fd0828a9",
+   "fromNode": "a5912bc22a011fab",
+   "fromSide": "right",
+   "toNode": "1bf42622ab35f328",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "5b91d14013120a0f",
+   "fromNode": "a5912bc22a011fab",
+   "fromSide": "right",
+   "toNode": "3f093626fd7c7178",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "2dc8407dab046d13",
+   "fromNode": "f28150a1498f7e0b",
+   "fromSide": "right",
+   "toNode": "5dc5130effb9858c",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "f30f70037ff9b206",
+   "fromNode": "f28150a1498f7e0b",
+   "fromSide": "right",
+   "toNode": "520410c30cd082bf",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "26d40684b2484847",
+   "fromNode": "f28150a1498f7e0b",
+   "fromSide": "right",
+   "toNode": "fe16c2a2ec65c955",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "532ce92a2fd7b6ad",
+   "fromNode": "ba01443a2457e2ee",
+   "fromSide": "right",
+   "toNode": "7d0e62eb9a561068",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "b8d9463b2fb10a7f",
+   "fromNode": "ba01443a2457e2ee",
+   "fromSide": "right",
+   "toNode": "2d8b49e91997ee59",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "857a8e60fb4eb346",
+   "fromNode": "ba01443a2457e2ee",
+   "fromSide": "right",
+   "toNode": "39bdf5ce69ff8af5",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6d6b92ad5ad3c58f",
+   "fromNode": "4e088ec181038596",
+   "fromSide": "right",
+   "toNode": "416df41df5a95943",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "0d86fd0fadfd2464",
+   "fromNode": "4e088ec181038596",
+   "fromSide": "right",
+   "toNode": "fb48fa51391a79be",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "358fbbb11b53c44c",
+   "fromNode": "4e088ec181038596",
+   "fromSide": "right",
+   "toNode": "dfa43d157d94f708",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "c73bb8c458d4f71f",
+   "fromNode": "4e088ec181038596",
+   "fromSide": "right",
+   "toNode": "8951bc1b16b3c0a2",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

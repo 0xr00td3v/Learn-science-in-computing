@@ -1,0 +1,177 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "95e5898bc6c13986",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/05 Compiladores e implementación de lenguajes/Compiladores e implementación de lenguajes.md",
+   "x": 38,
+   "y": 336,
+   "width": 588,
+   "height": 50
+  },
+  {
+   "id": "e2f9b8116e45b9d7",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/05 Compiladores e implementación de lenguajes/FPL-Translation - Traducción y ejecución de lenguajes.md",
+   "x": 739,
+   "y": 72,
+   "width": 676,
+   "height": 50
+  },
+  {
+   "id": "008c95cccb578780",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/05 Compiladores e implementación de lenguajes/FPL-Abstraction - Abstracción y representación de programas.md",
+   "x": 739,
+   "y": 138,
+   "width": 751,
+   "height": 50
+  },
+  {
+   "id": "5a86488ba087e19c",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/05 Compiladores e implementación de lenguajes/FPL-Syntax - Análisis sintáctico.md",
+   "x": 739,
+   "y": 204,
+   "width": 411,
+   "height": 50
+  },
+  {
+   "id": "e1bf193bbc29630d",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/05 Compiladores e implementación de lenguajes/FPL-Semantics - Análisis semántico del compilador.md",
+   "x": 739,
+   "y": 270,
+   "width": 625,
+   "height": 50
+  },
+  {
+   "id": "6f2fe78b880d8d78",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/05 Compiladores e implementación de lenguajes/FPL-Analysis - Análisis de programas y analizadores.md",
+   "x": 739,
+   "y": 336,
+   "width": 651,
+   "height": 50
+  },
+  {
+   "id": "53e3bc300de1f0b3",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/05 Compiladores e implementación de lenguajes/FPL-Code - Generación de código.md",
+   "x": 739,
+   "y": 402,
+   "width": 399,
+   "height": 50
+  },
+  {
+   "id": "20262c9bd9122308",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/05 Compiladores e implementación de lenguajes/FPL-Systems - Modelo de ejecución y de memoria.md",
+   "x": 739,
+   "y": 468,
+   "width": 588,
+   "height": 50
+  },
+  {
+   "id": "b94183c0afe4da60",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/05 Compiladores e implementación de lenguajes/FPL-Formalism - Semántica formal.md",
+   "x": 739,
+   "y": 534,
+   "width": 411,
+   "height": 50
+  },
+  {
+   "id": "fc8ef7bd1bdc7c89",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/05 Compiladores e implementación de lenguajes/FPL-Methodologies - Metodologías de desarrollo formal.md",
+   "x": 739,
+   "y": 600,
+   "width": 676,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "5c969e23eee0d2ac",
+   "fromNode": "95e5898bc6c13986",
+   "fromSide": "right",
+   "toNode": "e2f9b8116e45b9d7",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "d08b72c8862111b3",
+   "fromNode": "95e5898bc6c13986",
+   "fromSide": "right",
+   "toNode": "008c95cccb578780",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6c16e2211f170c95",
+   "fromNode": "95e5898bc6c13986",
+   "fromSide": "right",
+   "toNode": "5a86488ba087e19c",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "e66fd1a84f2d25bb",
+   "fromNode": "95e5898bc6c13986",
+   "fromSide": "right",
+   "toNode": "e1bf193bbc29630d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "cb0adb7729197df3",
+   "fromNode": "95e5898bc6c13986",
+   "fromSide": "right",
+   "toNode": "6f2fe78b880d8d78",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "79294e4af1d12a61",
+   "fromNode": "95e5898bc6c13986",
+   "fromSide": "right",
+   "toNode": "53e3bc300de1f0b3",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "d59412b83f46d38d",
+   "fromNode": "95e5898bc6c13986",
+   "fromSide": "right",
+   "toNode": "20262c9bd9122308",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "ad96fe1932ec4317",
+   "fromNode": "95e5898bc6c13986",
+   "fromSide": "right",
+   "toNode": "b94183c0afe4da60",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "b0e349c8d7ad94b8",
+   "fromNode": "95e5898bc6c13986",
+   "fromSide": "right",
+   "toNode": "fc8ef7bd1bdc7c89",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

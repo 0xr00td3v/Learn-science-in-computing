@@ -1,0 +1,143 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "ffdfe913b44d06a1",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/15 Seguridad/Seguridad.md",
+   "x": 38,
+   "y": 270,
+   "width": 160,
+   "height": 50
+  },
+  {
+   "id": "227618f0400d285f",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/15 Seguridad/SEC-Foundations - Seguridad fundamental.md",
+   "x": 264,
+   "y": 72,
+   "width": 499,
+   "height": 50
+  },
+  {
+   "id": "51d74b7a7e1801e0",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/15 Seguridad/SEC-Coding - Programación segura.md",
+   "x": 264,
+   "y": 138,
+   "width": 411,
+   "height": 50
+  },
+  {
+   "id": "9de8d40c58a4a93a",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/15 Seguridad/SEC-Crypto - Criptografía.md",
+   "x": 264,
+   "y": 204,
+   "width": 323,
+   "height": 50
+  },
+  {
+   "id": "16d3c5324bdf87b2",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/15 Seguridad/SEC-Engineering - Análisis, diseño e ingeniería de seguridad.md",
+   "x": 264,
+   "y": 270,
+   "width": 764,
+   "height": 50
+  },
+  {
+   "id": "ee28fce2ded566fb",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/15 Seguridad/SEC-Forensics - Informática forense.md",
+   "x": 264,
+   "y": 336,
+   "width": 449,
+   "height": 50
+  },
+  {
+   "id": "ba323ee2e8479d44",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/15 Seguridad/SEC-Governance - Gobernanza de la seguridad.md",
+   "x": 264,
+   "y": 402,
+   "width": 550,
+   "height": 50
+  },
+  {
+   "id": "a01c4d7f3ef7d6f4",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/15 Seguridad/SEC-SEP - Sociedad, ética y profesión en seguridad.md",
+   "x": 264,
+   "y": 468,
+   "width": 638,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "dd4d8c7d633ba5f8",
+   "fromNode": "ffdfe913b44d06a1",
+   "fromSide": "right",
+   "toNode": "227618f0400d285f",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9970eb83d09de4b9",
+   "fromNode": "ffdfe913b44d06a1",
+   "fromSide": "right",
+   "toNode": "51d74b7a7e1801e0",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "98642f9681a870ff",
+   "fromNode": "ffdfe913b44d06a1",
+   "fromSide": "right",
+   "toNode": "9de8d40c58a4a93a",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "83a8e89ec9b6ffa1",
+   "fromNode": "ffdfe913b44d06a1",
+   "fromSide": "right",
+   "toNode": "16d3c5324bdf87b2",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6596d1defc3b43db",
+   "fromNode": "ffdfe913b44d06a1",
+   "fromSide": "right",
+   "toNode": "ee28fce2ded566fb",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "59719a3b9828145c",
+   "fromNode": "ffdfe913b44d06a1",
+   "fromSide": "right",
+   "toNode": "ba323ee2e8479d44",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "297a70f652aa7091",
+   "fromNode": "ffdfe913b44d06a1",
+   "fromSide": "right",
+   "toNode": "a01c4d7f3ef7d6f4",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

@@ -1,0 +1,228 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "af848dbc290b08df",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/Gráficos y técnicas interactivas.md",
+   "x": 38,
+   "y": 435,
+   "width": 453,
+   "height": 50
+  },
+  {
+   "id": "bde8b4380c92daa7",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/GIT-Fundamentals - Conceptos fundamentales.md",
+   "x": 595,
+   "y": 72,
+   "width": 537,
+   "height": 50
+  },
+  {
+   "id": "443c376c72662124",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/GIT-Visualization - Visualización.md",
+   "x": 595,
+   "y": 138,
+   "width": 424,
+   "height": 50
+  },
+  {
+   "id": "1f23e7bb2d4cfe1a",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/GIT-Rendering - Renderizado aplicado.md",
+   "x": 595,
+   "y": 204,
+   "width": 462,
+   "height": 50
+  },
+  {
+   "id": "a42b1c0c65ea9e48",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/GIT-Modeling - Modelado geométrico.md",
+   "x": 595,
+   "y": 270,
+   "width": 436,
+   "height": 50
+  },
+  {
+   "id": "f9c650000581b218",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/GIT-Shading - Sombreado y renderizado avanzado.md",
+   "x": 595,
+   "y": 336,
+   "width": 588,
+   "height": 50
+  },
+  {
+   "id": "a08d3bbfa0456972",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/GIT-Animation - Animación por computador.md",
+   "x": 595,
+   "y": 402,
+   "width": 512,
+   "height": 50
+  },
+  {
+   "id": "d5cffc6f99ea7d65",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/GIT-Simulation - Simulación.md",
+   "x": 595,
+   "y": 468,
+   "width": 348,
+   "height": 50
+  },
+  {
+   "id": "9c037eeaf32c1924",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/GIT-Immersion - Inmersión.md",
+   "x": 595,
+   "y": 534,
+   "width": 323,
+   "height": 50
+  },
+  {
+   "id": "79c5af6a4313ab6f",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/GIT-Interaction - Interacción.md",
+   "x": 595,
+   "y": 600,
+   "width": 373,
+   "height": 50
+  },
+  {
+   "id": "df7dcaa113035821",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/GIT-Image - Procesamiento de imágenes.md",
+   "x": 595,
+   "y": 666,
+   "width": 474,
+   "height": 50
+  },
+  {
+   "id": "58796a6f4fd81722",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/GIT-Physical - Computación tangible y física.md",
+   "x": 595,
+   "y": 732,
+   "width": 562,
+   "height": 50
+  },
+  {
+   "id": "98cd9cdc202999e2",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/13 Gráficos y técnicas interactivas/GIT-SEP - Sociedad, ética y profesión en gráficos.md",
+   "x": 595,
+   "y": 798,
+   "width": 625,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "eaa1f0b6d8ea0a10",
+   "fromNode": "af848dbc290b08df",
+   "fromSide": "right",
+   "toNode": "bde8b4380c92daa7",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "d688aa7c952c2c9e",
+   "fromNode": "af848dbc290b08df",
+   "fromSide": "right",
+   "toNode": "443c376c72662124",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "cf413e0ec2cb91aa",
+   "fromNode": "af848dbc290b08df",
+   "fromSide": "right",
+   "toNode": "1f23e7bb2d4cfe1a",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "5342f16f55ec2960",
+   "fromNode": "af848dbc290b08df",
+   "fromSide": "right",
+   "toNode": "a42b1c0c65ea9e48",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "78cfd3b9003b8fa1",
+   "fromNode": "af848dbc290b08df",
+   "fromSide": "right",
+   "toNode": "f9c650000581b218",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "296e65a13d0c2691",
+   "fromNode": "af848dbc290b08df",
+   "fromSide": "right",
+   "toNode": "a08d3bbfa0456972",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "30519c6785469418",
+   "fromNode": "af848dbc290b08df",
+   "fromSide": "right",
+   "toNode": "d5cffc6f99ea7d65",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "b173d08045f4625d",
+   "fromNode": "af848dbc290b08df",
+   "fromSide": "right",
+   "toNode": "9c037eeaf32c1924",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "14557591fa5bfddb",
+   "fromNode": "af848dbc290b08df",
+   "fromSide": "right",
+   "toNode": "79c5af6a4313ab6f",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7094af269c30025c",
+   "fromNode": "af848dbc290b08df",
+   "fromSide": "right",
+   "toNode": "df7dcaa113035821",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "89648f1efb623bdf",
+   "fromNode": "af848dbc290b08df",
+   "fromSide": "right",
+   "toNode": "58796a6f4fd81722",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "3f5fa886ca5a13b4",
+   "fromNode": "af848dbc290b08df",
+   "fromSide": "right",
+   "toNode": "98cd9cdc202999e2",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

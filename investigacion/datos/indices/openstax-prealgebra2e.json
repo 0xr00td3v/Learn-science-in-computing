@@ -1,0 +1,378 @@
+{
+ "titulo": "Prealgebra 2e",
+ "licencia": "Creative Commons Attribution-NonCommercial-ShareAlike License",
+ "licencia_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "url": "https://openstax.org/details/books/prealgebra-2e",
+ "metodo": "archivo OpenStax /apps/archive/20260604.144757 f0fa90be-fca8-43c9-9aad-715c0a2cee2b@38cae45",
+ "capitulos": [
+  {
+   "n": "1",
+   "t": "Whole Numbers",
+   "secciones": [
+    {
+     "n": "1.1",
+     "t": "Introduction to Whole Numbers",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/1-1-introduction-to-whole-numbers"
+    },
+    {
+     "n": "1.2",
+     "t": "Add Whole Numbers",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/1-2-add-whole-numbers"
+    },
+    {
+     "n": "1.3",
+     "t": "Subtract Whole Numbers",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/1-3-subtract-whole-numbers"
+    },
+    {
+     "n": "1.4",
+     "t": "Multiply Whole Numbers",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/1-4-multiply-whole-numbers"
+    },
+    {
+     "n": "1.5",
+     "t": "Divide Whole Numbers",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/1-5-divide-whole-numbers"
+    }
+   ]
+  },
+  {
+   "n": "2",
+   "t": "The Language of Algebra",
+   "secciones": [
+    {
+     "n": "2.1",
+     "t": "Use the Language of Algebra",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/2-1-use-the-language-of-algebra"
+    },
+    {
+     "n": "2.2",
+     "t": "Evaluate, Simplify, and Translate Expressions",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/2-2-evaluate-simplify-and-translate-expressions"
+    },
+    {
+     "n": "2.3",
+     "t": "Solving Equations Using the Subtraction and Addition Properties of Equality",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/2-3-solving-equations-using-the-subtraction-and-addition-properties-of-equality"
+    },
+    {
+     "n": "2.4",
+     "t": "Find Multiples and Factors",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/2-4-find-multiples-and-factors"
+    },
+    {
+     "n": "2.5",
+     "t": "Prime Factorization and the Least Common Multiple",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/2-5-prime-factorization-and-the-least-common-multiple"
+    }
+   ]
+  },
+  {
+   "n": "3",
+   "t": "Integers",
+   "secciones": [
+    {
+     "n": "3.1",
+     "t": "Introduction to Integers",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/3-1-introduction-to-integers"
+    },
+    {
+     "n": "3.2",
+     "t": "Add Integers",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/3-2-add-integers"
+    },
+    {
+     "n": "3.3",
+     "t": "Subtract Integers",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/3-3-subtract-integers"
+    },
+    {
+     "n": "3.4",
+     "t": "Multiply and Divide Integers",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/3-4-multiply-and-divide-integers"
+    },
+    {
+     "n": "3.5",
+     "t": "Solve Equations Using Integers; The Division Property of Equality",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/3-5-solve-equations-using-integers-the-division-property-of-equality"
+    }
+   ]
+  },
+  {
+   "n": "4",
+   "t": "Fractions",
+   "secciones": [
+    {
+     "n": "4.1",
+     "t": "Visualize Fractions",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/4-1-visualize-fractions"
+    },
+    {
+     "n": "4.2",
+     "t": "Multiply and Divide Fractions",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/4-2-multiply-and-divide-fractions"
+    },
+    {
+     "n": "4.3",
+     "t": "Multiply and Divide Mixed Numbers and Complex Fractions",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/4-3-multiply-and-divide-mixed-numbers-and-complex-fractions"
+    },
+    {
+     "n": "4.4",
+     "t": "Add and Subtract Fractions with Common Denominators",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/4-4-add-and-subtract-fractions-with-common-denominators"
+    },
+    {
+     "n": "4.5",
+     "t": "Add and Subtract Fractions with Different Denominators",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/4-5-add-and-subtract-fractions-with-different-denominators"
+    },
+    {
+     "n": "4.6",
+     "t": "Add and Subtract Mixed Numbers",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/4-6-add-and-subtract-mixed-numbers"
+    },
+    {
+     "n": "4.7",
+     "t": "Solve Equations with Fractions",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/4-7-solve-equations-with-fractions"
+    }
+   ]
+  },
+  {
+   "n": "5",
+   "t": "Decimals",
+   "secciones": [
+    {
+     "n": "5.1",
+     "t": "Decimals",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/5-1-decimals"
+    },
+    {
+     "n": "5.2",
+     "t": "Decimal Operations",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/5-2-decimal-operations"
+    },
+    {
+     "n": "5.3",
+     "t": "Decimals and Fractions",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/5-3-decimals-and-fractions"
+    },
+    {
+     "n": "5.4",
+     "t": "Solve Equations with Decimals",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/5-4-solve-equations-with-decimals"
+    },
+    {
+     "n": "5.5",
+     "t": "Averages and Probability",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/5-5-averages-and-probability"
+    },
+    {
+     "n": "5.6",
+     "t": "Ratios and Rate",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate"
+    },
+    {
+     "n": "5.7",
+     "t": "Simplify and Use Square Roots",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/5-7-simplify-and-use-square-roots"
+    }
+   ]
+  },
+  {
+   "n": "6",
+   "t": "Percents",
+   "secciones": [
+    {
+     "n": "6.1",
+     "t": "Understand Percent",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/6-1-understand-percent"
+    },
+    {
+     "n": "6.2",
+     "t": "Solve General Applications of Percent",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent"
+    },
+    {
+     "n": "6.3",
+     "t": "Solve Sales Tax, Commission, and Discount Applications",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/6-3-solve-sales-tax-commission-and-discount-applications"
+    },
+    {
+     "n": "6.4",
+     "t": "Solve Simple Interest Applications",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/6-4-solve-simple-interest-applications"
+    },
+    {
+     "n": "6.5",
+     "t": "Solve Proportions and their Applications",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/6-5-solve-proportions-and-their-applications"
+    }
+   ]
+  },
+  {
+   "n": "7",
+   "t": "The Properties of Real Numbers",
+   "secciones": [
+    {
+     "n": "7.1",
+     "t": "Rational and Irrational Numbers",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/7-1-rational-and-irrational-numbers"
+    },
+    {
+     "n": "7.2",
+     "t": "Commutative and Associative Properties",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/7-2-commutative-and-associative-properties"
+    },
+    {
+     "n": "7.3",
+     "t": "Distributive Property",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/7-3-distributive-property"
+    },
+    {
+     "n": "7.4",
+     "t": "Properties of Identity, Inverses, and Zero",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/7-4-properties-of-identity-inverses-and-zero"
+    },
+    {
+     "n": "7.5",
+     "t": "Systems of Measurement",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/7-5-systems-of-measurement"
+    }
+   ]
+  },
+  {
+   "n": "8",
+   "t": "Solving Linear Equations",
+   "secciones": [
+    {
+     "n": "8.1",
+     "t": "Solve Equations Using the Subtraction and Addition Properties of Equality",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/8-1-solve-equations-using-the-subtraction-and-addition-properties-of-equality"
+    },
+    {
+     "n": "8.2",
+     "t": "Solve Equations Using the Division and Multiplication Properties of Equality",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/8-2-solve-equations-using-the-division-and-multiplication-properties-of-equality"
+    },
+    {
+     "n": "8.3",
+     "t": "Solve Equations with Variables and Constants on Both Sides",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/8-3-solve-equations-with-variables-and-constants-on-both-sides"
+    },
+    {
+     "n": "8.4",
+     "t": "Solve Equations with Fraction or Decimal Coefficients",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/8-4-solve-equations-with-fraction-or-decimal-coefficients"
+    }
+   ]
+  },
+  {
+   "n": "9",
+   "t": "Math Models and Geometry",
+   "secciones": [
+    {
+     "n": "9.1",
+     "t": "Use a Problem Solving Strategy",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/9-1-use-a-problem-solving-strategy"
+    },
+    {
+     "n": "9.2",
+     "t": "Solve Money Applications",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/9-2-solve-money-applications"
+    },
+    {
+     "n": "9.3",
+     "t": "Use Properties of Angles, Triangles, and the Pythagorean Theorem",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem"
+    },
+    {
+     "n": "9.4",
+     "t": "Use Properties of Rectangles, Triangles, and Trapezoids",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids"
+    },
+    {
+     "n": "9.5",
+     "t": "Solve Geometry Applications: Circles and Irregular Figures",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures"
+    },
+    {
+     "n": "9.6",
+     "t": "Solve Geometry Applications: Volume and Surface Area",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area"
+    },
+    {
+     "n": "9.7",
+     "t": "Solve a Formula for a Specific Variable",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/9-7-solve-a-formula-for-a-specific-variable"
+    }
+   ]
+  },
+  {
+   "n": "10",
+   "t": "Polynomials",
+   "secciones": [
+    {
+     "n": "10.1",
+     "t": "Add and Subtract Polynomials",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/10-1-add-and-subtract-polynomials"
+    },
+    {
+     "n": "10.2",
+     "t": "Use Multiplication Properties of Exponents",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/10-2-use-multiplication-properties-of-exponents"
+    },
+    {
+     "n": "10.3",
+     "t": "Multiply Polynomials",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/10-3-multiply-polynomials"
+    },
+    {
+     "n": "10.4",
+     "t": "Divide Monomials",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/10-4-divide-monomials"
+    },
+    {
+     "n": "10.5",
+     "t": "Integer Exponents and Scientific Notation",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/10-5-integer-exponents-and-scientific-notation"
+    },
+    {
+     "n": "10.6",
+     "t": "Introduction to Factoring Polynomials",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/10-6-introduction-to-factoring-polynomials"
+    }
+   ]
+  },
+  {
+   "n": "11",
+   "t": "Graphs",
+   "secciones": [
+    {
+     "n": "11.1",
+     "t": "Use the Rectangular Coordinate System",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/11-1-use-the-rectangular-coordinate-system"
+    },
+    {
+     "n": "11.2",
+     "t": "Graphing Linear Equations",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/11-2-graphing-linear-equations"
+    },
+    {
+     "n": "11.3",
+     "t": "Graphing with Intercepts",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/11-3-graphing-with-intercepts"
+    },
+    {
+     "n": "11.4",
+     "t": "Understand Slope of a Line",
+     "url": "https://openstax.org/books/prealgebra-2e/pages/11-4-understand-slope-of-a-line"
+    }
+   ]
+  }
+ ],
+ "clave": "openstax-prealgebra2e",
+ "fecha": "2026-12-11",
+ "licencia_verificada": true
+}

@@ -1,0 +1,228 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "6e3c52862a7ceb10",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/08 Sistemas operativos/Sistemas operativos.md",
+   "x": 38,
+   "y": 435,
+   "width": 277,
+   "height": 50
+  },
+  {
+   "id": "f7696a5cb59bb1c7",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/08 Sistemas operativos/OS-Purpose - Papel y propósito de los sistemas operativos.md",
+   "x": 408,
+   "y": 72,
+   "width": 726,
+   "height": 50
+  },
+  {
+   "id": "cab640b1a06f2551",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/08 Sistemas operativos/OS-Principles - Principios de los sistemas operativos.md",
+   "x": 408,
+   "y": 138,
+   "width": 676,
+   "height": 50
+  },
+  {
+   "id": "33ebcb95f1ea8826",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/08 Sistemas operativos/OS-Concurrency - Concurrencia.md",
+   "x": 408,
+   "y": 204,
+   "width": 373,
+   "height": 50
+  },
+  {
+   "id": "e1d13783cfd7887b",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/08 Sistemas operativos/OS-Protection - Protección y seguridad.md",
+   "x": 408,
+   "y": 270,
+   "width": 487,
+   "height": 50
+  },
+  {
+   "id": "346b6bea8b0bdc97",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/08 Sistemas operativos/OS-Scheduling - Planificación.md",
+   "x": 408,
+   "y": 336,
+   "width": 373,
+   "height": 50
+  },
+  {
+   "id": "f380e57206c0dde8",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/08 Sistemas operativos/OS-Process - Modelo de procesos.md",
+   "x": 408,
+   "y": 402,
+   "width": 399,
+   "height": 50
+  },
+  {
+   "id": "1c9a5960322888f2",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/08 Sistemas operativos/OS-Memory - Gestión de memoria.md",
+   "x": 408,
+   "y": 468,
+   "width": 386,
+   "height": 50
+  },
+  {
+   "id": "0dde7870b9f2af07",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/08 Sistemas operativos/OS-Devices - Gestión de dispositivos.md",
+   "x": 408,
+   "y": 534,
+   "width": 462,
+   "height": 50
+  },
+  {
+   "id": "5eddfd09751a9ff2",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/08 Sistemas operativos/OS-Files - Sistemas de archivos.md",
+   "x": 408,
+   "y": 600,
+   "width": 399,
+   "height": 50
+  },
+  {
+   "id": "a491a06052a90940",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/08 Sistemas operativos/OS-Virtualization - Virtualización.md",
+   "x": 408,
+   "y": 666,
+   "width": 436,
+   "height": 50
+  },
+  {
+   "id": "1be22949a95db727",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/08 Sistemas operativos/OS-Faults - Tolerancia a fallos.md",
+   "x": 408,
+   "y": 732,
+   "width": 399,
+   "height": 50
+  },
+  {
+   "id": "9b4e12f4c216f77e",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/08 Sistemas operativos/OS-SEP - Sociedad, ética y profesión en sistemas operativos.md",
+   "x": 408,
+   "y": 798,
+   "width": 751,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "f35db8f3975238ec",
+   "fromNode": "6e3c52862a7ceb10",
+   "fromSide": "right",
+   "toNode": "f7696a5cb59bb1c7",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "e8729110c730ef1b",
+   "fromNode": "6e3c52862a7ceb10",
+   "fromSide": "right",
+   "toNode": "cab640b1a06f2551",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "cc803c5a6d93aff5",
+   "fromNode": "6e3c52862a7ceb10",
+   "fromSide": "right",
+   "toNode": "33ebcb95f1ea8826",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "c0ef894e5aeeac7c",
+   "fromNode": "6e3c52862a7ceb10",
+   "fromSide": "right",
+   "toNode": "e1d13783cfd7887b",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "a5732198e271a1a5",
+   "fromNode": "6e3c52862a7ceb10",
+   "fromSide": "right",
+   "toNode": "346b6bea8b0bdc97",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "a1d14b24804bde5c",
+   "fromNode": "6e3c52862a7ceb10",
+   "fromSide": "right",
+   "toNode": "f380e57206c0dde8",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "0fe21e9f847de054",
+   "fromNode": "6e3c52862a7ceb10",
+   "fromSide": "right",
+   "toNode": "1c9a5960322888f2",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "615b2ef88e99320a",
+   "fromNode": "6e3c52862a7ceb10",
+   "fromSide": "right",
+   "toNode": "0dde7870b9f2af07",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "bcea7a0fc15b0079",
+   "fromNode": "6e3c52862a7ceb10",
+   "fromSide": "right",
+   "toNode": "5eddfd09751a9ff2",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9dea49a838c1e45f",
+   "fromNode": "6e3c52862a7ceb10",
+   "fromSide": "right",
+   "toNode": "a491a06052a90940",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "caf911ceb9411bc6",
+   "fromNode": "6e3c52862a7ceb10",
+   "fromSide": "right",
+   "toNode": "1be22949a95db727",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "12991c70876d8941",
+   "fromNode": "6e3c52862a7ceb10",
+   "fromSide": "right",
+   "toNode": "9b4e12f4c216f77e",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

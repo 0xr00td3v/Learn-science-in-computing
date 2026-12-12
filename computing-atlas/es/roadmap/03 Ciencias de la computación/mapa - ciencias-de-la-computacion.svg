@@ -1,0 +1,302 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1288" height="2886" viewBox="0 0 1288 2886" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">
+<!-- generado por sistema/motor/roadmap.py — no editar a mano: se regenera desde la estructura del vault -->
+<title>Ciencias de la computación</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g fill="none" stroke="#000000" stroke-width="1">
+<path d="M272.0,1448.5 H295.0 V57.0 H318.0"/>
+<path d="M272.0,1448.5 H295.0 V134.0 H318.0"/>
+<path d="M272.0,1448.5 H295.0 V189.0 H318.0"/>
+<path d="M272.0,1448.5 H295.0 V332.0 H318.0"/>
+<path d="M272.0,1448.5 H295.0 V552.0 H318.0"/>
+<path d="M272.0,1448.5 H295.0 V750.0 H318.0"/>
+<path d="M272.0,1448.5 H295.0 V948.0 H318.0"/>
+<path d="M272.0,1448.5 H295.0 V1179.0 H318.0"/>
+<path d="M272.0,1448.5 H295.0 V1399.0 H318.0"/>
+<path d="M272.0,1448.5 H295.0 V1542.0 H318.0"/>
+<path d="M272.0,1448.5 H295.0 V1740.0 H318.0"/>
+<path d="M272.0,1448.5 H295.0 V2015.0 H318.0"/>
+<path d="M272.0,1448.5 H295.0 V2279.0 H318.0"/>
+<path d="M272.0,1448.5 H295.0 V2477.0 H318.0"/>
+<path d="M272.0,1448.5 H295.0 V2620.0 H318.0"/>
+<path d="M272.0,1448.5 H295.0 V2752.0 H318.0"/>
+<path d="M272.0,1448.5 H295.0 V2774.0 H318.0"/>
+<path d="M272.0,1448.5 H295.0 V2796.0 H318.0"/>
+<path d="M272.0,1448.5 H295.0 V2818.0 H318.0"/>
+<path d="M272.0,1448.5 H295.0 V2840.0 H318.0"/>
+<path d="M558.8,57.0 H644.8 V24.0 H730.8"/>
+<path d="M558.8,57.0 H644.8 V46.0 H730.8"/>
+<path d="M558.8,57.0 H644.8 V68.0 H730.8"/>
+<path d="M558.8,57.0 H644.8 V90.0 H730.8"/>
+<path d="M609.2,134.0 H670.0 V112.0 H730.8"/>
+<path d="M609.2,134.0 H670.0 V134.0 H730.8"/>
+<path d="M609.2,134.0 H670.0 V156.0 H730.8"/>
+<path d="M533.6,189.0 H632.2 V178.0 H730.8"/>
+<path d="M533.6,189.0 H632.2 V200.0 H730.8"/>
+<path d="M651.2,332.0 H691.0 V222.0 H730.8"/>
+<path d="M651.2,332.0 H691.0 V244.0 H730.8"/>
+<path d="M651.2,332.0 H691.0 V266.0 H730.8"/>
+<path d="M651.2,332.0 H691.0 V288.0 H730.8"/>
+<path d="M651.2,332.0 H691.0 V310.0 H730.8"/>
+<path d="M651.2,332.0 H691.0 V332.0 H730.8"/>
+<path d="M651.2,332.0 H691.0 V354.0 H730.8"/>
+<path d="M651.2,332.0 H691.0 V376.0 H730.8"/>
+<path d="M651.2,332.0 H691.0 V398.0 H730.8"/>
+<path d="M651.2,332.0 H691.0 V420.0 H730.8"/>
+<path d="M651.2,332.0 H691.0 V442.0 H730.8"/>
+<path d="M684.8,552.0 H707.8 V464.0 H730.8"/>
+<path d="M684.8,552.0 H707.8 V486.0 H730.8"/>
+<path d="M684.8,552.0 H707.8 V508.0 H730.8"/>
+<path d="M684.8,552.0 H707.8 V530.0 H730.8"/>
+<path d="M684.8,552.0 H707.8 V552.0 H730.8"/>
+<path d="M684.8,552.0 H707.8 V574.0 H730.8"/>
+<path d="M684.8,552.0 H707.8 V596.0 H730.8"/>
+<path d="M684.8,552.0 H707.8 V618.0 H730.8"/>
+<path d="M684.8,552.0 H707.8 V640.0 H730.8"/>
+<path d="M567.2,750.0 H649.0 V662.0 H730.8"/>
+<path d="M567.2,750.0 H649.0 V684.0 H730.8"/>
+<path d="M567.2,750.0 H649.0 V706.0 H730.8"/>
+<path d="M567.2,750.0 H649.0 V728.0 H730.8"/>
+<path d="M567.2,750.0 H649.0 V750.0 H730.8"/>
+<path d="M567.2,750.0 H649.0 V772.0 H730.8"/>
+<path d="M567.2,750.0 H649.0 V794.0 H730.8"/>
+<path d="M567.2,750.0 H649.0 V816.0 H730.8"/>
+<path d="M567.2,750.0 H649.0 V838.0 H730.8"/>
+<path d="M525.2,948.0 H628.0 V860.0 H730.8"/>
+<path d="M525.2,948.0 H628.0 V882.0 H730.8"/>
+<path d="M525.2,948.0 H628.0 V904.0 H730.8"/>
+<path d="M525.2,948.0 H628.0 V926.0 H730.8"/>
+<path d="M525.2,948.0 H628.0 V948.0 H730.8"/>
+<path d="M525.2,948.0 H628.0 V970.0 H730.8"/>
+<path d="M525.2,948.0 H628.0 V992.0 H730.8"/>
+<path d="M525.2,948.0 H628.0 V1014.0 H730.8"/>
+<path d="M525.2,948.0 H628.0 V1036.0 H730.8"/>
+<path d="M491.6,1179.0 H611.2 V1058.0 H730.8"/>
+<path d="M491.6,1179.0 H611.2 V1080.0 H730.8"/>
+<path d="M491.6,1179.0 H611.2 V1102.0 H730.8"/>
+<path d="M491.6,1179.0 H611.2 V1124.0 H730.8"/>
+<path d="M491.6,1179.0 H611.2 V1146.0 H730.8"/>
+<path d="M491.6,1179.0 H611.2 V1168.0 H730.8"/>
+<path d="M491.6,1179.0 H611.2 V1190.0 H730.8"/>
+<path d="M491.6,1179.0 H611.2 V1212.0 H730.8"/>
+<path d="M491.6,1179.0 H611.2 V1234.0 H730.8"/>
+<path d="M491.6,1179.0 H611.2 V1256.0 H730.8"/>
+<path d="M491.6,1179.0 H611.2 V1278.0 H730.8"/>
+<path d="M491.6,1179.0 H611.2 V1300.0 H730.8"/>
+<path d="M516.8,1399.0 H623.8 V1322.0 H730.8"/>
+<path d="M516.8,1399.0 H623.8 V1344.0 H730.8"/>
+<path d="M516.8,1399.0 H623.8 V1366.0 H730.8"/>
+<path d="M516.8,1399.0 H623.8 V1388.0 H730.8"/>
+<path d="M516.8,1399.0 H623.8 V1410.0 H730.8"/>
+<path d="M516.8,1399.0 H623.8 V1432.0 H730.8"/>
+<path d="M516.8,1399.0 H623.8 V1454.0 H730.8"/>
+<path d="M516.8,1399.0 H623.8 V1476.0 H730.8"/>
+<path d="M617.6,1542.0 H674.2 V1498.0 H730.8"/>
+<path d="M617.6,1542.0 H674.2 V1520.0 H730.8"/>
+<path d="M617.6,1542.0 H674.2 V1542.0 H730.8"/>
+<path d="M617.6,1542.0 H674.2 V1564.0 H730.8"/>
+<path d="M617.6,1542.0 H674.2 V1586.0 H730.8"/>
+<path d="M466.4,1740.0 H598.6 V1608.0 H730.8"/>
+<path d="M466.4,1740.0 H598.6 V1630.0 H730.8"/>
+<path d="M466.4,1740.0 H598.6 V1652.0 H730.8"/>
+<path d="M466.4,1740.0 H598.6 V1674.0 H730.8"/>
+<path d="M466.4,1740.0 H598.6 V1696.0 H730.8"/>
+<path d="M466.4,1740.0 H598.6 V1718.0 H730.8"/>
+<path d="M466.4,1740.0 H598.6 V1740.0 H730.8"/>
+<path d="M466.4,1740.0 H598.6 V1762.0 H730.8"/>
+<path d="M466.4,1740.0 H598.6 V1784.0 H730.8"/>
+<path d="M466.4,1740.0 H598.6 V1806.0 H730.8"/>
+<path d="M466.4,1740.0 H598.6 V1828.0 H730.8"/>
+<path d="M466.4,1740.0 H598.6 V1850.0 H730.8"/>
+<path d="M466.4,1740.0 H598.6 V1872.0 H730.8"/>
+<path d="M525.2,2015.0 H628.0 V1894.0 H730.8"/>
+<path d="M525.2,2015.0 H628.0 V1916.0 H730.8"/>
+<path d="M525.2,2015.0 H628.0 V1938.0 H730.8"/>
+<path d="M525.2,2015.0 H628.0 V1960.0 H730.8"/>
+<path d="M525.2,2015.0 H628.0 V1982.0 H730.8"/>
+<path d="M525.2,2015.0 H628.0 V2004.0 H730.8"/>
+<path d="M525.2,2015.0 H628.0 V2026.0 H730.8"/>
+<path d="M525.2,2015.0 H628.0 V2048.0 H730.8"/>
+<path d="M525.2,2015.0 H628.0 V2070.0 H730.8"/>
+<path d="M525.2,2015.0 H628.0 V2092.0 H730.8"/>
+<path d="M525.2,2015.0 H628.0 V2114.0 H730.8"/>
+<path d="M525.2,2015.0 H628.0 V2136.0 H730.8"/>
+<path d="M600.8,2279.0 H665.8 V2158.0 H730.8"/>
+<path d="M600.8,2279.0 H665.8 V2180.0 H730.8"/>
+<path d="M600.8,2279.0 H665.8 V2202.0 H730.8"/>
+<path d="M600.8,2279.0 H665.8 V2224.0 H730.8"/>
+<path d="M600.8,2279.0 H665.8 V2246.0 H730.8"/>
+<path d="M600.8,2279.0 H665.8 V2268.0 H730.8"/>
+<path d="M600.8,2279.0 H665.8 V2290.0 H730.8"/>
+<path d="M600.8,2279.0 H665.8 V2312.0 H730.8"/>
+<path d="M600.8,2279.0 H665.8 V2334.0 H730.8"/>
+<path d="M600.8,2279.0 H665.8 V2356.0 H730.8"/>
+<path d="M600.8,2279.0 H665.8 V2378.0 H730.8"/>
+<path d="M600.8,2279.0 H665.8 V2400.0 H730.8"/>
+<path d="M584.0,2477.0 H657.4 V2422.0 H730.8"/>
+<path d="M584.0,2477.0 H657.4 V2444.0 H730.8"/>
+<path d="M584.0,2477.0 H657.4 V2466.0 H730.8"/>
+<path d="M584.0,2477.0 H657.4 V2488.0 H730.8"/>
+<path d="M584.0,2477.0 H657.4 V2510.0 H730.8"/>
+<path d="M584.0,2477.0 H657.4 V2532.0 H730.8"/>
+<path d="M407.6,2620.0 H569.2 V2554.0 H730.8"/>
+<path d="M407.6,2620.0 H569.2 V2576.0 H730.8"/>
+<path d="M407.6,2620.0 H569.2 V2598.0 H730.8"/>
+<path d="M407.6,2620.0 H569.2 V2620.0 H730.8"/>
+<path d="M407.6,2620.0 H569.2 V2642.0 H730.8"/>
+<path d="M407.6,2620.0 H569.2 V2664.0 H730.8"/>
+<path d="M407.6,2620.0 H569.2 V2686.0 H730.8"/>
+<path d="M550.4,2752.0 H640.6 V2708.0 H730.8"/>
+<path d="M550.4,2752.0 H640.6 V2730.0 H730.8"/>
+<path d="M550.4,2752.0 H640.6 V2752.0 H730.8"/>
+<path d="M550.4,2752.0 H640.6 V2774.0 H730.8"/>
+<path d="M550.4,2752.0 H640.6 V2796.0 H730.8"/>
+</g>
+<g data-id="ciencias-de-la-computacion"><rect x="24.0" y="1439.5" width="248.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="1.6"/><text x="31.0" y="1452.5" font-size="15" font-weight="bold">Ciencias de la computación</text></g>
+<g data-id="fundamentos-de-programacion"><rect x="318.0" y="48.0" width="240.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="325.0" y="61.0" font-size="14" font-weight="bold">Fundamentos de programación</text></g>
+<g data-id="cs-sdf-fundamentals"><rect x="730.8" y="15.0" width="510.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="28.0" font-size="12" font-weight="normal">SDF-Fundamentals  Conceptos y prácticas fundamentales de programación</text></g>
+<g data-id="cs-sdf-algorithms"><rect x="730.8" y="37.0" width="388.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="50.0" font-size="12" font-weight="normal">SDF-Algorithms  Algoritmos en la programación básica</text></g>
+<g data-id="cs-sdf-practices"><rect x="730.8" y="59.0" width="374.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="72.0" font-size="12" font-weight="normal">SDF-Practices  Prácticas de desarrollo de software</text></g>
+<g data-id="cs-sdf-sep"><rect x="730.8" y="81.0" width="395.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="94.0" font-size="12" font-weight="normal">SDF-SEP  Sociedad, ética y profesión en el desarrollo</text></g>
+<g data-id="algoritmos-y-estructuras-de-datos"><rect x="318.0" y="125.0" width="291.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="325.0" y="138.0" font-size="14" font-weight="bold">Algoritmos y estructuras de datos</text></g>
+<g data-id="cs-al-foundational"><rect x="730.8" y="103.0" width="474.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="116.0" font-size="12" font-weight="normal">AL-Foundational  Estructuras de datos y algoritmos fundamentales</text></g>
+<g data-id="cs-al-strategies"><rect x="730.8" y="125.0" width="294.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="138.0" font-size="12" font-weight="normal">AL-Strategies  Estrategias algorítmicas</text></g>
+<g data-id="cs-al-sep"><rect x="730.8" y="147.0" width="366.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="160.0" font-size="12" font-weight="normal">AL-SEP  Sociedad, ética y profesión en algoritmia</text></g>
+<g data-id="teoria-de-la-computacion"><rect x="318.0" y="180.0" width="215.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="325.0" y="193.0" font-size="14" font-weight="bold">Teoría de la computación</text></g>
+<g data-id="cs-al-complexity"><rect x="730.8" y="169.0" width="201.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="182.0" font-size="12" font-weight="normal">AL-Complexity  Complejidad</text></g>
+<g data-id="cs-al-models"><rect x="730.8" y="191.0" width="410.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="204.0" font-size="12" font-weight="normal">AL-Models  Modelos computacionales y lenguajes formales</text></g>
+<g data-id="paradigmas-y-lenguajes"><rect x="318.0" y="323.0" width="333.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="325.0" y="336.0" font-size="14" font-weight="bold">Paradigmas y lenguajes de programación</text></g>
+<g data-id="cs-fpl-oop"><rect x="730.8" y="213.0" width="309.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="226.0" font-size="12" font-weight="normal">FPL-OOP  Programación orientada a objetos</text></g>
+<g data-id="cs-fpl-functional"><rect x="730.8" y="235.0" width="287.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="248.0" font-size="12" font-weight="normal">FPL-Functional  Programación funcional</text></g>
+<g data-id="cs-fpl-logic"><rect x="730.8" y="257.0" width="230.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="270.0" font-size="12" font-weight="normal">FPL-Logic  Programación lógica</text></g>
+<g data-id="cs-fpl-scripting"><rect x="730.8" y="279.0" width="352.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="292.0" font-size="12" font-weight="normal">FPL-Scripting  Programación de scripts de shell</text></g>
+<g data-id="cs-fpl-parallel"><rect x="730.8" y="301.0" width="366.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="314.0" font-size="12" font-weight="normal">FPL-Parallel  Programación paralela y distribuida</text></g>
+<g data-id="cs-fpl-aspect"><rect x="730.8" y="323.0" width="338.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="336.0" font-size="12" font-weight="normal">FPL-Aspect  Programación orientada a aspectos</text></g>
+<g data-id="cs-fpl-types"><rect x="730.8" y="345.0" width="215.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="358.0" font-size="12" font-weight="normal">FPL-Types  Sistemas de tipos</text></g>
+<g data-id="cs-fpl-constructs"><rect x="730.8" y="367.0" width="417.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="380.0" font-size="12" font-weight="normal">FPL-Constructs  Construcciones avanzadas de programación</text></g>
+<g data-id="cs-fpl-pragmatics"><rect x="730.8" y="389.0" width="323.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="402.0" font-size="12" font-weight="normal">FPL-Pragmatics  Pragmática de los lenguajes</text></g>
+<g data-id="cs-fpl-design"><rect x="730.8" y="411.0" width="338.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="424.0" font-size="12" font-weight="normal">FPL-Design  Principios de diseño de lenguajes</text></g>
+<g data-id="cs-fpl-sep"><rect x="730.8" y="433.0" width="366.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="446.0" font-size="12" font-weight="normal">FPL-SEP  Sociedad, ética y profesión en lenguajes</text></g>
+<g data-id="compiladores-e-implementacion"><rect x="318.0" y="543.0" width="366.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="325.0" y="556.0" font-size="14" font-weight="bold">Compiladores e implementación de lenguajes</text></g>
+<g data-id="cs-fpl-translation"><rect x="730.8" y="455.0" width="388.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="468.0" font-size="12" font-weight="normal">FPL-Translation  Traducción y ejecución de lenguajes</text></g>
+<g data-id="cs-fpl-abstraction"><rect x="730.8" y="477.0" width="431.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="490.0" font-size="12" font-weight="normal">FPL-Abstraction  Abstracción y representación de programas</text></g>
+<g data-id="cs-fpl-syntax"><rect x="730.8" y="499.0" width="237.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="512.0" font-size="12" font-weight="normal">FPL-Syntax  Análisis sintáctico</text></g>
+<g data-id="cs-fpl-semantics"><rect x="730.8" y="521.0" width="359.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="534.0" font-size="12" font-weight="normal">FPL-Semantics  Análisis semántico del compilador</text></g>
+<g data-id="cs-fpl-analysis"><rect x="730.8" y="543.0" width="374.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="556.0" font-size="12" font-weight="normal">FPL-Analysis  Análisis de programas y analizadores</text></g>
+<g data-id="cs-fpl-code"><rect x="730.8" y="565.0" width="230.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="578.0" font-size="12" font-weight="normal">FPL-Code  Generación de código</text></g>
+<g data-id="cs-fpl-systems"><rect x="730.8" y="587.0" width="338.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="600.0" font-size="12" font-weight="normal">FPL-Systems  Modelo de ejecución y de memoria</text></g>
+<g data-id="cs-fpl-formalism"><rect x="730.8" y="609.0" width="237.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="622.0" font-size="12" font-weight="normal">FPL-Formalism  Semántica formal</text></g>
+<g data-id="cs-fpl-methodologies"><rect x="730.8" y="631.0" width="388.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="644.0" font-size="12" font-weight="normal">FPL-Methodologies  Metodologías de desarrollo formal</text></g>
+<g data-id="arquitectura-de-computadores"><rect x="318.0" y="741.0" width="249.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="325.0" y="754.0" font-size="14" font-weight="bold">Arquitectura de computadores</text></g>
+<g data-id="cs-ar-representation"><rect x="730.8" y="653.0" width="453.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="666.0" font-size="12" font-weight="normal">AR-Representation  Representación de datos a nivel de máquina</text></g>
+<g data-id="cs-ar-assembly"><rect x="730.8" y="675.0" width="460.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="688.0" font-size="12" font-weight="normal">AR-Assembly  Organización de la máquina a nivel de ensamblador</text></g>
+<g data-id="cs-ar-memory"><rect x="730.8" y="697.0" width="237.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="710.0" font-size="12" font-weight="normal">AR-Memory  Jerarquía de memoria</text></g>
+<g data-id="cs-ar-io"><rect x="730.8" y="719.0" width="244.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="732.0" font-size="12" font-weight="normal">AR-IO  Interfaces y comunicación</text></g>
+<g data-id="cs-ar-organization"><rect x="730.8" y="741.0" width="294.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="754.0" font-size="12" font-weight="normal">AR-Organization  Organización funcional</text></g>
+<g data-id="cs-ar-heterogeneity"><rect x="730.8" y="763.0" width="330.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="776.0" font-size="12" font-weight="normal">AR-Heterogeneity  Arquitecturas heterogéneas</text></g>
+<g data-id="cs-ar-security"><rect x="730.8" y="785.0" width="359.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="798.0" font-size="12" font-weight="normal">AR-Security  Arquitecturas de procesador seguras</text></g>
+<g data-id="cs-ar-quantum"><rect x="730.8" y="807.0" width="266.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="820.0" font-size="12" font-weight="normal">AR-Quantum  Arquitecturas cuánticas</text></g>
+<g data-id="cs-ar-sep"><rect x="730.8" y="829.0" width="266.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="842.0" font-size="12" font-weight="normal">AR-SEP  Sostenibilidad del hardware</text></g>
+<g data-id="fundamentos-de-sistemas"><rect x="318.0" y="939.0" width="207.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="325.0" y="952.0" font-size="14" font-weight="bold">Fundamentos de sistemas</text></g>
+<g data-id="cs-sf-overview"><rect x="730.8" y="851.0" width="374.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="864.0" font-size="12" font-weight="normal">SF-Overview  Panorama de los sistemas informáticos</text></g>
+<g data-id="cs-sf-foundations"><rect x="730.8" y="873.0" width="338.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="886.0" font-size="12" font-weight="normal">SF-Foundations  Conceptos básicos de sistemas</text></g>
+<g data-id="cs-sf-resource"><rect x="730.8" y="895.0" width="244.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="908.0" font-size="12" font-weight="normal">SF-Resource  Gestión de recursos</text></g>
+<g data-id="cs-sf-performance"><rect x="730.8" y="917.0" width="294.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="930.0" font-size="12" font-weight="normal">SF-Performance  Rendimiento del sistema</text></g>
+<g data-id="cs-sf-evaluation"><rect x="730.8" y="939.0" width="309.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="952.0" font-size="12" font-weight="normal">SF-Evaluation  Evaluación del rendimiento</text></g>
+<g data-id="cs-sf-reliability"><rect x="730.8" y="961.0" width="287.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="974.0" font-size="12" font-weight="normal">SF-Reliability  Fiabilidad del sistema</text></g>
+<g data-id="cs-sf-security"><rect x="730.8" y="983.0" width="258.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="996.0" font-size="12" font-weight="normal">SF-Security  Seguridad del sistema</text></g>
+<g data-id="cs-sf-design"><rect x="730.8" y="1005.0" width="222.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1018.0" font-size="12" font-weight="normal">SF-Design  Diseño de sistemas</text></g>
+<g data-id="cs-sf-sep"><rect x="730.8" y="1027.0" width="352.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1040.0" font-size="12" font-weight="normal">SF-SEP  Sociedad, ética y profesión en sistemas</text></g>
+<g data-id="sistemas-operativos"><rect x="318.0" y="1170.0" width="173.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="325.0" y="1183.0" font-size="14" font-weight="bold">Sistemas operativos</text></g>
+<g data-id="cs-os-purpose"><rect x="730.8" y="1049.0" width="417.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1062.0" font-size="12" font-weight="normal">OS-Purpose  Papel y propósito de los sistemas operativos</text></g>
+<g data-id="cs-os-principles"><rect x="730.8" y="1071.0" width="388.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1084.0" font-size="12" font-weight="normal">OS-Principles  Principios de los sistemas operativos</text></g>
+<g data-id="cs-os-concurrency"><rect x="730.8" y="1093.0" width="215.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1106.0" font-size="12" font-weight="normal">OS-Concurrency  Concurrencia</text></g>
+<g data-id="cs-os-protection"><rect x="730.8" y="1115.0" width="280.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1128.0" font-size="12" font-weight="normal">OS-Protection  Protección y seguridad</text></g>
+<g data-id="cs-os-scheduling"><rect x="730.8" y="1137.0" width="215.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1150.0" font-size="12" font-weight="normal">OS-Scheduling  Planificación</text></g>
+<g data-id="cs-os-process"><rect x="730.8" y="1159.0" width="230.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1172.0" font-size="12" font-weight="normal">OS-Process  Modelo de procesos</text></g>
+<g data-id="cs-os-memory"><rect x="730.8" y="1181.0" width="222.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1194.0" font-size="12" font-weight="normal">OS-Memory  Gestión de memoria</text></g>
+<g data-id="cs-os-devices"><rect x="730.8" y="1203.0" width="266.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1216.0" font-size="12" font-weight="normal">OS-Devices  Gestión de dispositivos</text></g>
+<g data-id="cs-os-files"><rect x="730.8" y="1225.0" width="230.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1238.0" font-size="12" font-weight="normal">OS-Files  Sistemas de archivos</text></g>
+<g data-id="cs-os-virtualization"><rect x="730.8" y="1247.0" width="251.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1260.0" font-size="12" font-weight="normal">OS-Virtualization  Virtualización</text></g>
+<g data-id="cs-os-faults"><rect x="730.8" y="1269.0" width="230.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1282.0" font-size="12" font-weight="normal">OS-Faults  Tolerancia a fallos</text></g>
+<g data-id="cs-os-sep"><rect x="730.8" y="1291.0" width="431.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1304.0" font-size="12" font-weight="normal">OS-SEP  Sociedad, ética y profesión en sistemas operativos</text></g>
+<g data-id="redes-y-comunicaciones"><rect x="318.0" y="1390.0" width="198.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="325.0" y="1403.0" font-size="14" font-weight="bold">Redes y comunicaciones</text></g>
+<g data-id="cs-nc-fundamentals"><rect x="730.8" y="1313.0" width="280.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1326.0" font-size="12" font-weight="normal">NC-Fundamentals  Fundamentos de redes</text></g>
+<g data-id="cs-nc-applications"><rect x="730.8" y="1335.0" width="273.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1348.0" font-size="12" font-weight="normal">NC-Applications  Aplicaciones en red</text></g>
+<g data-id="cs-nc-reliability"><rect x="730.8" y="1357.0" width="280.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1370.0" font-size="12" font-weight="normal">NC-Reliability  Soporte de fiabilidad</text></g>
+<g data-id="cs-nc-routing"><rect x="730.8" y="1379.0" width="273.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1392.0" font-size="12" font-weight="normal">NC-Routing  Encaminamiento y reenvío</text></g>
+<g data-id="cs-nc-singlehop"><rect x="730.8" y="1401.0" width="287.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1414.0" font-size="12" font-weight="normal">NC-SingleHop  Comunicación de un salto</text></g>
+<g data-id="cs-nc-security"><rect x="730.8" y="1423.0" width="237.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1436.0" font-size="12" font-weight="normal">NC-Security  Seguridad de redes</text></g>
+<g data-id="cs-nc-mobility"><rect x="730.8" y="1445.0" width="172.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1458.0" font-size="12" font-weight="normal">NC-Mobility  Movilidad</text></g>
+<g data-id="cs-nc-emerging"><rect x="730.8" y="1467.0" width="287.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1480.0" font-size="12" font-weight="normal">NC-Emerging  Temas emergentes en redes</text></g>
+<g data-id="computacion-paralela-y-distribuida"><rect x="318.0" y="1533.0" width="299.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="325.0" y="1546.0" font-size="14" font-weight="bold">Computación paralela y distribuida</text></g>
+<g data-id="cs-pdc-programs"><rect x="730.8" y="1489.0" width="359.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1502.0" font-size="12" font-weight="normal">PDC-Programs  Programas paralelos y distribuidos</text></g>
+<g data-id="cs-pdc-communication"><rect x="730.8" y="1511.0" width="237.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1524.0" font-size="12" font-weight="normal">PDC-Communication  Comunicación</text></g>
+<g data-id="cs-pdc-coordination"><rect x="730.8" y="1533.0" width="230.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1546.0" font-size="12" font-weight="normal">PDC-Coordination  Coordinación</text></g>
+<g data-id="cs-pdc-evaluation"><rect x="730.8" y="1555.0" width="201.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1568.0" font-size="12" font-weight="normal">PDC-Evaluation  Evaluación</text></g>
+<g data-id="cs-pdc-algorithms"><rect x="730.8" y="1577.0" width="381.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1590.0" font-size="12" font-weight="normal">PDC-Algorithms  Algoritmos paralelos y distribuidos</text></g>
+<g data-id="gestion-de-datos"><rect x="318.0" y="1731.0" width="148.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="325.0" y="1744.0" font-size="14" font-weight="bold">Gestión de datos</text></g>
+<g data-id="cs-dm-data"><rect x="730.8" y="1599.0" width="323.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1612.0" font-size="12" font-weight="normal">DM-Data  Papel de los datos y ciclo de vida</text></g>
+<g data-id="cs-dm-core"><rect x="730.8" y="1621.0" width="417.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1634.0" font-size="12" font-weight="normal">DM-Core  Conceptos básicos de sistemas de bases de datos</text></g>
+<g data-id="cs-dm-modeling"><rect x="730.8" y="1643.0" width="230.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1656.0" font-size="12" font-weight="normal">DM-Modeling  Modelado de datos</text></g>
+<g data-id="cs-dm-relational"><rect x="730.8" y="1665.0" width="316.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1678.0" font-size="12" font-weight="normal">DM-Relational  Bases de datos relacionales</text></g>
+<g data-id="cs-dm-querying"><rect x="730.8" y="1687.0" width="287.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1700.0" font-size="12" font-weight="normal">DM-Querying  Construcción de consultas</text></g>
+<g data-id="cs-dm-processing"><rect x="730.8" y="1709.0" width="309.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1722.0" font-size="12" font-weight="normal">DM-Processing  Procesamiento de consultas</text></g>
+<g data-id="cs-dm-internals"><rect x="730.8" y="1731.0" width="338.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1744.0" font-size="12" font-weight="normal">DM-Internals  Funcionamiento interno del SGBD</text></g>
+<g data-id="cs-dm-nosql"><rect x="730.8" y="1753.0" width="186.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1766.0" font-size="12" font-weight="normal">DM-NoSQL  Sistemas NoSQL</text></g>
+<g data-id="cs-dm-security"><rect x="730.8" y="1775.0" width="330.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1788.0" font-size="12" font-weight="normal">DM-Security  Seguridad y privacidad de datos</text></g>
+<g data-id="cs-dm-analytics"><rect x="730.8" y="1797.0" width="244.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1810.0" font-size="12" font-weight="normal">DM-Analytics  Analítica de datos</text></g>
+<g data-id="cs-dm-distributed"><rect x="730.8" y="1819.0" width="374.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1832.0" font-size="12" font-weight="normal">DM-Distributed  Bases de datos distribuidas y nube</text></g>
+<g data-id="cs-dm-unstructured"><rect x="730.8" y="1841.0" width="438.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1854.0" font-size="12" font-weight="normal">DM-Unstructured  Datos semiestructurados y no estructurados</text></g>
+<g data-id="cs-dm-sep"><rect x="730.8" y="1863.0" width="330.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1876.0" font-size="12" font-weight="normal">DM-SEP  Sociedad, ética y profesión en datos</text></g>
+<g data-id="inteligencia-artificial"><rect x="318.0" y="2006.0" width="207.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="325.0" y="2019.0" font-size="14" font-weight="bold">Inteligencia artificial</text></g>
+<g data-id="cs-ai-introduction"><rect x="730.8" y="1885.0" width="309.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1898.0" font-size="12" font-weight="normal">AI-Introduction  Cuestiones fundamentales</text></g>
+<g data-id="cs-ai-search"><rect x="730.8" y="1907.0" width="150.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1920.0" font-size="12" font-weight="normal">AI-Search  Búsqueda</text></g>
+<g data-id="cs-ai-krr"><rect x="730.8" y="1929.0" width="402.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1942.0" font-size="12" font-weight="normal">AI-KRR  Representación del conocimiento y razonamiento</text></g>
+<g data-id="cs-ai-lrr"><rect x="730.8" y="1951.0" width="338.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1964.0" font-size="12" font-weight="normal">AI-LRR  Representación y razonamiento lógicos</text></g>
+<g data-id="cs-ai-probability"><rect x="730.8" y="1973.0" width="453.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="1986.0" font-size="12" font-weight="normal">AI-Probability  Representación y razonamiento probabilísticos</text></g>
+<g data-id="cs-ai-ml"><rect x="730.8" y="1995.0" width="222.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2008.0" font-size="12" font-weight="normal">AI-ML  Aprendizaje automático</text></g>
+<g data-id="cs-ai-planning"><rect x="730.8" y="2017.0" width="201.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2030.0" font-size="12" font-weight="normal">AI-Planning  Planificación</text></g>
+<g data-id="cs-ai-agents"><rect x="730.8" y="2039.0" width="302.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2052.0" font-size="12" font-weight="normal">AI-Agents  Agentes y sistemas cognitivos</text></g>
+<g data-id="cs-ai-nlp"><rect x="730.8" y="2061.0" width="316.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2074.0" font-size="12" font-weight="normal">AI-NLP  Procesamiento del lenguaje natural</text></g>
+<g data-id="cs-ai-robotics"><rect x="730.8" y="2083.0" width="165.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2096.0" font-size="12" font-weight="normal">AI-Robotics  Robótica</text></g>
+<g data-id="cs-ai-vision"><rect x="730.8" y="2105.0" width="338.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2118.0" font-size="12" font-weight="normal">AI-Vision  Percepción y visión por computador</text></g>
+<g data-id="cs-ai-sep"><rect x="730.8" y="2127.0" width="280.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2140.0" font-size="12" font-weight="normal">AI-SEP  Aplicaciones e impacto social</text></g>
+<g data-id="graficos-y-tecnicas-interactivas"><rect x="318.0" y="2270.0" width="282.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="325.0" y="2283.0" font-size="14" font-weight="bold">Gráficos y técnicas interactivas</text></g>
+<g data-id="cs-git-fundamentals"><rect x="730.8" y="2149.0" width="309.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2162.0" font-size="12" font-weight="normal">GIT-Fundamentals  Conceptos fundamentales</text></g>
+<g data-id="cs-git-visualization"><rect x="730.8" y="2171.0" width="244.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2184.0" font-size="12" font-weight="normal">GIT-Visualization  Visualización</text></g>
+<g data-id="cs-git-rendering"><rect x="730.8" y="2193.0" width="266.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2206.0" font-size="12" font-weight="normal">GIT-Rendering  Renderizado aplicado</text></g>
+<g data-id="cs-git-modeling"><rect x="730.8" y="2215.0" width="251.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2228.0" font-size="12" font-weight="normal">GIT-Modeling  Modelado geométrico</text></g>
+<g data-id="cs-git-shading"><rect x="730.8" y="2237.0" width="338.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2250.0" font-size="12" font-weight="normal">GIT-Shading  Sombreado y renderizado avanzado</text></g>
+<g data-id="cs-git-animation"><rect x="730.8" y="2259.0" width="294.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2272.0" font-size="12" font-weight="normal">GIT-Animation  Animación por computador</text></g>
+<g data-id="cs-git-simulation"><rect x="730.8" y="2281.0" width="201.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2294.0" font-size="12" font-weight="normal">GIT-Simulation  Simulación</text></g>
+<g data-id="cs-git-immersion"><rect x="730.8" y="2303.0" width="186.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2316.0" font-size="12" font-weight="normal">GIT-Immersion  Inmersión</text></g>
+<g data-id="cs-git-interaction"><rect x="730.8" y="2325.0" width="215.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2338.0" font-size="12" font-weight="normal">GIT-Interaction  Interacción</text></g>
+<g data-id="cs-git-image"><rect x="730.8" y="2347.0" width="273.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2360.0" font-size="12" font-weight="normal">GIT-Image  Procesamiento de imágenes</text></g>
+<g data-id="cs-git-physical"><rect x="730.8" y="2369.0" width="323.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2382.0" font-size="12" font-weight="normal">GIT-Physical  Computación tangible y física</text></g>
+<g data-id="cs-git-sep"><rect x="730.8" y="2391.0" width="359.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2404.0" font-size="12" font-weight="normal">GIT-SEP  Sociedad, ética y profesión en gráficos</text></g>
+<g data-id="interaccion-persona-computador"><rect x="318.0" y="2468.0" width="266.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="325.0" y="2481.0" font-size="14" font-weight="bold">Interacción persona-computador</text></g>
+<g data-id="cs-hci-user"><rect x="730.8" y="2413.0" width="237.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2426.0" font-size="12" font-weight="normal">HCI-User  Comprender al usuario</text></g>
+<g data-id="cs-hci-accountability"><rect x="730.8" y="2435.0" width="359.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2448.0" font-size="12" font-weight="normal">HCI-Accountability  Responsabilidad en el diseño</text></g>
+<g data-id="cs-hci-accessibility"><rect x="730.8" y="2457.0" width="381.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2470.0" font-size="12" font-weight="normal">HCI-Accessibility  Accesibilidad y diseño inclusivo</text></g>
+<g data-id="cs-hci-evaluation"><rect x="730.8" y="2479.0" width="280.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2492.0" font-size="12" font-weight="normal">HCI-Evaluation  Evaluación del diseño</text></g>
+<g data-id="cs-hci-design"><rect x="730.8" y="2501.0" width="323.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2514.0" font-size="12" font-weight="normal">HCI-Design  Diseño de sistemas interactivos</text></g>
+<g data-id="cs-hci-sep"><rect x="730.8" y="2523.0" width="323.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2536.0" font-size="12" font-weight="normal">HCI-SEP  Sociedad, ética y profesión en HCI</text></g>
+<g data-id="seguridad"><rect x="318.0" y="2611.0" width="89.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="325.0" y="2624.0" font-size="14" font-weight="bold">Seguridad</text></g>
+<g data-id="cs-sec-foundations"><rect x="730.8" y="2545.0" width="287.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2558.0" font-size="12" font-weight="normal">SEC-Foundations  Seguridad fundamental</text></g>
+<g data-id="cs-sec-coding"><rect x="730.8" y="2567.0" width="237.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2580.0" font-size="12" font-weight="normal">SEC-Coding  Programación segura</text></g>
+<g data-id="cs-sec-crypto"><rect x="730.8" y="2589.0" width="186.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2602.0" font-size="12" font-weight="normal">SEC-Crypto  Criptografía</text></g>
+<g data-id="cs-sec-engineering"><rect x="730.8" y="2611.0" width="438.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2624.0" font-size="12" font-weight="normal">SEC-Engineering  Análisis, diseño e ingeniería de seguridad</text></g>
+<g data-id="cs-sec-forensics"><rect x="730.8" y="2633.0" width="258.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2646.0" font-size="12" font-weight="normal">SEC-Forensics  Informática forense</text></g>
+<g data-id="cs-sec-governance"><rect x="730.8" y="2655.0" width="316.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2668.0" font-size="12" font-weight="normal">SEC-Governance  Gobernanza de la seguridad</text></g>
+<g data-id="cs-sec-sep"><rect x="730.8" y="2677.0" width="366.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2690.0" font-size="12" font-weight="normal">SEC-SEP  Sociedad, ética y profesión en seguridad</text></g>
+<g data-id="plataformas-especializadas"><rect x="318.0" y="2743.0" width="232.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="325.0" y="2756.0" font-size="14" font-weight="bold">Plataformas especializadas</text></g>
+<g data-id="cs-spd-common"><rect x="730.8" y="2699.0" width="352.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2712.0" font-size="12" font-weight="normal">SPD-Common  Aspectos comunes de las plataformas</text></g>
+<g data-id="cs-spd-web"><rect x="730.8" y="2721.0" width="186.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2734.0" font-size="12" font-weight="normal">SPD-Web  Plataformas web</text></g>
+<g data-id="cs-spd-mobile"><rect x="730.8" y="2743.0" width="237.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2756.0" font-size="12" font-weight="normal">SPD-Mobile  Plataformas móviles</text></g>
+<g data-id="cs-spd-game"><rect x="730.8" y="2765.0" width="273.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2778.0" font-size="12" font-weight="normal">SPD-Game  Plataformas de videojuegos</text></g>
+<g data-id="cs-spd-interactive"><rect x="730.8" y="2787.0" width="410.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="737.8" y="2800.0" font-size="12" font-weight="normal">SPD-Interactive  Plataformas de computación interactiva</text></g>
+<g data-id="computacion-cientifica"><rect x="318.0" y="2765.0" width="198.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="325.0" y="2778.0" font-size="14" font-weight="bold">Computación científica</text></g>
+<g data-id="computacion-cuantica"><rect x="318.0" y="2787.0" width="182.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="325.0" y="2800.0" font-size="14" font-weight="bold">Computación cuántica</text></g>
+<g data-id="ciencia-de-datos"><rect x="318.0" y="2809.0" width="148.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="325.0" y="2822.0" font-size="14" font-weight="bold">Ciencia de datos</text></g>
+<g data-id="bioinformatica"><rect x="318.0" y="2831.0" width="341.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="325.0" y="2844.0" font-size="14" font-weight="bold">Bioinformática y biología computacional</text></g>
+</svg>

@@ -1,0 +1,1257 @@
+{
+ "fuente": "IEEE Computer Society, SWEBOK Guide V4.0 (topics page)",
+ "url": "https://www.computer.org/education/bodies-of-knowledge/software-engineering/topics",
+ "sha256": "045f8ce2c269a288f69fb1bedab2b2df50fbfd68b5f07f33c6102a37d8e8114f",
+ "capitulos": [
+  {
+   "capitulo": 1,
+   "titulo": "Software Requirements Fundamentals",
+   "secciones": [
+    {
+     "n": 1,
+     "titulo": "Software Requirements Fundamentals",
+     "temas": [
+      "1.1 Definition of a Software Requirement",
+      "1.2 Categories of Software Requirements",
+      "1.3 Software Product Requirements and Software Project Requirements",
+      "1.4 Functional Requirements",
+      "1.5 Nonfunctional Requirements",
+      "1.6 Technology Constraints",
+      "1.7 Quality of Service Constraints",
+      "1.8 Why Categorize Requirements This Way?",
+      "1.9 System Requirements and Software Requirements",
+      "1.10 Derived Requirements",
+      "1.11 Software Requirements Activities"
+     ]
+    },
+    {
+     "n": 2,
+     "titulo": "Requirements Elicitation",
+     "temas": [
+      "2.1 Requirements Sources",
+      "2.2 Common Requirements Elicitation Techniques"
+     ]
+    },
+    {
+     "n": 3,
+     "titulo": "Requirements Analysis",
+     "temas": [
+      "3.1 Basic Requirements Analysis",
+      "3.2 Economics of Quality of Service Constraints",
+      "3.3 Formal Analysis",
+      "3.4 Addressing Conflict in Requirements"
+     ]
+    },
+    {
+     "n": 4,
+     "titulo": "Requirements Specification",
+     "temas": [
+      "4.1 Unstructured Natural Language Requirements Specification",
+      "4.2 Structured Natural Language Requirements Specification",
+      "4.3 Acceptance Criteria-Based Requirements Specification",
+      "4.4 Model-Based Requirements Specification",
+      "4.5 Additional Attributes of Requirement",
+      "4.6 Incremental and Comprehensive Requirements Specification"
+     ]
+    },
+    {
+     "n": 5,
+     "titulo": "Requirements Validation",
+     "temas": [
+      "5.1 Requirements Reviews",
+      "5.2 Simulation and Execution",
+      "5.3 Prototyping"
+     ]
+    },
+    {
+     "n": 6,
+     "titulo": "Requirements Management Activities",
+     "temas": [
+      "6.1 Requirements Scrubbing",
+      "6.2 Requirements Change Control",
+      "6.3 Scope Matching"
+     ]
+    },
+    {
+     "n": 7,
+     "titulo": "Practical Considerations",
+     "temas": [
+      "7.1 Iterative Nature of the Requirements Process",
+      "7.2 Requirements Prioritization",
+      "7.3 Requirements Tracing",
+      "7.4 Requirements Stability and Volatility",
+      "7.5 Measuring Requirements",
+      "7.6 Requirements Process Quality and Improvement"
+     ]
+    },
+    {
+     "n": 8,
+     "titulo": "Software Requirements Tools",
+     "temas": [
+      "8.1 Requirements Management Tools",
+      "8.2 Requirements Modeling Tools",
+      "8.3 Functional Test Case Generation Tools"
+     ]
+    }
+   ]
+  },
+  {
+   "capitulo": 2,
+   "titulo": "Software Architecture",
+   "secciones": [
+    {
+     "n": 1,
+     "titulo": "Software Architecture Fundamentals",
+     "temas": [
+      "1.1 The Senses of \"Architecture\"",
+      "1.2 Stakeholders and Concerns",
+      "1.3 Uses of Architecture"
+     ]
+    },
+    {
+     "n": 2,
+     "titulo": "Software Architecture Description",
+     "temas": [
+      "2.1 Architecture Views and Viewpoints",
+      "2.2 Architecture Patterns, Styles and Reference Architectures",
+      "2.3 Architecture Description Languages and Architecture Frameworks",
+      "2.4 Architecture as Significant Decisions"
+     ]
+    },
+    {
+     "n": 3,
+     "titulo": "Software Architecture Process",
+     "temas": [
+      "3.1 Architecture in Context 3.1.1. Relation of Architecture to Design",
+      "3.2 Architectural Design 3.2.1. Architecture Analysis 3.2.2. Architecture Synthesis 3.2.3. Architecture Evaluation",
+      "3.3 Architecture Practices, Methods, and Tactics",
+      "3.4 Architecting in the Large"
+     ]
+    },
+    {
+     "n": 4,
+     "titulo": "Software Architecture Evaluation",
+     "temas": [
+      "4.1 Goodness in Architecture",
+      "4.2 Reasoning about Architectures",
+      "4.3 Architecture Reviews",
+      "4.4 Architecture Metrics"
+     ]
+    }
+   ]
+  },
+  {
+   "capitulo": 3,
+   "titulo": "Software Design",
+   "secciones": [
+    {
+     "n": 1,
+     "titulo": "Software Design Fundamentals",
+     "temas": [
+      "1.1 Design Thinking",
+      "1.2 Context of Software Design",
+      "1.3 Key Issues in Software Design",
+      "1.4 Software Design Principles"
+     ]
+    },
+    {
+     "n": 2,
+     "titulo": "Software Design Processes",
+     "temas": [
+      "2.1 High-Level Design",
+      "2.2 Detailed Design"
+     ]
+    },
+    {
+     "n": 3,
+     "titulo": "Software Design Qualities",
+     "temas": [
+      "3.1 Concurrency",
+      "3.2 Control and Event Handling",
+      "3.3 Data Persistence",
+      "3.4 Distribution of Components",
+      "3.5 Errors and Exception Handling, Fault Tolerance",
+      "3.6 Integration and Interoperability",
+      "3.7 Assurance, Security, and Safety",
+      "3.8 Variability"
+     ]
+    },
+    {
+     "n": 4,
+     "titulo": "Recording Software Designs",
+     "temas": [
+      "4.1 Model-Based Design",
+      "4.2 Structural Design Descriptions",
+      "4.3 Behavioral Design Descriptions",
+      "4.4 Design Patterns and Styles",
+      "4.5 Specialized and Domain-Specific Languages",
+      "4.6 Design Rationale"
+     ]
+    },
+    {
+     "n": 5,
+     "titulo": "Software Design Strategies and Methods",
+     "temas": [
+      "5.1 General Strategies",
+      "5.2 Function-Oriented (or Structured) Design",
+      "5.3 Data-Centered Design",
+      "5.4 Object-Oriented Design",
+      "5.5 User-Centered Design",
+      "5.6 Component-Based Design (CBD)",
+      "5.7 Event-Driven Design",
+      "5.8 Aspect-Oriented Design (AOD)",
+      "5.9 Constraint-Based Design",
+      "5.10 Other Methods"
+     ]
+    },
+    {
+     "n": 6,
+     "titulo": "Software Design Quality Analysis and Evaluation",
+     "temas": [
+      "6.1 Design Reviews and Audits",
+      "6.2 Quality Attributes",
+      "6.3 Quality Analysis and Evaluation Techniques",
+      "6.4 Measures and Metrics",
+      "6.5 Verification, Validation, and Certification"
+     ]
+    }
+   ]
+  },
+  {
+   "capitulo": 4,
+   "titulo": "Software Construction",
+   "secciones": [
+    {
+     "n": 1,
+     "titulo": "Software Construction Fundamentals",
+     "temas": [
+      "1.1 Minimizing Complexity",
+      "1.2 Anticipating and Embracing Change",
+      "1.3 Constructing for Verification",
+      "1.4 Reusing Assets",
+      "1.5 Applying Standards in Construction"
+     ]
+    },
+    {
+     "n": 2,
+     "titulo": "Managing Construction",
+     "temas": [
+      "2.1 Construction in Life Cycle Models",
+      "2.2 Construction Planning",
+      "2.3 Construction Measurement",
+      "2.4 Managing Dependencies"
+     ]
+    },
+    {
+     "n": 3,
+     "titulo": "Practical Considerations",
+     "temas": [
+      "3.1 Construction Design",
+      "3.2 Construction Languages",
+      "3.3 Coding",
+      "3.4 Construction Testing",
+      "3.5 Reuse in Construction",
+      "3.6 Construction Quality",
+      "3.7 Integration",
+      "3.8 Cross-Platform Development and Migration"
+     ]
+    },
+    {
+     "n": 4,
+     "titulo": "Construction Technologies",
+     "temas": [
+      "4.1 API Design and Use",
+      "4.2 Object-Oriented Runtime Issues",
+      "4.3 Parameterization, Templates, and Generics",
+      "4.4 Assertions, Design by Contract, and Defensive Programming",
+      "4.5 Error Handling, Exception Handling, and Fault Tolerance",
+      "4.6 Executable Models",
+      "4.7 State-Based and Table-Driven Construction Techniques",
+      "4.8 Runtime Configuration and Internationalization",
+      "4.9 Grammar-Based Input Processing",
+      "4.10 Concurrency Primitives",
+      "4.11 Middleware",
+      "4.12 Construction Methods for Distributed and Cloud-Based Software",
+      "4.13 Constructing Heterogeneous Systems",
+      "4.14 Performance Analysis and Tuning",
+      "4.15 Platform Standards",
+      "4.16 Test-First Programming",
+      "4.17 Feedback Loop for Construction"
+     ]
+    },
+    {
+     "n": 5,
+     "titulo": "Software Construction Tools",
+     "temas": [
+      "5.1 Development Environments",
+      "5.2 Visual Programming and Low-Code/Zero-Code Platforms",
+      "5.3 Unit Testing Tools",
+      "5.4 Profiling, Performance Analysis, and Slicing Tools"
+     ]
+    }
+   ]
+  },
+  {
+   "capitulo": 5,
+   "titulo": "Software Testing Fundamentals",
+   "secciones": [
+    {
+     "n": 1,
+     "titulo": "Software Testing Fundamentals",
+     "temas": [
+      "1.3 Relationship of Testing to Other Activities"
+     ]
+    },
+    {
+     "n": 2,
+     "titulo": "Test Levels",
+     "temas": [
+      "2.1 The Target of the Test 2.1.1. Unit Testing 2.1.2. Integration Testing 2.1.3. System Testing 2.1.4. Acceptance Testing"
+     ]
+    },
+    {
+     "n": 3,
+     "titulo": "Test Techniques",
+     "temas": [
+      "3.3 Experience-Based Techniques 3.3.1. Error Guessing 3.3.2. Exploratory Testing 3.3.3. Further Experience-Based Techniques",
+      "3.4 Fault-Based and Mutation Techniques",
+      "3.5 Usage-Based Techniques 3.5.1. Operational Profile 3.5.2. User Observation Heuristics",
+      "3.6 Techniques Based on the Nature of the Application",
+      "3.7 Selecting and Combining Techniques 3.7.1. Combining Functional and Structural 3.7.2. Deterministic vs. Random",
+      "3.8 Techniques Based on Derived Knowledge"
+     ]
+    },
+    {
+     "n": 4,
+     "titulo": "Test-Related Measures",
+     "temas": []
+    },
+    {
+     "n": 5,
+     "titulo": "Test Process",
+     "temas": [
+      "5.3 Staffing"
+     ]
+    },
+    {
+     "n": 6,
+     "titulo": "Software Testing in the Development Processes and the Application Domains",
+     "temas": [
+      "6.1 Testing Inside Software Development Processes 6.1.1. Testing in Traditional Processes 6.1.2. Testing in Line with Shift-Left Movement",
+      "6.2 Testing in the Application Domains"
+     ]
+    },
+    {
+     "n": 7,
+     "titulo": "Testing of and Testing Through Emerging Technologies",
+     "temas": [
+      "7.1 Testing of Emerging Technologies",
+      "7.2 Testing Through Emerging Technologies"
+     ]
+    },
+    {
+     "n": 8,
+     "titulo": "Software Testing Tools",
+     "temas": [
+      "8.1 Testing Tool Support and Selection",
+      "8.2 Categories of Tools"
+     ]
+    }
+   ]
+  },
+  {
+   "capitulo": 6,
+   "titulo": "Software Engineering Operations",
+   "secciones": [
+    {
+     "n": 1,
+     "titulo": "Software Engineering Operations Fundamentals",
+     "temas": [
+      "1.1 Definition of Software Engineering Operations",
+      "1.2 Software Engineering Operations Processes",
+      "1.3 Software Installation",
+      "1.4 Scripting and Automating",
+      "1.5 Effective Testing and Troubleshooting",
+      "1.6 Performance, Reliability and Load Balancing"
+     ]
+    },
+    {
+     "n": 2,
+     "titulo": "Software Engineering Operations Planning",
+     "temas": [
+      "2.1 Operations Plan and Supplier Management 2.1.1. Operations Plan 2.1.2. Supplier Management",
+      "2.2 Development and Operational Environments",
+      "2.3 Software Availability, Continuity, and Service Levels",
+      "2.4 Software Capacity Management",
+      "2.5 Software Backup, Disaster Recovery, and Failover",
+      "2.6 Software and Data Safety, Security, Integrity, Protection, and Controls"
+     ]
+    },
+    {
+     "n": 3,
+     "titulo": "Software Engineering Operations Delivery",
+     "temas": [
+      "3.1 Operational Testing, Verification, and Acceptance",
+      "3.2 Deployment/Release Engineering",
+      "3.3 Rollback and Data Migration",
+      "3.4 Change Management",
+      "3.5 Problem Management"
+     ]
+    },
+    {
+     "n": 4,
+     "titulo": "Software Engineering Operations Control",
+     "temas": [
+      "4.1 Incident Management",
+      "4.2 Monitor, Measure, Track, and Review",
+      "4.3 Operations Support",
+      "4.4 Operations Service Reporting"
+     ]
+    },
+    {
+     "n": 5,
+     "titulo": "Practical Considerations",
+     "temas": [
+      "5.1 Incident and Problem Prevention",
+      "5.2 Operational Risk Management",
+      "5.3 Automating Software Engineering Operations",
+      "5.4 Software Engineering Operations for Small Organizations"
+     ]
+    },
+    {
+     "n": 6,
+     "titulo": "Software Engineering Operations Tools",
+     "temas": [
+      "6.1 Containers and Virtualization",
+      "6.2 Deployment",
+      "6.3 Automated Test",
+      "6.4 Monitoring and Telemetry"
+     ]
+    }
+   ]
+  },
+  {
+   "capitulo": 7,
+   "titulo": "Software Maintenance",
+   "secciones": [
+    {
+     "n": 1,
+     "titulo": "Software Maintenance Fundamentals",
+     "temas": [
+      "1.1 Definitions and Terminology",
+      "1.2 Nature of Software Maintenance",
+      "1.3 Need for Software Maintenance",
+      "1.4 Majority of Maintenance Costs",
+      "1.5 Evolution of Software",
+      "1.6 Categories of Software Maintenance"
+     ]
+    },
+    {
+     "n": 2,
+     "titulo": "Key Issues in Software Maintenance",
+     "temas": [
+      "2.1 Technical Issues 2.1.1. Limited Understanding 2.1.2. Testing 2.1.3. Impact Analysis 2.1.4. Maintainability",
+      "2.3 Software Maintenance Costs 2.3.1. Technical Debt Cost Estimation 2.3.2. Maintenance Cost Estimation",
+      "2.4 Software Maintenance Measurement"
+     ]
+    },
+    {
+     "n": 3,
+     "titulo": "Software Maintenance Processes",
+     "temas": [
+      "3.1 Software Maintenance Processes"
+     ]
+    },
+    {
+     "n": 4,
+     "titulo": "Software Maintenance Techniques",
+     "temas": [
+      "4.1 Program Comprehension",
+      "4.2 Software Reengineering",
+      "4.3 Reverse Engineering",
+      "4.4 Continuous Integration, Delivery, Testing, and Deployment",
+      "4.5 Visualizing Maintenance"
+     ]
+    },
+    {
+     "n": 5,
+     "titulo": "Software Maintenance Tools",
+     "temas": []
+    }
+   ]
+  },
+  {
+   "capitulo": 8,
+   "titulo": "Software Configuration Management",
+   "secciones": [
+    {
+     "n": 1,
+     "titulo": "Management of the SCM Process",
+     "temas": [
+      "1.1 Organizational Context for SCM",
+      "1.2 Constraints and Guidance for the SCM Process",
+      "1.4 SCM Plan",
+      "1.5 Monitoring of Software Configuration Management 1.5.1. SCM Measures and Measurement 1.5.2. In-Process Audits of SCM"
+     ]
+    },
+    {
+     "n": 2,
+     "titulo": "Software Configuration Identification",
+     "temas": [
+      "2.1 Identifying Items to Be Controlled 2.1.1. Software Configuration 2.1.2. Software Configuration Item",
+      "2.2 Configuration Item Identifiers and Attributes",
+      "2.3 Baseline Identification",
+      "2.4 Baseline Attributes",
+      "2.5 Relationships Scheme Definition",
+      "2.6 Software Libraries"
+     ]
+    },
+    {
+     "n": 3,
+     "titulo": "Software Configuration Change Control",
+     "temas": [
+      "3.2 Implementing Software Changes",
+      "3.3 Deviations and Waivers"
+     ]
+    },
+    {
+     "n": 4,
+     "titulo": "Software Configuration Status Accounting",
+     "temas": [
+      "4.1 Software Configuration Status Information",
+      "4.2 Software Configuration Status Reporting"
+     ]
+    },
+    {
+     "n": 5,
+     "titulo": "Software Configuration Auditing",
+     "temas": [
+      "5.1 Software Functional Configuration Audit",
+      "5.2 Software Physical Configuration Audit",
+      "5.3 In-Process Audits of a Software Baseline"
+     ]
+    },
+    {
+     "n": 6,
+     "titulo": "Software Release Management and Delivery",
+     "temas": [
+      "6.1 Software Building",
+      "6.2 Software Release Management"
+     ]
+    },
+    {
+     "n": 7,
+     "titulo": "Software Configuration Management Tools",
+     "temas": []
+    }
+   ]
+  },
+  {
+   "capitulo": 9,
+   "titulo": "Software Engineering Management",
+   "secciones": [
+    {
+     "n": 1,
+     "titulo": "Initiation and Scope Definition",
+     "temas": [
+      "1.1 Determination and Negotiation of Requirements",
+      "1.2 Feasibility Analysis",
+      "1.3 Process for the Review and Revision of Requirements"
+     ]
+    },
+    {
+     "n": 2,
+     "titulo": "Software Project Planning",
+     "temas": [
+      "2.1 Process Planning",
+      "2.2 Determine Deliverables",
+      "2.3 Effort, Schedule, and Cost Estimation",
+      "2.4 Resource Allocation",
+      "2.5 Risk Management",
+      "2.6 Quality Management",
+      "2.7 Plan Management"
+     ]
+    },
+    {
+     "n": 3,
+     "titulo": "Software Project Execution",
+     "temas": [
+      "3.1 Implementation of Plans",
+      "3.2 Software Acquisition and Supplier Contract Management",
+      "3.3 Implementation of Measurement Process",
+      "3.4 Monitor Process",
+      "3.5 Control Process",
+      "3.6 Reporting"
+     ]
+    },
+    {
+     "n": 4,
+     "titulo": "Review and Evaluation",
+     "temas": [
+      "4.1 Determining Satisfaction of Requirements",
+      "4.2 Reviewing and Evaluating Performance"
+     ]
+    },
+    {
+     "n": 5,
+     "titulo": "Closure",
+     "temas": [
+      "5.1 Determining Closure",
+      "5.2 Closure Activities"
+     ]
+    },
+    {
+     "n": 6,
+     "titulo": "Software Engineering Measurement",
+     "temas": [
+      "6.1 Establish and Sustain Measurement Commitment",
+      "6.2 Plan the Measurement Process",
+      "6.3 Perform the Measurement Process",
+      "6.4 Evaluate Measurement"
+     ]
+    },
+    {
+     "n": 7,
+     "titulo": "Software Engineering Management Tools",
+     "temas": []
+    }
+   ]
+  },
+  {
+   "capitulo": 10,
+   "titulo": "Software Engineering Process",
+   "secciones": [
+    {
+     "n": 1,
+     "titulo": "Software Engineering Process Fundamentals",
+     "temas": [
+      "1.1 Introduction",
+      "1.2 Software Engineering Process Definition"
+     ]
+    },
+    {
+     "n": 2,
+     "titulo": "Life Cycles",
+     "temas": [
+      "2.1 Life Cycle Definition, Process Categories, and Terminology",
+      "2.2 Rationale for Life Cycles",
+      "2.3 The Concepts of Process Models and Life Cycle Models",
+      "2.4 Some Paradigms for Development Life Cycle Models",
+      "2.5 Development Life Cycle Models and Their Engineering Dimension",
+      "2.6 The Management of SLCPs",
+      "2.7 Software Engineering Process Management",
+      "2.8 Software Life Cycle Adaptation",
+      "2.9 Practical Considerations",
+      "2.10 Software Process Infrastructure, Tools, Methods",
+      "2.11 Software Engineering Process Monitoring and its Relationship with the Software Product"
+     ]
+    },
+    {
+     "n": 3,
+     "titulo": "Software Process Assessment and Improvement",
+     "temas": [
+      "3.1 Overview of Software Process Assessment and Improvement",
+      "3.2 Goal-Question-Metric (GQM)",
+      "3.3 Framework-Based Methods",
+      "3.4 Process Assessment and Improvement in Agile"
+     ]
+    }
+   ]
+  },
+  {
+   "capitulo": 11,
+   "titulo": "Software Engineering Models and Methods",
+   "secciones": [
+    {
+     "n": 1,
+     "titulo": "Modeling",
+     "temas": [
+      "1.1 Modeling Principles",
+      "1.2 Properties and Expression of Models",
+      "1.3 Syntax, Semantics, and Pragmatics",
+      "1.4 Preconditions, Postconditions, and Invariants"
+     ]
+    },
+    {
+     "n": 2,
+     "titulo": "Types of Models",
+     "temas": [
+      "2.1 Structural Modeling",
+      "2.2 Behavioral Modeling"
+     ]
+    },
+    {
+     "n": 3,
+     "titulo": "Analysis of Models",
+     "temas": [
+      "3.1 Analyzing for Completeness",
+      "3.2 Analyzing for Consistency",
+      "3.3 Analyzing for Correctness",
+      "3.4 Analyzing for Traceability",
+      "3.5 Analyzing for Interaction"
+     ]
+    },
+    {
+     "n": 4,
+     "titulo": "Software Engineering Methods",
+     "temas": [
+      "4.1 Heuristic Methods",
+      "4.2 Formal Methods",
+      "4.3 Prototyping Methods",
+      "4.4 Agile Methods"
+     ]
+    }
+   ]
+  },
+  {
+   "capitulo": 12,
+   "titulo": "Software Quality",
+   "secciones": [
+    {
+     "n": 1,
+     "titulo": "Software Quality Fundamentals",
+     "temas": [
+      "1.1 Software Engineering Culture and Ethics",
+      "1.2 Value and Costs of Quality",
+      "1.3 Standards, Models, and Certifications",
+      "1.4 Software Dependability and Integrity Levels 1.4.1. Dependability 1.4.2. Integrity Levels of Software"
+     ]
+    },
+    {
+     "n": 2,
+     "titulo": "Software Quality Management Process",
+     "temas": [
+      "2.1 Software Quality Improvement",
+      "2.2 Plan Quality Management",
+      "2.3 Evaluate Quality Management 2.3.1. Software Quality Measurement",
+      "2.4 Perform Corrective and Preventive Actions 2.4.1. Defect Characterization"
+     ]
+    },
+    {
+     "n": 3,
+     "titulo": "Software Quality Assurance Process",
+     "temas": [
+      "3.1 Prepare for Quality Assurance",
+      "3.2 Perform Process Assurance",
+      "3.3 Perform Product Assurance"
+     ]
+    },
+    {
+     "n": 4,
+     "titulo": "Software Quality Tools",
+     "temas": []
+    }
+   ]
+  },
+  {
+   "capitulo": 13,
+   "titulo": "Software Security",
+   "secciones": [
+    {
+     "n": 1,
+     "titulo": "Software Security Fundamentals",
+     "temas": [
+      "1.1 Software Security",
+      "1.2 Information Security",
+      "1.3 Cybersecurity"
+     ]
+    },
+    {
+     "n": 2,
+     "titulo": "Security Management and Organization",
+     "temas": [
+      "2.1 Capability Maturity Model",
+      "2.2 Information Security Management System",
+      "2.3 Agile Practice for Software Security"
+     ]
+    },
+    {
+     "n": 3,
+     "titulo": "Software Security Engineering and Processes",
+     "temas": [
+      "3.1 Security Engineering and Secure Development Life Cycle (SDLC)",
+      "3.2 Common Criteria for Information Technology Security Evaluation"
+     ]
+    },
+    {
+     "n": 4,
+     "titulo": "Security Engineering for Software Systems",
+     "temas": [
+      "4.1 Security Requirements",
+      "4.2 Security Design",
+      "4.3 Security Patterns",
+      "4.4 Construction for Security",
+      "4.5 Security Testing",
+      "4.6 Vulnerability Management"
+     ]
+    },
+    {
+     "n": 5,
+     "titulo": "Software Security Tools",
+     "temas": [
+      "5.1 Security Vulnerability Checking Tools",
+      "5.2 Penetration Testing Tools"
+     ]
+    },
+    {
+     "n": 6,
+     "titulo": "Domain-Specific Software Security",
+     "temas": [
+      "6.1 Security for Container and Cloud",
+      "6.2 Security for IoT Software",
+      "6.3 Security for Machine Learning-Based"
+     ]
+    }
+   ]
+  },
+  {
+   "capitulo": 14,
+   "titulo": "Software Engineering Professional Practice",
+   "secciones": [
+    {
+     "n": 1,
+     "titulo": "Professionalism",
+     "temas": [
+      "1.1 Accreditation, Certification and Qualification, and Licensing 1.1.1. Accreditation 1.1.2. Certification and Qualification 1.1.3. Licensing",
+      "1.2 Codes of Ethics and Professional Conduct",
+      "1.3 Nature and Role of Professional Societies",
+      "1.4 Nature and Role of Software Engineering Standards",
+      "1.5 Economic Impact of Software",
+      "1.6 Employment Contracts",
+      "1.8 Documentation",
+      "1.9 Trade-Off Analysis"
+     ]
+    },
+    {
+     "n": 2,
+     "titulo": "Group Dynamics and Psychology",
+     "temas": [
+      "2.1 Dynamics of Working in Teams/Groups",
+      "2.2 Individual Cognition",
+      "2.3 Dealing with Problem Complexity",
+      "2.4 Interacting with Stakeholders",
+      "2.5 Dealing with Uncertainty and Ambiguity",
+      "2.6 Dealing with Equity, Diversity, and Inclusivity"
+     ]
+    },
+    {
+     "n": 3,
+     "titulo": "Communication Skills",
+     "temas": [
+      "3.1 Reading, Understanding, and Summarizing",
+      "3.2 Writing",
+      "3.3 Team and Group Communication",
+      "3.4 Presentation Skills"
+     ]
+    }
+   ]
+  },
+  {
+   "capitulo": 15,
+   "titulo": "Software Engineering Economics",
+   "secciones": [
+    {
+     "n": 1,
+     "titulo": "Software Engineering Economics Fundamentals",
+     "temas": [
+      "1.1 Proposals",
+      "1.2 Cash Flow",
+      "1.3 Time-Value of Money",
+      "1.4 Equivalence",
+      "1.5 Bases for Comparison",
+      "1.6 Alternatives",
+      "1.7 Intangible Assets",
+      "1.8 Business Model"
+     ]
+    },
+    {
+     "n": 2,
+     "titulo": "The Engineering Decision-Making Process",
+     "temas": [
+      "2.1 Process Overview",
+      "2.2 Understand the Real Problem",
+      "2.3 Identify All Reasonable Technically Feasible Solutions",
+      "2.4 Define the Selection Criteria",
+      "2.5 Evaluate Each Alternative Against the Selection Criteria",
+      "2.6 Select the Preferred Alternative",
+      "2.7 Monitor the Performance of the Selected Alternative"
+     ]
+    },
+    {
+     "n": 3,
+     "titulo": "For-Profit Decision-Making",
+     "temas": [
+      "3.1 Minimum Acceptable Rate of Return",
+      "3.2 Economic Life",
+      "3.3 Planning Horizon",
+      "3.4 Replacement Decisions",
+      "3.5 Retirement Decisions",
+      "3.6 Advanced For-Profit Decision Considerations"
+     ]
+    },
+    {
+     "n": 4,
+     "titulo": "Nonprofit Decision-Making",
+     "temas": [
+      "4.1 Benefit-Cost Analysis",
+      "4.2 Cost-Effectiveness Analysis"
+     ]
+    },
+    {
+     "n": 5,
+     "titulo": "Present Economy Decision-Making",
+     "temas": [
+      "5.1 Break-Even Analysis",
+      "5.2 Optimization Analysis"
+     ]
+    },
+    {
+     "n": 6,
+     "titulo": "Multiple-Attribute Decision-Making",
+     "temas": [
+      "6.1 Compensatory Techniques",
+      "6.2 Non-Compensatory Techniques"
+     ]
+    },
+    {
+     "n": 7,
+     "titulo": "Identifying and Characterizing Intangible Assets",
+     "temas": [
+      "7.1 Identify Processes and Define Business Goals",
+      "7.2 Identify Intangible Assets Linked with Business Goal",
+      "7.3 Identify Software Products That Support Intangible Assets",
+      "7.4 Define and Measure Indicators",
+      "7.5 Intangible Asset Characterization",
+      "7.6 Link Specific Intangible Assets with the Business Model",
+      "7.7 Decision-Making"
+     ]
+    },
+    {
+     "n": 8,
+     "titulo": "Estimation",
+     "temas": [
+      "8.1 Expert Judgment",
+      "8.2 Analogy",
+      "8.3 Decomposition",
+      "8.4 Parametric",
+      "8.5 Multiple Estimates"
+     ]
+    },
+    {
+     "n": 9,
+     "titulo": "Practical Considerations",
+     "temas": [
+      "9.1 Business Case",
+      "9.2 Multiple-Currency Analysis",
+      "9.3 Systems Thinking"
+     ]
+    },
+    {
+     "n": 10,
+     "titulo": "Related Concepts",
+     "temas": [
+      "10.1 Accounting",
+      "10.2 Cost and Costing",
+      "10.3 Finance",
+      "10.4 Controlling",
+      "10.5 Efficiency and Effectiveness",
+      "10.6 Productivity",
+      "10.7 Product or Service",
+      "10.8 Project",
+      "10.9 Program",
+      "10.10 Portfolio",
+      "10.11 Product Life Cycle",
+      "10.12 Project Life Cycle",
+      "10.13 Price and Pricing",
+      "10.14 Prioritization"
+     ]
+    }
+   ]
+  },
+  {
+   "capitulo": 16,
+   "titulo": "Computing Foundations",
+   "secciones": [
+    {
+     "n": 1,
+     "titulo": "Basic Concepts of a System or Solution",
+     "temas": []
+    },
+    {
+     "n": 2,
+     "titulo": "Computer Architecture and Organization",
+     "temas": [
+      "2.1 Computer Architecture",
+      "2.3 Microarchitecture or Computer Organization 2.3.1. Arithmetic Logic Unit 2.3.2. Memory Unit 2.3.3. Input/Output Devices 2.3.4. Control Unit"
+     ]
+    },
+    {
+     "n": 3,
+     "titulo": "Data Structures and Algorithms",
+     "temas": [
+      "3.1 Types of Data Structures",
+      "3.2 Operations on Data Structures",
+      "3.3 Algorithms and Attributes of Algorithms",
+      "3.4 Algorithm Complexity",
+      "3.5 Measurement of Complexity",
+      "3.6 Designing Algorithms",
+      "3.7 Sorting Techniques",
+      "3.8 Searching Techniques",
+      "3.9 Hashing"
+     ]
+    },
+    {
+     "n": 4,
+     "titulo": "Programming Fundamentals and Languages",
+     "temas": [
+      "4.1 Programming Language Types",
+      "4.2 Programming Syntax, Semantics, Type Systems",
+      "4.3 Subprograms and Coroutines",
+      "4.4 Object-Oriented Programming",
+      "4.5 Distributed Programming and Parallel Programming",
+      "4.6 Debugging",
+      "4.7 Standards and Guidelines"
+     ]
+    },
+    {
+     "n": 5,
+     "titulo": "Operating Systems",
+     "temas": [
+      "5.1 Processor Management",
+      "5.2 Memory Management",
+      "5.3 Device Management",
+      "5.4 Information Management",
+      "5.5 Network Management"
+     ]
+    },
+    {
+     "n": 6,
+     "titulo": "Database Management",
+     "temas": [
+      "6.1 Schema",
+      "6.2 Data Models and Storage Models",
+      "6.3 Database Management Systems",
+      "6.4 Relational Database Management Systems and Normalization",
+      "6.5 Structured Query Language",
+      "6.6 Data Mining and Data Warehousing",
+      "6.7 Database Backup and Recovery"
+     ]
+    },
+    {
+     "n": 7,
+     "titulo": "Computer Networks and Communications",
+     "temas": [
+      "7.1 Types of Computer Networks",
+      "7.2 Layered Architectures of Networks",
+      "7.3 Open Systems Interconnection Model",
+      "7.4 Encapsulation and Decapsulation",
+      "7.5 Application Layer Protocols",
+      "7.6 Design Techniques for Reliable and Efficient Network",
+      "7.7 Internet Protocol Suite",
+      "7.8 Wireless and Mobile Networks",
+      "7.9 Security and Vulnerabilities"
+     ]
+    },
+    {
+     "n": 8,
+     "titulo": "User and Developer Human Factors",
+     "temas": [
+      "8.1 User Human Factors",
+      "8.2 Developer Human Factors"
+     ]
+    },
+    {
+     "n": 9,
+     "titulo": "Artificial Intelligence and Machine Learning",
+     "temas": [
+      "9.1 Reasoning",
+      "9.2 Learning",
+      "9.3 Models",
+      "9.4 Perception and Problem-Solving",
+      "9.5 Natural Language Processing",
+      "9.6 AI and Software Engineering"
+     ]
+    }
+   ]
+  },
+  {
+   "capitulo": 17,
+   "titulo": "Mathematical Foundations",
+   "secciones": [
+    {
+     "n": 1,
+     "titulo": "Basic Logic",
+     "temas": [
+      "1.1 Propositional Logic",
+      "1.2 Predicate Logic"
+     ]
+    },
+    {
+     "n": 2,
+     "titulo": "Proof Techniques",
+     "temas": [
+      "2.1 Direct Proof",
+      "2.2 Proof by Contradiction",
+      "2.3 Proof by Induction",
+      "2.4 Proof by Example"
+     ]
+    },
+    {
+     "n": 3,
+     "titulo": "Set, Relation, Function",
+     "temas": [
+      "3.1 Set Operations",
+      "3.2 Properties of Sets",
+      "3.3 Relation and Function"
+     ]
+    },
+    {
+     "n": 4,
+     "titulo": "Graph and Tree",
+     "temas": [
+      "4.1 Graph",
+      "4.2 Tree"
+     ]
+    },
+    {
+     "n": 5,
+     "titulo": "Finite-State Machine",
+     "temas": []
+    },
+    {
+     "n": 6,
+     "titulo": "Grammar",
+     "temas": [
+      "6.1 Language Recognition"
+     ]
+    },
+    {
+     "n": 7,
+     "titulo": "Number Theory",
+     "temas": [
+      "7.1 Types of Numbers",
+      "7.2 Divisibility",
+      "7.3 Prime Number",
+      "7.4 Greatest Common Divisor"
+     ]
+    },
+    {
+     "n": 8,
+     "titulo": "Basics of Counting",
+     "temas": []
+    },
+    {
+     "n": 9,
+     "titulo": "Discrete Probability",
+     "temas": []
+    },
+    {
+     "n": 10,
+     "titulo": "Numerical Precision, Accuracy, and Error",
+     "temas": []
+    },
+    {
+     "n": 11,
+     "titulo": "Algebraic Structures",
+     "temas": [
+      "11.1 Group",
+      "11.2 Ring"
+     ]
+    },
+    {
+     "n": 12,
+     "titulo": "Engineering Calculus",
+     "temas": []
+    },
+    {
+     "n": 13,
+     "titulo": "New Advancements",
+     "temas": [
+      "13.1 Computational Neurosciences",
+      "13.2 Genomics"
+     ]
+    }
+   ]
+  },
+  {
+   "capitulo": 18,
+   "titulo": "Engineering Foundations",
+   "secciones": [
+    {
+     "n": 1,
+     "titulo": "The Engineering Process",
+     "temas": []
+    },
+    {
+     "n": 2,
+     "titulo": "Engineering Design",
+     "temas": [
+      "2.1 Engineering Design in Engineering Education",
+      "2.2 Design as a Problem-Solving Activity"
+     ]
+    },
+    {
+     "n": 3,
+     "titulo": "Abstraction and Encapsulation",
+     "temas": [
+      "3.1 Levels of Abstraction",
+      "3.2 Encapsulation",
+      "3.3 Hierarchy",
+      "3.4 Alternate Abstractions"
+     ]
+    },
+    {
+     "n": 4,
+     "titulo": "Empirical Methods and Experimental Techniques",
+     "temas": [
+      "4.1 Designed Experiment",
+      "4.2 Observational Study",
+      "4.3 Retrospective Study"
+     ]
+    },
+    {
+     "n": 5,
+     "titulo": "Statistical Analysis",
+     "temas": [
+      "5.1 Unit of Analysis (Sampling Units), Population, and Sample",
+      "5.2 Correlation and Regression"
+     ]
+    },
+    {
+     "n": 6,
+     "titulo": "Modeling, Simulation, and Prototyping",
+     "temas": [
+      "6.1 Modeling",
+      "6.2 Simulation",
+      "6.3 Prototyping"
+     ]
+    },
+    {
+     "n": 7,
+     "titulo": "Measurement",
+     "temas": [
+      "7.1 Levels (Scales) of Measurement",
+      "7.2 Implications of Measurement Theory for Programming Languages",
+      "7.3 Direct and Derived Measures",
+      "7.4 Reliability and Validity",
+      "7.5 Assessing Reliability",
+      "7.6 Goal-Question-Metric Paradigm: Why Measure?"
+     ]
+    },
+    {
+     "n": 8,
+     "titulo": "Standards",
+     "temas": []
+    },
+    {
+     "n": 9,
+     "titulo": "Root Cause Analysis",
+     "temas": [
+      "9.1 Root Cause Analysis Techniques",
+      "9.2 Root Cause-Based Improvement"
+     ]
+    }
+   ]
+  }
+ ]
+}

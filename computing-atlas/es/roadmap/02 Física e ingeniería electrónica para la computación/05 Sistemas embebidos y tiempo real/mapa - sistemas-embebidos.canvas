@@ -1,0 +1,92 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "4e088ec181038596",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/05 Sistemas embebidos y tiempo real/Sistemas embebidos y tiempo real.md",
+   "x": 38,
+   "y": 171,
+   "width": 453,
+   "height": 50
+  },
+  {
+   "id": "416df41df5a95943",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/05 Sistemas embebidos y tiempo real/SPD-Embedded - Plataformas embebidas.md",
+   "x": 595,
+   "y": 72,
+   "width": 462,
+   "height": 50
+  },
+  {
+   "id": "fb48fa51391a79be",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/05 Sistemas embebidos y tiempo real/SPD-Robot - Plataformas robóticas.md",
+   "x": 595,
+   "y": 138,
+   "width": 424,
+   "height": 50
+  },
+  {
+   "id": "dfa43d157d94f708",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/05 Sistemas embebidos y tiempo real/EMB-01 - Microcontroladores y periféricos.md",
+   "x": 595,
+   "y": 204,
+   "width": 525,
+   "height": 50
+  },
+  {
+   "id": "8951bc1b16b3c0a2",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/05 Sistemas embebidos y tiempo real/EMB-02 - Sistemas operativos de tiempo real.md",
+   "x": 595,
+   "y": 270,
+   "width": 550,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "6d6b92ad5ad3c58f",
+   "fromNode": "4e088ec181038596",
+   "fromSide": "right",
+   "toNode": "416df41df5a95943",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "0d86fd0fadfd2464",
+   "fromNode": "4e088ec181038596",
+   "fromSide": "right",
+   "toNode": "fb48fa51391a79be",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "358fbbb11b53c44c",
+   "fromNode": "4e088ec181038596",
+   "fromSide": "right",
+   "toNode": "dfa43d157d94f708",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "c73bb8c458d4f71f",
+   "fromNode": "4e088ec181038596",
+   "fromSide": "right",
+   "toNode": "8951bc1b16b3c0a2",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

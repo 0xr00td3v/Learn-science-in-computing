@@ -1,0 +1,261 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3448" height="1892" viewBox="0 0 3448 1892" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">
+<!-- generado por sistema/motor/roadmap.py — no editar a mano: se regenera desde la estructura del vault -->
+<title>Rutas de aprendizaje — mapa completo</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="30" font-size="12">Todas las rutas y subrutas con sus pasos (referencias a la base científica). Para estudiar, usa el mapa de cada ruta.</text>
+<g fill="none" stroke="#000000" stroke-width="1">
+<path d="M218.0,902.8 H241.0 V97.0 H264.0"/>
+<path d="M218.0,902.8 H241.0 V317.0 H264.0"/>
+<path d="M218.0,902.8 H241.0 V977.0 H264.0"/>
+<path d="M218.0,902.8 H241.0 V1494.0 H264.0"/>
+<path d="M218.0,902.8 H241.0 V1708.5 H264.0"/>
+<path d="M378.8,97.0 H553.0 V64.0 H727.2"/>
+<path d="M378.8,97.0 H553.0 V86.0 H727.2"/>
+<path d="M378.8,97.0 H553.0 V108.0 H727.2"/>
+<path d="M378.8,97.0 H553.0 V130.0 H727.2"/>
+<path d="M462.8,317.0 H595.0 V152.0 H727.2"/>
+<path d="M462.8,317.0 H595.0 V196.0 H727.2"/>
+<path d="M462.8,317.0 H595.0 V251.0 H727.2"/>
+<path d="M462.8,317.0 H595.0 V317.0 H727.2"/>
+<path d="M462.8,317.0 H595.0 V405.0 H727.2"/>
+<path d="M462.8,317.0 H595.0 V482.0 H727.2"/>
+<path d="M971.6,152.0 H1113.4 V141.0 H1255.2"/>
+<path d="M971.6,152.0 H1113.4 V163.0 H1255.2"/>
+<path d="M892.4,196.0 H1073.8 V185.0 H1255.2"/>
+<path d="M892.4,196.0 H1073.8 V207.0 H1255.2"/>
+<path d="M1086.8,251.0 H1171.0 V229.0 H1255.2"/>
+<path d="M1086.8,251.0 H1171.0 V251.0 H1255.2"/>
+<path d="M1086.8,251.0 H1171.0 V273.0 H1255.2"/>
+<path d="M906.8,317.0 H1081.0 V295.0 H1255.2"/>
+<path d="M906.8,317.0 H1081.0 V317.0 H1255.2"/>
+<path d="M906.8,317.0 H1081.0 V339.0 H1255.2"/>
+<path d="M1050.8,405.0 H1153.0 V361.0 H1255.2"/>
+<path d="M1050.8,405.0 H1153.0 V383.0 H1255.2"/>
+<path d="M1050.8,405.0 H1153.0 V405.0 H1255.2"/>
+<path d="M1050.8,405.0 H1153.0 V427.0 H1255.2"/>
+<path d="M1050.8,405.0 H1153.0 V449.0 H1255.2"/>
+<path d="M899.6,482.0 H1077.4 V471.0 H1255.2"/>
+<path d="M899.6,482.0 H1077.4 V493.0 H1255.2"/>
+<path d="M496.4,977.0 H611.8 V548.0 H727.2"/>
+<path d="M496.4,977.0 H611.8 V625.0 H727.2"/>
+<path d="M496.4,977.0 H611.8 V839.5 H727.2"/>
+<path d="M496.4,977.0 H611.8 V1087.0 H727.2"/>
+<path d="M496.4,977.0 H611.8 V1175.0 H727.2"/>
+<path d="M496.4,977.0 H611.8 V1230.0 H727.2"/>
+<path d="M496.4,977.0 H611.8 V1307.0 H727.2"/>
+<path d="M496.4,977.0 H611.8 V1406.0 H727.2"/>
+<path d="M986.0,548.0 H1120.6 V515.0 H1255.2"/>
+<path d="M986.0,548.0 H1120.6 V537.0 H1255.2"/>
+<path d="M986.0,548.0 H1120.6 V559.0 H1255.2"/>
+<path d="M986.0,548.0 H1120.6 V581.0 H1255.2"/>
+<path d="M1000.4,625.0 H1127.8 V603.0 H1255.2"/>
+<path d="M1000.4,625.0 H1127.8 V625.0 H1255.2"/>
+<path d="M1000.4,625.0 H1127.8 V647.0 H1255.2"/>
+<path d="M935.6,839.5 H1095.4 V669.0 H1255.2"/>
+<path d="M935.6,839.5 H1095.4 V845.0 H1255.2"/>
+<path d="M935.6,839.5 H1095.4 V1010.0 H1255.2"/>
+<path d="M1467.2,669.0 H1635.4 V625.0 H1803.6"/>
+<path d="M1467.2,669.0 H1635.4 V647.0 H1803.6"/>
+<path d="M1467.2,669.0 H1635.4 V669.0 H1803.6"/>
+<path d="M1467.2,669.0 H1635.4 V691.0 H1803.6"/>
+<path d="M1467.2,669.0 H1635.4 V713.0 H1803.6"/>
+<path d="M1526.6,845.0 H1665.1 V735.0 H1803.6"/>
+<path d="M1526.6,845.0 H1665.1 V834.0 H1803.6"/>
+<path d="M1526.6,845.0 H1665.1 V911.0 H1803.6"/>
+<path d="M1526.6,845.0 H1665.1 V955.0 H1803.6"/>
+<path d="M2003.6,735.0 H2140.6 V713.0 H2277.6"/>
+<path d="M2003.6,735.0 H2140.6 V735.0 H2277.6"/>
+<path d="M2003.6,735.0 H2140.6 V757.0 H2277.6"/>
+<path d="M1901.6,834.0 H2089.6 V779.0 H2277.6"/>
+<path d="M1901.6,834.0 H2089.6 V834.0 H2277.6"/>
+<path d="M1901.6,834.0 H2089.6 V889.0 H2277.6"/>
+<path d="M2561.6,779.0 H2644.6 V768.0 H2727.6"/>
+<path d="M2561.6,779.0 H2644.6 V790.0 H2727.6"/>
+<path d="M2513.6,834.0 H2620.6 V812.0 H2727.6"/>
+<path d="M2513.6,834.0 H2620.6 V834.0 H2727.6"/>
+<path d="M2513.6,834.0 H2620.6 V856.0 H2727.6"/>
+<path d="M2471.6,889.0 H2599.6 V878.0 H2727.6"/>
+<path d="M2471.6,889.0 H2599.6 V900.0 H2727.6"/>
+<path d="M1931.6,911.0 H2104.6 V911.0 H2277.6"/>
+<path d="M1931.6,955.0 H2104.6 V933.0 H2277.6"/>
+<path d="M1931.6,955.0 H2104.6 V955.0 H2277.6"/>
+<path d="M1931.6,955.0 H2104.6 V977.0 H2277.6"/>
+<path d="M1335.2,1010.0 H1569.4 V977.0 H1803.6"/>
+<path d="M1335.2,1010.0 H1569.4 V999.0 H1803.6"/>
+<path d="M1335.2,1010.0 H1569.4 V1021.0 H1803.6"/>
+<path d="M1335.2,1010.0 H1569.4 V1043.0 H1803.6"/>
+<path d="M928.4,1087.0 H1091.8 V1032.0 H1255.2"/>
+<path d="M928.4,1087.0 H1091.8 V1054.0 H1255.2"/>
+<path d="M928.4,1087.0 H1091.8 V1076.0 H1255.2"/>
+<path d="M928.4,1087.0 H1091.8 V1098.0 H1255.2"/>
+<path d="M928.4,1087.0 H1091.8 V1120.0 H1255.2"/>
+<path d="M928.4,1087.0 H1091.8 V1142.0 H1255.2"/>
+<path d="M935.6,1175.0 H1095.4 V1164.0 H1255.2"/>
+<path d="M935.6,1175.0 H1095.4 V1186.0 H1255.2"/>
+<path d="M921.2,1230.0 H1088.2 V1208.0 H1255.2"/>
+<path d="M921.2,1230.0 H1088.2 V1230.0 H1255.2"/>
+<path d="M921.2,1230.0 H1088.2 V1252.0 H1255.2"/>
+<path d="M921.2,1307.0 H1088.2 V1274.0 H1255.2"/>
+<path d="M921.2,1307.0 H1088.2 V1296.0 H1255.2"/>
+<path d="M921.2,1307.0 H1088.2 V1318.0 H1255.2"/>
+<path d="M921.2,1307.0 H1088.2 V1340.0 H1255.2"/>
+<path d="M921.2,1406.0 H1088.2 V1362.0 H1255.2"/>
+<path d="M921.2,1406.0 H1088.2 V1384.0 H1255.2"/>
+<path d="M921.2,1406.0 H1088.2 V1406.0 H1255.2"/>
+<path d="M921.2,1406.0 H1088.2 V1428.0 H1255.2"/>
+<path d="M921.2,1406.0 H1088.2 V1450.0 H1255.2"/>
+<path d="M681.2,1494.0 H704.2 V1428.0 H727.2"/>
+<path d="M681.2,1494.0 H704.2 V1450.0 H727.2"/>
+<path d="M681.2,1494.0 H704.2 V1472.0 H727.2"/>
+<path d="M681.2,1494.0 H704.2 V1494.0 H727.2"/>
+<path d="M681.2,1494.0 H704.2 V1516.0 H727.2"/>
+<path d="M681.2,1494.0 H704.2 V1538.0 H727.2"/>
+<path d="M681.2,1494.0 H704.2 V1560.0 H727.2"/>
+<path d="M521.6,1708.5 H624.4 V1582.0 H727.2"/>
+<path d="M521.6,1708.5 H624.4 V1648.0 H727.2"/>
+<path d="M521.6,1708.5 H624.4 V1714.0 H727.2"/>
+<path d="M521.6,1708.5 H624.4 V1780.0 H727.2"/>
+<path d="M521.6,1708.5 H624.4 V1835.0 H727.2"/>
+<path d="M1000.4,1582.0 H1127.8 V1560.0 H1255.2"/>
+<path d="M1000.4,1582.0 H1127.8 V1582.0 H1255.2"/>
+<path d="M1000.4,1582.0 H1127.8 V1604.0 H1255.2"/>
+<path d="M914.0,1648.0 H1084.6 V1626.0 H1255.2"/>
+<path d="M914.0,1648.0 H1084.6 V1648.0 H1255.2"/>
+<path d="M914.0,1648.0 H1084.6 V1670.0 H1255.2"/>
+<path d="M1065.2,1714.0 H1160.2 V1692.0 H1255.2"/>
+<path d="M1065.2,1714.0 H1160.2 V1714.0 H1255.2"/>
+<path d="M1065.2,1714.0 H1160.2 V1736.0 H1255.2"/>
+<path d="M1000.4,1780.0 H1127.8 V1758.0 H1255.2"/>
+<path d="M1000.4,1780.0 H1127.8 V1780.0 H1255.2"/>
+<path d="M1000.4,1780.0 H1127.8 V1802.0 H1255.2"/>
+<path d="M1144.4,1835.0 H1199.8 V1824.0 H1255.2"/>
+<path d="M1144.4,1835.0 H1199.8 V1846.0 H1255.2"/>
+</g>
+<g data-id="rutas"><rect x="24.0" y="893.8" width="194.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="1.6"/><text x="31.0" y="906.8" font-size="15" font-weight="bold">Rutas de aprendizaje</text></g>
+<g data-id="ruta-empezar"><rect x="264.0" y="88.0" width="114.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="1.6"/><text x="271.0" y="101.0" font-size="14" font-weight="bold">Empezar aquí</text></g>
+<g data-id="ruta-empezar&gt;own-apr-01"><rect x="727.2" y="55.0" width="345.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="68.0" font-size="12" font-weight="normal">1. APR-01  Recuperación y práctica distribuida</text></g>
+<g data-id="ruta-empezar&gt;own-apr-05"><rect x="727.2" y="77.0" width="402.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="90.0" font-size="12" font-weight="normal">2. APR-05  Aprender con IA sin delegar el razonamiento</text></g>
+<g data-id="ruta-empezar&gt;own-lec-03"><rect x="727.2" y="99.0" width="482.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="112.0" font-size="12" font-weight="normal">3. LEC-03  Cuaderno de investigación, errores y diagramas propios</text></g>
+<g data-id="ruta-empezar&gt;own-apr-02"><rect x="727.2" y="121.0" width="237.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="134.0" font-size="12" font-weight="normal">4. APR-02  Comprensión profunda</text></g>
+<g data-id="ruta-fundamentos"><rect x="264.0" y="308.0" width="198.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="1.6"/><text x="271.0" y="321.0" font-size="14" font-weight="bold">Fundamentos desde cero</text></g>
+<g data-id="ruta-numeros-y-algebra-1"><rect x="727.2" y="143.0" width="244.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="156.0" font-size="12" font-weight="bold">1. Números y lenguaje algebraico</text></g>
+<g data-id="ruta-numeros-y-algebra-1&gt;own-mel-01"><rect x="1255.2" y="132.0" width="238.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="145.0" font-size="11" font-weight="normal">1.1. MEL-01  Números y operaciones</text></g>
+<g data-id="ruta-numeros-y-algebra-1&gt;own-mel-02"><rect x="1255.2" y="154.0" width="370.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="167.0" font-size="11" font-weight="normal">1.2. MEL-02  Lenguaje algebraico y ecuaciones lineales</text></g>
+<g data-id="ruta-primeros-programas"><rect x="727.2" y="187.0" width="165.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="200.0" font-size="12" font-weight="bold">2. Primeros programas</text></g>
+<g data-id="ruta-primeros-programas&gt;cs-sdf-fundamentals"><rect x="1255.2" y="176.0" width="502.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="189.0" font-size="11" font-weight="normal">2.1. SDF-Fundamentals  Conceptos y prácticas fundamentales de programación</text></g>
+<g data-id="ruta-primeros-programas&gt;cs-sdf-practices"><rect x="1255.2" y="198.0" width="377.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="211.0" font-size="11" font-weight="normal">2.2. SDF-Practices  Prácticas de desarrollo de software</text></g>
+<g data-id="ruta-algebra-2"><rect x="727.2" y="242.0" width="359.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="255.0" font-size="12" font-weight="bold">3. Gráficas, polinomios y ecuaciones cuadráticas</text></g>
+<g data-id="ruta-algebra-2&gt;own-mel-03"><rect x="1255.2" y="220.0" width="377.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="233.0" font-size="11" font-weight="normal">3.1. MEL-03  Gráficas y sistemas de ecuaciones lineales</text></g>
+<g data-id="ruta-algebra-2&gt;own-mel-04"><rect x="1255.2" y="242.0" width="429.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="255.0" font-size="11" font-weight="normal">3.2. MEL-04  Polinomios, factorización y expresiones racionales</text></g>
+<g data-id="ruta-algebra-2&gt;own-mel-05"><rect x="1255.2" y="264.0" width="304.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="277.0" font-size="11" font-weight="normal">3.3. MEL-05  Raíces y ecuaciones cuadráticas</text></g>
+<g data-id="ruta-programar-con-metodo"><rect x="727.2" y="308.0" width="179.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="321.0" font-size="12" font-weight="bold">4. Programar con método</text></g>
+<g data-id="ruta-programar-con-metodo&gt;cs-sdf-algorithms"><rect x="1255.2" y="286.0" width="390.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="299.0" font-size="11" font-weight="normal">4.1. SDF-Algorithms  Algoritmos en la programación básica</text></g>
+<g data-id="ruta-programar-con-metodo&gt;cs-sdf-practices"><rect x="1255.2" y="308.0" width="377.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="321.0" font-size="11" font-weight="normal">4.2. SDF-Practices  Prácticas de desarrollo de software</text></g>
+<g data-id="ruta-programar-con-metodo&gt;cs-fpl-oop"><rect x="1255.2" y="330.0" width="317.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="343.0" font-size="11" font-weight="normal">4.3. FPL-OOP  Programación orientada a objetos</text></g>
+<g data-id="ruta-funciones-y-trigonometria"><rect x="727.2" y="396.0" width="323.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="409.0" font-size="12" font-weight="bold">5. Funciones, exponenciales y trigonometría</text></g>
+<g data-id="ruta-funciones-y-trigonometria&gt;own-mel-06"><rect x="1255.2" y="352.0" width="159.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="365.0" font-size="11" font-weight="normal">5.1. MEL-06  Funciones</text></g>
+<g data-id="ruta-funciones-y-trigonometria&gt;own-mel-07"><rect x="1255.2" y="374.0" width="350.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="387.0" font-size="11" font-weight="normal">5.2. MEL-07  Funciones exponenciales y logarítmicas</text></g>
+<g data-id="ruta-funciones-y-trigonometria&gt;own-mel-08"><rect x="1255.2" y="396.0" width="185.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="409.0" font-size="11" font-weight="normal">5.3. MEL-08  Trigonometría</text></g>
+<g data-id="ruta-funciones-y-trigonometria&gt;own-mel-09"><rect x="1255.2" y="418.0" width="304.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="431.0" font-size="11" font-weight="normal">5.4. MEL-09  Geometría y geometría analítica</text></g>
+<g data-id="ruta-funciones-y-trigonometria&gt;own-mel-10"><rect x="1255.2" y="440.0" width="383.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="453.0" font-size="11" font-weight="normal">5.5. MEL-10  Sucesiones, conteo y probabilidad elemental</text></g>
+<g data-id="ruta-razonar-y-demostrar"><rect x="727.2" y="473.0" width="172.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="486.0" font-size="12" font-weight="bold">6. Razonar y demostrar</text></g>
+<g data-id="ruta-razonar-y-demostrar&gt;swe-17-1"><rect x="1255.2" y="462.0" width="198.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="475.0" font-size="11" font-weight="normal">6.1. SWE 17.1  Lógica básica</text></g>
+<g data-id="ruta-razonar-y-demostrar&gt;swe-17-2"><rect x="1255.2" y="484.0" width="271.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="497.0" font-size="11" font-weight="normal">6.2. SWE 17.2  Técnicas de demostración</text></g>
+<g data-id="ruta-computacion"><rect x="264.0" y="968.0" width="232.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="1.6"/><text x="271.0" y="981.0" font-size="14" font-weight="bold">Ciencias de la computación</text></g>
+<g data-id="ruta-matematicas-computacion"><rect x="727.2" y="539.0" width="258.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="552.0" font-size="12" font-weight="bold">1. Matemáticas para la computación</text></g>
+<g data-id="ruta-matematicas-computacion&gt;cs-msf-discrete"><rect x="1255.2" y="506.0" width="337.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="519.0" font-size="11" font-weight="normal">1.1. MSF-Discrete  Matemáticas discretas (CS2023)</text></g>
+<g data-id="ruta-matematicas-computacion&gt;swe-17-4"><rect x="1255.2" y="528.0" width="218.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="541.0" font-size="11" font-weight="normal">1.2. SWE 17.4  Grafos y árboles</text></g>
+<g data-id="ruta-matematicas-computacion&gt;cs-msf-probability"><rect x="1255.2" y="550.0" width="238.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="563.0" font-size="11" font-weight="normal">1.3. MSF-Probability  Probabilidad</text></g>
+<g data-id="ruta-matematicas-computacion&gt;cs-msf-linear"><rect x="1255.2" y="572.0" width="278.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="585.0" font-size="11" font-weight="normal">1.4. MSF-Linear  Álgebra lineal (CS2023)</text></g>
+<g data-id="ruta-algoritmos"><rect x="727.2" y="616.0" width="273.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="629.0" font-size="12" font-weight="bold">2. Algoritmos y estructuras de datos</text></g>
+<g data-id="ruta-algoritmos&gt;cs-al-strategies"><rect x="1255.2" y="594.0" width="304.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="607.0" font-size="11" font-weight="normal">2.1. AL-Strategies  Estrategias algorítmicas</text></g>
+<g data-id="ruta-algoritmos&gt;cs-al-foundational"><rect x="1255.2" y="616.0" width="469.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="629.0" font-size="11" font-weight="normal">2.2. AL-Foundational  Estructuras de datos y algoritmos fundamentales</text></g>
+<g data-id="ruta-algoritmos&gt;cs-al-complexity"><rect x="1255.2" y="638.0" width="218.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="651.0" font-size="11" font-weight="normal">2.3. AL-Complexity  Complejidad</text></g>
+<g data-id="ruta-sistemas-computacionales"><rect x="727.2" y="830.5" width="208.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="843.5" font-size="12" font-weight="bold">3. Sistemas computacionales</text></g>
+<g data-id="ruta-del-programa-a-la-maquina"><rect x="1255.2" y="660.0" width="212.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="673.0" font-size="11" font-weight="bold">3.1. Del programa a la máquina</text></g>
+<g data-id="ruta-del-programa-a-la-maquina&gt;cs-ar-representation"><rect x="1803.6" y="616.0" width="422.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1810.6" y="629.0" font-size="10" font-weight="normal">3.1.1. AR-Representation  Representación de datos a nivel de máquina</text></g>
+<g data-id="ruta-del-programa-a-la-maquina&gt;cs-ar-logic"><rect x="1803.6" y="638.0" width="326.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1810.6" y="651.0" font-size="10" font-weight="normal">3.1.2. AR-Logic  Lógica digital y sistemas digitales</text></g>
+<g data-id="ruta-del-programa-a-la-maquina&gt;cs-ar-assembly"><rect x="1803.6" y="660.0" width="428.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1810.6" y="673.0" font-size="10" font-weight="normal">3.1.3. AR-Assembly  Organización de la máquina a nivel de ensamblador</text></g>
+<g data-id="ruta-del-programa-a-la-maquina&gt;cs-ar-organization"><rect x="1803.6" y="682.0" width="290.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1810.6" y="695.0" font-size="10" font-weight="normal">3.1.4. AR-Organization  Organización funcional</text></g>
+<g data-id="ruta-del-programa-a-la-maquina&gt;cs-ar-memory"><rect x="1803.6" y="704.0" width="242.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1810.6" y="717.0" font-size="10" font-weight="normal">3.1.5. AR-Memory  Jerarquía de memoria</text></g>
+<g data-id="ruta-sistemas-operativos"><rect x="1255.2" y="836.0" width="271.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="849.0" font-size="11" font-weight="bold">3.2. Sistemas operativos en profundidad</text></g>
+<g data-id="ruta-procesos"><rect x="1803.6" y="726.0" width="200.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1810.6" y="739.0" font-size="10" font-weight="bold">3.2.1. Procesos y planificación</text></g>
+<g data-id="ruta-procesos&gt;cs-os-purpose"><rect x="2277.6" y="704.0" width="404.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="2284.6" y="717.0" font-size="10" font-weight="normal">3.2.1.1. OS-Purpose  Papel y propósito de los sistemas operativos</text></g>
+<g data-id="ruta-procesos&gt;cs-os-process"><rect x="2277.6" y="726.0" width="248.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="2284.6" y="739.0" font-size="10" font-weight="normal">3.2.1.2. OS-Process  Modelo de procesos</text></g>
+<g data-id="ruta-procesos&gt;cs-os-scheduling"><rect x="2277.6" y="748.0" width="236.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="2284.6" y="761.0" font-size="10" font-weight="normal">3.2.1.3. OS-Scheduling  Planificación</text></g>
+<g data-id="ruta-memoria"><rect x="1803.6" y="825.0" width="98.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1810.6" y="838.0" font-size="10" font-weight="bold">3.2.2. Memoria</text></g>
+<g data-id="ruta-espacios-de-direcciones"><rect x="2277.6" y="770.0" width="284.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="2284.6" y="783.0" font-size="10" font-weight="bold">3.2.2.1. Espacios de direcciones y traducción</text></g>
+<g data-id="ruta-espacios-de-direcciones&gt;cs-os-memory#^t01"><text x="2734.6" y="772.0" font-size="10" font-weight="normal" font-style="italic">3.2.2.1.1. Review of physical memory, address translation and memory management hardware</text></g>
+<g data-id="ruta-espacios-de-direcciones&gt;cs-os-memory#^t03"><text x="2734.6" y="794.0" font-size="10" font-weight="normal" font-style="italic">3.2.2.1.2. Logical and physical addressing, address space virtualization</text></g>
+<g data-id="ruta-memoria-virtual"><rect x="2277.6" y="825.0" width="236.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="2284.6" y="838.0" font-size="10" font-weight="bold">3.2.2.2. Memoria virtual y paginación</text></g>
+<g data-id="ruta-memoria-virtual&gt;cs-os-memory#^t04"><text x="2734.6" y="816.0" font-size="10" font-weight="normal" font-style="italic">3.2.2.2.1. Concepts of paging, page replacement, thrashing and allocation of pages and frames</text></g>
+<g data-id="ruta-memoria-virtual&gt;cs-os-memory#^t02"><text x="2734.6" y="838.0" font-size="10" font-weight="normal" font-style="italic">3.2.2.2.2. Impact of memory hierarchy including cache concept, cache lookup, and per-CPU caching on operating </text></g>
+<g data-id="ruta-memoria-virtual&gt;cs-os-memory#^t08"><text x="2734.6" y="860.0" font-size="10" font-weight="normal" font-style="italic">3.2.2.2.3. Virtual memory: leveraging virtual memory hardware for OS services and efficiency</text></g>
+<g data-id="ruta-asignacion-de-memoria"><rect x="2277.6" y="880.0" width="194.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="2284.6" y="893.0" font-size="10" font-weight="bold">3.2.2.3. Asignación de memoria</text></g>
+<g data-id="ruta-asignacion-de-memoria&gt;cs-os-memory#^t05"><text x="2734.6" y="882.0" font-size="10" font-weight="normal" font-style="italic">3.2.2.3.1. Allocation/deallocation/storage techniques (algorithms and data structure) performance and flexibil</text></g>
+<g data-id="ruta-asignacion-de-memoria&gt;cs-os-memory#^t07"><text x="2734.6" y="904.0" font-size="10" font-weight="normal" font-style="italic">3.2.2.3.2. Security mechanisms and concepts in memory management including sandboxing, protection, isolation, </text></g>
+<g data-id="ruta-concurrencia"><rect x="1803.6" y="902.0" width="128.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1810.6" y="915.0" font-size="10" font-weight="bold">3.2.3. Concurrencia</text></g>
+<g data-id="ruta-concurrencia&gt;cs-os-concurrency"><rect x="2277.6" y="902.0" width="236.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="2284.6" y="915.0" font-size="10" font-weight="normal">3.2.3.1. OS-Concurrency  Concurrencia</text></g>
+<g data-id="ruta-persistencia"><rect x="1803.6" y="946.0" width="128.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1810.6" y="959.0" font-size="10" font-weight="bold">3.2.4. Persistencia</text></g>
+<g data-id="ruta-persistencia&gt;cs-os-devices"><rect x="2277.6" y="924.0" width="278.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="2284.6" y="937.0" font-size="10" font-weight="normal">3.2.4.1. OS-Devices  Gestión de dispositivos</text></g>
+<g data-id="ruta-persistencia&gt;cs-os-files"><rect x="2277.6" y="946.0" width="248.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="2284.6" y="959.0" font-size="10" font-weight="normal">3.2.4.2. OS-Files  Sistemas de archivos</text></g>
+<g data-id="ruta-persistencia&gt;cs-os-faults"><rect x="2277.6" y="968.0" width="248.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="2284.6" y="981.0" font-size="10" font-weight="normal">3.2.4.3. OS-Faults  Tolerancia a fallos</text></g>
+<g data-id="ruta-redes"><rect x="1255.2" y="1001.0" width="80.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1014.0" font-size="11" font-weight="bold">3.3. Redes</text></g>
+<g data-id="ruta-redes&gt;cs-nc-fundamentals"><rect x="1803.6" y="968.0" width="278.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1810.6" y="981.0" font-size="10" font-weight="normal">3.3.1. NC-Fundamentals  Fundamentos de redes</text></g>
+<g data-id="ruta-redes&gt;cs-nc-reliability"><rect x="1803.6" y="990.0" width="278.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1810.6" y="1003.0" font-size="10" font-weight="normal">3.3.2. NC-Reliability  Soporte de fiabilidad</text></g>
+<g data-id="ruta-redes&gt;cs-nc-routing"><rect x="1803.6" y="1012.0" width="272.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1810.6" y="1025.0" font-size="10" font-weight="normal">3.3.3. NC-Routing  Encaminamiento y reenvío</text></g>
+<g data-id="ruta-redes&gt;cs-nc-applications"><rect x="1803.6" y="1034.0" width="272.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1810.6" y="1047.0" font-size="10" font-weight="normal">3.3.4. NC-Applications  Aplicaciones en red</text></g>
+<g data-id="ruta-lenguajes"><rect x="727.2" y="1078.0" width="201.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="1091.0" font-size="12" font-weight="bold">4. Lenguajes e intérpretes</text></g>
+<g data-id="ruta-lenguajes&gt;cs-fpl-functional"><rect x="1255.2" y="1023.0" width="297.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1036.0" font-size="11" font-weight="normal">4.1. FPL-Functional  Programación funcional</text></g>
+<g data-id="ruta-lenguajes&gt;cs-fpl-syntax"><rect x="1255.2" y="1045.0" width="251.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1058.0" font-size="11" font-weight="normal">4.2. FPL-Syntax  Análisis sintáctico</text></g>
+<g data-id="ruta-lenguajes&gt;cs-fpl-semantics"><rect x="1255.2" y="1067.0" width="363.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1080.0" font-size="11" font-weight="normal">4.3. FPL-Semantics  Análisis semántico del compilador</text></g>
+<g data-id="ruta-lenguajes&gt;cs-fpl-translation"><rect x="1255.2" y="1089.0" width="390.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1102.0" font-size="11" font-weight="normal">4.4. FPL-Translation  Traducción y ejecución de lenguajes</text></g>
+<g data-id="ruta-lenguajes&gt;cs-fpl-code"><rect x="1255.2" y="1111.0" width="245.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1124.0" font-size="11" font-weight="normal">4.5. FPL-Code  Generación de código</text></g>
+<g data-id="ruta-lenguajes&gt;cs-fpl-systems"><rect x="1255.2" y="1133.0" width="344.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1146.0" font-size="11" font-weight="normal">4.6. FPL-Systems  Modelo de ejecución y de memoria</text></g>
+<g data-id="ruta-teoria"><rect x="727.2" y="1166.0" width="208.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="1179.0" font-size="12" font-weight="bold">5. Teoría de la computación</text></g>
+<g data-id="ruta-teoria&gt;cs-al-models"><rect x="1255.2" y="1155.0" width="410.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1168.0" font-size="11" font-weight="normal">5.1. AL-Models  Modelos computacionales y lenguajes formales</text></g>
+<g data-id="ruta-teoria&gt;cs-al-complexity"><rect x="1255.2" y="1177.0" width="218.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1190.0" font-size="11" font-weight="normal">5.2. AL-Complexity  Complejidad</text></g>
+<g data-id="ruta-datos"><rect x="727.2" y="1221.0" width="194.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="1234.0" font-size="12" font-weight="bold">6. Datos y bases de datos</text></g>
+<g data-id="ruta-datos&gt;cs-dm-relational"><rect x="1255.2" y="1199.0" width="324.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1212.0" font-size="11" font-weight="normal">6.1. DM-Relational  Bases de datos relacionales</text></g>
+<g data-id="ruta-datos&gt;cs-dm-querying"><rect x="1255.2" y="1221.0" width="297.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1234.0" font-size="11" font-weight="normal">6.2. DM-Querying  Construcción de consultas</text></g>
+<g data-id="ruta-datos&gt;cs-dm-internals"><rect x="1255.2" y="1243.0" width="344.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1256.0" font-size="11" font-weight="normal">6.3. DM-Internals  Funcionamiento interno del SGBD</text></g>
+<g data-id="ruta-ingenieria-software"><rect x="727.2" y="1298.0" width="194.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="1311.0" font-size="12" font-weight="bold">7. Ingeniería de software</text></g>
+<g data-id="ruta-ingenieria-software&gt;swe-4-1"><rect x="1255.2" y="1265.0" width="284.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1278.0" font-size="11" font-weight="normal">7.1. SWE 4.1  Fundamentos de construcción</text></g>
+<g data-id="ruta-ingenieria-software&gt;swe-5-1"><rect x="1255.2" y="1287.0" width="251.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1300.0" font-size="11" font-weight="normal">7.2. SWE 5.1  Fundamentos de pruebas</text></g>
+<g data-id="ruta-ingenieria-software&gt;swe-6-1"><rect x="1255.2" y="1309.0" width="278.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1322.0" font-size="11" font-weight="normal">7.3. SWE 6.1  Fundamentos de operaciones</text></g>
+<g data-id="ruta-ingenieria-software&gt;swe-2-1"><rect x="1255.2" y="1331.0" width="363.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1344.0" font-size="11" font-weight="normal">7.4. SWE 2.1  Fundamentos de arquitectura de software</text></g>
+<g data-id="ruta-hacia-la-investigacion"><rect x="727.2" y="1397.0" width="194.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="1410.0" font-size="12" font-weight="bold">8. Hacia la investigación</text></g>
+<g data-id="ruta-hacia-la-investigacion&gt;own-lec-01"><rect x="1255.2" y="1353.0" width="350.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1366.0" font-size="11" font-weight="normal">8.1. LEC-01  Leer artículos y documentación técnica</text></g>
+<g data-id="ruta-hacia-la-investigacion&gt;own-his-01"><rect x="1255.2" y="1375.0" width="311.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1388.0" font-size="11" font-weight="normal">8.2. HIS-01  Fundamentos teóricos (1936-1950)</text></g>
+<g data-id="ruta-hacia-la-investigacion&gt;swe-18-4"><rect x="1255.2" y="1397.0" width="396.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1410.0" font-size="11" font-weight="normal">8.3. SWE 18.4  Métodos empíricos y técnicas experimentales</text></g>
+<g data-id="ruta-hacia-la-investigacion&gt;own-inv-01"><rect x="1255.2" y="1419.0" width="363.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1432.0" font-size="11" font-weight="normal">8.4. INV-01  Revisión de literatura y lectura crítica</text></g>
+<g data-id="ruta-hacia-la-investigacion&gt;own-lec-02"><rect x="1255.2" y="1441.0" width="344.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1454.0" font-size="11" font-weight="normal">8.5. LEC-02  Escribir para pensar y para comunicar</text></g>
+<g data-id="ruta-ingenieria-computadores"><rect x="264.0" y="1485.0" width="417.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="1.6"/><text x="271.0" y="1498.0" font-size="14" font-weight="bold">Física, electrónica e ingeniería de computadores</text></g>
+<g data-id="ruta-ingenieria-computadores&gt;fisica-para-computacion"><rect x="727.2" y="1419.0" width="222.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="1432.0" font-size="12" font-weight="normal">1. Física para la computación</text></g>
+<g data-id="ruta-ingenieria-computadores&gt;own-fis-01"><rect x="727.2" y="1441.0" width="273.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="1454.0" font-size="12" font-weight="normal">2. FIS-01  Electricidad y magnetismo</text></g>
+<g data-id="ruta-ingenieria-computadores&gt;ce-cae1"><rect x="727.2" y="1463.0" width="431.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="1476.0" font-size="12" font-weight="normal">3. CE-CAE1  Historia y panorama de circuitos y electrónica</text></g>
+<g data-id="ruta-ingenieria-computadores&gt;own-ele-04"><rect x="727.2" y="1485.0" width="244.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="1498.0" font-size="12" font-weight="normal">4. ELE-04  Análisis de circuitos</text></g>
+<g data-id="ruta-ingenieria-computadores&gt;cs-ar-logic"><rect x="727.2" y="1507.0" width="359.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="1520.0" font-size="12" font-weight="normal">5. AR-Logic  Lógica digital y sistemas digitales</text></g>
+<g data-id="ruta-ingenieria-computadores&gt;own-dig-02"><rect x="727.2" y="1529.0" width="374.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="1542.0" font-size="12" font-weight="normal">6. DIG-02  Lógica secuencial y máquinas de estados</text></g>
+<g data-id="ruta-ingenieria-computadores&gt;own-emb-01"><rect x="727.2" y="1551.0" width="323.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="734.2" y="1564.0" font-size="12" font-weight="normal">7. EMB-01  Microcontroladores y periféricos</text></g>
+<g data-id="ruta-especializaciones"><rect x="264.0" y="1699.5" width="257.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="1.6" stroke-dasharray="3,2"/><text x="271.0" y="1712.5" font-size="14" font-weight="bold">Especializaciones (esqueleto)</text></g>
+<g data-id="ruta-esp-sistemas"><rect x="727.2" y="1573.0" width="273.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="734.2" y="1586.0" font-size="12" font-weight="bold">1. Sistemas y bajo nivel (esqueleto)</text></g>
+<g data-id="ruta-esp-sistemas&gt;cs-os-virtualization"><rect x="1255.2" y="1551.0" width="264.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1564.0" font-size="11" font-weight="normal">1.1. OS-Virtualization  Virtualización</text></g>
+<g data-id="ruta-esp-sistemas&gt;cs-sf-performance"><rect x="1255.2" y="1573.0" width="304.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1586.0" font-size="11" font-weight="normal">1.2. SF-Performance  Rendimiento del sistema</text></g>
+<g data-id="ruta-esp-sistemas&gt;cs-os-protection"><rect x="1255.2" y="1595.0" width="291.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1608.0" font-size="11" font-weight="normal">1.3. OS-Protection  Protección y seguridad</text></g>
+<g data-id="ruta-esp-seguridad"><rect x="727.2" y="1639.0" width="186.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="734.2" y="1652.0" font-size="12" font-weight="bold">2. Seguridad (esqueleto)</text></g>
+<g data-id="ruta-esp-seguridad&gt;cs-sec-foundations"><rect x="1255.2" y="1617.0" width="297.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1630.0" font-size="11" font-weight="normal">2.1. SEC-Foundations  Seguridad fundamental</text></g>
+<g data-id="ruta-esp-seguridad&gt;cs-sec-crypto"><rect x="1255.2" y="1639.0" width="205.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1652.0" font-size="11" font-weight="normal">2.2. SEC-Crypto  Criptografía</text></g>
+<g data-id="ruta-esp-seguridad&gt;cs-sec-coding"><rect x="1255.2" y="1661.0" width="251.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1674.0" font-size="11" font-weight="normal">2.3. SEC-Coding  Programación segura</text></g>
+<g data-id="ruta-esp-datos-ia"><rect x="727.2" y="1705.0" width="338.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="734.2" y="1718.0" font-size="12" font-weight="bold">3. Datos y aprendizaje automático (esqueleto)</text></g>
+<g data-id="ruta-esp-datos-ia&gt;cs-msf-statistics"><rect x="1255.2" y="1683.0" width="225.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1696.0" font-size="11" font-weight="normal">3.1. MSF-Statistics  Estadística</text></g>
+<g data-id="ruta-esp-datos-ia&gt;cs-ai-introduction"><rect x="1255.2" y="1705.0" width="317.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1718.0" font-size="11" font-weight="normal">3.2. AI-Introduction  Cuestiones fundamentales</text></g>
+<g data-id="ruta-esp-datos-ia&gt;cs-ai-ml"><rect x="1255.2" y="1727.0" width="238.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1740.0" font-size="11" font-weight="normal">3.3. AI-ML  Aprendizaje automático</text></g>
+<g data-id="ruta-esp-distribuidos"><rect x="727.2" y="1771.0" width="273.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="734.2" y="1784.0" font-size="12" font-weight="bold">4. Sistemas distribuidos (esqueleto)</text></g>
+<g data-id="ruta-esp-distribuidos&gt;cs-pdc-communication"><rect x="1255.2" y="1749.0" width="251.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1762.0" font-size="11" font-weight="normal">4.1. PDC-Communication  Comunicación</text></g>
+<g data-id="ruta-esp-distribuidos&gt;cs-pdc-coordination"><rect x="1255.2" y="1771.0" width="245.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1784.0" font-size="11" font-weight="normal">4.2. PDC-Coordination  Coordinación</text></g>
+<g data-id="ruta-esp-distribuidos&gt;cs-pdc-algorithms"><rect x="1255.2" y="1793.0" width="383.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1806.0" font-size="11" font-weight="normal">4.3. PDC-Algorithms  Algoritmos paralelos y distribuidos</text></g>
+<g data-id="ruta-esp-teoria"><rect x="727.2" y="1826.0" width="417.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8" stroke-dasharray="3,2"/><text x="734.2" y="1839.0" font-size="12" font-weight="bold">5. Ciencias formales e investigación teórica (esqueleto)</text></g>
+<g data-id="ruta-esp-teoria&gt;cs-fpl-formalism"><rect x="1255.2" y="1815.0" width="251.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1828.0" font-size="11" font-weight="normal">5.1. FPL-Formalism  Semántica formal</text></g>
+<g data-id="ruta-esp-teoria&gt;cs-fpl-types"><rect x="1255.2" y="1837.0" width="231.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="1262.2" y="1850.0" font-size="11" font-weight="normal">5.2. FPL-Types  Sistemas de tipos</text></g>
+</svg>

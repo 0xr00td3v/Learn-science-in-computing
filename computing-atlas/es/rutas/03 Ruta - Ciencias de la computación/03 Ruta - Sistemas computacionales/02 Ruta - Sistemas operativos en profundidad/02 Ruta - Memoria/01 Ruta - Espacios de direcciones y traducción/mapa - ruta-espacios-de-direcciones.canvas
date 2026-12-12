@@ -1,0 +1,58 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "7a446d54720f7c81",
+   "type": "file",
+   "file": "rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/02 Ruta - Memoria/01 Ruta - Espacios de direcciones y traducción/Ruta - Espacios de direcciones y traducción.md",
+   "x": 38,
+   "y": 105,
+   "width": 507,
+   "height": 50
+  },
+  {
+   "id": "06ad6940a817c554",
+   "type": "text",
+   "text": "1. Review of physical memory, address translation and memory management hardware",
+   "x": 652,
+   "y": 72,
+   "width": 1029,
+   "height": 50
+  },
+  {
+   "id": "ba60ed18c5a6318d",
+   "type": "text",
+   "text": "2. Logical and physical addressing, address space virtualization",
+   "x": 652,
+   "y": 138,
+   "width": 827,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "dc2047309b46866f",
+   "fromNode": "7a446d54720f7c81",
+   "fromSide": "right",
+   "toNode": "06ad6940a817c554",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4622ca189643a4fb",
+   "fromNode": "7a446d54720f7c81",
+   "fromSide": "right",
+   "toNode": "ba60ed18c5a6318d",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

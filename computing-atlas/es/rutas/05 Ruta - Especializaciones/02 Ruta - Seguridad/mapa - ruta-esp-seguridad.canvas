@@ -1,0 +1,75 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "015fa474b4bc4275",
+   "type": "file",
+   "file": "rutas/05 Ruta - Especializaciones/02 Ruta - Seguridad/Ruta - Seguridad.md",
+   "x": 38,
+   "y": 138,
+   "width": 304,
+   "height": 50
+  },
+  {
+   "id": "d296f62bc8beadfa",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/15 Seguridad/SEC-Foundations - Seguridad fundamental.md",
+   "x": 436,
+   "y": 72,
+   "width": 537,
+   "height": 50
+  },
+  {
+   "id": "6a99845520a5b3cb",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/15 Seguridad/SEC-Crypto - Criptografía.md",
+   "x": 436,
+   "y": 138,
+   "width": 361,
+   "height": 50
+  },
+  {
+   "id": "487ce5fd886e1b98",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/15 Seguridad/SEC-Coding - Programación segura.md",
+   "x": 436,
+   "y": 204,
+   "width": 449,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "4de73fd0429053db",
+   "fromNode": "015fa474b4bc4275",
+   "fromSide": "right",
+   "toNode": "d296f62bc8beadfa",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6c6425faaa6177c1",
+   "fromNode": "015fa474b4bc4275",
+   "fromSide": "right",
+   "toNode": "6a99845520a5b3cb",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "f39429fd5cc0bf58",
+   "fromNode": "015fa474b4bc4275",
+   "fromSide": "right",
+   "toNode": "487ce5fd886e1b98",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

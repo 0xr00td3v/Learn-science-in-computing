@@ -1,0 +1,143 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "7e464e6e7c20d322",
+   "type": "file",
+   "file": "rutas/04 Ruta - Física, electrónica e ingeniería de computadores/Ruta - Física, electrónica e ingeniería de computadores.md",
+   "x": 38,
+   "y": 270,
+   "width": 669,
+   "height": 50
+  },
+  {
+   "id": "a4772aecf1d9b2c2",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/01 Física para la computación/Física para la computación.md",
+   "x": 825,
+   "y": 72,
+   "width": 386,
+   "height": 50
+  },
+  {
+   "id": "9db82b73ced63291",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/01 Física para la computación/FIS-01 - Electricidad y magnetismo.md",
+   "x": 825,
+   "y": 138,
+   "width": 474,
+   "height": 50
+  },
+  {
+   "id": "b605e8c1f68fbe6a",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/02 Circuitos y electrónica/CE-CAE1 - Historia y panorama de circuitos y electrónica.md",
+   "x": 825,
+   "y": 204,
+   "width": 751,
+   "height": 50
+  },
+  {
+   "id": "6ce761e0c75137ee",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/02 Circuitos y electrónica/ELE-04 - Análisis de circuitos.md",
+   "x": 825,
+   "y": 270,
+   "width": 424,
+   "height": 50
+  },
+  {
+   "id": "414529cdf2043ed2",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/03 Diseño digital/AR-Logic - Lógica digital y sistemas digitales.md",
+   "x": 825,
+   "y": 336,
+   "width": 625,
+   "height": 50
+  },
+  {
+   "id": "743b22758a81fb51",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/03 Diseño digital/DIG-02 - Lógica secuencial y máquinas de estados.md",
+   "x": 825,
+   "y": 402,
+   "width": 651,
+   "height": 50
+  },
+  {
+   "id": "5ca36300f07f5411",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/05 Sistemas embebidos y tiempo real/EMB-01 - Microcontroladores y periféricos.md",
+   "x": 825,
+   "y": 468,
+   "width": 562,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "68544ee3989fba66",
+   "fromNode": "7e464e6e7c20d322",
+   "fromSide": "right",
+   "toNode": "a4772aecf1d9b2c2",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "b8114dcb6640ff50",
+   "fromNode": "7e464e6e7c20d322",
+   "fromSide": "right",
+   "toNode": "9db82b73ced63291",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "b84cc0f82d13f75a",
+   "fromNode": "7e464e6e7c20d322",
+   "fromSide": "right",
+   "toNode": "b605e8c1f68fbe6a",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "f865d89c2d333384",
+   "fromNode": "7e464e6e7c20d322",
+   "fromSide": "right",
+   "toNode": "6ce761e0c75137ee",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "479179b410d50e83",
+   "fromNode": "7e464e6e7c20d322",
+   "fromSide": "right",
+   "toNode": "414529cdf2043ed2",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "183555fe38207320",
+   "fromNode": "7e464e6e7c20d322",
+   "fromSide": "right",
+   "toNode": "743b22758a81fb51",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6f12b1b0efd7e653",
+   "fromNode": "7e464e6e7c20d322",
+   "fromSide": "right",
+   "toNode": "5ca36300f07f5411",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

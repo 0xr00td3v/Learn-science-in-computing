@@ -1,0 +1,194 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "b5d40328f7051d9c",
+   "type": "file",
+   "file": "rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/02 Ruta - Memoria/Ruta - Memoria.md",
+   "x": 38,
+   "y": 270,
+   "width": 160,
+   "height": 50
+  },
+  {
+   "id": "7a446d54720f7c81",
+   "type": "file",
+   "file": "rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/02 Ruta - Memoria/01 Ruta - Espacios de direcciones y traducción/Ruta - Espacios de direcciones y traducción.md",
+   "x": 235,
+   "y": 105,
+   "width": 512,
+   "height": 50
+  },
+  {
+   "id": "06ad6940a817c554",
+   "type": "text",
+   "text": "1.1. Review of physical memory, address translation and memory management hardware",
+   "x": 855,
+   "y": 72,
+   "width": 906,
+   "height": 50
+  },
+  {
+   "id": "ba60ed18c5a6318d",
+   "type": "text",
+   "text": "1.2. Logical and physical addressing, address space virtualization",
+   "x": 855,
+   "y": 138,
+   "width": 733,
+   "height": 50
+  },
+  {
+   "id": "a52163cd2f53bae1",
+   "type": "file",
+   "file": "rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/02 Ruta - Memoria/02 Ruta - Memoria virtual y paginación/Ruta - Memoria virtual y paginación.md",
+   "x": 235,
+   "y": 270,
+   "width": 411,
+   "height": 50
+  },
+  {
+   "id": "21d7fbaccde5aa36",
+   "type": "text",
+   "text": "2.1. Concepts of paging, page replacement, thrashing and allocation of pages and frames",
+   "x": 855,
+   "y": 204,
+   "width": 960,
+   "height": 50
+  },
+  {
+   "id": "dd7a501261fabb53",
+   "type": "text",
+   "text": "2.2. Impact of memory hierarchy including cache concept, cache lookup, and per-CPU caching on operating system",
+   "x": 855,
+   "y": 270,
+   "width": 1209,
+   "height": 50
+  },
+  {
+   "id": "b6f9a4adf27fa54e",
+   "type": "text",
+   "text": "2.3. Virtual memory: leveraging virtual memory hardware for OS services and efficiency",
+   "x": 855,
+   "y": 336,
+   "width": 949,
+   "height": 50
+  },
+  {
+   "id": "c041004a83766844",
+   "type": "file",
+   "file": "rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/02 Ruta - Memoria/03 Ruta - Asignación de memoria/Ruta - Asignación de memoria.md",
+   "x": 235,
+   "y": 435,
+   "width": 323,
+   "height": 50
+  },
+  {
+   "id": "74aac94304c8f656",
+   "type": "text",
+   "text": "3.1. Allocation/deallocation/storage techniques (algorithms and data structure) performance and flexibility Ex",
+   "x": 855,
+   "y": 402,
+   "width": 1209,
+   "height": 50
+  },
+  {
+   "id": "9d47531f9c69f14e",
+   "type": "text",
+   "text": "3.2. Security mechanisms and concepts in memory management including sandboxing, protection, isolation, and re",
+   "x": 855,
+   "y": 468,
+   "width": 1209,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "26c4ace20940fba5",
+   "fromNode": "b5d40328f7051d9c",
+   "fromSide": "right",
+   "toNode": "7a446d54720f7c81",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "f204d38241ee6ea3",
+   "fromNode": "b5d40328f7051d9c",
+   "fromSide": "right",
+   "toNode": "a52163cd2f53bae1",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "71ef63f5921204db",
+   "fromNode": "b5d40328f7051d9c",
+   "fromSide": "right",
+   "toNode": "c041004a83766844",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "dc2047309b46866f",
+   "fromNode": "7a446d54720f7c81",
+   "fromSide": "right",
+   "toNode": "06ad6940a817c554",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4622ca189643a4fb",
+   "fromNode": "7a446d54720f7c81",
+   "fromSide": "right",
+   "toNode": "ba60ed18c5a6318d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "bec73cf1c3475a83",
+   "fromNode": "a52163cd2f53bae1",
+   "fromSide": "right",
+   "toNode": "21d7fbaccde5aa36",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "19a97e54e7c22ff3",
+   "fromNode": "a52163cd2f53bae1",
+   "fromSide": "right",
+   "toNode": "dd7a501261fabb53",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "8e59e88c08152d5e",
+   "fromNode": "a52163cd2f53bae1",
+   "fromSide": "right",
+   "toNode": "b6f9a4adf27fa54e",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "32b15422e0c9734e",
+   "fromNode": "c041004a83766844",
+   "fromSide": "right",
+   "toNode": "74aac94304c8f656",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "b1c71e3daea165c3",
+   "fromNode": "c041004a83766844",
+   "fromSide": "right",
+   "toNode": "9d47531f9c69f14e",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

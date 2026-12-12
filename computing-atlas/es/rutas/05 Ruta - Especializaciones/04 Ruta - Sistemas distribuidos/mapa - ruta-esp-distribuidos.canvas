@@ -1,0 +1,75 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "a57d225a9893482b",
+   "type": "file",
+   "file": "rutas/05 Ruta - Especializaciones/04 Ruta - Sistemas distribuidos/Ruta - Sistemas distribuidos.md",
+   "x": 38,
+   "y": 138,
+   "width": 466,
+   "height": 50
+  },
+  {
+   "id": "e12ea13a47afdd0b",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/10 Computación paralela y distribuida/PDC-Communication - Comunicación.md",
+   "x": 609,
+   "y": 72,
+   "width": 449,
+   "height": 50
+  },
+  {
+   "id": "40dc4caa6ab95ab2",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/10 Computación paralela y distribuida/PDC-Coordination - Coordinación.md",
+   "x": 609,
+   "y": 138,
+   "width": 436,
+   "height": 50
+  },
+  {
+   "id": "f7968d5e7231d679",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/10 Computación paralela y distribuida/PDC-Algorithms - Algoritmos paralelos y distribuidos.md",
+   "x": 609,
+   "y": 204,
+   "width": 701,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "0903293e4f97a020",
+   "fromNode": "a57d225a9893482b",
+   "fromSide": "right",
+   "toNode": "e12ea13a47afdd0b",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "15279c9e2969c21c",
+   "fromNode": "a57d225a9893482b",
+   "fromSide": "right",
+   "toNode": "40dc4caa6ab95ab2",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "34ec5a3dc86ac638",
+   "fromNode": "a57d225a9893482b",
+   "fromSide": "right",
+   "toNode": "f7968d5e7231d679",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "d4dea743322628c8",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/04 Lectura, escritura y registro del trabajo/Lectura, escritura y registro del trabajo.md",
+   "x": 38,
+   "y": 138,
+   "width": 574,
+   "height": 50
+  },
+  {
+   "id": "96bdea6b0d5cb193",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/04 Lectura, escritura y registro del trabajo/LEC-01 - Leer artículos y documentación técnica.md",
+   "x": 724,
+   "y": 72,
+   "width": 600,
+   "height": 50
+  },
+  {
+   "id": "0429db9f5275a44e",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/04 Lectura, escritura y registro del trabajo/LEC-02 - Escribir para pensar y para comunicar.md",
+   "x": 724,
+   "y": 138,
+   "width": 588,
+   "height": 50
+  },
+  {
+   "id": "e229d290b1cc7b5a",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/04 Lectura, escritura y registro del trabajo/LEC-03 - Cuaderno de investigación, errores y diagramas propios.md",
+   "x": 724,
+   "y": 204,
+   "width": 802,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "2ebb0dbe87c6d0ad",
+   "fromNode": "d4dea743322628c8",
+   "fromSide": "right",
+   "toNode": "96bdea6b0d5cb193",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "baae5f72f1bb6a10",
+   "fromNode": "d4dea743322628c8",
+   "fromSide": "right",
+   "toNode": "0429db9f5275a44e",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "3192e95279743386",
+   "fromNode": "d4dea743322628c8",
+   "fromSide": "right",
+   "toNode": "e229d290b1cc7b5a",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

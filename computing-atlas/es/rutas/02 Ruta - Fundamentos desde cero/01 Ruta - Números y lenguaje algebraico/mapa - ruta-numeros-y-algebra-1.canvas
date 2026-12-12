@@ -1,0 +1,58 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "bd2b872c06e4587c",
+   "type": "file",
+   "file": "rutas/02 Ruta - Fundamentos desde cero/01 Ruta - Números y lenguaje algebraico/Ruta - Números y lenguaje algebraico.md",
+   "x": 38,
+   "y": 105,
+   "width": 412,
+   "height": 50
+  },
+  {
+   "id": "81215b3823c2dc25",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/00 Matemáticas elementales/MEL-01 - Números y operaciones.md",
+   "x": 552,
+   "y": 72,
+   "width": 424,
+   "height": 50
+  },
+  {
+   "id": "1edb8cd6b997a0eb",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/00 Matemáticas elementales/MEL-02 - Lenguaje algebraico y ecuaciones lineales.md",
+   "x": 552,
+   "y": 138,
+   "width": 676,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "d31c14bb6fd24816",
+   "fromNode": "bd2b872c06e4587c",
+   "fromSide": "right",
+   "toNode": "81215b3823c2dc25",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7a1ac7d7c6f831bc",
+   "fromNode": "bd2b872c06e4587c",
+   "fromSide": "right",
+   "toNode": "1edb8cd6b997a0eb",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

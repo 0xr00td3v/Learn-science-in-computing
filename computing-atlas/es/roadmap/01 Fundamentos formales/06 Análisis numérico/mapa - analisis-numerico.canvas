@@ -1,0 +1,58 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "cf25548ba313062f",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/06 Análisis numérico/Análisis numérico.md",
+   "x": 38,
+   "y": 105,
+   "width": 250,
+   "height": 50
+  },
+  {
+   "id": "297f66f27add4527",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/06 Análisis numérico/SWE 17.10 - Precisión, exactitud y error numérico.md",
+   "x": 379,
+   "y": 72,
+   "width": 625,
+   "height": 50
+  },
+  {
+   "id": "4d9eb54fea501fa8",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/06 Análisis numérico/NUM-02 - Métodos numéricos fundamentales.md",
+   "x": 379,
+   "y": 138,
+   "width": 512,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "f0d55512a2859e9b",
+   "fromNode": "cf25548ba313062f",
+   "fromSide": "right",
+   "toNode": "297f66f27add4527",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9c231354a3942f81",
+   "fromNode": "cf25548ba313062f",
+   "fromSide": "right",
+   "toNode": "4d9eb54fea501fa8",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

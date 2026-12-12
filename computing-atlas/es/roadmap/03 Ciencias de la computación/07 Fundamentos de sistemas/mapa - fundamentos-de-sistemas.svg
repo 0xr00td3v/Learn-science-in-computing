@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2113" height="1126" viewBox="0 0 2113 1126" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">
+<!-- generado por sistema/motor/roadmap.py — no editar a mano: se regenera desde la estructura del vault -->
+<title>Fundamentos de sistemas</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g fill="none" stroke="#000000" stroke-width="1">
+<path d="M245.0,568.5 H268.0 V79.0 H291.0"/>
+<path d="M245.0,568.5 H268.0 V255.0 H291.0"/>
+<path d="M245.0,568.5 H268.0 V398.0 H291.0"/>
+<path d="M245.0,568.5 H268.0 V519.0 H291.0"/>
+<path d="M245.0,568.5 H268.0 V717.0 H291.0"/>
+<path d="M245.0,568.5 H268.0 V871.0 H291.0"/>
+<path d="M245.0,568.5 H268.0 V948.0 H291.0"/>
+<path d="M245.0,568.5 H268.0 V1003.0 H291.0"/>
+<path d="M245.0,568.5 H268.0 V1058.0 H291.0"/>
+<path d="M725.0,79.0 H748.0 V24.0 H771.0"/>
+<path d="M725.0,79.0 H748.0 V46.0 H771.0"/>
+<path d="M725.0,79.0 H748.0 V68.0 H771.0"/>
+<path d="M725.0,79.0 H748.0 V90.0 H771.0"/>
+<path d="M725.0,79.0 H748.0 V112.0 H771.0"/>
+<path d="M725.0,79.0 H748.0 V134.0 H771.0"/>
+<path d="M683.0,255.0 H727.0 V156.0 H771.0"/>
+<path d="M683.0,255.0 H727.0 V178.0 H771.0"/>
+<path d="M683.0,255.0 H727.0 V200.0 H771.0"/>
+<path d="M683.0,255.0 H727.0 V222.0 H771.0"/>
+<path d="M683.0,255.0 H727.0 V244.0 H771.0"/>
+<path d="M683.0,255.0 H727.0 V266.0 H771.0"/>
+<path d="M683.0,255.0 H727.0 V288.0 H771.0"/>
+<path d="M683.0,255.0 H727.0 V310.0 H771.0"/>
+<path d="M683.0,255.0 H727.0 V332.0 H771.0"/>
+<path d="M683.0,255.0 H727.0 V354.0 H771.0"/>
+<path d="M573.8,398.0 H672.4 V376.0 H771.0"/>
+<path d="M573.8,398.0 H672.4 V398.0 H771.0"/>
+<path d="M573.8,398.0 H672.4 V420.0 H771.0"/>
+<path d="M632.6,519.0 H701.8 V442.0 H771.0"/>
+<path d="M632.6,519.0 H701.8 V464.0 H771.0"/>
+<path d="M632.6,519.0 H701.8 V486.0 H771.0"/>
+<path d="M632.6,519.0 H701.8 V508.0 H771.0"/>
+<path d="M632.6,519.0 H701.8 V530.0 H771.0"/>
+<path d="M632.6,519.0 H701.8 V552.0 H771.0"/>
+<path d="M632.6,519.0 H701.8 V574.0 H771.0"/>
+<path d="M632.6,519.0 H701.8 V596.0 H771.0"/>
+<path d="M649.4,717.0 H710.2 V618.0 H771.0"/>
+<path d="M649.4,717.0 H710.2 V640.0 H771.0"/>
+<path d="M649.4,717.0 H710.2 V662.0 H771.0"/>
+<path d="M649.4,717.0 H710.2 V684.0 H771.0"/>
+<path d="M649.4,717.0 H710.2 V706.0 H771.0"/>
+<path d="M649.4,717.0 H710.2 V728.0 H771.0"/>
+<path d="M649.4,717.0 H710.2 V750.0 H771.0"/>
+<path d="M649.4,717.0 H710.2 V772.0 H771.0"/>
+<path d="M649.4,717.0 H710.2 V794.0 H771.0"/>
+<path d="M649.4,717.0 H710.2 V816.0 H771.0"/>
+<path d="M624.2,871.0 H697.6 V838.0 H771.0"/>
+<path d="M624.2,871.0 H697.6 V860.0 H771.0"/>
+<path d="M624.2,871.0 H697.6 V882.0 H771.0"/>
+<path d="M624.2,871.0 H697.6 V904.0 H771.0"/>
+<path d="M590.6,948.0 H680.8 V926.0 H771.0"/>
+<path d="M590.6,948.0 H680.8 V948.0 H771.0"/>
+<path d="M590.6,948.0 H680.8 V970.0 H771.0"/>
+<path d="M548.6,1003.0 H659.8 V992.0 H771.0"/>
+<path d="M548.6,1003.0 H659.8 V1014.0 H771.0"/>
+<path d="M699.8,1058.0 H735.4 V1036.0 H771.0"/>
+<path d="M699.8,1058.0 H735.4 V1058.0 H771.0"/>
+<path d="M699.8,1058.0 H735.4 V1080.0 H771.0"/>
+</g>
+<g data-id="fundamentos-de-sistemas"><rect x="24.0" y="559.5" width="221.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="31.0" y="572.5" font-size="15" font-weight="bold">Fundamentos de sistemas</text></g>
+<g data-id="cs-sf-overview"><rect x="291.0" y="70.0" width="434.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="298.0" y="83.0" font-size="14" font-weight="normal">SF-Overview  Panorama de los sistemas informáticos</text></g>
+<g data-id="cs-sf-overview#t01"><text x="778.0" y="28.0" font-size="12" font-weight="normal" font-style="italic">Basic building blocks and components of a computer (gates, flip-flops, registers, interconnections; datapath + control + memory)</text></g>
+<g data-id="cs-sf-overview#t02"><text x="778.0" y="50.0" font-size="12" font-weight="normal" font-style="italic">Hardware as a computational paradigm: Fundamental logic building blocks; Logic expressions, minimization, sum of product forms</text></g>
+<g data-id="cs-sf-overview#t03"><text x="778.0" y="72.0" font-size="12" font-weight="normal" font-style="italic">Programming abstractions, interfaces, use of libraries</text></g>
+<g data-id="cs-sf-overview#t04"><text x="778.0" y="94.0" font-size="12" font-weight="normal" font-style="italic">Distinction and interaction between application and OS services, remote procedure call</text></g>
+<g data-id="cs-sf-overview#t05"><text x="778.0" y="116.0" font-size="12" font-weight="normal" font-style="italic">Basic concept of pipelining, overlapped processing stages</text></g>
+<g data-id="cs-sf-overview#t06"><text x="778.0" y="138.0" font-size="12" font-weight="normal" font-style="italic">Basic concept of scaling: performance vs problem size</text></g>
+<g data-id="cs-sf-foundations"><rect x="291.0" y="246.0" width="392.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="298.0" y="259.0" font-size="14" font-weight="normal">SF-Foundations  Conceptos básicos de sistemas</text></g>
+<g data-id="cs-sf-foundations#t01"><text x="778.0" y="160.0" font-size="12" font-weight="normal" font-style="italic">Digital vs Analog/Discrete vs Continuous Systems</text></g>
+<g data-id="cs-sf-foundations#t02"><text x="778.0" y="182.0" font-size="12" font-weight="normal" font-style="italic">Simple logic gates, logical expressions, Boolean logic simplification</text></g>
+<g data-id="cs-sf-foundations#t03"><text x="778.0" y="204.0" font-size="12" font-weight="normal" font-style="italic">Clocks, State, Sequencing</text></g>
+<g data-id="cs-sf-foundations#t04"><text x="778.0" y="226.0" font-size="12" font-weight="normal" font-style="italic">State and state transition (e.g., starting state, final state, life cycle of states)</text></g>
+<g data-id="cs-sf-foundations#t05"><text x="778.0" y="248.0" font-size="12" font-weight="normal" font-style="italic">Finite state machines (e.g., NFA, DFA)</text></g>
+<g data-id="cs-sf-foundations#t06"><text x="778.0" y="270.0" font-size="12" font-weight="normal" font-style="italic">Combinational Logic, Sequential Logic, Registers, Memories</text></g>
+<g data-id="cs-sf-foundations#t07"><text x="778.0" y="292.0" font-size="12" font-weight="normal" font-style="italic">Computers and Network Protocols as examples of State Machines</text></g>
+<g data-id="cs-sf-foundations#t08"><text x="778.0" y="314.0" font-size="12" font-weight="normal" font-style="italic">Sequential vs parallel processing.</text></g>
+<g data-id="cs-sf-foundations#t09"><text x="778.0" y="336.0" font-size="12" font-weight="normal" font-style="italic">Application-level sequential processing: single thread</text></g>
+<g data-id="cs-sf-foundations#t10"><text x="778.0" y="358.0" font-size="12" font-weight="normal" font-style="italic">Simple application-level parallel processing: request level (web services/client-server/distributed), single thread per server, multiple threads with multiple servers, pipelining</text></g>
+<g data-id="cs-sf-resource"><rect x="291.0" y="389.0" width="282.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="298.0" y="402.0" font-size="14" font-weight="normal">SF-Resource  Gestión de recursos</text></g>
+<g data-id="cs-sf-resource#t01"><text x="778.0" y="380.0" font-size="12" font-weight="normal" font-style="italic">Different types of resources (e.g., processor share, memory, disk, net bandwidth)</text></g>
+<g data-id="cs-sf-resource#t02"><text x="778.0" y="402.0" font-size="12" font-weight="normal" font-style="italic">Common resource allocation/scheduling algorithms (e.g., first-come-first-serve, priority-based scheduling, fair scheduling, and preemptive scheduling)</text></g>
+<g data-id="cs-sf-resource#t03"><text x="778.0" y="424.0" font-size="12" font-weight="normal" font-style="italic">Advantages and disadvantages of common scheduling algorithms</text></g>
+<g data-id="cs-sf-performance"><rect x="291.0" y="510.0" width="341.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="298.0" y="523.0" font-size="14" font-weight="normal">SF-Performance  Rendimiento del sistema</text></g>
+<g data-id="cs-sf-performance#t01"><text x="778.0" y="446.0" font-size="12" font-weight="normal" font-style="italic">Latencies in computer systems</text></g>
+<g data-id="cs-sf-performance#t02"><text x="778.0" y="468.0" font-size="12" font-weight="normal" font-style="italic">Caches and the effects of spatial and temporal locality on performance in processors and systems</text></g>
+<g data-id="cs-sf-performance#t03"><text x="778.0" y="490.0" font-size="12" font-weight="normal" font-style="italic">Caches and cache coherency in databases, operating systems, distributed systems, and computer architecture</text></g>
+<g data-id="cs-sf-performance#t04"><text x="778.0" y="512.0" font-size="12" font-weight="normal" font-style="italic">Introduction to the processor memory hierarchy</text></g>
+<g data-id="cs-sf-performance#t05"><text x="778.0" y="534.0" font-size="12" font-weight="normal" font-style="italic">The formula for average memory access time</text></g>
+<g data-id="cs-sf-performance#t06"><text x="778.0" y="556.0" font-size="12" font-weight="normal" font-style="italic">Rationale of virtualization and isolation: protection and predictable performance</text></g>
+<g data-id="cs-sf-performance#t07"><text x="778.0" y="578.0" font-size="12" font-weight="normal" font-style="italic">Levels of indirection, illustrated by virtual memory for managing physical memory resources</text></g>
+<g data-id="cs-sf-performance#t08"><text x="778.0" y="600.0" font-size="12" font-weight="normal" font-style="italic">Methods for implementing virtual memory and virtual machines</text></g>
+<g data-id="cs-sf-evaluation"><rect x="291.0" y="708.0" width="358.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="298.0" y="721.0" font-size="14" font-weight="normal">SF-Evaluation  Evaluación del rendimiento</text></g>
+<g data-id="cs-sf-evaluation#t01"><text x="778.0" y="622.0" font-size="12" font-weight="normal" font-style="italic">Performance figures of merit</text></g>
+<g data-id="cs-sf-evaluation#t02"><text x="778.0" y="644.0" font-size="12" font-weight="normal" font-style="italic">Workloads and representative benchmarks, and methods of collecting and analyzing performance figures of merit</text></g>
+<g data-id="cs-sf-evaluation#t03"><text x="778.0" y="666.0" font-size="12" font-weight="normal" font-style="italic">CPI (Cycles per Instruction) equation as a tool for understanding tradeoffs in the design of instruction sets, processor pipelines, and memory system organizations</text></g>
+<g data-id="cs-sf-evaluation#t04"><text x="778.0" y="688.0" font-size="12" font-weight="normal" font-style="italic">Amdahl s Law: the part of the computation that cannot be sped up limits the effect of the parts that can</text></g>
+<g data-id="cs-sf-evaluation#t05"><text x="778.0" y="710.0" font-size="12" font-weight="normal" font-style="italic">Order of magnitude analysis (Big O notation)</text></g>
+<g data-id="cs-sf-evaluation#t06"><text x="778.0" y="732.0" font-size="12" font-weight="normal" font-style="italic">Analysis of slow and fast paths of a system</text></g>
+<g data-id="cs-sf-evaluation#t07"><text x="778.0" y="754.0" font-size="12" font-weight="normal" font-style="italic">Events on their effect on performance (e.g., instruction stalls, cache misses, page faults)</text></g>
+<g data-id="cs-sf-evaluation#t08"><text x="778.0" y="776.0" font-size="12" font-weight="normal" font-style="italic">Analytical tools to guide quantitative evaluation</text></g>
+<g data-id="cs-sf-evaluation#t09"><text x="778.0" y="798.0" font-size="12" font-weight="normal" font-style="italic">Understanding layered systems, workloads, and platforms, their implications for performance, and the challenges they represent for evaluation</text></g>
+<g data-id="cs-sf-evaluation#t10"><text x="778.0" y="820.0" font-size="12" font-weight="normal" font-style="italic">Microbenchmark pitfalls</text></g>
+<g data-id="cs-sf-reliability"><rect x="291.0" y="862.0" width="333.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="298.0" y="875.0" font-size="14" font-weight="normal">SF-Reliability  Fiabilidad del sistema</text></g>
+<g data-id="cs-sf-reliability#t01"><text x="778.0" y="842.0" font-size="12" font-weight="normal" font-style="italic">Distinction between bugs, faults, and failures</text></g>
+<g data-id="cs-sf-reliability#t02"><text x="778.0" y="864.0" font-size="12" font-weight="normal" font-style="italic">Reliability vs availability</text></g>
+<g data-id="cs-sf-reliability#t03"><text x="778.0" y="886.0" font-size="12" font-weight="normal" font-style="italic">Reliability through redundancy</text></g>
+<g data-id="cs-sf-reliability#t04"><text x="778.0" y="908.0" font-size="12" font-weight="normal" font-style="italic">Other approaches to reliability (e.g., journaling)</text></g>
+<g data-id="cs-sf-security"><rect x="291.0" y="939.0" width="299.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="298.0" y="952.0" font-size="14" font-weight="normal">SF-Security  Seguridad del sistema</text></g>
+<g data-id="cs-sf-security#t01"><text x="778.0" y="930.0" font-size="12" font-weight="normal" font-style="italic">Common system security issues (e.g., viruses, denial-of-service attacks, and eavesdropping)</text></g>
+<g data-id="cs-sf-security#t02"><text x="778.0" y="952.0" font-size="12" font-weight="normal" font-style="italic">Countermeasures</text></g>
+<g data-id="cs-sf-security#t03"><text x="778.0" y="974.0" font-size="12" font-weight="normal" font-style="italic">Representative countermeasure systems</text></g>
+<g data-id="cs-sf-design"><rect x="291.0" y="994.0" width="257.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="298.0" y="1007.0" font-size="14" font-weight="normal">SF-Design  Diseño de sistemas</text></g>
+<g data-id="cs-sf-design#t01"><text x="778.0" y="996.0" font-size="12" font-weight="normal" font-style="italic">Common criteria of system design (e.g., liveness, safety, robustness, scalability, and security)</text></g>
+<g data-id="cs-sf-design#t02"><text x="778.0" y="1018.0" font-size="12" font-weight="normal" font-style="italic">Designs of representative systems (e.g., Apache web server, Spark, and Linux)</text></g>
+<g data-id="cs-sf-sep"><rect x="291.0" y="1049.0" width="408.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="298.0" y="1062.0" font-size="14" font-weight="normal">SF-SEP  Sociedad, ética y profesión en sistemas</text></g>
+<g data-id="cs-sf-sep#t01"><text x="778.0" y="1040.0" font-size="12" font-weight="normal" font-style="italic">Intellectual property rights of computer systems</text></g>
+<g data-id="cs-sf-sep#t02"><text x="778.0" y="1062.0" font-size="12" font-weight="normal" font-style="italic">Common software licenses</text></g>
+<g data-id="cs-sf-sep#t03"><text x="778.0" y="1084.0" font-size="12" font-weight="normal" font-style="italic">Computer crimes</text></g>
+</svg>

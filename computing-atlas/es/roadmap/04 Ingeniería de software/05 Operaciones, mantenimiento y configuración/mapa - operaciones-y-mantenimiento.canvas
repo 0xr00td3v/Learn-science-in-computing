@@ -1,0 +1,330 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "372d3e5de932512e",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/Operaciones, mantenimiento y configuración.md",
+   "x": 38,
+   "y": 633,
+   "width": 588,
+   "height": 50
+  },
+  {
+   "id": "1d554e3ca8bf9b23",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 6.1 - Fundamentos de operaciones.md",
+   "x": 739,
+   "y": 72,
+   "width": 462,
+   "height": 50
+  },
+  {
+   "id": "2bc947655578a762",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 6.2 - Planificación de operaciones.md",
+   "x": 739,
+   "y": 138,
+   "width": 487,
+   "height": 50
+  },
+  {
+   "id": "cd2cfe3c7ef876da",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 6.3 - Entrega en operaciones.md",
+   "x": 739,
+   "y": 204,
+   "width": 411,
+   "height": 50
+  },
+  {
+   "id": "377ec82facd054bb",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 6.4 - Control de operaciones.md",
+   "x": 739,
+   "y": 270,
+   "width": 411,
+   "height": 50
+  },
+  {
+   "id": "7371089dc7c95fb8",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 6.5 - Consideraciones prácticas de operaciones.md",
+   "x": 739,
+   "y": 336,
+   "width": 638,
+   "height": 50
+  },
+  {
+   "id": "19df55698b85d17f",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 6.6 - Herramientas de operaciones.md",
+   "x": 739,
+   "y": 402,
+   "width": 474,
+   "height": 50
+  },
+  {
+   "id": "65e4068aeb2e9b65",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 7.1 - Fundamentos de mantenimiento.md",
+   "x": 739,
+   "y": 468,
+   "width": 487,
+   "height": 50
+  },
+  {
+   "id": "5a13d41a7f6025b4",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 7.2 - Cuestiones clave del mantenimiento.md",
+   "x": 739,
+   "y": 534,
+   "width": 562,
+   "height": 50
+  },
+  {
+   "id": "a34c167da892d63c",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 7.3 - Procesos de mantenimiento.md",
+   "x": 739,
+   "y": 600,
+   "width": 449,
+   "height": 50
+  },
+  {
+   "id": "f58bfa8e3fc5d769",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 7.4 - Técnicas de mantenimiento.md",
+   "x": 739,
+   "y": 666,
+   "width": 449,
+   "height": 50
+  },
+  {
+   "id": "cde48e744ffc4706",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 7.5 - Herramientas de mantenimiento.md",
+   "x": 739,
+   "y": 732,
+   "width": 499,
+   "height": 50
+  },
+  {
+   "id": "6197553fabd6b3c2",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 8.1 - Gestión del proceso de configuración.md",
+   "x": 739,
+   "y": 798,
+   "width": 588,
+   "height": 50
+  },
+  {
+   "id": "bcd7dc5778da9294",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 8.2 - Identificación de la configuración.md",
+   "x": 739,
+   "y": 864,
+   "width": 562,
+   "height": 50
+  },
+  {
+   "id": "c0df33960281c826",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 8.3 - Control de cambios.md",
+   "x": 739,
+   "y": 930,
+   "width": 361,
+   "height": 50
+  },
+  {
+   "id": "0ea90059add7a5bd",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 8.4 - Contabilidad del estado de la configuración.md",
+   "x": 739,
+   "y": 996,
+   "width": 676,
+   "height": 50
+  },
+  {
+   "id": "1a32b4092f5199d2",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 8.5 - Auditoría de la configuración.md",
+   "x": 739,
+   "y": 1062,
+   "width": 499,
+   "height": 50
+  },
+  {
+   "id": "8aa628cd5733c931",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 8.6 - Gestión de versiones y entrega.md",
+   "x": 739,
+   "y": 1128,
+   "width": 512,
+   "height": 50
+  },
+  {
+   "id": "332250fc84818af9",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 8.7 - Herramientas de gestión de la configuración.md",
+   "x": 739,
+   "y": 1194,
+   "width": 676,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "b1277962a2b1fd9c",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "1d554e3ca8bf9b23",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "38cb37523008a2b3",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "2bc947655578a762",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "434cb9761e906fe2",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "cd2cfe3c7ef876da",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "ab8cf86fcbc3156f",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "377ec82facd054bb",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "65be19b8706d9eb9",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "7371089dc7c95fb8",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "57649a3507a720b1",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "19df55698b85d17f",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "bec1b0dd2d84f7e6",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "65e4068aeb2e9b65",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "fb2723a1d1570cd5",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "5a13d41a7f6025b4",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6afa80b0c77c7b9f",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "a34c167da892d63c",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "0030ba68d7910997",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "f58bfa8e3fc5d769",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "02929cec89dbe309",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "cde48e744ffc4706",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7c38709207a3fa31",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "6197553fabd6b3c2",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7ec099de0fd4a772",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "bcd7dc5778da9294",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "3128db8cef3f74c4",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "c0df33960281c826",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "51a5b050e26a90b5",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "0ea90059add7a5bd",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "d41133b096d7b300",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "1a32b4092f5199d2",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "450a84c9a7abb746",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "8aa628cd5733c931",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "ac715dd918e4b989",
+   "fromNode": "372d3e5de932512e",
+   "fromSide": "right",
+   "toNode": "332250fc84818af9",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

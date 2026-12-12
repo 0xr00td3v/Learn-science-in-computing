@@ -1,0 +1,92 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "1ac3c37fd650b2dc",
+   "type": "file",
+   "file": "rutas/03 Ruta - Ciencias de la computación/07 Ruta - Ingeniería de software/Ruta - Ingeniería de software.md",
+   "x": 38,
+   "y": 171,
+   "width": 318,
+   "height": 50
+  },
+  {
+   "id": "fbb315f4f8b64a7d",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/03 Construcción de software/SWE 4.1 - Fundamentos de construcción.md",
+   "x": 451,
+   "y": 72,
+   "width": 512,
+   "height": 50
+  },
+  {
+   "id": "8d84d1d1313d7586",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/04 Pruebas y calidad/SWE 5.1 - Fundamentos de pruebas.md",
+   "x": 451,
+   "y": 138,
+   "width": 449,
+   "height": 50
+  },
+  {
+   "id": "f1075bd55d527020",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/05 Operaciones, mantenimiento y configuración/SWE 6.1 - Fundamentos de operaciones.md",
+   "x": 451,
+   "y": 204,
+   "width": 499,
+   "height": 50
+  },
+  {
+   "id": "d8fec41b3898baa2",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/02 Arquitectura y diseño de software/SWE 2.1 - Fundamentos de arquitectura de software.md",
+   "x": 451,
+   "y": 270,
+   "width": 663,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "53305fa4e9fc698f",
+   "fromNode": "1ac3c37fd650b2dc",
+   "fromSide": "right",
+   "toNode": "fbb315f4f8b64a7d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "c7340a95c90df000",
+   "fromNode": "1ac3c37fd650b2dc",
+   "fromSide": "right",
+   "toNode": "8d84d1d1313d7586",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "d8f2220bb79a5b93",
+   "fromNode": "1ac3c37fd650b2dc",
+   "fromSide": "right",
+   "toNode": "f1075bd55d527020",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "ccc697182421ec81",
+   "fromNode": "1ac3c37fd650b2dc",
+   "fromSide": "right",
+   "toNode": "d8fec41b3898baa2",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3288" height="694" viewBox="0 0 3288 694" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">
+<!-- generado por sistema/motor/roadmap.py — no editar a mano -->
+<title>Prerrequisitos entre áreas</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="28" font-size="12">Prerrequisitos entre áreas (izquierda → derecha). Continua gruesa: requiere (para empezar) · discontinua: recomienda · punteada: completa el área.</text>
+<defs><marker id="f" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker></defs>
+<g fill="none" stroke="#000" stroke-width="0.8">
+<path d="M684.0,66.0 C714.0,66.0 714.0,66.0 744.0,66.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M684.0,71.3 C714.0,71.3 1434.0,114.0 1464.0,114.0" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M684.0,78.4 C714.0,78.4 1074.0,210.0 1104.0,210.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M684.0,76.7 C714.0,76.7 1074.0,162.0 1104.0,162.0" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M684.0,67.8 C714.0,67.8 1794.0,66.0 1824.0,66.0" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M684.0,82.0 C714.0,82.0 1074.0,306.0 1104.0,306.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M684.0,80.2 C714.0,80.2 1434.0,258.0 1464.0,258.0" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M684.0,73.1 C714.0,73.1 2154.0,114.0 2184.0,114.0" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M684.0,69.6 C714.0,69.6 1434.0,66.0 1464.0,66.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M684.0,74.9 C714.0,74.9 714.0,114.0 744.0,114.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M1404.0,502.0 C1434.0,502.0 1434.0,178.0 1464.0,178.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M1404.0,498.0 C1434.0,498.0 2514.0,82.0 2544.0,82.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M1404.0,506.0 C1434.0,506.0 1434.0,226.0 1464.0,226.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M1404.0,510.0 C1434.0,510.0 1434.0,274.0 1464.0,274.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M1404.0,514.0 C1434.0,514.0 1434.0,322.0 1464.0,322.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M1044.0,74.0 C1074.0,74.0 2874.0,66.0 2904.0,66.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M324.0,410.0 C354.0,410.0 354.0,266.0 384.0,266.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M1764.0,114.0 C1794.0,114.0 1794.0,71.3 1824.0,71.3" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M1764.0,130.0 C1794.0,130.0 2154.0,162.0 2184.0,162.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M1764.0,122.0 C1794.0,122.0 1794.0,114.0 1824.0,114.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M684.0,114.0 C714.0,114.0 714.0,82.0 744.0,82.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M684.0,118.0 C714.0,118.0 1434.0,117.2 1464.0,117.2" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M684.0,122.0 C714.0,122.0 714.0,162.0 744.0,162.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M684.0,116.0 C714.0,116.0 1074.0,66.0 1104.0,66.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M684.0,124.0 C714.0,124.0 1074.0,165.2 1104.0,165.2" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M684.0,130.0 C714.0,130.0 1074.0,311.3 1104.0,311.3" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M684.0,128.0 C714.0,128.0 1434.0,262.0 1464.0,262.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M684.0,126.0 C714.0,126.0 714.0,218.0 744.0,218.0" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M684.0,120.0 C714.0,120.0 714.0,130.0 744.0,130.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M1044.0,170.0 C1074.0,170.0 1074.0,171.6 1104.0,171.6" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M2844.0,74.0 C2874.0,74.0 2874.0,82.0 2904.0,82.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M1404.0,546.0 C1434.0,546.0 2154.0,82.0 2184.0,82.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M1404.0,562.0 C1434.0,562.0 1434.0,410.0 1464.0,410.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M1404.0,554.0 C1434.0,554.0 2874.0,130.0 2904.0,130.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M1404.0,74.0 C1434.0,74.0 1434.0,82.0 1464.0,82.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M1404.0,162.0 C1434.0,162.0 1434.0,120.4 1464.0,120.4" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M1404.0,178.0 C1434.0,178.0 2154.0,172.7 2184.0,172.7" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M684.0,170.0 C714.0,170.0 714.0,178.0 744.0,178.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M1044.0,268.7 C1074.0,268.7 1074.0,514.0 1104.0,514.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M1044.0,258.0 C1074.0,258.0 1434.0,130.0 1464.0,130.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M1044.0,271.3 C1074.0,271.3 1074.0,554.0 1104.0,554.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M1044.0,263.3 C1074.0,263.3 1074.0,418.0 1104.0,418.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M1044.0,266.0 C1074.0,266.0 1074.0,466.0 1104.0,466.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M1044.0,260.7 C1074.0,260.7 2514.0,130.0 2544.0,130.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M1044.0,274.0 C1074.0,274.0 1074.0,602.0 1104.0,602.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M1764.0,218.0 C1794.0,218.0 1794.0,162.0 1824.0,162.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M324.0,114.0 C354.0,114.0 1074.0,168.4 1104.0,168.4" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M324.0,122.0 C354.0,122.0 354.0,226.0 384.0,226.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M324.0,130.0 C354.0,130.0 1434.0,306.0 1464.0,306.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M684.0,226.0 C714.0,226.0 1074.0,498.0 1104.0,498.0" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M684.0,211.9 C714.0,211.9 1434.0,123.6 1464.0,123.6" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M684.0,218.5 C714.0,218.5 1794.0,210.0 1824.0,210.0" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M684.0,210.0 C714.0,210.0 2514.0,76.7 2544.0,76.7" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M684.0,215.6 C714.0,215.6 1074.0,174.8 1104.0,174.8" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M684.0,221.3 C714.0,221.3 714.0,274.0 744.0,274.0" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M684.0,210.9 C714.0,210.9 1794.0,76.7 1824.0,76.7" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M684.0,219.4 C714.0,219.4 1434.0,210.0 1464.0,210.0" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M684.0,223.2 C714.0,223.2 1074.0,316.7 1104.0,316.7" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M684.0,222.2 C714.0,222.2 1434.0,266.0 1464.0,266.0" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M684.0,225.1 C714.0,225.1 1074.0,450.0 1104.0,450.0" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M684.0,212.8 C714.0,212.8 2514.0,122.0 2544.0,122.0" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M684.0,220.4 C714.0,220.4 714.0,226.0 744.0,226.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M684.0,213.8 C714.0,213.8 2154.0,124.7 2184.0,124.7" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M684.0,216.6 C714.0,216.6 2514.0,172.7 2544.0,172.7" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M684.0,217.5 C714.0,217.5 2154.0,178.0 2184.0,178.0" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M684.0,214.7 C714.0,214.7 1794.0,130.0 1824.0,130.0" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M684.0,224.1 C714.0,224.1 1434.0,314.0 1464.0,314.0" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M324.0,66.0 C354.0,66.0 354.0,74.0 384.0,74.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M324.0,69.2 C354.0,69.2 354.0,122.0 384.0,122.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M324.0,72.4 C354.0,72.4 354.0,170.0 384.0,170.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M324.0,82.0 C354.0,82.0 714.0,258.0 744.0,258.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M324.0,75.6 C354.0,75.6 354.0,210.0 384.0,210.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M324.0,78.8 C354.0,78.8 714.0,210.0 744.0,210.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M1404.0,466.0 C1434.0,466.0 1434.0,354.0 1464.0,354.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M1404.0,450.0 C1434.0,450.0 1794.0,226.0 1824.0,226.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M1044.0,211.1 C1074.0,211.1 1434.0,126.8 1464.0,126.8" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M1044.0,214.3 C1074.0,214.3 1434.0,162.0 1464.0,162.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M1044.0,215.3 C1074.0,215.3 1794.0,178.0 1824.0,178.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M1044.0,218.5 C1074.0,218.5 1794.0,215.3 1824.0,215.3" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M1044.0,219.6 C1074.0,219.6 1074.0,226.0 1104.0,226.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M1044.0,216.4 C1074.0,216.4 1074.0,178.0 1104.0,178.0" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M1044.0,220.7 C1074.0,220.7 1074.0,266.0 1104.0,266.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M1044.0,210.0 C1074.0,210.0 1794.0,82.0 1824.0,82.0" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M1044.0,222.8 C1074.0,222.8 1074.0,322.0 1104.0,322.0" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M1044.0,221.7 C1074.0,221.7 1434.0,270.0 1464.0,270.0" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M1044.0,224.9 C1074.0,224.9 1074.0,402.0 1104.0,402.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M1044.0,223.9 C1074.0,223.9 1074.0,362.0 1104.0,362.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M1044.0,226.0 C1074.0,226.0 1074.0,458.0 1104.0,458.0" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M1044.0,212.1 C1074.0,212.1 2154.0,130.0 2184.0,130.0" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M1044.0,217.5 C1074.0,217.5 2514.0,178.0 2544.0,178.0" stroke-dasharray="1,3" marker-end="url(#f)"/>
+<path d="M1044.0,213.2 C1074.0,213.2 1074.0,130.0 1104.0,130.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M2484.0,114.0 C2514.0,114.0 2514.0,66.0 2544.0,66.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M2484.0,122.0 C2514.0,122.0 2514.0,114.0 2544.0,114.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M2484.0,130.0 C2514.0,130.0 2514.0,162.0 2544.0,162.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M1404.0,594.0 C1434.0,594.0 1434.0,370.0 1464.0,370.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M1404.0,610.0 C1434.0,610.0 1434.0,458.0 1464.0,458.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M2844.0,170.0 C2874.0,170.0 2874.0,114.0 2904.0,114.0" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M1044.0,114.0 C1074.0,114.0 1074.0,82.0 1104.0,82.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M1044.0,130.0 C1074.0,130.0 1074.0,114.0 1104.0,114.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M2124.0,114.0 C2154.0,114.0 2514.0,71.3 2544.0,71.3" stroke-width="1.6" marker-end="url(#f)"/>
+<path d="M2124.0,118.0 C2154.0,118.0 2154.0,66.0 2184.0,66.0" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M2124.0,122.0 C2154.0,122.0 2154.0,119.3 2184.0,119.3" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M2124.0,126.0 C2154.0,126.0 2514.0,167.3 2544.0,167.3" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M2124.0,130.0 C2154.0,130.0 2154.0,167.3 2184.0,167.3" stroke-dasharray="5,3" marker-end="url(#f)"/>
+<path d="M1764.0,314.0 C1794.0,314.0 1794.0,220.7 1824.0,220.7" stroke-dasharray="5,3" marker-end="url(#f)"/>
+</g>
+<g data-id="matematicas-elementales"><rect x="24" y="62" width="300" height="24" fill="#fff" stroke="#000"/><text x="30" y="78" font-size="10.5">Matemáticas elementales</text></g>
+<g data-id="logica-y-demostracion"><rect x="24" y="110" width="300" height="24" fill="#fff" stroke="#000"/><text x="30" y="126" font-size="10.5">Lógica y demostración</text></g>
+<g data-id="gestion-procesos-y-modelos"><rect x="24" y="158" width="300" height="24" fill="#fff" stroke="#000"/><text x="30" y="174" font-size="10.5">Gestión, procesos y modelos</text></g>
+<g data-id="practica-profesional"><rect x="24" y="206" width="300" height="24" fill="#fff" stroke="#000"/><text x="30" y="222" font-size="10.5">Práctica profesional</text></g>
+<g data-id="historia-de-la-computacion"><rect x="24" y="254" width="300" height="24" fill="#fff" stroke="#000"/><text x="30" y="270" font-size="10.5">Historia de la computación</text></g>
+<g data-id="etica-sociedad-y-derecho"><rect x="24" y="302" width="300" height="24" fill="#fff" stroke="#000"/><text x="30" y="318" font-size="10.5">Ética, sociedad y derecho</text></g>
+<g data-id="ingenieria-como-disciplina"><rect x="24" y="350" width="300" height="24" fill="#fff" stroke="#000"/><text x="30" y="366" font-size="10.5">La ingeniería como disciplina</text></g>
+<g data-id="aprender-a-aprender"><rect x="24" y="398" width="300" height="24" fill="#fff" stroke="#000"/><text x="30" y="414" font-size="10.5">Aprender a aprender</text></g>
+<g data-id="filosofia-de-la-ciencia"><rect x="24" y="446" width="300" height="24" fill="#fff" stroke="#000" stroke-dasharray="4,3"/><text x="30" y="462" font-size="10.5">Filosofía e historia de la ciencia</text></g>
+<g data-id="lectura-escritura-y-registro"><rect x="24" y="494" width="300" height="24" fill="#fff" stroke="#000"/><text x="30" y="510" font-size="10.5">Lectura, escritura y registro del trabajo</text></g>
+<g data-id="quimica"><rect x="24" y="542" width="300" height="24" fill="#fff" stroke="#000" stroke-dasharray="4,3"/><text x="30" y="558" font-size="10.5">Química</text></g>
+<g data-id="biologia"><rect x="24" y="590" width="300" height="24" fill="#fff" stroke="#000" stroke-dasharray="4,3"/><text x="30" y="606" font-size="10.5">Biología</text></g>
+<g data-id="algebra-lineal"><rect x="384" y="62" width="300" height="24" fill="#fff" stroke="#000"/><text x="390" y="78" font-size="10.5">Álgebra lineal</text></g>
+<g data-id="calculo-y-analisis"><rect x="384" y="110" width="300" height="24" fill="#fff" stroke="#000"/><text x="390" y="126" font-size="10.5">Cálculo y análisis</text></g>
+<g data-id="fisica-para-computacion"><rect x="384" y="158" width="300" height="24" fill="#fff" stroke="#000"/><text x="390" y="174" font-size="10.5">Física para la computación</text></g>
+<g data-id="matematicas-discretas"><rect x="384" y="206" width="300" height="24" fill="#fff" stroke="#000"/><text x="390" y="222" font-size="10.5">Matemáticas discretas</text></g>
+<g data-id="ciencias-cognitivas"><rect x="384" y="254" width="300" height="24" fill="#fff" stroke="#000" stroke-dasharray="4,3"/><text x="390" y="270" font-size="10.5">Ciencias cognitivas</text></g>
+<g data-id="analisis-numerico"><rect x="744" y="62" width="300" height="24" fill="#fff" stroke="#000"/><text x="750" y="78" font-size="10.5">Análisis numérico</text></g>
+<g data-id="senales-y-sistemas"><rect x="744" y="110" width="300" height="24" fill="#fff" stroke="#000"/><text x="750" y="126" font-size="10.5">Señales y sistemas</text></g>
+<g data-id="circuitos-y-electronica"><rect x="744" y="158" width="300" height="24" fill="#fff" stroke="#000"/><text x="750" y="174" font-size="10.5">Circuitos y electrónica</text></g>
+<g data-id="probabilidad-y-estadistica"><rect x="744" y="206" width="300" height="24" fill="#fff" stroke="#000"/><text x="750" y="222" font-size="10.5">Probabilidad y estadística</text></g>
+<g data-id="fundamentos-de-programacion"><rect x="744" y="254" width="300" height="24" fill="#fff" stroke="#000"/><text x="750" y="270" font-size="10.5">Fundamentos de programación</text></g>
+<g data-id="control-y-automatizacion"><rect x="1104" y="62" width="300" height="24" fill="#fff" stroke="#000" stroke-dasharray="4,3"/><text x="1110" y="78" font-size="10.5">Control y automatización</text></g>
+<g data-id="telecomunicaciones-e-informacion"><rect x="1104" y="110" width="300" height="24" fill="#fff" stroke="#000" stroke-dasharray="4,3"/><text x="1110" y="126" font-size="10.5">Telecomunicaciones y teoría de la información</text></g>
+<g data-id="diseno-digital"><rect x="1104" y="158" width="300" height="24" fill="#fff" stroke="#000"/><text x="1110" y="174" font-size="10.5">Diseño digital</text></g>
+<g data-id="computacion-cuantica"><rect x="1104" y="206" width="300" height="24" fill="#fff" stroke="#000" stroke-dasharray="4,3"/><text x="1110" y="222" font-size="10.5">Computación cuántica</text></g>
+<g data-id="economia-de-la-ingenieria"><rect x="1104" y="254" width="300" height="24" fill="#fff" stroke="#000"/><text x="1110" y="270" font-size="10.5">Economía de la ingeniería de software</text></g>
+<g data-id="graficos-y-tecnicas-interactivas"><rect x="1104" y="302" width="300" height="24" fill="#fff" stroke="#000"/><text x="1110" y="318" font-size="10.5">Gráficos y técnicas interactivas</text></g>
+<g data-id="metodo-cientifico-y-empirico"><rect x="1104" y="350" width="300" height="24" fill="#fff" stroke="#000"/><text x="1110" y="366" font-size="10.5">Método científico e investigación empírica</text></g>
+<g data-id="interaccion-persona-computador"><rect x="1104" y="398" width="300" height="24" fill="#fff" stroke="#000"/><text x="1110" y="414" font-size="10.5">Interacción persona-computador</text></g>
+<g data-id="paradigmas-y-lenguajes"><rect x="1104" y="446" width="300" height="24" fill="#fff" stroke="#000"/><text x="1110" y="462" font-size="10.5">Paradigmas y lenguajes de programación</text></g>
+<g data-id="algoritmos-y-estructuras-de-datos"><rect x="1104" y="494" width="300" height="24" fill="#fff" stroke="#000"/><text x="1110" y="510" font-size="10.5">Algoritmos y estructuras de datos</text></g>
+<g data-id="construccion-de-software"><rect x="1104" y="542" width="300" height="24" fill="#fff" stroke="#000"/><text x="1110" y="558" font-size="10.5">Construcción de software</text></g>
+<g data-id="requisitos"><rect x="1104" y="590" width="300" height="24" fill="#fff" stroke="#000"/><text x="1110" y="606" font-size="10.5">Requisitos</text></g>
+<g data-id="operaciones-y-mantenimiento"><rect x="2184" y="62" width="300" height="24" fill="#fff" stroke="#000"/><text x="2190" y="78" font-size="10.5">Operaciones, mantenimiento y configuración</text></g>
+<g data-id="redes-y-comunicaciones"><rect x="2184" y="110" width="300" height="24" fill="#fff" stroke="#000"/><text x="2190" y="126" font-size="10.5">Redes y comunicaciones</text></g>
+<g data-id="sistemas-embebidos"><rect x="2184" y="158" width="300" height="24" fill="#fff" stroke="#000"/><text x="2190" y="174" font-size="10.5">Sistemas embebidos y tiempo real</text></g>
+<g data-id="robotica"><rect x="1464" y="62" width="300" height="24" fill="#fff" stroke="#000" stroke-dasharray="4,3"/><text x="1470" y="78" font-size="10.5">Robótica</text></g>
+<g data-id="arquitectura-de-computadores"><rect x="1464" y="110" width="300" height="24" fill="#fff" stroke="#000"/><text x="1470" y="126" font-size="10.5">Arquitectura de computadores</text></g>
+<g data-id="bioinformatica"><rect x="1464" y="158" width="300" height="24" fill="#fff" stroke="#000" stroke-dasharray="4,3"/><text x="1470" y="174" font-size="10.5">Bioinformática y biología computacional</text></g>
+<g data-id="gestion-de-datos"><rect x="1464" y="206" width="300" height="24" fill="#fff" stroke="#000"/><text x="1470" y="222" font-size="10.5">Gestión de datos</text></g>
+<g data-id="inteligencia-artificial"><rect x="1464" y="254" width="300" height="24" fill="#fff" stroke="#000"/><text x="1470" y="270" font-size="10.5">Inteligencia artificial</text></g>
+<g data-id="teoria-de-la-computacion"><rect x="1464" y="302" width="300" height="24" fill="#fff" stroke="#000"/><text x="1470" y="318" font-size="10.5">Teoría de la computación</text></g>
+<g data-id="arquitectura-y-diseno-de-software"><rect x="1464" y="350" width="300" height="24" fill="#fff" stroke="#000"/><text x="1470" y="366" font-size="10.5">Arquitectura y diseño de software</text></g>
+<g data-id="pruebas-y-calidad"><rect x="1464" y="398" width="300" height="24" fill="#fff" stroke="#000"/><text x="1470" y="414" font-size="10.5">Pruebas y calidad</text></g>
+<g data-id="ingenieria-de-sistemas"><rect x="1464" y="446" width="300" height="24" fill="#fff" stroke="#000" stroke-dasharray="4,3"/><text x="1470" y="462" font-size="10.5">Ingeniería de sistemas</text></g>
+<g data-id="fundamentos-de-sistemas"><rect x="1824" y="62" width="300" height="24" fill="#fff" stroke="#000"/><text x="1830" y="78" font-size="10.5">Fundamentos de sistemas</text></g>
+<g data-id="sistemas-operativos"><rect x="1824" y="110" width="300" height="24" fill="#fff" stroke="#000"/><text x="1830" y="126" font-size="10.5">Sistemas operativos</text></g>
+<g data-id="ciencia-de-datos"><rect x="1824" y="158" width="300" height="24" fill="#fff" stroke="#000" stroke-dasharray="4,3"/><text x="1830" y="174" font-size="10.5">Ciencia de datos</text></g>
+<g data-id="compiladores-e-implementacion"><rect x="1824" y="206" width="300" height="24" fill="#fff" stroke="#000"/><text x="1830" y="222" font-size="10.5">Compiladores e implementación de lenguajes</text></g>
+<g data-id="computacion-paralela-y-distribuida"><rect x="2544" y="62" width="300" height="24" fill="#fff" stroke="#000"/><text x="2550" y="78" font-size="10.5">Computación paralela y distribuida</text></g>
+<g data-id="plataformas-especializadas"><rect x="2544" y="110" width="300" height="24" fill="#fff" stroke="#000"/><text x="2550" y="126" font-size="10.5">Plataformas especializadas</text></g>
+<g data-id="seguridad"><rect x="2544" y="158" width="300" height="24" fill="#fff" stroke="#000"/><text x="2550" y="174" font-size="10.5">Seguridad</text></g>
+<g data-id="computacion-cientifica"><rect x="2904" y="62" width="300" height="24" fill="#fff" stroke="#000" stroke-dasharray="4,3"/><text x="2910" y="78" font-size="10.5">Computación científica</text></g>
+<g data-id="seguridad-del-software"><rect x="2904" y="110" width="300" height="24" fill="#fff" stroke="#000"/><text x="2910" y="126" font-size="10.5">Seguridad del software</text></g>
+</svg>

@@ -1,0 +1,364 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "0113fe974578696a",
+   "type": "file",
+   "file": "rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/Ruta - Sistemas computacionales.md",
+   "x": 38,
+   "y": 484,
+   "width": 345,
+   "height": 50
+  },
+  {
+   "id": "1b507837abd8588c",
+   "type": "file",
+   "file": "rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/01 Ruta - Del programa a la máquina/Ruta - Del programa a la máquina.md",
+   "x": 480,
+   "y": 204,
+   "width": 373,
+   "height": 50
+  },
+  {
+   "id": "2e4bf6a865552245",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/AR-Representation - Representación de datos a nivel de máquina.md",
+   "x": 1073,
+   "y": 72,
+   "width": 733,
+   "height": 50
+  },
+  {
+   "id": "85ad8f69723fcd6b",
+   "type": "file",
+   "file": "roadmap/02 Física e ingeniería electrónica para la computación/03 Diseño digital/AR-Logic - Lógica digital y sistemas digitales.md",
+   "x": 1073,
+   "y": 138,
+   "width": 561,
+   "height": 50
+  },
+  {
+   "id": "1fc6891367c78020",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/AR-Assembly - Organización de la máquina a nivel de ensamblador.md",
+   "x": 1073,
+   "y": 204,
+   "width": 744,
+   "height": 50
+  },
+  {
+   "id": "c1e18e4074b6860d",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/AR-Organization - Organización funcional.md",
+   "x": 1073,
+   "y": 270,
+   "width": 496,
+   "height": 50
+  },
+  {
+   "id": "571b331e93254281",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/06 Arquitectura de computadores/AR-Memory - Jerarquía de memoria.md",
+   "x": 1073,
+   "y": 336,
+   "width": 409,
+   "height": 50
+  },
+  {
+   "id": "12338ef62c18dfd4",
+   "type": "file",
+   "file": "rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/Ruta - Sistemas operativos en profundidad.md",
+   "x": 480,
+   "y": 501,
+   "width": 487,
+   "height": 50
+  },
+  {
+   "id": "c1a3a1888fb28168",
+   "type": "file",
+   "file": "rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/01 Ruta - Procesos y planificación/Ruta - Procesos y planificación.md",
+   "x": 1073,
+   "y": 402,
+   "width": 334,
+   "height": 50
+  },
+  {
+   "id": "3735d68dadf0bf94",
+   "type": "text",
+   "text": "… 3 pasos: abre la ruta",
+   "x": 1941,
+   "y": 402,
+   "width": 248,
+   "height": 50
+  },
+  {
+   "id": "b5d40328f7051d9c",
+   "type": "file",
+   "file": "rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/02 Ruta - Memoria/Ruta - Memoria.md",
+   "x": 1073,
+   "y": 468,
+   "width": 160,
+   "height": 50
+  },
+  {
+   "id": "bdadf277ca8a4cac",
+   "type": "text",
+   "text": "… 3 pasos: abre la ruta",
+   "x": 1941,
+   "y": 468,
+   "width": 248,
+   "height": 50
+  },
+  {
+   "id": "dabd386a784abe3b",
+   "type": "file",
+   "file": "rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/03 Ruta - Concurrencia/Ruta - Concurrencia.md",
+   "x": 1073,
+   "y": 534,
+   "width": 204,
+   "height": 50
+  },
+  {
+   "id": "7fe498ab0d1cbb0f",
+   "type": "text",
+   "text": "… 1 pasos: abre la ruta",
+   "x": 1941,
+   "y": 534,
+   "width": 248,
+   "height": 50
+  },
+  {
+   "id": "5331e1e5fcb620cd",
+   "type": "file",
+   "file": "rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/04 Ruta - Persistencia/Ruta - Persistencia.md",
+   "x": 1073,
+   "y": 600,
+   "width": 204,
+   "height": 50
+  },
+  {
+   "id": "5e32de8a214f4627",
+   "type": "text",
+   "text": "… 3 pasos: abre la ruta",
+   "x": 1941,
+   "y": 600,
+   "width": 248,
+   "height": 50
+  },
+  {
+   "id": "26d67d75b7106686",
+   "type": "file",
+   "file": "rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/03 Ruta - Redes/Ruta - Redes.md",
+   "x": 480,
+   "y": 765,
+   "width": 160,
+   "height": 50
+  },
+  {
+   "id": "8c7d14790bf44345",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/NC-Fundamentals - Fundamentos de redes.md",
+   "x": 1073,
+   "y": 666,
+   "width": 474,
+   "height": 50
+  },
+  {
+   "id": "e2e992128610233e",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/NC-Reliability - Soporte de fiabilidad.md",
+   "x": 1073,
+   "y": 732,
+   "width": 474,
+   "height": 50
+  },
+  {
+   "id": "314be538e946b664",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/NC-Routing - Encaminamiento y reenvío.md",
+   "x": 1073,
+   "y": 798,
+   "width": 463,
+   "height": 50
+  },
+  {
+   "id": "80b43ef1cd4c7ede",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/NC-Applications - Aplicaciones en red.md",
+   "x": 1073,
+   "y": 864,
+   "width": 463,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "61c993f69c0206a8",
+   "fromNode": "0113fe974578696a",
+   "fromSide": "right",
+   "toNode": "1b507837abd8588c",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9ce5145be483f5d3",
+   "fromNode": "0113fe974578696a",
+   "fromSide": "right",
+   "toNode": "12338ef62c18dfd4",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "75470747f04d243e",
+   "fromNode": "0113fe974578696a",
+   "fromSide": "right",
+   "toNode": "26d67d75b7106686",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "819bd4041a254331",
+   "fromNode": "1b507837abd8588c",
+   "fromSide": "right",
+   "toNode": "2e4bf6a865552245",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "35990336f79ca287",
+   "fromNode": "1b507837abd8588c",
+   "fromSide": "right",
+   "toNode": "85ad8f69723fcd6b",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "187387324700e586",
+   "fromNode": "1b507837abd8588c",
+   "fromSide": "right",
+   "toNode": "1fc6891367c78020",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7344ec59acda396f",
+   "fromNode": "1b507837abd8588c",
+   "fromSide": "right",
+   "toNode": "c1e18e4074b6860d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "ce26bc5bd090ca23",
+   "fromNode": "1b507837abd8588c",
+   "fromSide": "right",
+   "toNode": "571b331e93254281",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7eb9661850ba4d85",
+   "fromNode": "12338ef62c18dfd4",
+   "fromSide": "right",
+   "toNode": "c1a3a1888fb28168",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "216b006c8a904c99",
+   "fromNode": "12338ef62c18dfd4",
+   "fromSide": "right",
+   "toNode": "b5d40328f7051d9c",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4b198845a66fd4c2",
+   "fromNode": "12338ef62c18dfd4",
+   "fromSide": "right",
+   "toNode": "dabd386a784abe3b",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "29745e7ae9186a4a",
+   "fromNode": "12338ef62c18dfd4",
+   "fromSide": "right",
+   "toNode": "5331e1e5fcb620cd",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4f2528526d2f7f61",
+   "fromNode": "c1a3a1888fb28168",
+   "fromSide": "right",
+   "toNode": "3735d68dadf0bf94",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "e9cdbf9fd6860be0",
+   "fromNode": "b5d40328f7051d9c",
+   "fromSide": "right",
+   "toNode": "bdadf277ca8a4cac",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "2ddb318243b498d4",
+   "fromNode": "dabd386a784abe3b",
+   "fromSide": "right",
+   "toNode": "7fe498ab0d1cbb0f",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "042c0444f9a94713",
+   "fromNode": "5331e1e5fcb620cd",
+   "fromSide": "right",
+   "toNode": "5e32de8a214f4627",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "90eece890ec6d87d",
+   "fromNode": "26d67d75b7106686",
+   "fromSide": "right",
+   "toNode": "8c7d14790bf44345",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6ba4b7ef6b08f99a",
+   "fromNode": "26d67d75b7106686",
+   "fromSide": "right",
+   "toNode": "e2e992128610233e",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "13e6e01d16d472f2",
+   "fromNode": "26d67d75b7106686",
+   "fromSide": "right",
+   "toNode": "314be538e946b664",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "55b3c4a8c03973eb",
+   "fromNode": "26d67d75b7106686",
+   "fromSide": "right",
+   "toNode": "80b43ef1cd4c7ede",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

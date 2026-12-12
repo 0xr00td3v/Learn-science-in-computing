@@ -1,0 +1,228 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "cf35e1e9c96354c0",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/04 Pruebas y calidad/Pruebas y calidad.md",
+   "x": 38,
+   "y": 435,
+   "width": 250,
+   "height": 50
+  },
+  {
+   "id": "6e8d62ba733b7be2",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/04 Pruebas y calidad/SWE 5.1 - Fundamentos de pruebas.md",
+   "x": 379,
+   "y": 72,
+   "width": 411,
+   "height": 50
+  },
+  {
+   "id": "88699d5956c65a0c",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/04 Pruebas y calidad/SWE 5.2 - Niveles de prueba.md",
+   "x": 379,
+   "y": 138,
+   "width": 348,
+   "height": 50
+  },
+  {
+   "id": "6da6768971da88e1",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/04 Pruebas y calidad/SWE 5.3 - Técnicas de prueba.md",
+   "x": 379,
+   "y": 204,
+   "width": 361,
+   "height": 50
+  },
+  {
+   "id": "3d94cabf44c86c0d",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/04 Pruebas y calidad/SWE 5.4 - Medidas de las pruebas.md",
+   "x": 379,
+   "y": 270,
+   "width": 411,
+   "height": 50
+  },
+  {
+   "id": "c21cb289f1ff7f93",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/04 Pruebas y calidad/SWE 5.5 - Proceso de pruebas.md",
+   "x": 379,
+   "y": 336,
+   "width": 361,
+   "height": 50
+  },
+  {
+   "id": "558d68c80bd36ccc",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/04 Pruebas y calidad/SWE 5.6 - Pruebas en procesos y dominios.md",
+   "x": 379,
+   "y": 402,
+   "width": 512,
+   "height": 50
+  },
+  {
+   "id": "e4113fe888dac3c7",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/04 Pruebas y calidad/SWE 5.7 - Pruebas y tecnologías emergentes.md",
+   "x": 379,
+   "y": 468,
+   "width": 537,
+   "height": 50
+  },
+  {
+   "id": "df234df4f520efd8",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/04 Pruebas y calidad/SWE 5.8 - Herramientas de prueba.md",
+   "x": 379,
+   "y": 534,
+   "width": 411,
+   "height": 50
+  },
+  {
+   "id": "3d5ed584746c80bf",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/04 Pruebas y calidad/SWE 12.1 - Fundamentos de calidad del software.md",
+   "x": 379,
+   "y": 600,
+   "width": 588,
+   "height": 50
+  },
+  {
+   "id": "ab77ad1af7a30065",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/04 Pruebas y calidad/SWE 12.2 - Gestión de la calidad.md",
+   "x": 379,
+   "y": 666,
+   "width": 411,
+   "height": 50
+  },
+  {
+   "id": "fd6a77f4467ed391",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/04 Pruebas y calidad/SWE 12.3 - Aseguramiento de la calidad.md",
+   "x": 379,
+   "y": 732,
+   "width": 487,
+   "height": 50
+  },
+  {
+   "id": "5038327c900bd883",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/04 Pruebas y calidad/SWE 12.4 - Herramientas de calidad.md",
+   "x": 379,
+   "y": 798,
+   "width": 436,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "59eeb5e3db1d629e",
+   "fromNode": "cf35e1e9c96354c0",
+   "fromSide": "right",
+   "toNode": "6e8d62ba733b7be2",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "c069a9ca78fbcf0e",
+   "fromNode": "cf35e1e9c96354c0",
+   "fromSide": "right",
+   "toNode": "88699d5956c65a0c",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9286df3e8758e434",
+   "fromNode": "cf35e1e9c96354c0",
+   "fromSide": "right",
+   "toNode": "6da6768971da88e1",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4e5c01ad5d93e2d4",
+   "fromNode": "cf35e1e9c96354c0",
+   "fromSide": "right",
+   "toNode": "3d94cabf44c86c0d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "3c3f1ea035f1d852",
+   "fromNode": "cf35e1e9c96354c0",
+   "fromSide": "right",
+   "toNode": "c21cb289f1ff7f93",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "dd313eac7e82ecbe",
+   "fromNode": "cf35e1e9c96354c0",
+   "fromSide": "right",
+   "toNode": "558d68c80bd36ccc",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9454a57cfeb65355",
+   "fromNode": "cf35e1e9c96354c0",
+   "fromSide": "right",
+   "toNode": "e4113fe888dac3c7",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "684457f35d74646a",
+   "fromNode": "cf35e1e9c96354c0",
+   "fromSide": "right",
+   "toNode": "df234df4f520efd8",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6d375eeb826a3e89",
+   "fromNode": "cf35e1e9c96354c0",
+   "fromSide": "right",
+   "toNode": "3d5ed584746c80bf",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "eae6114b3810c5d8",
+   "fromNode": "cf35e1e9c96354c0",
+   "fromSide": "right",
+   "toNode": "ab77ad1af7a30065",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "352ab364d642d3f5",
+   "fromNode": "cf35e1e9c96354c0",
+   "fromSide": "right",
+   "toNode": "fd6a77f4467ed391",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "1335af9ebd709f8f",
+   "fromNode": "cf35e1e9c96354c0",
+   "fromSide": "right",
+   "toNode": "5038327c900bd883",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

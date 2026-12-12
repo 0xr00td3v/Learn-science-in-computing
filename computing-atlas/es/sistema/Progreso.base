@@ -1,0 +1,24 @@
+filters:
+  and:
+    - file.inFolder("roadmap")
+    - 'tipo == "unidad"'
+views:
+  - type: table
+    name: En curso
+    filters:
+      and:
+        - 'estado != "sin-empezar"'
+    order:
+      - file.name
+      - estado
+      - codigo
+      - procedencia
+  - type: table
+    name: Todas las unidades
+    groupBy:
+      property: note.estado
+      direction: ASC
+    order:
+      - file.name
+      - estado
+      - codigo

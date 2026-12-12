@@ -1,0 +1,23 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "aa8574cd0dc758b7",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/19 Ciencia de datos/Ciencia de datos.md",
+   "x": 38,
+   "y": 72,
+   "width": 237,
+   "height": 50
+  }
+ ],
+ "edges": []
+}

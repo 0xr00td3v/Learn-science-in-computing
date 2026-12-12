@@ -1,0 +1,126 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "8cd22b21a67df2f9",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/14 Interacción persona-computador/Interacción persona-computador.md",
+   "x": 38,
+   "y": 237,
+   "width": 426,
+   "height": 50
+  },
+  {
+   "id": "06f99cdcf1355e70",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/14 Interacción persona-computador/HCI-User - Comprender al usuario.md",
+   "x": 566,
+   "y": 72,
+   "width": 411,
+   "height": 50
+  },
+  {
+   "id": "ff42fd6c1d2e1cb1",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/14 Interacción persona-computador/HCI-Accountability - Responsabilidad en el diseño.md",
+   "x": 566,
+   "y": 138,
+   "width": 625,
+   "height": 50
+  },
+  {
+   "id": "1a864984d6a6f4c1",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/14 Interacción persona-computador/HCI-Accessibility - Accesibilidad y diseño inclusivo.md",
+   "x": 566,
+   "y": 204,
+   "width": 663,
+   "height": 50
+  },
+  {
+   "id": "fe0f291e8d0525a3",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/14 Interacción persona-computador/HCI-Evaluation - Evaluación del diseño.md",
+   "x": 566,
+   "y": 270,
+   "width": 487,
+   "height": 50
+  },
+  {
+   "id": "17a8aeb08b630b0e",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/14 Interacción persona-computador/HCI-Design - Diseño de sistemas interactivos.md",
+   "x": 566,
+   "y": 336,
+   "width": 562,
+   "height": 50
+  },
+  {
+   "id": "24a79e05d74f11dc",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/14 Interacción persona-computador/HCI-SEP - Sociedad, ética y profesión en HCI.md",
+   "x": 566,
+   "y": 402,
+   "width": 562,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "17c6c102b02b6ac5",
+   "fromNode": "8cd22b21a67df2f9",
+   "fromSide": "right",
+   "toNode": "06f99cdcf1355e70",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "814fd3b65686b8b0",
+   "fromNode": "8cd22b21a67df2f9",
+   "fromSide": "right",
+   "toNode": "ff42fd6c1d2e1cb1",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "3720e96a68d5685f",
+   "fromNode": "8cd22b21a67df2f9",
+   "fromSide": "right",
+   "toNode": "1a864984d6a6f4c1",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "f59972105c180898",
+   "fromNode": "8cd22b21a67df2f9",
+   "fromSide": "right",
+   "toNode": "fe0f291e8d0525a3",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "1ce358749251f9dc",
+   "fromNode": "8cd22b21a67df2f9",
+   "fromSide": "right",
+   "toNode": "17a8aeb08b630b0e",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "b50d855222473a3b",
+   "fromNode": "8cd22b21a67df2f9",
+   "fromSide": "right",
+   "toNode": "24a79e05d74f11dc",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

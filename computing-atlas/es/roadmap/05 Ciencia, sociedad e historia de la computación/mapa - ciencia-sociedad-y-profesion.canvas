@@ -1,0 +1,279 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "fa40bb6983ed5404",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/Ciencia, sociedad e historia de la computación.md",
+   "x": 38,
+   "y": 418,
+   "width": 642,
+   "height": 50
+  },
+  {
+   "id": "8dcbad109b1334fb",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/01 Historia de la computación/Historia de la computación.md",
+   "x": 796,
+   "y": 204,
+   "width": 348,
+   "height": 50
+  },
+  {
+   "id": "edb6c828888dbf63",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/01 Historia de la computación/SEP-History - Historia de la computación (CS2023).md",
+   "x": 1242,
+   "y": 72,
+   "width": 539,
+   "height": 50
+  },
+  {
+   "id": "72fa9db068399228",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/01 Historia de la computación/HIS-01 - Fundamentos teóricos (1936-1950).md",
+   "x": 1242,
+   "y": 138,
+   "width": 453,
+   "height": 50
+  },
+  {
+   "id": "b3e0a6aa758b4d8d",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/01 Historia de la computación/HIS-02 - Lenguajes, sistemas operativos y la industria del software (1950-1975).md",
+   "x": 1242,
+   "y": 204,
+   "width": 863,
+   "height": 50
+  },
+  {
+   "id": "5d8c61f05fa3b77b",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/01 Historia de la computación/HIS-03 - Microprocesadores, computación personal e Internet (1970-1995).md",
+   "x": 1242,
+   "y": 270,
+   "width": 777,
+   "height": 50
+  },
+  {
+   "id": "e0898221651ab79d",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/01 Historia de la computación/HIS-04 - Web, móvil, nube y aprendizaje profundo (1990-2026).md",
+   "x": 1242,
+   "y": 336,
+   "width": 658,
+   "height": 50
+  },
+  {
+   "id": "e077075bc1ee7cde",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/Ética, sociedad y derecho.md",
+   "x": 796,
+   "y": 633,
+   "width": 336,
+   "height": 50
+  },
+  {
+   "id": "828ea050fad1a176",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/SEP-Context - Contexto social.md",
+   "x": 1242,
+   "y": 402,
+   "width": 323,
+   "height": 50
+  },
+  {
+   "id": "8cf5cdadc26000af",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/SEP-IP - Propiedad intelectual.md",
+   "x": 1242,
+   "y": 468,
+   "width": 334,
+   "height": 50
+  },
+  {
+   "id": "da2faa29281261ca",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/SEP-Privacy - Privacidad y libertades civiles.md",
+   "x": 1242,
+   "y": 534,
+   "width": 496,
+   "height": 50
+  },
+  {
+   "id": "53e2c7879e837eb7",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/SEP-Sustainability - Sostenibilidad.md",
+   "x": 1242,
+   "y": 600,
+   "width": 388,
+   "height": 50
+  },
+  {
+   "id": "e1d55ec6ff8790bf",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/SEP-Economies - Economías de la computación.md",
+   "x": 1242,
+   "y": 666,
+   "width": 474,
+   "height": 50
+  },
+  {
+   "id": "5fc5b00d59fe8cf2",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/SEP-Security - Políticas de seguridad, leyes y delitos informáticos.md",
+   "x": 1242,
+   "y": 732,
+   "width": 733,
+   "height": 50
+  },
+  {
+   "id": "dfe1d839d7f390f8",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/SEP-DEIA - Diversidad, equidad, inclusión y accesibilidad.md",
+   "x": 1242,
+   "y": 798,
+   "width": 625,
+   "height": 50
+  },
+  {
+   "id": "52309f5eb20ae1c7",
+   "type": "file",
+   "file": "roadmap/05 Ciencia, sociedad e historia de la computación/02 Ética, sociedad y derecho/SEP-Communication - Comunicación.md",
+   "x": 1242,
+   "y": 864,
+   "width": 355,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "8dc28739a9ef53a5",
+   "fromNode": "fa40bb6983ed5404",
+   "fromSide": "right",
+   "toNode": "8dcbad109b1334fb",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "b4de77a4898e0589",
+   "fromNode": "fa40bb6983ed5404",
+   "fromSide": "right",
+   "toNode": "e077075bc1ee7cde",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4d3c7ea27f83e99c",
+   "fromNode": "8dcbad109b1334fb",
+   "fromSide": "right",
+   "toNode": "edb6c828888dbf63",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "849e3c7a8820b238",
+   "fromNode": "8dcbad109b1334fb",
+   "fromSide": "right",
+   "toNode": "72fa9db068399228",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6d23467586e776d1",
+   "fromNode": "8dcbad109b1334fb",
+   "fromSide": "right",
+   "toNode": "b3e0a6aa758b4d8d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "db5acab2ef8a5e7c",
+   "fromNode": "8dcbad109b1334fb",
+   "fromSide": "right",
+   "toNode": "5d8c61f05fa3b77b",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "762ac01e1d4ad816",
+   "fromNode": "8dcbad109b1334fb",
+   "fromSide": "right",
+   "toNode": "e0898221651ab79d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "721743360da0c5f0",
+   "fromNode": "e077075bc1ee7cde",
+   "fromSide": "right",
+   "toNode": "828ea050fad1a176",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "f5b7a69ccb1edfb1",
+   "fromNode": "e077075bc1ee7cde",
+   "fromSide": "right",
+   "toNode": "8cf5cdadc26000af",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "700e38b6ef632096",
+   "fromNode": "e077075bc1ee7cde",
+   "fromSide": "right",
+   "toNode": "da2faa29281261ca",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "6b7bff5e3c7d31ab",
+   "fromNode": "e077075bc1ee7cde",
+   "fromSide": "right",
+   "toNode": "53e2c7879e837eb7",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "86abc2cd60261efa",
+   "fromNode": "e077075bc1ee7cde",
+   "fromSide": "right",
+   "toNode": "e1d55ec6ff8790bf",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "fa0bd1656902f10f",
+   "fromNode": "e077075bc1ee7cde",
+   "fromSide": "right",
+   "toNode": "5fc5b00d59fe8cf2",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9e57b7c15850ccbe",
+   "fromNode": "e077075bc1ee7cde",
+   "fromSide": "right",
+   "toNode": "dfe1d839d7f390f8",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "a7a06e563a3d96d4",
+   "fromNode": "e077075bc1ee7cde",
+   "fromSide": "right",
+   "toNode": "52309f5eb20ae1c7",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

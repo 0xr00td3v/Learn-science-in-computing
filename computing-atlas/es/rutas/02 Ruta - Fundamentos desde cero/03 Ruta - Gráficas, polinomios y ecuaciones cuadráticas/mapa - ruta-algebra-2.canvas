@@ -1,0 +1,75 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "f16ce883ac3978db",
+   "type": "file",
+   "file": "rutas/02 Ruta - Fundamentos desde cero/03 Ruta - Gráficas, polinomios y ecuaciones cuadráticas/Ruta - Gráficas, polinomios y ecuaciones cuadráticas.md",
+   "x": 38,
+   "y": 138,
+   "width": 628,
+   "height": 50
+  },
+  {
+   "id": "ec0ee9403d35ed9d",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/00 Matemáticas elementales/MEL-03 - Gráficas y sistemas de ecuaciones lineales.md",
+   "x": 782,
+   "y": 72,
+   "width": 688,
+   "height": 50
+  },
+  {
+   "id": "8da2a3afb3f456b0",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/00 Matemáticas elementales/MEL-04 - Polinomios, factorización y expresiones racionales.md",
+   "x": 782,
+   "y": 138,
+   "width": 789,
+   "height": 50
+  },
+  {
+   "id": "7a644100e030cdf2",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/00 Matemáticas elementales/MEL-05 - Raíces y ecuaciones cuadráticas.md",
+   "x": 782,
+   "y": 204,
+   "width": 550,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "7ea32c839bdea48a",
+   "fromNode": "f16ce883ac3978db",
+   "fromSide": "right",
+   "toNode": "ec0ee9403d35ed9d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "accf133ef1c10205",
+   "fromNode": "f16ce883ac3978db",
+   "fromSide": "right",
+   "toNode": "8da2a3afb3f456b0",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "11c846757642cd1d",
+   "fromNode": "f16ce883ac3978db",
+   "fromSide": "right",
+   "toNode": "7a644100e030cdf2",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

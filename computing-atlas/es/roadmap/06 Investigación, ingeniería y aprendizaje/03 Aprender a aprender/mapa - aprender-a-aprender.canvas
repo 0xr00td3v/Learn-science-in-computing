@@ -1,0 +1,109 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "ba8818f5e93e5dff",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/03 Aprender a aprender/Aprender a aprender.md",
+   "x": 38,
+   "y": 204,
+   "width": 277,
+   "height": 50
+  },
+  {
+   "id": "04255e07d7019599",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/03 Aprender a aprender/APR-01 - Recuperación y práctica distribuida.md",
+   "x": 408,
+   "y": 72,
+   "width": 562,
+   "height": 50
+  },
+  {
+   "id": "3aadf8dad29160a9",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/03 Aprender a aprender/APR-02 - Comprensión profunda.md",
+   "x": 408,
+   "y": 138,
+   "width": 373,
+   "height": 50
+  },
+  {
+   "id": "3c2a41bf0daf6413",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/03 Aprender a aprender/APR-03 - Guía, carga cognitiva y fracaso productivo.md",
+   "x": 408,
+   "y": 204,
+   "width": 651,
+   "height": 50
+  },
+  {
+   "id": "ad4e3a2a18fa88d8",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/03 Aprender a aprender/APR-04 - Metacognición y práctica deliberada.md",
+   "x": 408,
+   "y": 270,
+   "width": 562,
+   "height": 50
+  },
+  {
+   "id": "10ebdf19f02f743d",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/03 Aprender a aprender/APR-05 - Aprender con IA sin delegar el razonamiento.md",
+   "x": 408,
+   "y": 336,
+   "width": 663,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "f66e8c5a2b9a147a",
+   "fromNode": "ba8818f5e93e5dff",
+   "fromSide": "right",
+   "toNode": "04255e07d7019599",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "23a371f4a4b6c4b9",
+   "fromNode": "ba8818f5e93e5dff",
+   "fromSide": "right",
+   "toNode": "3aadf8dad29160a9",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7ecf0dbbbee0ade1",
+   "fromNode": "ba8818f5e93e5dff",
+   "fromSide": "right",
+   "toNode": "3c2a41bf0daf6413",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "2b5f8aa25f386165",
+   "fromNode": "ba8818f5e93e5dff",
+   "fromSide": "right",
+   "toNode": "ad4e3a2a18fa88d8",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "753f0e38408c4953",
+   "fromNode": "ba8818f5e93e5dff",
+   "fromSide": "right",
+   "toNode": "10ebdf19f02f743d",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

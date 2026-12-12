@@ -1,0 +1,398 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "eedd50b1eec71962",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/Investigación, ingeniería y aprendizaje.md",
+   "x": 38,
+   "y": 616,
+   "width": 547,
+   "height": 50
+  },
+  {
+   "id": "949eab93fd8ebc5b",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/01 Método científico e investigación empírica/Método científico e investigación empírica.md",
+   "x": 696,
+   "y": 171,
+   "width": 550,
+   "height": 50
+  },
+  {
+   "id": "3141d105dcba5759",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/01 Método científico e investigación empírica/SWE 18.4 - Métodos empíricos y técnicas experimentales.md",
+   "x": 1356,
+   "y": 72,
+   "width": 593,
+   "height": 50
+  },
+  {
+   "id": "2fe4aac2c3482579",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/01 Método científico e investigación empírica/SWE 18.7 - Medición.md",
+   "x": 1356,
+   "y": 138,
+   "width": 215,
+   "height": 50
+  },
+  {
+   "id": "871bd62b744b1052",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/01 Método científico e investigación empírica/SWE 18.9 - Análisis de causa raíz.md",
+   "x": 1356,
+   "y": 204,
+   "width": 366,
+   "height": 50
+  },
+  {
+   "id": "fa4f3cfff0dfb9f4",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/01 Método científico e investigación empírica/INV-01 - Revisión de literatura y lectura crítica.md",
+   "x": 1356,
+   "y": 270,
+   "width": 539,
+   "height": 50
+  },
+  {
+   "id": "d51bfbaf4e9f7e73",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/02 La ingeniería como disciplina/La ingeniería como disciplina.md",
+   "x": 696,
+   "y": 468,
+   "width": 386,
+   "height": 50
+  },
+  {
+   "id": "7becbdd56b054b6d",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/02 La ingeniería como disciplina/SWE 18.1 - El proceso de ingeniería.md",
+   "x": 1356,
+   "y": 336,
+   "width": 388,
+   "height": 50
+  },
+  {
+   "id": "91eec0fed159261e",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/02 La ingeniería como disciplina/SWE 18.2 - Diseño en ingeniería.md",
+   "x": 1356,
+   "y": 402,
+   "width": 345,
+   "height": 50
+  },
+  {
+   "id": "6a2f2f765f3b2e16",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/02 La ingeniería como disciplina/SWE 18.3 - Abstracción y encapsulación.md",
+   "x": 1356,
+   "y": 468,
+   "width": 420,
+   "height": 50
+  },
+  {
+   "id": "d4d716ef4d246294",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/02 La ingeniería como disciplina/SWE 18.6 - Modelado, simulación y prototipado.md",
+   "x": 1356,
+   "y": 534,
+   "width": 496,
+   "height": 50
+  },
+  {
+   "id": "1815de969de25c7e",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/02 La ingeniería como disciplina/SWE 18.8 - Normas.md",
+   "x": 1356,
+   "y": 600,
+   "width": 193,
+   "height": 50
+  },
+  {
+   "id": "9b2d9a2449baca13",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/03 Filosofía e historia de la ciencia/Filosofía e historia de la ciencia.md",
+   "x": 696,
+   "y": 534,
+   "width": 449,
+   "height": 50
+  },
+  {
+   "id": "ba8818f5e93e5dff",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/03 Aprender a aprender/Aprender a aprender.md",
+   "x": 696,
+   "y": 798,
+   "width": 260,
+   "height": 50
+  },
+  {
+   "id": "04255e07d7019599",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/03 Aprender a aprender/APR-01 - Recuperación y práctica distribuida.md",
+   "x": 1356,
+   "y": 666,
+   "width": 485,
+   "height": 50
+  },
+  {
+   "id": "3aadf8dad29160a9",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/03 Aprender a aprender/APR-02 - Comprensión profunda.md",
+   "x": 1356,
+   "y": 732,
+   "width": 323,
+   "height": 50
+  },
+  {
+   "id": "3c2a41bf0daf6413",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/03 Aprender a aprender/APR-03 - Guía, carga cognitiva y fracaso productivo.md",
+   "x": 1356,
+   "y": 798,
+   "width": 561,
+   "height": 50
+  },
+  {
+   "id": "ad4e3a2a18fa88d8",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/03 Aprender a aprender/APR-04 - Metacognición y práctica deliberada.md",
+   "x": 1356,
+   "y": 864,
+   "width": 485,
+   "height": 50
+  },
+  {
+   "id": "10ebdf19f02f743d",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/03 Aprender a aprender/APR-05 - Aprender con IA sin delegar el razonamiento.md",
+   "x": 1356,
+   "y": 930,
+   "width": 571,
+   "height": 50
+  },
+  {
+   "id": "d4dea743322628c8",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/04 Lectura, escritura y registro del trabajo/Lectura, escritura y registro del trabajo.md",
+   "x": 696,
+   "y": 1062,
+   "width": 537,
+   "height": 50
+  },
+  {
+   "id": "96bdea6b0d5cb193",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/04 Lectura, escritura y registro del trabajo/LEC-01 - Leer artículos y documentación técnica.md",
+   "x": 1356,
+   "y": 996,
+   "width": 517,
+   "height": 50
+  },
+  {
+   "id": "0429db9f5275a44e",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/04 Lectura, escritura y registro del trabajo/LEC-02 - Escribir para pensar y para comunicar.md",
+   "x": 1356,
+   "y": 1062,
+   "width": 507,
+   "height": 50
+  },
+  {
+   "id": "e229d290b1cc7b5a",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/04 Lectura, escritura y registro del trabajo/LEC-03 - Cuaderno de investigación, errores y diagramas propios.md",
+   "x": 1356,
+   "y": 1128,
+   "width": 690,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "cc589e9a3b15edf3",
+   "fromNode": "eedd50b1eec71962",
+   "fromSide": "right",
+   "toNode": "949eab93fd8ebc5b",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "5528ecef94db3c24",
+   "fromNode": "eedd50b1eec71962",
+   "fromSide": "right",
+   "toNode": "d51bfbaf4e9f7e73",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "e14c95f0854376b8",
+   "fromNode": "eedd50b1eec71962",
+   "fromSide": "right",
+   "toNode": "9b2d9a2449baca13",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "ab354908a8be3f5f",
+   "fromNode": "eedd50b1eec71962",
+   "fromSide": "right",
+   "toNode": "ba8818f5e93e5dff",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "08529733d3f3cd96",
+   "fromNode": "eedd50b1eec71962",
+   "fromSide": "right",
+   "toNode": "d4dea743322628c8",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "e3836c2306f29092",
+   "fromNode": "949eab93fd8ebc5b",
+   "fromSide": "right",
+   "toNode": "3141d105dcba5759",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "5827137fe3161e93",
+   "fromNode": "949eab93fd8ebc5b",
+   "fromSide": "right",
+   "toNode": "2fe4aac2c3482579",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "998fead2fe4aaa85",
+   "fromNode": "949eab93fd8ebc5b",
+   "fromSide": "right",
+   "toNode": "871bd62b744b1052",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "cbc15d2ae4bd74ab",
+   "fromNode": "949eab93fd8ebc5b",
+   "fromSide": "right",
+   "toNode": "fa4f3cfff0dfb9f4",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "2e2ad4098a1f0a9e",
+   "fromNode": "d51bfbaf4e9f7e73",
+   "fromSide": "right",
+   "toNode": "7becbdd56b054b6d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4701250348ec9f73",
+   "fromNode": "d51bfbaf4e9f7e73",
+   "fromSide": "right",
+   "toNode": "91eec0fed159261e",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "fa55584b84151d1b",
+   "fromNode": "d51bfbaf4e9f7e73",
+   "fromSide": "right",
+   "toNode": "6a2f2f765f3b2e16",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "1151690130aabc82",
+   "fromNode": "d51bfbaf4e9f7e73",
+   "fromSide": "right",
+   "toNode": "d4d716ef4d246294",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4fbd143dbd5a4e4d",
+   "fromNode": "d51bfbaf4e9f7e73",
+   "fromSide": "right",
+   "toNode": "1815de969de25c7e",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "f66e8c5a2b9a147a",
+   "fromNode": "ba8818f5e93e5dff",
+   "fromSide": "right",
+   "toNode": "04255e07d7019599",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "23a371f4a4b6c4b9",
+   "fromNode": "ba8818f5e93e5dff",
+   "fromSide": "right",
+   "toNode": "3aadf8dad29160a9",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7ecf0dbbbee0ade1",
+   "fromNode": "ba8818f5e93e5dff",
+   "fromSide": "right",
+   "toNode": "3c2a41bf0daf6413",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "2b5f8aa25f386165",
+   "fromNode": "ba8818f5e93e5dff",
+   "fromSide": "right",
+   "toNode": "ad4e3a2a18fa88d8",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "753f0e38408c4953",
+   "fromNode": "ba8818f5e93e5dff",
+   "fromSide": "right",
+   "toNode": "10ebdf19f02f743d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "2ebb0dbe87c6d0ad",
+   "fromNode": "d4dea743322628c8",
+   "fromSide": "right",
+   "toNode": "96bdea6b0d5cb193",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "baae5f72f1bb6a10",
+   "fromNode": "d4dea743322628c8",
+   "fromSide": "right",
+   "toNode": "0429db9f5275a44e",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "3192e95279743386",
+   "fromNode": "d4dea743322628c8",
+   "fromSide": "right",
+   "toNode": "e229d290b1cc7b5a",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

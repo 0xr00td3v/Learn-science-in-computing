@@ -1,0 +1,58 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "16267a92ad20f4e7",
+   "type": "file",
+   "file": "rutas/03 Ruta - Ciencias de la computación/05 Ruta - Teoría de la computación/Ruta - Teoría de la computación.md",
+   "x": 38,
+   "y": 105,
+   "width": 345,
+   "height": 50
+  },
+  {
+   "id": "7395adb3752f13c8",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/03 Teoría de la computación/AL-Models - Modelos computacionales y lenguajes formales.md",
+   "x": 480,
+   "y": 72,
+   "width": 751,
+   "height": 50
+  },
+  {
+   "id": "ec377003f57d97b8",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/03 Teoría de la computación/AL-Complexity - Complejidad.md",
+   "x": 480,
+   "y": 138,
+   "width": 386,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "27b9bf59a74159c0",
+   "fromNode": "16267a92ad20f4e7",
+   "fromSide": "right",
+   "toNode": "7395adb3752f13c8",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4aa6b60887ca0d5d",
+   "fromNode": "16267a92ad20f4e7",
+   "fromSide": "right",
+   "toNode": "ec377003f57d97b8",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

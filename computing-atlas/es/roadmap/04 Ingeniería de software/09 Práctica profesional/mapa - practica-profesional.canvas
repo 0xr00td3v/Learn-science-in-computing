@@ -1,0 +1,75 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "c728300bef2cb936",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/09 Práctica profesional/Práctica profesional.md",
+   "x": 38,
+   "y": 138,
+   "width": 291,
+   "height": 50
+  },
+  {
+   "id": "4831cef9da361586",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/09 Práctica profesional/SWE 14.1 - Profesionalidad.md",
+   "x": 422,
+   "y": 72,
+   "width": 336,
+   "height": 50
+  },
+  {
+   "id": "ece5c81b170c3451",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/09 Práctica profesional/SWE 14.2 - Dinámica de grupos y psicología.md",
+   "x": 422,
+   "y": 138,
+   "width": 537,
+   "height": 50
+  },
+  {
+   "id": "de46585932d8a96a",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/09 Práctica profesional/SWE 14.3 - Habilidades de comunicación.md",
+   "x": 422,
+   "y": 204,
+   "width": 487,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "b3071af7dc23fb9d",
+   "fromNode": "c728300bef2cb936",
+   "fromSide": "right",
+   "toNode": "4831cef9da361586",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "c131b5cccb685511",
+   "fromNode": "c728300bef2cb936",
+   "fromSide": "right",
+   "toNode": "ece5c81b170c3451",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "7e1bc16485b09fc2",
+   "fromNode": "c728300bef2cb936",
+   "fromSide": "right",
+   "toNode": "de46585932d8a96a",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

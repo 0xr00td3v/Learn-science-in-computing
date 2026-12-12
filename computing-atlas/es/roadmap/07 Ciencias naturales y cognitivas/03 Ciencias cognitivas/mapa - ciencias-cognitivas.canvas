@@ -1,0 +1,23 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "0d9f8aa69275a030",
+   "type": "file",
+   "file": "roadmap/07 Ciencias naturales y cognitivas/03 Ciencias cognitivas/Ciencias cognitivas.md",
+   "x": 38,
+   "y": 72,
+   "width": 277,
+   "height": 50
+  }
+ ],
+ "edges": []
+}

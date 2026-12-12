@@ -1,0 +1,41 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "dabd386a784abe3b",
+   "type": "file",
+   "file": "rutas/03 Ruta - Ciencias de la computación/03 Ruta - Sistemas computacionales/02 Ruta - Sistemas operativos en profundidad/03 Ruta - Concurrencia/Ruta - Concurrencia.md",
+   "x": 38,
+   "y": 72,
+   "width": 183,
+   "height": 50
+  },
+  {
+   "id": "a29d1d500d51946c",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/08 Sistemas operativos/OS-Concurrency - Concurrencia.md",
+   "x": 307,
+   "y": 72,
+   "width": 411,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "ca28367b314370c3",
+   "fromNode": "dabd386a784abe3b",
+   "fromSide": "right",
+   "toNode": "a29d1d500d51946c",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

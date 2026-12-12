@@ -1,0 +1,75 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "5ed1615f68b755ce",
+   "type": "file",
+   "file": "roadmap/07 Ciencias naturales y cognitivas/Ciencias naturales y cognitivas.md",
+   "x": 38,
+   "y": 138,
+   "width": 439,
+   "height": 50
+  },
+  {
+   "id": "80fcecd1b419840f",
+   "type": "file",
+   "file": "roadmap/07 Ciencias naturales y cognitivas/01 Química/Química.md",
+   "x": 580,
+   "y": 72,
+   "width": 160,
+   "height": 50
+  },
+  {
+   "id": "7d2f10ddf6bced00",
+   "type": "file",
+   "file": "roadmap/07 Ciencias naturales y cognitivas/02 Biología/Biología.md",
+   "x": 580,
+   "y": 138,
+   "width": 160,
+   "height": 50
+  },
+  {
+   "id": "0d9f8aa69275a030",
+   "type": "file",
+   "file": "roadmap/07 Ciencias naturales y cognitivas/03 Ciencias cognitivas/Ciencias cognitivas.md",
+   "x": 580,
+   "y": 204,
+   "width": 260,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "0c8e117c5f9b578e",
+   "fromNode": "5ed1615f68b755ce",
+   "fromSide": "right",
+   "toNode": "80fcecd1b419840f",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "bf53834cd33e62cc",
+   "fromNode": "5ed1615f68b755ce",
+   "fromSide": "right",
+   "toNode": "7d2f10ddf6bced00",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "92d16941998f1345",
+   "fromNode": "5ed1615f68b755ce",
+   "fromSide": "right",
+   "toNode": "0d9f8aa69275a030",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

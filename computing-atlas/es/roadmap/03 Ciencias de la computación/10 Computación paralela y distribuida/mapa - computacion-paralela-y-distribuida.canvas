@@ -1,0 +1,109 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "01e2b4da4069692d",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/10 Computación paralela y distribuida/Computación paralela y distribuida.md",
+   "x": 38,
+   "y": 204,
+   "width": 480,
+   "height": 50
+  },
+  {
+   "id": "7da295ed30491220",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/10 Computación paralela y distribuida/PDC-Programs - Programas paralelos y distribuidos.md",
+   "x": 624,
+   "y": 72,
+   "width": 625,
+   "height": 50
+  },
+  {
+   "id": "298735b1c20c516a",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/10 Computación paralela y distribuida/PDC-Communication - Comunicación.md",
+   "x": 624,
+   "y": 138,
+   "width": 411,
+   "height": 50
+  },
+  {
+   "id": "da9f74b71f5e59b9",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/10 Computación paralela y distribuida/PDC-Coordination - Coordinación.md",
+   "x": 624,
+   "y": 204,
+   "width": 399,
+   "height": 50
+  },
+  {
+   "id": "ad5b4886baec05d0",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/10 Computación paralela y distribuida/PDC-Evaluation - Evaluación.md",
+   "x": 624,
+   "y": 270,
+   "width": 348,
+   "height": 50
+  },
+  {
+   "id": "0516535407441344",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/10 Computación paralela y distribuida/PDC-Algorithms - Algoritmos paralelos y distribuidos.md",
+   "x": 624,
+   "y": 336,
+   "width": 663,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "51ef822ccaa61611",
+   "fromNode": "01e2b4da4069692d",
+   "fromSide": "right",
+   "toNode": "7da295ed30491220",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "aacb05981a492fc2",
+   "fromNode": "01e2b4da4069692d",
+   "fromSide": "right",
+   "toNode": "298735b1c20c516a",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "366345813cfa341a",
+   "fromNode": "01e2b4da4069692d",
+   "fromSide": "right",
+   "toNode": "da9f74b71f5e59b9",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "8f022a3648b3063c",
+   "fromNode": "01e2b4da4069692d",
+   "fromSide": "right",
+   "toNode": "ad5b4886baec05d0",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "27b0754a954d87fc",
+   "fromNode": "01e2b4da4069692d",
+   "fromSide": "right",
+   "toNode": "0516535407441344",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

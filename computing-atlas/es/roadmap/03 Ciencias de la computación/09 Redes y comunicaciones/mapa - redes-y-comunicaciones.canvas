@@ -1,0 +1,160 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "e292ce94949e68e7",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/Redes y comunicaciones.md",
+   "x": 38,
+   "y": 303,
+   "width": 318,
+   "height": 50
+  },
+  {
+   "id": "2083714c7def7570",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/NC-Fundamentals - Fundamentos de redes.md",
+   "x": 451,
+   "y": 72,
+   "width": 487,
+   "height": 50
+  },
+  {
+   "id": "725236acc6152b67",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/NC-Applications - Aplicaciones en red.md",
+   "x": 451,
+   "y": 138,
+   "width": 474,
+   "height": 50
+  },
+  {
+   "id": "ed10ed5ab147789d",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/NC-Reliability - Soporte de fiabilidad.md",
+   "x": 451,
+   "y": 204,
+   "width": 487,
+   "height": 50
+  },
+  {
+   "id": "8bde2bdb37d57737",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/NC-Routing - Encaminamiento y reenvío.md",
+   "x": 451,
+   "y": 270,
+   "width": 474,
+   "height": 50
+  },
+  {
+   "id": "ba6c3bfd1bcf394e",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/NC-SingleHop - Comunicación de un salto.md",
+   "x": 451,
+   "y": 336,
+   "width": 499,
+   "height": 50
+  },
+  {
+   "id": "1f7c52aedb259fa8",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/NC-Security - Seguridad de redes.md",
+   "x": 451,
+   "y": 402,
+   "width": 411,
+   "height": 50
+  },
+  {
+   "id": "4a75136486c076cf",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/NC-Mobility - Movilidad.md",
+   "x": 451,
+   "y": 468,
+   "width": 298,
+   "height": 50
+  },
+  {
+   "id": "92735ee29846491b",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/09 Redes y comunicaciones/NC-Emerging - Temas emergentes en redes.md",
+   "x": 451,
+   "y": 534,
+   "width": 499,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "8b6f74dbcf3909be",
+   "fromNode": "e292ce94949e68e7",
+   "fromSide": "right",
+   "toNode": "2083714c7def7570",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9a86b2aa573dd1cd",
+   "fromNode": "e292ce94949e68e7",
+   "fromSide": "right",
+   "toNode": "725236acc6152b67",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "da99107d0e4187fa",
+   "fromNode": "e292ce94949e68e7",
+   "fromSide": "right",
+   "toNode": "ed10ed5ab147789d",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "61e1b57c328dfbb8",
+   "fromNode": "e292ce94949e68e7",
+   "fromSide": "right",
+   "toNode": "8bde2bdb37d57737",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "61dba07796619d66",
+   "fromNode": "e292ce94949e68e7",
+   "fromSide": "right",
+   "toNode": "ba6c3bfd1bcf394e",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "21be6f8275c9e09d",
+   "fromNode": "e292ce94949e68e7",
+   "fromSide": "right",
+   "toNode": "1f7c52aedb259fa8",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "9e1658ed0b1fa08a",
+   "fromNode": "e292ce94949e68e7",
+   "fromSide": "right",
+   "toNode": "4a75136486c076cf",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "3c9924d3dd1db201",
+   "fromNode": "e292ce94949e68e7",
+   "fromSide": "right",
+   "toNode": "92735ee29846491b",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "e177c6aaa2207772",
+   "type": "file",
+   "file": "rutas/05 Ruta - Especializaciones/03 Ruta - Datos y aprendizaje automático/Ruta - Datos y aprendizaje automático.md",
+   "x": 38,
+   "y": 138,
+   "width": 588,
+   "height": 50
+  },
+  {
+   "id": "f77025a8e9e1562e",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/05 Probabilidad y estadística/MSF-Statistics - Estadística.md",
+   "x": 739,
+   "y": 72,
+   "width": 399,
+   "height": 50
+  },
+  {
+   "id": "26c4461cd3e6142b",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/12 Inteligencia artificial/AI-Introduction - Cuestiones fundamentales.md",
+   "x": 739,
+   "y": 138,
+   "width": 575,
+   "height": 50
+  },
+  {
+   "id": "7461598b39f7fd59",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/12 Inteligencia artificial/AI-ML - Aprendizaje automático.md",
+   "x": 739,
+   "y": 204,
+   "width": 424,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "3b5532ae183ab18b",
+   "fromNode": "e177c6aaa2207772",
+   "fromSide": "right",
+   "toNode": "f77025a8e9e1562e",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "c1d6cedc7d550a80",
+   "fromNode": "e177c6aaa2207772",
+   "fromSide": "right",
+   "toNode": "26c4461cd3e6142b",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "4b96d28442c9b493",
+   "fromNode": "e177c6aaa2207772",
+   "fromSide": "right",
+   "toNode": "7461598b39f7fd59",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

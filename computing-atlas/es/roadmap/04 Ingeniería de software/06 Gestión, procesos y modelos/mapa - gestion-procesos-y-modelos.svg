@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1427" height="1280" viewBox="0 0 1427 1280" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">
+<!-- generado por sistema/motor/roadmap.py — no editar a mano: se regenera desde la estructura del vault -->
+<title>Gestión, procesos y modelos</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g fill="none" stroke="#000000" stroke-width="1">
+<path d="M281.0,623.5 H304.0 V46.0 H327.0"/>
+<path d="M281.0,623.5 H304.0 V156.0 H327.0"/>
+<path d="M281.0,623.5 H304.0 V299.0 H327.0"/>
+<path d="M281.0,623.5 H304.0 V387.0 H327.0"/>
+<path d="M281.0,623.5 H304.0 V431.0 H327.0"/>
+<path d="M281.0,623.5 H304.0 V497.0 H327.0"/>
+<path d="M281.0,623.5 H304.0 V519.0 H327.0"/>
+<path d="M281.0,623.5 H304.0 V563.0 H327.0"/>
+<path d="M281.0,623.5 H304.0 V706.0 H327.0"/>
+<path d="M281.0,623.5 H304.0 V871.0 H327.0"/>
+<path d="M281.0,623.5 H304.0 V959.0 H327.0"/>
+<path d="M281.0,623.5 H304.0 V1025.0 H327.0"/>
+<path d="M281.0,623.5 H304.0 V1102.0 H327.0"/>
+<path d="M281.0,623.5 H304.0 V1201.0 H327.0"/>
+<path d="M677.0,46.0 H712.6 V24.0 H748.2"/>
+<path d="M677.0,46.0 H712.6 V46.0 H748.2"/>
+<path d="M677.0,46.0 H712.6 V68.0 H748.2"/>
+<path d="M635.0,156.0 H691.6 V90.0 H748.2"/>
+<path d="M635.0,156.0 H691.6 V112.0 H748.2"/>
+<path d="M635.0,156.0 H691.6 V134.0 H748.2"/>
+<path d="M635.0,156.0 H691.6 V156.0 H748.2"/>
+<path d="M635.0,156.0 H691.6 V178.0 H748.2"/>
+<path d="M635.0,156.0 H691.6 V200.0 H748.2"/>
+<path d="M635.0,156.0 H691.6 V222.0 H748.2"/>
+<path d="M601.4,299.0 H674.8 V244.0 H748.2"/>
+<path d="M601.4,299.0 H674.8 V266.0 H748.2"/>
+<path d="M601.4,299.0 H674.8 V288.0 H748.2"/>
+<path d="M601.4,299.0 H674.8 V310.0 H748.2"/>
+<path d="M601.4,299.0 H674.8 V332.0 H748.2"/>
+<path d="M601.4,299.0 H674.8 V354.0 H748.2"/>
+<path d="M593.0,387.0 H670.6 V376.0 H748.2"/>
+<path d="M593.0,387.0 H670.6 V398.0 H748.2"/>
+<path d="M467.0,431.0 H607.6 V420.0 H748.2"/>
+<path d="M467.0,431.0 H607.6 V442.0 H748.2"/>
+<path d="M702.2,497.0 H725.2 V464.0 H748.2"/>
+<path d="M702.2,497.0 H725.2 V486.0 H748.2"/>
+<path d="M702.2,497.0 H725.2 V508.0 H748.2"/>
+<path d="M702.2,497.0 H725.2 V530.0 H748.2"/>
+<path d="M618.2,563.0 H683.2 V552.0 H748.2"/>
+<path d="M618.2,563.0 H683.2 V574.0 H748.2"/>
+<path d="M542.6,706.0 H645.4 V596.0 H748.2"/>
+<path d="M542.6,706.0 H645.4 V618.0 H748.2"/>
+<path d="M542.6,706.0 H645.4 V640.0 H748.2"/>
+<path d="M542.6,706.0 H645.4 V662.0 H748.2"/>
+<path d="M542.6,706.0 H645.4 V684.0 H748.2"/>
+<path d="M542.6,706.0 H645.4 V706.0 H748.2"/>
+<path d="M542.6,706.0 H645.4 V728.0 H748.2"/>
+<path d="M542.6,706.0 H645.4 V750.0 H748.2"/>
+<path d="M542.6,706.0 H645.4 V772.0 H748.2"/>
+<path d="M542.6,706.0 H645.4 V794.0 H748.2"/>
+<path d="M542.6,706.0 H645.4 V816.0 H748.2"/>
+<path d="M685.4,871.0 H716.8 V838.0 H748.2"/>
+<path d="M685.4,871.0 H716.8 V860.0 H748.2"/>
+<path d="M685.4,871.0 H716.8 V882.0 H748.2"/>
+<path d="M685.4,871.0 H716.8 V904.0 H748.2"/>
+<path d="M492.2,959.0 H620.2 V926.0 H748.2"/>
+<path d="M492.2,959.0 H620.2 V948.0 H748.2"/>
+<path d="M492.2,959.0 H620.2 V970.0 H748.2"/>
+<path d="M492.2,959.0 H620.2 V992.0 H748.2"/>
+<path d="M559.4,1025.0 H653.8 V1014.0 H748.2"/>
+<path d="M559.4,1025.0 H653.8 V1036.0 H748.2"/>
+<path d="M584.6,1102.0 H666.4 V1058.0 H748.2"/>
+<path d="M584.6,1102.0 H666.4 V1080.0 H748.2"/>
+<path d="M584.6,1102.0 H666.4 V1102.0 H748.2"/>
+<path d="M584.6,1102.0 H666.4 V1124.0 H748.2"/>
+<path d="M584.6,1102.0 H666.4 V1146.0 H748.2"/>
+<path d="M702.2,1201.0 H725.2 V1168.0 H748.2"/>
+<path d="M702.2,1201.0 H725.2 V1190.0 H748.2"/>
+<path d="M702.2,1201.0 H725.2 V1212.0 H748.2"/>
+<path d="M702.2,1201.0 H725.2 V1234.0 H748.2"/>
+</g>
+<g data-id="gestion-procesos-y-modelos"><rect x="24.0" y="614.5" width="257.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="31.0" y="627.5" font-size="15" font-weight="bold">Gestión, procesos y modelos</text></g>
+<g data-id="swe-9-1"><rect x="327.0" y="37.0" width="350.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="334.0" y="50.0" font-size="14" font-weight="normal">SWE 9.1  Inicio y definición del alcance</text></g>
+<g data-id="swe-9-1#t01"><text x="755.2" y="28.0" font-size="12" font-weight="normal" font-style="italic">Determination and Negotiation of Requirements</text></g>
+<g data-id="swe-9-1#t02"><text x="755.2" y="50.0" font-size="12" font-weight="normal" font-style="italic">Feasibility Analysis</text></g>
+<g data-id="swe-9-1#t03"><text x="755.2" y="72.0" font-size="12" font-weight="normal" font-style="italic">Process for the Review and Revision of Requirements</text></g>
+<g data-id="swe-9-2"><rect x="327.0" y="147.0" width="308.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="334.0" y="160.0" font-size="14" font-weight="normal">SWE 9.2  Planificación del proyecto</text></g>
+<g data-id="swe-9-2#t01"><text x="755.2" y="94.0" font-size="12" font-weight="normal" font-style="italic">Process Planning</text></g>
+<g data-id="swe-9-2#t02"><text x="755.2" y="116.0" font-size="12" font-weight="normal" font-style="italic">Determine Deliverables</text></g>
+<g data-id="swe-9-2#t03"><text x="755.2" y="138.0" font-size="12" font-weight="normal" font-style="italic">Effort, Schedule, and Cost Estimation</text></g>
+<g data-id="swe-9-2#t04"><text x="755.2" y="160.0" font-size="12" font-weight="normal" font-style="italic">Resource Allocation</text></g>
+<g data-id="swe-9-2#t05"><text x="755.2" y="182.0" font-size="12" font-weight="normal" font-style="italic">Risk Management</text></g>
+<g data-id="swe-9-2#t06"><text x="755.2" y="204.0" font-size="12" font-weight="normal" font-style="italic">Quality Management</text></g>
+<g data-id="swe-9-2#t07"><text x="755.2" y="226.0" font-size="12" font-weight="normal" font-style="italic">Plan Management</text></g>
+<g data-id="swe-9-3"><rect x="327.0" y="290.0" width="274.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="334.0" y="303.0" font-size="14" font-weight="normal">SWE 9.3  Ejecución del proyecto</text></g>
+<g data-id="swe-9-3#t01"><text x="755.2" y="248.0" font-size="12" font-weight="normal" font-style="italic">Implementation of Plans</text></g>
+<g data-id="swe-9-3#t02"><text x="755.2" y="270.0" font-size="12" font-weight="normal" font-style="italic">Software Acquisition and Supplier Contract Management</text></g>
+<g data-id="swe-9-3#t03"><text x="755.2" y="292.0" font-size="12" font-weight="normal" font-style="italic">Implementation of Measurement Process</text></g>
+<g data-id="swe-9-3#t04"><text x="755.2" y="314.0" font-size="12" font-weight="normal" font-style="italic">Monitor Process</text></g>
+<g data-id="swe-9-3#t05"><text x="755.2" y="336.0" font-size="12" font-weight="normal" font-style="italic">Control Process</text></g>
+<g data-id="swe-9-3#t06"><text x="755.2" y="358.0" font-size="12" font-weight="normal" font-style="italic">Reporting</text></g>
+<g data-id="swe-9-4"><rect x="327.0" y="378.0" width="266.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="334.0" y="391.0" font-size="14" font-weight="normal">SWE 9.4  Revisión y evaluación</text></g>
+<g data-id="swe-9-4#t01"><text x="755.2" y="380.0" font-size="12" font-weight="normal" font-style="italic">Determining Satisfaction of Requirements</text></g>
+<g data-id="swe-9-4#t02"><text x="755.2" y="402.0" font-size="12" font-weight="normal" font-style="italic">Reviewing and Evaluating Performance</text></g>
+<g data-id="swe-9-5"><rect x="327.0" y="422.0" width="140.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="334.0" y="435.0" font-size="14" font-weight="normal">SWE 9.5  Cierre</text></g>
+<g data-id="swe-9-5#t01"><text x="755.2" y="424.0" font-size="12" font-weight="normal" font-style="italic">Determining Closure</text></g>
+<g data-id="swe-9-5#t02"><text x="755.2" y="446.0" font-size="12" font-weight="normal" font-style="italic">Closure Activities</text></g>
+<g data-id="swe-9-6"><rect x="327.0" y="488.0" width="375.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="334.0" y="501.0" font-size="14" font-weight="normal">SWE 9.6  Medición en ingeniería de software</text></g>
+<g data-id="swe-9-6#t01"><text x="755.2" y="468.0" font-size="12" font-weight="normal" font-style="italic">Establish and Sustain Measurement Commitment</text></g>
+<g data-id="swe-9-6#t02"><text x="755.2" y="490.0" font-size="12" font-weight="normal" font-style="italic">Plan the Measurement Process</text></g>
+<g data-id="swe-9-6#t03"><text x="755.2" y="512.0" font-size="12" font-weight="normal" font-style="italic">Perform the Measurement Process</text></g>
+<g data-id="swe-9-6#t04"><text x="755.2" y="534.0" font-size="12" font-weight="normal" font-style="italic">Evaluate Measurement</text></g>
+<g data-id="swe-9-7"><rect x="327.0" y="510.0" width="282.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="334.0" y="523.0" font-size="14" font-weight="normal">SWE 9.7  Herramientas de gestión</text></g>
+<g data-id="swe-10-1"><rect x="327.0" y="554.0" width="291.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="334.0" y="567.0" font-size="14" font-weight="normal">SWE 10.1  Fundamentos de procesos</text></g>
+<g data-id="swe-10-1#t01"><text x="755.2" y="556.0" font-size="12" font-weight="normal" font-style="italic">Introduction</text></g>
+<g data-id="swe-10-1#t02"><text x="755.2" y="578.0" font-size="12" font-weight="normal" font-style="italic">Software Engineering Process Definition</text></g>
+<g data-id="swe-10-2"><rect x="327.0" y="697.0" width="215.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="334.0" y="710.0" font-size="14" font-weight="normal">SWE 10.2  Ciclos de vida</text></g>
+<g data-id="swe-10-2#t01"><text x="755.2" y="600.0" font-size="12" font-weight="normal" font-style="italic">Life Cycle Definition, Process Categories, and Terminology</text></g>
+<g data-id="swe-10-2#t02"><text x="755.2" y="622.0" font-size="12" font-weight="normal" font-style="italic">Rationale for Life Cycles</text></g>
+<g data-id="swe-10-2#t03"><text x="755.2" y="644.0" font-size="12" font-weight="normal" font-style="italic">The Concepts of Process Models and Life Cycle Models</text></g>
+<g data-id="swe-10-2#t04"><text x="755.2" y="666.0" font-size="12" font-weight="normal" font-style="italic">Some Paradigms for Development Life Cycle Models</text></g>
+<g data-id="swe-10-2#t05"><text x="755.2" y="688.0" font-size="12" font-weight="normal" font-style="italic">Development Life Cycle Models and Their Engineering Dimension</text></g>
+<g data-id="swe-10-2#t06"><text x="755.2" y="710.0" font-size="12" font-weight="normal" font-style="italic">The Management of SLCPs</text></g>
+<g data-id="swe-10-2#t07"><text x="755.2" y="732.0" font-size="12" font-weight="normal" font-style="italic">Software Engineering Process Management</text></g>
+<g data-id="swe-10-2#t08"><text x="755.2" y="754.0" font-size="12" font-weight="normal" font-style="italic">Software Life Cycle Adaptation</text></g>
+<g data-id="swe-10-2#t09"><text x="755.2" y="776.0" font-size="12" font-weight="normal" font-style="italic">Practical Considerations</text></g>
+<g data-id="swe-10-2#t10"><text x="755.2" y="798.0" font-size="12" font-weight="normal" font-style="italic">Software Process Infrastructure, Tools, Methods</text></g>
+<g data-id="swe-10-2#t11"><text x="755.2" y="820.0" font-size="12" font-weight="normal" font-style="italic">Software Engineering Process Monitoring and its Relationship with the Software Product</text></g>
+<g data-id="swe-10-3"><rect x="327.0" y="862.0" width="358.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="334.0" y="875.0" font-size="14" font-weight="normal">SWE 10.3  Evaluación y mejora de procesos</text></g>
+<g data-id="swe-10-3#t01"><text x="755.2" y="842.0" font-size="12" font-weight="normal" font-style="italic">Overview of Software Process Assessment and Improvement</text></g>
+<g data-id="swe-10-3#t02"><text x="755.2" y="864.0" font-size="12" font-weight="normal" font-style="italic">Goal-Question-Metric (GQM)</text></g>
+<g data-id="swe-10-3#t03"><text x="755.2" y="886.0" font-size="12" font-weight="normal" font-style="italic">Framework-Based Methods</text></g>
+<g data-id="swe-10-3#t04"><text x="755.2" y="908.0" font-size="12" font-weight="normal" font-style="italic">Process Assessment and Improvement in Agile</text></g>
+<g data-id="swe-11-1"><rect x="327.0" y="950.0" width="165.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="334.0" y="963.0" font-size="14" font-weight="normal">SWE 11.1  Modelado</text></g>
+<g data-id="swe-11-1#t01"><text x="755.2" y="930.0" font-size="12" font-weight="normal" font-style="italic">Modeling Principles</text></g>
+<g data-id="swe-11-1#t02"><text x="755.2" y="952.0" font-size="12" font-weight="normal" font-style="italic">Properties and Expression of Models</text></g>
+<g data-id="swe-11-1#t03"><text x="755.2" y="974.0" font-size="12" font-weight="normal" font-style="italic">Syntax, Semantics, and Pragmatics</text></g>
+<g data-id="swe-11-1#t04"><text x="755.2" y="996.0" font-size="12" font-weight="normal" font-style="italic">Preconditions, Postconditions, and Invariants</text></g>
+<g data-id="swe-11-2"><rect x="327.0" y="1016.0" width="232.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="334.0" y="1029.0" font-size="14" font-weight="normal">SWE 11.2  Tipos de modelos</text></g>
+<g data-id="swe-11-2#t01"><text x="755.2" y="1018.0" font-size="12" font-weight="normal" font-style="italic">Structural Modeling</text></g>
+<g data-id="swe-11-2#t02"><text x="755.2" y="1040.0" font-size="12" font-weight="normal" font-style="italic">Behavioral Modeling</text></g>
+<g data-id="swe-11-3"><rect x="327.0" y="1093.0" width="257.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="334.0" y="1106.0" font-size="14" font-weight="normal">SWE 11.3  Análisis de modelos</text></g>
+<g data-id="swe-11-3#t01"><text x="755.2" y="1062.0" font-size="12" font-weight="normal" font-style="italic">Analyzing for Completeness</text></g>
+<g data-id="swe-11-3#t02"><text x="755.2" y="1084.0" font-size="12" font-weight="normal" font-style="italic">Analyzing for Consistency</text></g>
+<g data-id="swe-11-3#t03"><text x="755.2" y="1106.0" font-size="12" font-weight="normal" font-style="italic">Analyzing for Correctness</text></g>
+<g data-id="swe-11-3#t04"><text x="755.2" y="1128.0" font-size="12" font-weight="normal" font-style="italic">Analyzing for Traceability</text></g>
+<g data-id="swe-11-3#t05"><text x="755.2" y="1150.0" font-size="12" font-weight="normal" font-style="italic">Analyzing for Interaction</text></g>
+<g data-id="swe-11-4"><rect x="327.0" y="1192.0" width="375.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="334.0" y="1205.0" font-size="14" font-weight="normal">SWE 11.4  Métodos de ingeniería de software</text></g>
+<g data-id="swe-11-4#t01"><text x="755.2" y="1172.0" font-size="12" font-weight="normal" font-style="italic">Heuristic Methods</text></g>
+<g data-id="swe-11-4#t02"><text x="755.2" y="1194.0" font-size="12" font-weight="normal" font-style="italic">Formal Methods</text></g>
+<g data-id="swe-11-4#t03"><text x="755.2" y="1216.0" font-size="12" font-weight="normal" font-style="italic">Prototyping Methods</text></g>
+<g data-id="swe-11-4#t04"><text x="755.2" y="1238.0" font-size="12" font-weight="normal" font-style="italic">Agile Methods</text></g>
+</svg>

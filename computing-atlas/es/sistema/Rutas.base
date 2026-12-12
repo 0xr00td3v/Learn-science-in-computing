@@ -1,0 +1,25 @@
+filters:
+  and:
+    - file.inFolder("rutas")
+    - 'tipo == "ruta"'
+views:
+  - type: table
+    name: Continuar donde lo dejé
+    filters:
+      and:
+        - 'estado != "sin-empezar"'
+        - 'estado != "completada"'
+    order:
+      - file.name
+      - estado
+      - cobertura
+  - type: table
+    name: Todas las rutas
+    groupBy:
+      property: note.estado
+      direction: ASC
+    order:
+      - file.name
+      - estado
+      - cobertura
+      - procedencia

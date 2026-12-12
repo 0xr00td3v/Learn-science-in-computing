@@ -1,0 +1,75 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "43ee3ba32f10a4fc",
+   "type": "file",
+   "file": "rutas/03 Ruta - Ciencias de la computación/06 Ruta - Datos y bases de datos/Ruta - Datos y bases de datos.md",
+   "x": 38,
+   "y": 138,
+   "width": 318,
+   "height": 50
+  },
+  {
+   "id": "471c7acc7d32be58",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-Relational - Bases de datos relacionales.md",
+   "x": 451,
+   "y": 72,
+   "width": 588,
+   "height": 50
+  },
+  {
+   "id": "5bd28329ee85df6f",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-Querying - Construcción de consultas.md",
+   "x": 451,
+   "y": 138,
+   "width": 537,
+   "height": 50
+  },
+  {
+   "id": "adc6f7252a984f80",
+   "type": "file",
+   "file": "roadmap/03 Ciencias de la computación/11 Gestión de datos/DM-Internals - Funcionamiento interno del SGBD.md",
+   "x": 451,
+   "y": 204,
+   "width": 625,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "02efd53735e7b63f",
+   "fromNode": "43ee3ba32f10a4fc",
+   "fromSide": "right",
+   "toNode": "471c7acc7d32be58",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "374fc01172d49e62",
+   "fromNode": "43ee3ba32f10a4fc",
+   "fromSide": "right",
+   "toNode": "5bd28329ee85df6f",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "f68fddbb030f0336",
+   "fromNode": "43ee3ba32f10a4fc",
+   "fromSide": "right",
+   "toNode": "adc6f7252a984f80",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

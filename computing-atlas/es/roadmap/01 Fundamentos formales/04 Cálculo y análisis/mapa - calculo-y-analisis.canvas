@@ -1,0 +1,75 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "0b7ab79271ea9bd0",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/04 Cálculo y análisis/Cálculo y análisis.md",
+   "x": 38,
+   "y": 138,
+   "width": 264,
+   "height": 50
+  },
+  {
+   "id": "4dc173af9840e127",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/04 Cálculo y análisis/SWE 17.12 - Cálculo para ingeniería.md",
+   "x": 393,
+   "y": 72,
+   "width": 449,
+   "height": 50
+  },
+  {
+   "id": "eeaec03b2db529e5",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/04 Cálculo y análisis/CAL-02 - Cálculo multivariable y optimización.md",
+   "x": 393,
+   "y": 138,
+   "width": 575,
+   "height": 50
+  },
+  {
+   "id": "8bd348afc3bbf67c",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/04 Cálculo y análisis/CAL-03 - Ecuaciones diferenciales.md",
+   "x": 393,
+   "y": 204,
+   "width": 424,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "107116fb50026dd2",
+   "fromNode": "0b7ab79271ea9bd0",
+   "fromSide": "right",
+   "toNode": "4dc173af9840e127",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "216d823e69552fba",
+   "fromNode": "0b7ab79271ea9bd0",
+   "fromSide": "right",
+   "toNode": "eeaec03b2db529e5",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "d515fe730c11cb67",
+   "fromNode": "0b7ab79271ea9bd0",
+   "fromSide": "right",
+   "toNode": "8bd348afc3bbf67c",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

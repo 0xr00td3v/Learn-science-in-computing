@@ -1,0 +1,23 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "9b2d9a2449baca13",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/03 Filosofía e historia de la ciencia/Filosofía e historia de la ciencia.md",
+   "x": 38,
+   "y": 72,
+   "width": 480,
+   "height": 50
+  }
+ ],
+ "edges": []
+}

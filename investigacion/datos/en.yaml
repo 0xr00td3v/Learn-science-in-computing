@@ -1,0 +1,637 @@
+# English layer of Computing Atlas (ADR 0015). Same data as taxonomia.yaml / rutas.yaml / candidatas.yaml; this file only holds the
+# English text of OWN content, keyed by id. Framework units (CS2023, SWEBOK, CE2016) use their original English title; topics, objectives,
+# OpenStax sections and library titles are already in English in the sources. Translated by the AI from the Spanish originals.
+# The English builder fails if an id has no entry here (no silent fallback to Spanish).
+ramas:
+  fundamentos-formales: {t: "Formal foundations", desc: "Logic and mathematics that support reasoning about programs, systems and data.", clasificacion: "1.1 Mathematics"}
+  fisica-y-electronica: {t: "Physics and electronic engineering for computing", desc: "The physical substrate of computing, from electric charge to the microcontroller.", clasificacion: "1.3 Physical sciences; 2.2 Electrical, electronic and information engineering"}
+  ciencias-de-la-computacion: {t: "Computer science", desc: "Theory, algorithms, languages, systems, data, artificial intelligence, interaction and security.", clasificacion: "1.2 Computer and information sciences (label to be verified)"}
+  ingenieria-de-software: {t: "Software engineering", desc: "Building, verifying, operating and maintaining useful, reliable software, in teams and under real constraints.", clasificacion: "2.2 (information engineering) / 1.2"}
+  ciencia-sociedad-y-profesion: {t: "Science, society and history of computing", desc: "Where computing comes from, what effects it has and what obligations it creates.", clasificacion: "5 Social sciences / 6 Humanities (history of science)"}
+  investigacion-y-aprendizaje: {t: "Research, engineering and learning", desc: "How reliable knowledge is produced and how to learn independently for years.", clasificacion: "5.3 Educational sciences / cross-cutting"}
+  ciencias-naturales-y-cognitivas: {t: "Natural and cognitive sciences", desc: "Sciences that computing uses, models or studies; includes cognitive science, which underpins how we learn. Skeleton coverage.", clasificacion: "1.4 Chemical sciences, 1.6 Biological sciences, 5.1 Psychology (second-level FORD labels not verified in the primary source)"}
+areas:
+  matematicas-elementales:
+    t: "Elementary mathematics"
+    q: ["Why does an equation stay true if you do the same to both sides?", "What do a line, a parabola and an exponential have in common when seen as functions?", "Why do logarithms turn products into sums, and where does that show up in computing?"]
+  logica-y-demostracion:
+    t: "Logic and proof"
+    q: ["What distinguishes a proof from checking examples, and when is each enough in engineering?", "How is propositional logic related to the digital circuits that implement it?", "Why is induction the natural tool for reasoning about recursive programs?"]
+  matematicas-discretas:
+    t: "Discrete mathematics"
+    q: ["Why do so many computing problems reduce to graphs?", "Which properties of modular arithmetic do cryptography and hash tables exploit?", "How do you go from counting cases to estimating the cost of an algorithm?"]
+    pre: {matematicas-elementales: "algebraic language and elementary counting", logica-y-demostracion: "SWEBOK 17 orders logic and proof before sets, graphs and counting"}
+  algebra-lineal:
+    t: "Linear algebra"
+    q: ["What does multiplying by a matrix mean geometrically?", "Why do eigenvalues appear in web search, graphics and machine learning?", "When is a linear system ill-conditioned and what does that do on a computer?"]
+    pre: {matematicas-elementales: "manipulating equations and linear systems (Elementary Algebra 2e ch. 5) before matrices"}
+  calculo-y-analisis:
+    t: "Calculus and analysis"
+    q: ["What problem did calculus solve that arithmetic could not?", "How is the derivative connected to the gradient descent that trains neural networks?", "Why are physical systems described with differential equations?"]
+    pre: {matematicas-elementales: "OpenStax Calculus Vol. 1 starts from functions and graphs (ch. 1); Precalculus → Calculus is OpenStax's sequence"}
+  probabilidad-y-estadistica:
+    t: "Probability and statistics"
+    q: ["What is the difference between an unlikely and an impossible outcome when designing systems?", "How do you know whether a measured performance improvement is real or noise?", "What assumptions does an average hide?"]
+    pre: {matematicas-elementales: "fractions, percentages and elementary counting (Prealgebra 2e; Precalculus 2e ch. 11)", calculo-y-analisis: "continuous variables require integration (MIT 18.05; Blitzstein and Hwang)", matematicas-discretas: "discrete probability uses counting; SWEBOK presents them consecutively (17.8, 17.9), which is not a declared prerequisite"}
+  analisis-numerico:
+    t: "Numerical analysis"
+    q: ["Why is 0.1 + 0.2 not 0.3 in almost every language?", "When does a correct algorithm give numerically useless results?", "How are the errors of a simulation bounded?"]
+    pre: {calculo-y-analisis: "numerical methods approximate objects from analysis", algebra-lineal: "linear systems and decompositions"}
+  fisica-para-computacion:
+    t: "Physics for computing"
+    q: ["Which physical phenomenon lets us represent a bit, and why that one?", "Is there a minimum energy cost to erasing information?", "Which physical limits stopped clock frequencies from rising?"]
+    pre: {matematicas-elementales: "University Physics uses algebra and trigonometry from ch. 1 (units and vectors)"}
+  circuitos-y-electronica:
+    t: "Circuits and electronics"
+    q: ["Why can a transistor be both an amplifier and a switch?", "What is lost when digital behaviour is approximated with analog circuits?", "How do you measure what happens inside a circuit without disturbing it?"]
+    pre: {fisica-para-computacion: "CE-CAE3 starts from electrical quantities", calculo-y-analisis: "circuit analysis with differential equations"}
+  diseno-digital:
+    t: "Digital design"
+    q: ["How do you build memory out of gates that remember nothing?", "What limits the speed of a synchronous circuit?", "What changes when hardware is described with a language instead of drawn?"]
+    pre: {logica-y-demostracion: "Boolean algebra", circuitos-y-electronica: "gates implemented with transistors (CE-CAE → CE-DIG)"}
+  senales-y-sistemas:
+    t: "Signals and systems"
+    q: ["What information is lost when a signal is sampled, and when is nothing lost?", "Why does the Fourier transform appear in audio, images, communications and physics?", "What does a digital filter actually do to the numbers?"]
+    pre: {calculo-y-analisis: "transforms and integrals", algebra-lineal: "linear systems"}
+  sistemas-embebidos:
+    t: "Embedded and real-time systems"
+    q: ["What does it mean for a system to be late even if it computes correctly?", "How do you debug a program running on a chip with no screen?", "What changes when software controls something physical that can fail?"]
+    pre: {diseno-digital: "peripherals and logic", arquitectura-de-computadores: "CE-ESY builds on CE-CAO", sistemas-operativos: "real-time scheduling"}
+  telecomunicaciones-e-informacion:
+    t: "Telecommunications and information theory"
+    q: ["What does it mean to measure information in bits, and why does it not depend on the message's meaning?", "Why is there a maximum amount of data a noisy channel can carry without errors?", "How is an error detected and corrected without retransmitting?"]
+    pre: {probabilidad-y-estadistica: "entropy and channel capacity are defined with probability (Shannon 1948)", senales-y-sistemas: "modulation and sampling"}
+  control-y-automatizacion:
+    t: "Control and automation"
+    q: ["What is feedback and why can it stabilise or destabilise a system?", "How do you decide whether a controlled system is stable without building it?", "How do classical, optimal and learning-based control differ?"]
+    pre: {calculo-y-analisis: "models with differential equations", senales-y-sistemas: "linear systems and transforms"}
+  robotica:
+    t: "Robotics"
+    q: ["How does a robot know where it is if its sensors are imprecise?", "What separates planning a motion from executing it?", "Which robotics problems remain unsolved in unstructured environments?"]
+    pre: {control-y-automatizacion: "motion control", algebra-lineal: "coordinate transformations"}
+  fundamentos-de-programacion:
+    t: "Programming fundamentals"
+    q: ["What exactly is a variable in the machine's memory?", "How do you know a program is correct before running it?", "Which habits distinguish methodical debugging from changing things until it works?"]
+    pre: {matematicas-elementales: "school algebra is enough to start (functions and expressions); it need not be completed first"}
+  algoritmos-y-estructuras-de-datos:
+    t: "Algorithms and data structures"
+    q: ["Why does choosing the right data structure change performance more than optimising code?", "How do you prove that a greedy algorithm gives the optimal solution?", "Which problems have no known efficient algorithms?"]
+    pre: {fundamentos-de-programacion: "OSSU, TYCS and MIT put programming before algorithms", matematicas-discretas: "CS2023 AL, Mathematics Requirements"}
+  teoria-de-la-computacion:
+    t: "Theory of computation"
+    q: ["What does it mean for a problem to be undecidable and why does it matter in practice?", "Why is P versus NP still open and what would change if it were solved?", "How are automata, regular expressions and a compiler's parsers related?"]
+    pre: {algoritmos-y-estructuras-de-datos: "complexity compares algorithms", logica-y-demostracion: "CS2023 AL requires MSF-Discrete, which includes logic; the direct dependency on logic is an inference"}
+  paradigmas-y-lenguajes:
+    t: "Programming paradigms and languages"
+    q: ["What problem was each paradigm trying to solve when it appeared?", "What does a type system guarantee and what can it not guarantee?", "Why is concurrency so hard to express safely?"]
+    pre: {fundamentos-de-programacion: "OSSU core programming"}
+  compiladores-e-implementacion:
+    t: "Compilers and language implementation"
+    q: ["What happens, step by step, between writing a program and the CPU running it?", "How can one program reason about another program?", "Why can an interpreter and a compiler give different results?"]
+    pre: {paradigmas-y-lenguajes: "you implement what you know how to use", teoria-de-la-computacion: "automata and grammars underpin lexical and syntax analysis"}
+  arquitectura-de-computadores:
+    t: "Computer architecture"
+    q: ["What does the CPU do in each clock cycle when executing an instruction?", "Why is memory, not computation, usually the bottleneck?", "Which trade-offs separate a RISC from a CISC architecture?"]
+    pre: {diseno-digital: "Nand2Tetris and MIT 6.191 build the CPU from logic", fundamentos-de-programacion: "TYCS"}
+  fundamentos-de-sistemas:
+    t: "Systems fundamentals"
+    q: ["Which ideas (layering, indirection, caching, parallelism) recur in every system?", "How do you measure performance without fooling yourself?", "What keeps a system working when one part fails?"]
+    pre: {arquitectura-de-computadores: "SF integrates hardware and software"}
+  sistemas-operativos:
+    t: "Operating systems"
+    q: ["How does the system make each program believe it has the machine to itself?", "What exactly happens during a system call?", "Why does concurrency produce bugs that cannot be reproduced?"]
+    pre: {arquitectura-de-computadores: "TYCS: architecture before OS", matematicas-discretas: "CS2023 OS, Mathematics Requirements: MSF-Discrete"}
+  redes-y-comunicaciones:
+    t: "Networking and communication"
+    q: ["How does a packet reach the other side of the world when nobody knows the whole route?", "What guarantees does TCP give and what does it pay for them?", "Why is the network where partial failures show most?"]
+    pre: {sistemas-operativos: "TYCS orders OS before networking; sockets and stacks live in the kernel", probabilidad-y-estadistica: "CS2023 NC, Mathematics Requirements"}
+  computacion-paralela-y-distribuida:
+    t: "Parallel and distributed computing"
+    q: ["Why does adding machines not always speed a system up?", "What can and cannot be guaranteed when messages are lost or arrive late?", "How do several machines agree without a common clock?"]
+    pre: {sistemas-operativos: "concurrency in the OS (CS2023 OS-Concurrency → PDC)", redes-y-comunicaciones: "communication between nodes", algoritmos-y-estructuras-de-datos: "PDC-Algorithms"}
+  gestion-de-datos:
+    t: "Data management"
+    q: ["What does a transaction really guarantee and how does the engine achieve it?", "Why are there so many kinds of databases?", "What ethical responsibilities come with storing data about people?"]
+    pre: {algoritmos-y-estructuras-de-datos: "indexes = data structures", matematicas-discretas: "CS2023 DM, Mathematics Requirements (relational algebra)"}
+  inteligencia-artificial:
+    t: "Artificial intelligence"
+    q: ["What does it mean for a system to 'learn' and how is that different from memorising?", "Why can a model pass the tests and fail in the world?", "Which parts of classical AI remain relevant alongside language models?"]
+    pre: {algoritmos-y-estructuras-de-datos: "search", probabilidad-y-estadistica: "CS2023 AI, Mathematics Requirements", algebra-lineal: "CS2023 AI, Mathematics Requirements", calculo-y-analisis: "gradient-based optimisation"}
+  graficos-y-tecnicas-interactivas:
+    t: "Graphics and interactive techniques"
+    q: ["How is a 3D scene turned into pixels in milliseconds?", "What does the eye perceive and how does graphics exploit it?", "When does a visualisation help understanding and when does it mislead?"]
+    pre: {algebra-lineal: "CS2023 GIT, Mathematics Requirements", calculo-y-analisis: "lighting and animation"}
+  interaccion-persona-computador:
+    t: "Human-computer interaction"
+    q: ["Why don't users do what the designer expected?", "How do you evaluate a design without being swayed by your own opinion?", "Who does a default design leave out?"]
+    pre: {fundamentos-de-programacion: "prototyping", probabilidad-y-estadistica: "evaluation with users"}
+  seguridad:
+    t: "Security"
+    q: ["Who is a system protected against and what can that adversary do?", "Why does correct cryptography fail so often in practice?", "How is an incident investigated without destroying the evidence?"]
+    pre: {sistemas-operativos: "isolation and access control", redes-y-comunicaciones: "connection security (CSEC2017)", matematicas-discretas: "CS2023 SEC, Mathematics Requirements (cryptography)"}
+  plataformas-especializadas:
+    t: "Specialized platforms"
+    q: ["What constraints does each platform (browser, mobile, console) impose on design?", "Which concepts survive a change of framework?", "How do you decide between building for the web or natively?"]
+    pre: {fundamentos-de-programacion: "SPD applies SDF to specific platforms", redes-y-comunicaciones: "web and mobile"}
+  computacion-cientifica:
+    t: "Scientific computing"
+    q: ["When is a simulation scientific evidence and when is it a numerical artefact?", "How is a computational model validated against experiments?", "Why is reproducibility hard in scientific computing?"]
+    pre: {analisis-numerico: "numerical methods are the basis of simulation", computacion-paralela-y-distribuida: "high-performance computing"}
+  computacion-cuantica:
+    t: "Quantum computing"
+    q: ["Which problems does a quantum computer solve faster than a classical one, and which not?", "Why does noise limit today's quantum computers?", "What exactly is a qubit mathematically?"]
+    pre: {algebra-lineal: "states as vectors and gates as unitary matrices", probabilidad-y-estadistica: "probabilistic measurement"}
+  ciencia-de-datos:
+    t: "Data science"
+    q: ["When does a correlation in data allow you to claim a cause?", "How do you avoid fooling yourself with data (overfitting, multiple comparisons)?", "What ethical responsibilities does someone analysing data about people have?"]
+    pre: {probabilidad-y-estadistica: "statistical inference", gestion-de-datos: "obtaining and preparing data"}
+  bioinformatica:
+    t: "Bioinformatics and computational biology"
+    q: ["What does aligning two DNA sequences have in common with comparing two text files?", "How do you go from a sequence to a biological structure or function?", "What are the limits of computational prediction in biology?"]
+    pre: {algoritmos-y-estructuras-de-datos: "sequence alignment = dynamic programming", probabilidad-y-estadistica: "probabilistic sequence models"}
+  requisitos:
+    t: "Requirements"
+    q: ["How do you discover what someone needs when even they don't know?", "What makes a requirement verifiable?", "Which non-functional requirements are forgotten until it is too late?"]
+    pre: {fundamentos-de-programacion: "it helps to know how to build something before specifying systems"}
+  arquitectura-y-diseno-de-software:
+    t: "Software architecture and design"
+    q: ["Which design decisions are expensive to change later?", "How do you document an architecture so someone else understands it five years from now?", "When does an abstraction help and when does it get in the way?"]
+    pre: {paradigmas-y-lenguajes: "patterns and abstractions depend on the paradigm", requisitos: "architecture responds to requirements (a reading of SWEBOK 2, not a declared prerequisite)"}
+  construccion-de-software:
+    t: "Software construction"
+    q: ["What makes code easy to change without fear?", "How do you manage the complexity that grows with every line?", "Which tools really change productivity and which only its appearance?"]
+    pre: {fundamentos-de-programacion: "software construction presupposes knowing how to program"}
+  pruebas-y-calidad:
+    t: "Testing and quality"
+    q: ["What do tests prove and what can they not prove?", "How do you design a test that finds bugs instead of confirming expectations?", "When are formal methods worth it?"]
+    pre: {construccion-de-software: "you test what has been built"}
+  operaciones-y-mantenimiento:
+    t: "Operations, maintenance and configuration"
+    q: ["What happens to software after it is delivered?", "How do you deploy a change without stopping the service?", "How do you rebuild exactly what was in production a year ago?"]
+    pre: {sistemas-operativos: "operating software is operating systems", construccion-de-software: "operating and maintaining requires built software"}
+  gestion-procesos-y-modelos:
+    t: "Management, processes and models"
+    q: ["Why are software projects late?", "What can be measured in a project without distorting the team's behaviour?", "What is a model for if it is not the system?"]
+  economia-de-la-ingenieria:
+    t: "Software engineering economics"
+    q: ["How much does a technical decision really cost over time?", "How do you estimate something that has never been done?", "What intangible assets does software create or destroy?"]
+    pre: {probabilidad-y-estadistica: "estimation under uncertainty"}
+  seguridad-del-software:
+    t: "Software security"
+    q: ["At which development phase is it cheapest to prevent a vulnerability?", "How do you think like an attacker while still building?", "What does security change in domains such as medical or industrial?"]
+    pre: {seguridad: "security fundamentals (CS2023 SEC)", construccion-de-software: "you secure what you build"}
+  practica-profesional:
+    t: "Professional practice"
+    q: ["What responsibilities does an engineer have when their software affects people?", "Why do teams fail through communication more than technique?", "How do you explain a technical decision to a non-technical person?"]
+  ingenieria-de-sistemas:
+    t: "Systems engineering"
+    q: ["What distinguishes designing a system from designing each of its parts?", "How do behaviours arise that no part has on its own?", "How are trade-offs between cost, schedule, risk and performance managed?"]
+    pre: {requisitos: "system requirements precede software requirements"}
+  historia-de-la-computacion:
+    t: "History of computing"
+    q: ["Which concrete problem motivated each major advance (computing trajectories, codebreaking, communicating, storing)?", "Which old ideas are still alive beneath today's technologies?", "Which contributions have been left out of popular history?"]
+  etica-sociedad-y-derecho:
+    t: "Ethics, society and law"
+    q: ["Who is accountable when an automated system causes harm?", "What rights does a person have over their data?", "What are the environmental costs of computing and who pays them?"]
+  metodo-cientifico-y-empirico:
+    t: "Scientific method and empirical research"
+    q: ["What distinguishes a scientific claim from a well-argued opinion?", "How do you design an experiment whose result could contradict what you expect?", "Why is it so hard to reproduce results in computing?"]
+    pre: {probabilidad-y-estadistica: "empirical methods (SWEBOK 18.4) use statistical analysis (18.5)"}
+  ingenieria-como-disciplina:
+    t: "Engineering as a discipline"
+    q: ["What makes engineering different from science and from craft?", "When is a model or a simulation enough to decide?", "What are technical standards for?"]
+  filosofia-de-la-ciencia:
+    t: "Philosophy and history of science"
+    q: ["What makes a theory scientific?", "How do theories change: accumulation, refutation or revolution?", "What is a proof in mathematics and what is a proof in computing?"]
+  aprender-a-aprender:
+    t: "Learning how to learn"
+    q: ["Which study techniques have solid evidence and under what conditions?", "How do I know whether I truly understand something or only recognise it?", "When does AI help me learn and when does it learn for me?"]
+  lectura-escritura-y-registro:
+    t: "Reading, writing and keeping records"
+    q: ["How do you read a paper to understand it, not just to summarise it?", "What do I learn by writing that I don't learn by reading?", "What should I write down today to understand my own work a year from now?"]
+  quimica:
+    t: "Chemistry"
+    q: ["Why do a material's properties depend on how its atoms bond?", "What chemistry lies behind a transistor or a battery?", "Which chemical problems are tackled today with simulation?"]
+  biologia:
+    t: "Biology"
+    q: ["How is information stored and copied in living beings?", "What makes a biological system robust to errors?", "Which ideas in computing come from biology, and vice versa?"]
+  ciencias-cognitivas:
+    t: "Cognitive science"
+    q: ["What is a mental model and how is it tested?", "What are the limits of working memory and what do they imply for learning?", "In what ways are artificial neural networks and the brain alike and different?"]
+    pre: {aprender-a-aprender: "study techniques apply results from cognitive psychology"}
+own:
+  MEL-01: {t: "Numbers and operations", fuentes: ["OpenStax Prealgebra 2e ch. 1, 3-7"]}
+  MEL-02: {t: "Algebraic language and linear equations", fuentes: ["OpenStax Prealgebra 2e ch. 2 and 8", "Elementary Algebra 2e ch. 2-3"]}
+  MEL-03: {t: "Graphs and systems of linear equations", fuentes: ["OpenStax Elementary Algebra 2e ch. 4-5"]}
+  MEL-04: {t: "Polynomials, factoring and rational expressions", fuentes: ["OpenStax Elementary Algebra 2e ch. 6-8"]}
+  MEL-05: {t: "Roots and quadratic equations", fuentes: ["OpenStax Elementary Algebra 2e ch. 9-10"]}
+  MEL-06: {t: "Functions", fuentes: ["OpenStax Precalculus 2e ch. 1-3"]}
+  MEL-07: {t: "Exponential and logarithmic functions", fuentes: ["OpenStax Precalculus 2e ch. 4"]}
+  MEL-08: {t: "Trigonometry", fuentes: ["OpenStax Precalculus 2e ch. 5-8"]}
+  MEL-09: {t: "Geometry and analytic geometry", fuentes: ["OpenStax Prealgebra 2e ch. 9", "Precalculus 2e ch. 10"]}
+  MEL-10: {t: "Sequences, counting and elementary probability", fuentes: ["OpenStax Precalculus 2e ch. 11"]}
+  CAL-02: {t: "Multivariable calculus and optimisation", fuentes: ["MIT 18.02 (OCW)", "CS2023 AI Mathematics Requirements"]}
+  CAL-03: {t: "Differential equations", fuentes: ["MIT 18.03 (OCW)", "CE2016 CE-SGP"]}
+  NUM-02: {t: "Fundamental numerical methods", fuentes: ["MSC2020 65"]}
+  FIS-01: {t: "Electricity and magnetism", fuentes: ["Feynman Lectures on Physics vol. II", "PhySH"]}
+  FIS-02: {t: "Waves and signal propagation", fuentes: ["Feynman Lectures on Physics vol. I"]}
+  FIS-03: {t: "Semiconductor physics", fuentes: ["Feynman Lectures on Physics vol. III", "CE2016 CE-CAE"]}
+  FIS-04: {t: "Thermodynamics and physical limits of computation", fuentes: ["Landauer 1961"]}
+  ELE-04: {t: "Circuit analysis", fuentes: ["CE2016 CE-CAE", "MIT 6.002 (OCW)"]}
+  ELE-05: {t: "Semiconductor devices and analog circuits", fuentes: ["CE2016 CE-CAE"]}
+  DIG-02: {t: "Sequential logic and state machines", fuentes: ["CE2016 CE-DIG"]}
+  DIG-03: {t: "Hardware description languages and FPGAs", fuentes: ["CE2016 CE-DIG"]}
+  SEN-01: {t: "Signals and linear systems", fuentes: ["CE2016 CE-SGP"]}
+  SEN-02: {t: "Sampling and quantization", fuentes: ["CE2016 CE-SGP", "Shannon 1949"]}
+  SEN-03: {t: "Frequency analysis and filtering", fuentes: ["CE2016 CE-SGP"]}
+  EMB-01: {t: "Microcontrollers and peripherals", fuentes: ["CE2016 CE-ESY"]}
+  EMB-02: {t: "Real-time operating systems", fuentes: ["CE2016 CE-ESY"]}
+  HIS-01: {t: "Theoretical foundations (1936-1950)", fuentes: ["Turing 1936", "Shannon 1948", "von Neumann 1945", "Computer History Museum"]}
+  HIS-02: {t: "Languages, operating systems and the software industry (1950-1975)", fuentes: ["Computer History Museum"]}
+  HIS-03: {t: "Microprocessors, personal computing and the Internet (1970-1995)", fuentes: ["Computer History Museum"]}
+  HIS-04: {t: "Web, mobile, cloud and deep learning (1990-2026)", fuentes: ["Computer History Museum"]}
+  INV-01: {t: "Literature review and critical reading", fuentes: ["Hamming 1986", "MMAT 2018 (vfinal-notebook-guia)"]}
+  APR-01: {t: "Retrieval and spaced practice", fuentes: ["Dunlosky et al. 2013", "Cepeda et al. 2006", "Adesope et al. 2017"]}
+  APR-02: {t: "Deep understanding", fuentes: ["Dunlosky et al. 2013", "Chi (self-explanation)"]}
+  APR-03: {t: "Guidance, cognitive load and productive failure", fuentes: ["Kirschner, Sweller and Clark 2006", "Sinha and Kapur 2021"]}
+  APR-04: {t: "Metacognition and deliberate practice", fuentes: ["Macnamara et al. 2014", "Prather et al. 2024"]}
+  APR-05: {t: "Learning with AI without delegating reasoning", fuentes: ["Bastani et al. 2025", "Kestin et al. 2025", "Shen and Tamkin 2026", "Prather et al. 2024", "Risko and Gilbert 2016"]}
+  LEC-01: {t: "Reading papers and technical documentation", fuentes: ["Keshav 2007 (How to Read a Paper)"]}
+  LEC-02: {t: "Writing to think and to communicate", fuentes: ["Pólya 1945", "Knuth 1984"]}
+  LEC-03: {t: "Research notebook, error log and own diagrams", fuentes: ["Luhmann-Archiv", "Hamming 1986"]}
+perfiles:
+  cero: "have not mastered school algebra, do not program and have not studied formal reasoning"
+  programa-sin-matematicas: "program fluently (scripts, functions, lists) but have not mastered algebra or precalculus"
+  base-universitaria: "have taken first-year mathematics (calculus, linear algebra, discrete maths, probability) and programming, and want to specialise in systems"
+rutas:
+  ruta-empezar:
+    t: "Start here"
+    para: "Anyone opening the system for the first time."
+    meta: "Know how to study with this system, how to use AI without delegating your reasoning, and choose a path from your starting point."
+    ref: "Evidence on study techniques (Dunlosky et al. 2013; Roediger and Karpicke 2006) and on AI (Bastani et al. 2025): learn how to study before the content"
+    dominio: "You can explain, without looking, why rereading and highlighting work worse than retrieving from memory, and you have done a first session with the 'Study session' template."
+    notas: {own-apr-01: "Retrieving from memory and spacing: the basis of every session.", own-apr-05: "How to use AI as a tutor and not as a substitute.", own-lec-03: "Notebook (paper or Obsidian), error log and own diagrams."}
+  ruta-fundamentos:
+    t: "Foundations from scratch"
+    para: "Anyone who has not yet mastered school algebra, programming or formal reasoning."
+    meta: "Write small programs methodically, handle algebra, functions and trigonometry, and write simple proofs."
+    ref: "OpenStax sequence (Prealgebra → Elementary Algebra → Precalculus) interleaved with programming from the start, as in OSSU, TYCS and MIT 6.100A; the interleaving is an own decision"
+    dominio: "You solve the end-of-chapter exercises of the path's units without help and write, without AI, a program of about 100 lines that reads data, processes it and checks its result."
+  ruta-numeros-y-algebra-1:
+    t: "Numbers and algebraic language"
+    para: "Absolute starting point."
+    meta: "Operate with integers, fractions, decimals and percentages; translate word problems into linear equations and solve them."
+    ref: "Chapter order of OpenStax Prealgebra 2e"
+    dominio: "You solve the review exercises of Prealgebra 2e chapters 1-8 without a calculator or help."
+  ruta-primeros-programas:
+    t: "First programs"
+    para: "Anyone who already handles simple expressions and equations; no more mathematics is needed."
+    meta: "Write functions, conditionals, recursion and iteration in Python and reason about what a program does before running it."
+    ref: "Chapter order of Think Python 3e (Downey); the notional machine as an explicit goal (Sorva 2013)"
+    dominio: "You predict in writing the output of a 20-line program before running it and get it right; you write the functions of the exercises in chapters 1-7 without AI."
+    notas: {cs-sdf-fundamentals: "Draw memory (variables and calls) by hand while you read.", cs-sdf-practices: "Terminal and version control from your first program."}
+  ruta-algebra-2:
+    t: "Graphs, polynomials and quadratic equations"
+    para: "After the first programs; you can keep programming in parallel."
+    meta: "Graph lines and linear systems, manipulate polynomials and rational expressions and solve quadratic equations."
+    ref: "Chapter order of OpenStax Elementary Algebra 2e"
+    dominio: "You solve the review exercises of Elementary Algebra 2e chapters 4-10 without help."
+  ruta-programar-con-metodo:
+    t: "Programming with method"
+    para: "Anyone who already writes functions and loops."
+    meta: "Use lists, dictionaries, strings and files; design, test and debug programs with an explicit method."
+    ref: "Think Python 3e ch. 7-13; literature review on debugging (McCauley et al. 2008); Pro Git ch. 1-3"
+    dominio: "You debug a real bug by first writing a hypothesis and the experiment that refutes or confirms it ('Error' template), without asking the AI for the cause."
+    notas: {cs-sdf-practices: "Debugging and git branches."}
+  ruta-funciones-y-trigonometria:
+    t: "Functions, exponentials and trigonometry"
+    para: "After algebra; prepares calculus, physics, graphics and signals."
+    meta: "Understand functions as objects (composition, inverse, graph), exponentials and logarithms, trigonometry and elementary counting."
+    ref: "Chapter order of OpenStax Precalculus 2e"
+    dominio: "You solve the review exercises of Precalculus 2e ch. 1-8 and 11 without help, and program a function that checks a trigonometric identity numerically."
+  ruta-razonar-y-demostrar:
+    t: "Reasoning and proving"
+    para: "Anyone who already handles school algebra."
+    meta: "Read and write proofs (direct, contrapositive, contradiction, induction) and use propositional and predicate logic."
+    ref: "SWEBOK v4 ch. 17 orders logic and proof techniques before sets, graphs and counting"
+    dominio: "You write, without help, a proof by induction of a property of a recursive program of your own."
+  ruta-computacion:
+    t: "Computer science"
+    para: "Anyone who has finished the foundations (or already programs and handles algebra)."
+    meta: "Understand how computer systems work top to bottom, analyse algorithms, implement an interpreter and read research."
+    ref: "Convergence of the core of OSSU (core), TYCS (9 subjects), MIT 6-3 and CS2023 (CS Core); the order between sub-paths is an own decision and allows parallel work"
+    dominio: "You explain without notes what happens from writing a program until the CPU executes its instructions and accesses memory, and you check it with your own experiment."
+  ruta-matematicas-computacion:
+    t: "Mathematics for computing"
+    para: "In parallel with algorithms; it need not be completed before starting."
+    meta: "Sets, relations, graphs, counting, discrete probability and basic linear algebra, at the level algorithms, systems and AI require."
+    ref: "CS2023 Mathematics Requirements of the AL, OS, NC, AI and GIT areas (requirements for completing each area)"
+    dominio: "You solve, without help, the counting and discrete probability problems that arise when analysing an algorithm or a hash table."
+  ruta-algoritmos:
+    t: "Algorithms and data structures"
+    para: "Anyone who programs fluently; discrete mathematics can run in parallel."
+    meta: "Design recursive, dynamic-programming, greedy and graph algorithms, and reason about their correctness and cost."
+    ref: "Chapter order of Algorithms (Erickson, CC BY 4.0)"
+    dominio: "For a new problem, you propose an algorithm, prove it correct and compute its cost, without help."
+  ruta-sistemas-computacionales:
+    t: "Computer systems"
+    para: "Anyone who programs fluently; walks the machine from data representation to the operating system and the network."
+    meta: "Explain how a program becomes instructions, how the operating system virtualises CPU and memory, and how machines communicate."
+    ref: "TYCS: architecture before operating systems and networking; OSTEP organises OS into virtualisation, concurrency and persistence"
+    dominio: "You write and measure your own experiment showing an effect of the memory hierarchy or of paging, and explain the result."
+  ruta-del-programa-a-la-maquina:
+    t: "From program to machine"
+    para: "Before operating systems."
+    meta: "Data representation, assembly language, processor organisation and memory hierarchy."
+    ref: "CS2023 AR (CS Core); Nand2Tetris and MIT 6.191 build the CPU from logic"
+    dominio: "You translate a small function into assembly by hand and explain each instruction."
+  ruta-sistemas-operativos:
+    t: "Operating systems in depth"
+    para: "After 'From program to machine'."
+    meta: "Understand the three pieces of an operating system (virtualisation, concurrency and persistence) by reading OSTEP and doing its exercises."
+    ref: "Structure and chapter order of OSTEP (Arpaci-Dusseau)"
+    dominio: "You solve OSTEP's simulation exercises on processes, paging and concurrency without help, and explain each result."
+  ruta-procesos:
+    t: "Processes and scheduling"
+    para: "First piece: virtualising the CPU."
+    meta: "What a process is, how it is created, how the system regains control and how it decides whom to run."
+    ref: "OSTEP ch. 4-10"
+    dominio: "You explain limited direct execution without help and compare schedulers with OSTEP's simulators."
+  ruta-memoria:
+    t: "Memory"
+    para: "Second part of virtualisation: memory."
+    meta: "How each process believes it has its own memory and how the system and the hardware translate it, allocate it and extend it with the disk."
+    ref: "OSTEP ch. 13-23; CS2023 OS-Memory topics"
+    dominio: "Given a virtual address and a page table, you compute the physical address by hand and check it with OSTEP's simulator."
+  ruta-espacios-de-direcciones:
+    t: "Address spaces and translation"
+    para: "First step into memory."
+    meta: "Logical and physical addresses, hardware translation (base and bounds) and segmentation."
+    ref: "OSTEP ch. 13-16"
+    dominio: "You explain without notes why one process cannot read another's memory."
+  ruta-memoria-virtual:
+    t: "Virtual memory and paging"
+    para: "After address spaces."
+    meta: "Paging, TLBs, multi-level page tables, swapping to disk and replacement policies."
+    ref: "OSTEP ch. 18-23"
+    dominio: "You explain without help what happens on a page fault and measure in your own program the effect of traversing a matrix by rows or by columns."
+    notas: {"cs-os-memory#^t04": "Compute translations by hand before using the simulator."}
+  ruta-asignacion-de-memoria:
+    t: "Memory allocation"
+    para: "Complement: how free memory is handed out."
+    meta: "Free lists, size classes, block allocators and fragmentation."
+    ref: "OSTEP ch. 14 and 17"
+    dominio: "You implement a simple free-list allocator without help and measure its fragmentation."
+  ruta-concurrencia:
+    t: "Concurrency"
+    para: "Second piece of OSTEP."
+    meta: "Threads, locks, condition variables, semaphores and concurrency bugs."
+    ref: "OSTEP ch. 26-33"
+    dominio: "You find and fix a race condition in a threaded program without help, and explain why your fix works."
+  ruta-persistencia:
+    t: "Persistence"
+    para: "Third piece of OSTEP."
+    meta: "Devices, disks, file systems and crash consistency."
+    ref: "OSTEP ch. 36-45"
+    dominio: "You explain without help how a journaling file system recovers after a power cut."
+  ruta-redes:
+    t: "Networks"
+    para: "After operating systems (sockets and the stack live in the kernel)."
+    meta: "Layers, reliable transport, routing and network applications."
+    ref: "TYCS orders operating systems before networking; CS2023 NC"
+    dominio: "You capture the real traffic of a connection and explain each step of the TCP handshake with RFC 9293 in front of you."
+  ruta-lenguajes:
+    t: "Languages and interpreters"
+    para: "Anyone who programs fluently and knows basic data structures."
+    meta: "Implement a complete interpreter (scanning and parsing, evaluation, bytecode virtual machine, garbage collector)."
+    ref: "Chapter order of Crafting Interpreters (Nystrom)"
+    dominio: "Your interpreter passes the book's tests and you can add a new construct to the language without help."
+    notas: {cs-fpl-functional: "Crafting Interpreters assumes you know more than one paradigm: program higher-order functions and closures before implementing them."}
+  ruta-teoria:
+    t: "Theory of computation"
+    para: "After algorithms, and comfortable with proofs."
+    meta: "Models of computation, formal languages, computability and complexity."
+    ref: "CS2023 AL-Models and AL-Complexity; Sipser as reference"
+    dominio: "You prove without help that a language is not regular and that a problem is NP-hard by reduction."
+  ruta-datos:
+    t: "Data and databases"
+    para: "Anyone who programs and knows data structures."
+    meta: "Relational model, queries, transactions and the internal implementation of a database engine."
+    ref: "CS2023 DM; Codd 1970 as original reading"
+    dominio: "You design a normalised schema for a problem of your own and explain the execution plan of a query."
+  ruta-ingenieria-software:
+    t: "Software engineering"
+    para: "Anyone who has already written programs of several hundred lines."
+    meta: "Build, test and maintain software with other people."
+    ref: "SWEBOK v4 ch. 4-6; Pro Git"
+    dominio: "You contribute a reviewed and tested change to a free-software project or to your own project with automated tests."
+  ruta-hacia-la-investigacion:
+    t: "Towards research"
+    para: "Anyone who has walked at least one deep sub-path."
+    meta: "Read original papers, place them in their history, design experiments and write about what you find."
+    ref: "Keshav 2007 (three-pass reading); Hamming 1986; SWEBOK v4 ch. 18"
+    dominio: "You read a foundational paper (for example Lamport 1978 or Saltzer, Reed and Clark 1984), reproduce one of its ideas in your own experiment and write a two-page report."
+    notas: {own-his-01: "Ask yourself what problem each author was trying to solve before reading how they solved it."}
+  ruta-ingenieria-computadores:
+    t: "Physics, electronics and computer engineering"
+    para: "Anyone who wants to understand hardware from physics, after the elementary foundations."
+    meta: "From the electric field to the circuit, from the logic gate to the processor and the embedded system."
+    ref: "CE2016 (areas CE-CAE, CE-DIG, CE-CAO, CE-ESY); OpenStax University Physics"
+    dominio: "You build (in a simulator or on a board) a sequential digital circuit and explain how it works from the physics of the transistor."
+  ruta-especializaciones:
+    t: "Specializations"
+    para: "Anyone who has completed the computer science path or a substantial part of it."
+    meta: "Choose a direction to go deeper with judgement and know which foundations it requires."
+    ref: "Contrast between professional roadmaps (roadmap.sh) and curricula (CS2023 KA Core and Non-core); the specializations are an own decision"
+    dominio: "You have chosen a specialization and can justify, with sources, which foundations it needs and which tools are temporary."
+  ruta-esp-sistemas:
+    t: "Systems and low level"
+    para: "After 'Operating systems in depth'."
+    meta: "Go deeper into kernels, virtualisation, performance and embedded systems."
+    ref: "CS2023 OS and SF (KA Core and Non-core)"
+    dominio: "To be defined (skeleton coverage)."
+  ruta-esp-seguridad:
+    t: "Security specialization"
+    para: "After operating systems and networks."
+    meta: "Security fundamentals, cryptography and secure development."
+    ref: "CS2023 SEC; CSEC2017"
+    dominio: "To be defined (skeleton coverage)."
+  ruta-esp-datos-ia:
+    t: "Data and machine learning"
+    para: "After mathematics for computing and algorithms."
+    meta: "Probability, statistics, applied linear algebra and machine learning."
+    ref: "CS2023 AI (Mathematics Requirements: probability, statistics, linear algebra)"
+    dominio: "To be defined (skeleton coverage)."
+  ruta-esp-distribuidos:
+    t: "Distributed systems"
+    para: "After concurrency and networks."
+    meta: "Coordination, consensus and fault tolerance."
+    ref: "CS2023 PDC; Lamport 1978 and 1998 as original readings"
+    dominio: "To be defined (skeleton coverage)."
+  ruta-esp-teoria:
+    t: "Formal sciences and theoretical research"
+    para: "After theory of computation."
+    meta: "Logic, verification and mathematical foundations of computing."
+    ref: "CS2023 FPL-Formalism and AL; Software Foundations"
+    dominio: "To be defined (skeleton coverage)."
+por:
+  cs2023: "Reference curriculum framework (ACM/IEEE-CS/AAAI)"
+  swebok4: "Software engineering body of knowledge (IEEE CS)"
+  ce2016: "Computer engineering areas (ACM/IEEE-CS)"
+  csec2017: "Cybersecurity curriculum (8 areas)"
+  frascati2015: "FORD classification of fields of science (root of the roadmap)"
+  ossu-cs: "Reference self-taught curriculum"
+  tycs: "Nine-subject guide for self-learners"
+  roadmap-sh: "Professional roadmaps (contrast with curricula)"
+  skos: "Model of hierarchical and associative relations used in the vault"
+  jsoncanvas: "Open format of the Canvas maps"
+  lehman-mcs: "Open MIT course and book"
+  velleman-prove: "Introduction to proof"
+  concrete-math: "Mathematics for the analysis of algorithms (Graham, Knuth, Patashnik)"
+  axler-ladr: "Linear algebra (4th ed., open access)"
+  blitzstein-prob: "Probability (Blitzstein and Hwang); free PDF at probabilitybook.net and Harvard's Stat 110 course"
+  higham-accuracy: "Reference on error analysis"
+  goldberg-float: "Classic paper on floating point"
+  feynman-lectures: "Physics; free online reading at feynmanlectures.caltech.edu (the site blocks automated downloads)"
+  horowitz-hill: "Practical electronics reference"
+  harris-ddca-riscv: "From the transistor to the RISC-V CPU"
+  nand2tetris: "Building a computer from NAND gates"
+  dspguide: "Free-to-read DSP book (Smith)"
+  landauer-1961: "Energy cost of erasing information"
+  shannon-1949: "Sampling and channel capacity"
+  white-embedded: "Embedded systems design"
+  sicp: "Classic on abstraction and interpreters (MIT Press, free)"
+  htdp: "Systematic method for program design"
+  erickson-algorithms: "Free algorithms book (Erickson)"
+  clrs4: "Standard reference (CLRS 4th ed.)"
+  sipser3: "Standard reference for theory of computation"
+  crafting-interpreters: "Building two complete interpreters (free)"
+  cooper-eac3: "Modern compilers"
+  pierce-tapl: "Type systems"
+  software-foundations: "Logic and verification with a proof assistant"
+  csapp3: "Systems from the programmer's perspective"
+  patterson-hennessy-riscv: "Computer organisation, RISC-V edition"
+  ostep: "Operating systems (free)"
+  peterson-davie: "Networks, a systems approach (free)"
+  kurose-ross8: "Top-down networking. Open Library records this ISBN as an 8th-edition rental copy (2020); check the edition you get"
+  rfc9293: "TCP (consolidated standard, 2022)"
+  rfc9000: "QUIC"
+  rfc8446: "TLS 1.3"
+  van-steen-ds: "Distributed systems (free personal download)"
+  lamport-1978: "Logical clocks"
+  raft-2014: "Understandable consensus algorithm"
+  ddia: "Data systems"
+  silberschatz-db7: "Databases"
+  codd-1970: "Origin of the relational model"
+  aima4: "Classical and modern AI (Russell, Norvig)"
+  goodfellow-dl: "Deep learning (free to read)"
+  d2l: "Deep learning with runnable code"
+  vaswani-2017: "Transformer architecture"
+  bishop-prml: "Probabilistic machine learning"
+  real-time-rendering4: "Real-time graphics"
+  norman-doet: "Human-centred design"
+  wcag22: "Web accessibility"
+  anderson-se3: "Security engineering (free chapters)"
+  boneh-shoup: "Applied cryptography (free)"
+  fips203: "Post-quantum cryptography (ML-KEM)"
+  sp800-207: "Zero Trust architecture"
+  thompson-1984: "Trusting the toolchain"
+  mdn: "Web platform documentation"
+  brooks-mmm: "Software project management (anniversary edition)"
+  brooks-1987: "Essential and accidental complexity"
+  parnas-1972: "Information hiding"
+  ousterhout-posd: "Managing complexity in design"
+  swe-at-google: "Practice at scale (free)"
+  sre-book: "Operations and reliability (free)"
+  pro-git: "Version control"
+  turing-1936: "Turing machine and computability. Published in Proc. London Math. Soc., series 2, vol. 42 (1936-37); Crossref records 1937"
+  shannon-1948: "Information theory"
+  von-neumann-1945: "Stored-program architecture. Written in 1945; the card is for its republication in IEEE Annals of the History of Computing (1993)"
+  dijkstra-1968: "Structured programming"
+  hoare-1969: "Hoare logic"
+  chm-timeline: "Computer History Museum timeline"
+  ewd-archive: "Dijkstra's original manuscripts"
+  dunlosky-2013: "Review of 10 study techniques"
+  freeman-2014: "Meta-analysis of active learning"
+  cepeda-2006: "Meta-analysis of distributed practice"
+  roediger-karpicke-2006: "Effect of retrieval practice"
+  adesope-2017: "Meta-analysis of practice testing"
+  kirschner-2006: "Cognitive load and guidance"
+  sinha-kapur-2021: "Meta-analysis of productive failure"
+  macnamara-2014: "Limits of deliberate practice"
+  ericsson-1993: "Original proposal of deliberate practice"
+  chi-1989: "Self-explanation"
+  sweller-1988: "Cognitive load theory"
+  vanlehn-2011: "Human tutoring versus tutoring systems"
+  bloom-1984: "One-to-one tutoring (disputed figure)"
+  risko-gilbert-2016: "Cognitive offloading"
+  bastani-2025: "Generative AI and learning in mathematics (field experiment)"
+  kestin-2025: "Pedagogically designed AI tutor (RCT)"
+  shen-tamkin-2026: "AI assistance and programming skill acquisition (RCT)"
+  prather-2024: "Generative AI and novice programmers"
+  lehmann-2024: "When LLMs harm learning"
+  kosmyna-2025: "Preliminary, not peer-reviewed"
+  hamming-1986: "Hamming's talk (transcript)"
+  keshav-2007: "Three-pass reading"
+  polya-htsi: "Problem-solving heuristics"
+  knuth-1984: "Literate programming"
+  luhmann-archiv: "Luhmann's card index (digital edition)"
+  reingold-tilford-1981: "Tree layout algorithm used by the engine"
+  buchheim-2002: "Tree layout in linear time"
+  purchase-1997: "Graph readability"
+  sugiyama-1981: "Layered drawing of hierarchical graphs"
+  openstax-prealgebra2e: "Elementary base: numbers, algebraic language, geometry (OpenStax, CC BY-NC-SA 4.0)"
+  openstax-elemalgebra2e: "School algebra (OpenStax, CC BY-NC-SA 4.0)"
+  openstax-intalgebra2e: "Intermediate algebra; alternative for reviewing functions and logarithms"
+  openstax-precalc2e: "Functions, exponentials, trigonometry and counting (OpenStax)"
+  openstax-calc1: "Single-variable calculus (OpenStax)"
+  openstax-calc2: "Integration, series and differential equations (OpenStax)"
+  openstax-calc3: "Multivariable calculus (OpenStax)"
+  openstax-uphys1: "Mechanics and waves (OpenStax)"
+  openstax-uphys2: "Thermodynamics, electricity and magnetism (OpenStax)"
+  openstax-uphys3: "Optics, quantum physics and condensed matter (OpenStax)"
+  openstax-introstats2e: "Introductory statistics (OpenStax)"
+  thinkpython3: "Programming from scratch (Downey, 3rd ed., CC BY-NC-SA 4.0)"
+  missing-semester: "Tools of the trade: terminal, editor, git, debugging (MIT)"
+  bangert-drowns-2004: "Meta-analysis of 48 programmes: small positive effect of writing to learn; larger with metacognitive prompts"
+  fiorella-zhang-2018: "Drawing beats only reading or summarising; against other model-based strategies, mixed results"
+  chi-wylie-2014: "ICAP framework: interactive > constructive > active > passive"
+  kalyuga-2003: "What helps the novice can hurt the expert: adapt guidance to the level"
+  fiorella-mayer-2016: "Eight generative strategies: summarising, mapping, drawing, imagining, self-testing, self-explaining, teaching, enacting"
+  bisra-2018: "Self-explanation: g = 0.55 (69 effect sizes)"
+  barnett-ceci-2002: "Far transfer: 9 dimensions; a single effect size makes no sense"
+  zimmerman-2002: "Self-regulated learning (overview)"
+  zimmerman-2007: "Development of scientific thinking (review)"
+  rohrer-taylor-2007: "Spaced and interleaved practice of mathematics problems"
+  mccauley-2008: "Review on learning and teaching debugging"
+  sorva-2013: "The notional machine as an explicit learning goal"
+  dym-2005: "Engineering design thinking and project-based learning"
+  lee-2025: "Survey of 319 knowledge workers: more confidence in AI is associated with less critical thinking (correlational)"
+  fan-2024: "Experiment (N = 117): ChatGPT improves the essay, not knowledge or transfer"
+  darvishi-2024: "RCT (1,625 students): they rely on AI instead of learning from it"
+  kazemitabaar-2023: "Novices (aged 10-17) with Codex: better at writing code, no worse at manual modification"
+  kazemitabaar-2024: "Assistant that does not reveal solutions: 700 students, four design principles"
+  shannon-1938: "Boolean algebra applied to circuits"
+  hamming-1950: "Error-correcting codes"
+  turing-1950: "The question 'can machines think?'"
+  mccarthy-1960: "Origin of Lisp"
+  cook-1971: "NP-completeness"
+  cerf-kahn-1974: "Origin of TCP/IP"
+  ritchie-thompson-1974: "Design of UNIX"
+  diffie-hellman-1976: "Public-key cryptography"
+  rsa-1978: "RSA"
+  backus-1978: "Backus's Turing lecture: functional programming"
+  saltzer-1984: "End-to-end principle"
+  lamport-1998: "Paxos"
+  dean-ghemawat-2008: "Large-scale data processing"
+corr:   # mappings whose annotation is in Spanish in taxonomia.yaml
+  "CE2016 (base matemática)": "CE2016 (mathematical base)"
+  "CSEC2017 (8 áreas)": "CSEC2017 (8 areas)"
+  "ETH 1.er año": "ETH first year"
+  "ETH 1.er semestre": "ETH first semester"
+  "ETH año básico": "ETH foundation year"
+  "ETH año básico (física)": "ETH foundation year (physics)"
+  "Kirschner, Sweller y Clark 2006": "Kirschner, Sweller and Clark 2006"
+  "Knuth (programación literaria)": "Knuth (literate programming)"
+  "MSC2020 97 (educación matemática)": "MSC2020 97 (mathematics education)"
+  "Sinha y Kapur 2021": "Sinha and Kapur 2021"

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="907" height="132" viewBox="0 0 907 132" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">
+<!-- generado por sistema/motor/roadmap.py — no editar a mano: se regenera desde la estructura del vault -->
+<title>Ciencias formales e investigación teórica</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="30" font-size="12">Mapa de la ruta: sus pasos y un nivel más. Abre cada subruta para profundizar.</text>
+<g fill="none" stroke="#000000" stroke-width="1">
+<path d="M515.0,75.0 H538.0 V64.0 H561.0"/>
+<path d="M515.0,75.0 H538.0 V86.0 H561.0"/>
+</g>
+<g data-id="ruta-esp-teoria"><rect x="24.0" y="66.0" width="491.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="1.6" stroke-dasharray="3,2"/><text x="31.0" y="79.0" font-size="15" font-weight="bold">Ciencias formales e investigación teórica (esqueleto)</text></g>
+<g data-id="ruta-esp-teoria&gt;cs-fpl-formalism"><rect x="561.0" y="55.0" width="299.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="568.0" y="68.0" font-size="14" font-weight="normal">1. FPL-Formalism  Semántica formal</text></g>
+<g data-id="ruta-esp-teoria&gt;cs-fpl-types"><rect x="561.0" y="77.0" width="274.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="568.0" y="90.0" font-size="14" font-weight="normal">2. FPL-Types  Sistemas de tipos</text></g>
+</svg>

@@ -1,0 +1,427 @@
+{
+ "titulo": "Elementary Algebra 2e",
+ "licencia": "Creative Commons Attribution-NonCommercial-ShareAlike License",
+ "licencia_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "url": "https://openstax.org/details/books/elementary-algebra-2e",
+ "metodo": "archivo OpenStax /apps/archive/20260604.144757 55931856-c627-418b-a56f-1dd0007683a8@38cae45",
+ "capitulos": [
+  {
+   "n": "1",
+   "t": "Foundations",
+   "secciones": [
+    {
+     "n": "1.1",
+     "t": "Introduction to Whole Numbers",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/1-1-introduction-to-whole-numbers"
+    },
+    {
+     "n": "1.2",
+     "t": "Use the Language of Algebra",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/1-2-use-the-language-of-algebra"
+    },
+    {
+     "n": "1.3",
+     "t": "Add and Subtract Integers",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/1-3-add-and-subtract-integers"
+    },
+    {
+     "n": "1.4",
+     "t": "Multiply and Divide Integers",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/1-4-multiply-and-divide-integers"
+    },
+    {
+     "n": "1.5",
+     "t": "Visualize Fractions",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/1-5-visualize-fractions"
+    },
+    {
+     "n": "1.6",
+     "t": "Add and Subtract Fractions",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/1-6-add-and-subtract-fractions"
+    },
+    {
+     "n": "1.7",
+     "t": "Decimals",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/1-7-decimals"
+    },
+    {
+     "n": "1.8",
+     "t": "The Real Numbers",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/1-8-the-real-numbers"
+    },
+    {
+     "n": "1.9",
+     "t": "Properties of Real Numbers",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/1-9-properties-of-real-numbers"
+    },
+    {
+     "n": "1.10",
+     "t": "Systems of Measurement",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/1-10-systems-of-measurement"
+    }
+   ]
+  },
+  {
+   "n": "2",
+   "t": "Solving Linear Equations and Inequalities",
+   "secciones": [
+    {
+     "n": "2.1",
+     "t": "Solve Equations Using the Subtraction and Addition Properties of Equality",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/2-1-solve-equations-using-the-subtraction-and-addition-properties-of-equality"
+    },
+    {
+     "n": "2.2",
+     "t": "Solve Equations using the Division and Multiplication Properties of Equality",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/2-2-solve-equations-using-the-division-and-multiplication-properties-of-equality"
+    },
+    {
+     "n": "2.3",
+     "t": "Solve Equations with Variables and Constants on Both Sides",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/2-3-solve-equations-with-variables-and-constants-on-both-sides"
+    },
+    {
+     "n": "2.4",
+     "t": "Use a General Strategy to Solve Linear Equations",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/2-4-use-a-general-strategy-to-solve-linear-equations"
+    },
+    {
+     "n": "2.5",
+     "t": "Solve Equations with Fractions or Decimals",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/2-5-solve-equations-with-fractions-or-decimals"
+    },
+    {
+     "n": "2.6",
+     "t": "Solve a Formula for a Specific Variable",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/2-6-solve-a-formula-for-a-specific-variable"
+    },
+    {
+     "n": "2.7",
+     "t": "Solve Linear Inequalities",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+    }
+   ]
+  },
+  {
+   "n": "3",
+   "t": "Math Models",
+   "secciones": [
+    {
+     "n": "3.1",
+     "t": "Use a Problem-Solving Strategy",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/3-1-use-a-problem-solving-strategy"
+    },
+    {
+     "n": "3.2",
+     "t": "Solve Percent Applications",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+    },
+    {
+     "n": "3.3",
+     "t": "Solve Mixture Applications",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/3-3-solve-mixture-applications"
+    },
+    {
+     "n": "3.4",
+     "t": "Solve Geometry Applications: Triangles, Rectangles, and the Pythagorean Theorem",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/3-4-solve-geometry-applications-triangles-rectangles-and-the-pythagorean-theorem"
+    },
+    {
+     "n": "3.5",
+     "t": "Solve Uniform Motion Applications",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+    },
+    {
+     "n": "3.6",
+     "t": "Solve Applications with Linear Inequalities",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/3-6-solve-applications-with-linear-inequalities"
+    }
+   ]
+  },
+  {
+   "n": "4",
+   "t": "Graphs",
+   "secciones": [
+    {
+     "n": "4.1",
+     "t": "Use the Rectangular Coordinate System",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/4-1-use-the-rectangular-coordinate-system"
+    },
+    {
+     "n": "4.2",
+     "t": "Graph Linear Equations in Two Variables",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/4-2-graph-linear-equations-in-two-variables"
+    },
+    {
+     "n": "4.3",
+     "t": "Graph with Intercepts",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/4-3-graph-with-intercepts"
+    },
+    {
+     "n": "4.4",
+     "t": "Understand Slope of a Line",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/4-4-understand-slope-of-a-line"
+    },
+    {
+     "n": "4.5",
+     "t": "Use the Slope-Intercept Form of an Equation of a Line",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/4-5-use-the-slope-intercept-form-of-an-equation-of-a-line"
+    },
+    {
+     "n": "4.6",
+     "t": "Find the Equation of a Line",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/4-6-find-the-equation-of-a-line"
+    },
+    {
+     "n": "4.7",
+     "t": "Graphs of Linear Inequalities",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/4-7-graphs-of-linear-inequalities"
+    }
+   ]
+  },
+  {
+   "n": "5",
+   "t": "Systems of Linear Equations",
+   "secciones": [
+    {
+     "n": "5.1",
+     "t": "Solve Systems of Equations by Graphing",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/5-1-solve-systems-of-equations-by-graphing"
+    },
+    {
+     "n": "5.2",
+     "t": "Solving Systems of Equations by Substitution",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/5-2-solving-systems-of-equations-by-substitution"
+    },
+    {
+     "n": "5.3",
+     "t": "Solve Systems of Equations by Elimination",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/5-3-solve-systems-of-equations-by-elimination"
+    },
+    {
+     "n": "5.4",
+     "t": "Solve Applications with Systems of Equations",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/5-4-solve-applications-with-systems-of-equations"
+    },
+    {
+     "n": "5.5",
+     "t": "Solve Mixture Applications with Systems of Equations",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+    },
+    {
+     "n": "5.6",
+     "t": "Graphing Systems of Linear Inequalities",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/5-6-graphing-systems-of-linear-inequalities"
+    }
+   ]
+  },
+  {
+   "n": "6",
+   "t": "Polynomials",
+   "secciones": [
+    {
+     "n": "6.1",
+     "t": "Add and Subtract Polynomials",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/6-1-add-and-subtract-polynomials"
+    },
+    {
+     "n": "6.2",
+     "t": "Use Multiplication Properties of Exponents",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/6-2-use-multiplication-properties-of-exponents"
+    },
+    {
+     "n": "6.3",
+     "t": "Multiply Polynomials",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/6-3-multiply-polynomials"
+    },
+    {
+     "n": "6.4",
+     "t": "Special Products",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/6-4-special-products"
+    },
+    {
+     "n": "6.5",
+     "t": "Divide Monomials",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/6-5-divide-monomials"
+    },
+    {
+     "n": "6.6",
+     "t": "Divide Polynomials",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/6-6-divide-polynomials"
+    },
+    {
+     "n": "6.7",
+     "t": "Integer Exponents and Scientific Notation",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/6-7-integer-exponents-and-scientific-notation"
+    }
+   ]
+  },
+  {
+   "n": "7",
+   "t": "Factoring",
+   "secciones": [
+    {
+     "n": "7.1",
+     "t": "Greatest Common Factor and Factor by Grouping",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/7-1-greatest-common-factor-and-factor-by-grouping"
+    },
+    {
+     "n": "7.2",
+     "t": "Factor Trinomials of the Form x 2 +bx+c",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/7-2-factor-trinomials-of-the-form-x2-bx-c"
+    },
+    {
+     "n": "7.3",
+     "t": "Factor Trinomials of the Form ax 2 +bx+c",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/7-3-factor-trinomials-of-the-form-ax2-bx-c"
+    },
+    {
+     "n": "7.4",
+     "t": "Factor Special Products",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/7-4-factor-special-products"
+    },
+    {
+     "n": "7.5",
+     "t": "General Strategy for Factoring Polynomials",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/7-5-general-strategy-for-factoring-polynomials"
+    },
+    {
+     "n": "7.6",
+     "t": "Quadratic Equations",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/7-6-quadratic-equations"
+    }
+   ]
+  },
+  {
+   "n": "8",
+   "t": "Rational Expressions and Equations",
+   "secciones": [
+    {
+     "n": "8.1",
+     "t": "Simplify Rational Expressions",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/8-1-simplify-rational-expressions"
+    },
+    {
+     "n": "8.2",
+     "t": "Multiply and Divide Rational Expressions",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/8-2-multiply-and-divide-rational-expressions"
+    },
+    {
+     "n": "8.3",
+     "t": "Add and Subtract Rational Expressions with a Common Denominator",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/8-3-add-and-subtract-rational-expressions-with-a-common-denominator"
+    },
+    {
+     "n": "8.4",
+     "t": "Add and Subtract Rational Expressions with Unlike Denominators",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/8-4-add-and-subtract-rational-expressions-with-unlike-denominators"
+    },
+    {
+     "n": "8.5",
+     "t": "Simplify Complex Rational Expressions",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/8-5-simplify-complex-rational-expressions"
+    },
+    {
+     "n": "8.6",
+     "t": "Solve Rational Equations",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/8-6-solve-rational-equations"
+    },
+    {
+     "n": "8.7",
+     "t": "Solve Proportion and Similar Figure Applications",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/8-7-solve-proportion-and-similar-figure-applications"
+    },
+    {
+     "n": "8.8",
+     "t": "Solve Uniform Motion and Work Applications",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/8-8-solve-uniform-motion-and-work-applications"
+    },
+    {
+     "n": "8.9",
+     "t": "Use Direct and Inverse Variation",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/8-9-use-direct-and-inverse-variation"
+    }
+   ]
+  },
+  {
+   "n": "9",
+   "t": "Roots and Radicals",
+   "secciones": [
+    {
+     "n": "9.1",
+     "t": "Simplify and Use Square Roots",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/9-1-simplify-and-use-square-roots"
+    },
+    {
+     "n": "9.2",
+     "t": "Simplify Square Roots",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/9-2-simplify-square-roots"
+    },
+    {
+     "n": "9.3",
+     "t": "Add and Subtract Square Roots",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/9-3-add-and-subtract-square-roots"
+    },
+    {
+     "n": "9.4",
+     "t": "Multiply Square Roots",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/9-4-multiply-square-roots"
+    },
+    {
+     "n": "9.5",
+     "t": "Divide Square Roots",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/9-5-divide-square-roots"
+    },
+    {
+     "n": "9.6",
+     "t": "Solve Equations with Square Roots",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/9-6-solve-equations-with-square-roots"
+    },
+    {
+     "n": "9.7",
+     "t": "Higher Roots",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/9-7-higher-roots"
+    },
+    {
+     "n": "9.8",
+     "t": "Rational Exponents",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/9-8-rational-exponents"
+    }
+   ]
+  },
+  {
+   "n": "10",
+   "t": "Quadratic Equations",
+   "secciones": [
+    {
+     "n": "10.1",
+     "t": "Solve Quadratic Equations Using the Square Root Property",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/10-1-solve-quadratic-equations-using-the-square-root-property"
+    },
+    {
+     "n": "10.2",
+     "t": "Solve Quadratic Equations by Completing the Square",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/10-2-solve-quadratic-equations-by-completing-the-square"
+    },
+    {
+     "n": "10.3",
+     "t": "Solve Quadratic Equations Using the Quadratic Formula",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/10-3-solve-quadratic-equations-using-the-quadratic-formula"
+    },
+    {
+     "n": "10.4",
+     "t": "Solve Applications Modeled by Quadratic Equations",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/10-4-solve-applications-modeled-by-quadratic-equations"
+    },
+    {
+     "n": "10.5",
+     "t": "Graphing Quadratic Equations in Two Variables",
+     "url": "https://openstax.org/books/elementary-algebra-2e/pages/10-5-graphing-quadratic-equations-in-two-variables"
+    }
+   ]
+  }
+ ],
+ "clave": "openstax-elemalgebra2e",
+ "fecha": "2026-12-11",
+ "licencia_verificada": true
+}

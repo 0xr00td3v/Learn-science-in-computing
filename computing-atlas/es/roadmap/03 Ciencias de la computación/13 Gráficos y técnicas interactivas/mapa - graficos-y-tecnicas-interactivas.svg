@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2357" height="1918" viewBox="0 0 2357 1918" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">
+<!-- generado por sistema/motor/roadmap.py — no editar a mano: se regenera desde la estructura del vault -->
+<title>Gráficos y técnicas interactivas</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g fill="none" stroke="#000000" stroke-width="1">
+<path d="M326.0,986.5 H349.0 V134.0 H372.0"/>
+<path d="M326.0,986.5 H349.0 V332.0 H372.0"/>
+<path d="M326.0,986.5 H349.0 V453.0 H372.0"/>
+<path d="M326.0,986.5 H349.0 V563.0 H372.0"/>
+<path d="M326.0,986.5 H349.0 V772.0 H372.0"/>
+<path d="M326.0,986.5 H349.0 V981.0 H372.0"/>
+<path d="M326.0,986.5 H349.0 V1113.0 H372.0"/>
+<path d="M326.0,986.5 H349.0 V1300.0 H372.0"/>
+<path d="M326.0,986.5 H349.0 V1509.0 H372.0"/>
+<path d="M326.0,986.5 H349.0 V1663.0 H372.0"/>
+<path d="M326.0,986.5 H349.0 V1762.0 H372.0"/>
+<path d="M326.0,986.5 H349.0 V1839.0 H372.0"/>
+<path d="M730.4,134.0 H782.8 V24.0 H835.2"/>
+<path d="M730.4,134.0 H782.8 V46.0 H835.2"/>
+<path d="M730.4,134.0 H782.8 V68.0 H835.2"/>
+<path d="M730.4,134.0 H782.8 V90.0 H835.2"/>
+<path d="M730.4,134.0 H782.8 V112.0 H835.2"/>
+<path d="M730.4,134.0 H782.8 V134.0 H835.2"/>
+<path d="M730.4,134.0 H782.8 V156.0 H835.2"/>
+<path d="M730.4,134.0 H782.8 V178.0 H835.2"/>
+<path d="M730.4,134.0 H782.8 V200.0 H835.2"/>
+<path d="M730.4,134.0 H782.8 V222.0 H835.2"/>
+<path d="M730.4,134.0 H782.8 V244.0 H835.2"/>
+<path d="M654.8,332.0 H745.0 V266.0 H835.2"/>
+<path d="M654.8,332.0 H745.0 V288.0 H835.2"/>
+<path d="M654.8,332.0 H745.0 V310.0 H835.2"/>
+<path d="M654.8,332.0 H745.0 V332.0 H835.2"/>
+<path d="M654.8,332.0 H745.0 V354.0 H835.2"/>
+<path d="M654.8,332.0 H745.0 V376.0 H835.2"/>
+<path d="M654.8,332.0 H745.0 V398.0 H835.2"/>
+<path d="M680.0,453.0 H757.6 V420.0 H835.2"/>
+<path d="M680.0,453.0 H757.6 V442.0 H835.2"/>
+<path d="M680.0,453.0 H757.6 V464.0 H835.2"/>
+<path d="M680.0,453.0 H757.6 V486.0 H835.2"/>
+<path d="M663.2,563.0 H749.2 V508.0 H835.2"/>
+<path d="M663.2,563.0 H749.2 V530.0 H835.2"/>
+<path d="M663.2,563.0 H749.2 V552.0 H835.2"/>
+<path d="M663.2,563.0 H749.2 V574.0 H835.2"/>
+<path d="M663.2,563.0 H749.2 V596.0 H835.2"/>
+<path d="M663.2,563.0 H749.2 V618.0 H835.2"/>
+<path d="M764.0,772.0 H799.6 V640.0 H835.2"/>
+<path d="M764.0,772.0 H799.6 V662.0 H835.2"/>
+<path d="M764.0,772.0 H799.6 V684.0 H835.2"/>
+<path d="M764.0,772.0 H799.6 V706.0 H835.2"/>
+<path d="M764.0,772.0 H799.6 V728.0 H835.2"/>
+<path d="M764.0,772.0 H799.6 V750.0 H835.2"/>
+<path d="M764.0,772.0 H799.6 V772.0 H835.2"/>
+<path d="M764.0,772.0 H799.6 V794.0 H835.2"/>
+<path d="M764.0,772.0 H799.6 V816.0 H835.2"/>
+<path d="M764.0,772.0 H799.6 V838.0 H835.2"/>
+<path d="M764.0,772.0 H799.6 V860.0 H835.2"/>
+<path d="M764.0,772.0 H799.6 V882.0 H835.2"/>
+<path d="M764.0,772.0 H799.6 V904.0 H835.2"/>
+<path d="M713.6,981.0 H774.4 V926.0 H835.2"/>
+<path d="M713.6,981.0 H774.4 V948.0 H835.2"/>
+<path d="M713.6,981.0 H774.4 V970.0 H835.2"/>
+<path d="M713.6,981.0 H774.4 V992.0 H835.2"/>
+<path d="M713.6,981.0 H774.4 V1014.0 H835.2"/>
+<path d="M713.6,981.0 H774.4 V1036.0 H835.2"/>
+<path d="M604.4,1113.0 H719.8 V1058.0 H835.2"/>
+<path d="M604.4,1113.0 H719.8 V1080.0 H835.2"/>
+<path d="M604.4,1113.0 H719.8 V1102.0 H835.2"/>
+<path d="M604.4,1113.0 H719.8 V1124.0 H835.2"/>
+<path d="M604.4,1113.0 H719.8 V1146.0 H835.2"/>
+<path d="M604.4,1113.0 H719.8 V1168.0 H835.2"/>
+<path d="M587.6,1300.0 H711.4 V1190.0 H835.2"/>
+<path d="M587.6,1300.0 H711.4 V1212.0 H835.2"/>
+<path d="M587.6,1300.0 H711.4 V1234.0 H835.2"/>
+<path d="M587.6,1300.0 H711.4 V1256.0 H835.2"/>
+<path d="M587.6,1300.0 H711.4 V1278.0 H835.2"/>
+<path d="M587.6,1300.0 H711.4 V1300.0 H835.2"/>
+<path d="M587.6,1300.0 H711.4 V1322.0 H835.2"/>
+<path d="M587.6,1300.0 H711.4 V1344.0 H835.2"/>
+<path d="M587.6,1300.0 H711.4 V1366.0 H835.2"/>
+<path d="M587.6,1300.0 H711.4 V1388.0 H835.2"/>
+<path d="M587.6,1300.0 H711.4 V1410.0 H835.2"/>
+<path d="M621.2,1509.0 H728.2 V1432.0 H835.2"/>
+<path d="M621.2,1509.0 H728.2 V1454.0 H835.2"/>
+<path d="M621.2,1509.0 H728.2 V1476.0 H835.2"/>
+<path d="M621.2,1509.0 H728.2 V1498.0 H835.2"/>
+<path d="M621.2,1509.0 H728.2 V1520.0 H835.2"/>
+<path d="M621.2,1509.0 H728.2 V1542.0 H835.2"/>
+<path d="M621.2,1509.0 H728.2 V1564.0 H835.2"/>
+<path d="M621.2,1509.0 H728.2 V1586.0 H835.2"/>
+<path d="M688.4,1663.0 H761.8 V1608.0 H835.2"/>
+<path d="M688.4,1663.0 H761.8 V1630.0 H835.2"/>
+<path d="M688.4,1663.0 H761.8 V1652.0 H835.2"/>
+<path d="M688.4,1663.0 H761.8 V1674.0 H835.2"/>
+<path d="M688.4,1663.0 H761.8 V1696.0 H835.2"/>
+<path d="M688.4,1663.0 H761.8 V1718.0 H835.2"/>
+<path d="M747.2,1762.0 H791.2 V1740.0 H835.2"/>
+<path d="M747.2,1762.0 H791.2 V1762.0 H835.2"/>
+<path d="M747.2,1762.0 H791.2 V1784.0 H835.2"/>
+<path d="M789.2,1839.0 H812.2 V1806.0 H835.2"/>
+<path d="M789.2,1839.0 H812.2 V1828.0 H835.2"/>
+<path d="M789.2,1839.0 H812.2 V1850.0 H835.2"/>
+<path d="M789.2,1839.0 H812.2 V1872.0 H835.2"/>
+</g>
+<g data-id="graficos-y-tecnicas-interactivas"><rect x="24.0" y="977.5" width="302.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="31.0" y="990.5" font-size="15" font-weight="bold">Gráficos y técnicas interactivas</text></g>
+<g data-id="cs-git-fundamentals"><rect x="372.0" y="125.0" width="358.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="379.0" y="138.0" font-size="14" font-weight="normal">GIT-Fundamentals  Conceptos fundamentales</text></g>
+<g data-id="cs-git-fundamentals#t01"><text x="842.2" y="28.0" font-size="12" font-weight="normal" font-style="italic">Uses of computer graphics and interactive techniques and their potential risks and abuses.</text></g>
+<g data-id="cs-git-fundamentals#t02"><text x="842.2" y="50.0" font-size="12" font-weight="normal" font-style="italic">Graphic output</text></g>
+<g data-id="cs-git-fundamentals#t03"><text x="842.2" y="72.0" font-size="12" font-weight="normal" font-style="italic">Human vision system</text></g>
+<g data-id="cs-git-fundamentals#t04"><text x="842.2" y="94.0" font-size="12" font-weight="normal" font-style="italic">Standard image formats</text></g>
+<g data-id="cs-git-fundamentals#t05"><text x="842.2" y="116.0" font-size="12" font-weight="normal" font-style="italic">Digitization of analog data</text></g>
+<g data-id="cs-git-fundamentals#t06"><text x="842.2" y="138.0" font-size="12" font-weight="normal" font-style="italic">Color models: additive (RGB), subtractive (CMYK), and color perception (HSV)</text></g>
+<g data-id="cs-git-fundamentals#t07"><text x="842.2" y="160.0" font-size="12" font-weight="normal" font-style="italic">Tradeoffs between storing image data and re-computing image data</text></g>
+<g data-id="cs-git-fundamentals#t08"><text x="842.2" y="182.0" font-size="12" font-weight="normal" font-style="italic">Spatialization: coordinate systems, absolute and relative positioning</text></g>
+<g data-id="cs-git-fundamentals#t09"><text x="842.2" y="204.0" font-size="12" font-weight="normal" font-style="italic">Animation as a sequence of still images</text></g>
+<g data-id="cs-git-fundamentals#t10"><text x="842.2" y="226.0" font-size="12" font-weight="normal" font-style="italic">Applied interactive graphics (e.g., processing, python)</text></g>
+<g data-id="cs-git-fundamentals#t11"><text x="842.2" y="248.0" font-size="12" font-weight="normal" font-style="italic">Display characteristics (protocols and ports)</text></g>
+<g data-id="cs-git-visualization"><rect x="372.0" y="323.0" width="282.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="379.0" y="336.0" font-size="14" font-weight="normal">GIT-Visualization  Visualización</text></g>
+<g data-id="cs-git-visualization#t01"><text x="842.2" y="270.0" font-size="12" font-weight="normal" font-style="italic">Scientific Data Visualization and Information Visualization</text></g>
+<g data-id="cs-git-visualization#t02"><text x="842.2" y="292.0" font-size="12" font-weight="normal" font-style="italic">Visualization techniques</text></g>
+<g data-id="cs-git-visualization#t03"><text x="842.2" y="314.0" font-size="12" font-weight="normal" font-style="italic">Visualization pipeline</text></g>
+<g data-id="cs-git-visualization#t04"><text x="842.2" y="336.0" font-size="12" font-weight="normal" font-style="italic">Common data formats (e.g., HDF, netCDF, geotiff, GeoJSON, shape files, raw binary, JSON, CSV, plain text)</text></g>
+<g data-id="cs-git-visualization#t05"><text x="842.2" y="358.0" font-size="12" font-weight="normal" font-style="italic">High-dimensional data handling techniques</text></g>
+<g data-id="cs-git-visualization#t06"><text x="842.2" y="380.0" font-size="12" font-weight="normal" font-style="italic">Perceptual and cognitive foundations that drive visual abstractions.</text></g>
+<g data-id="cs-git-visualization#t07"><text x="842.2" y="402.0" font-size="12" font-weight="normal" font-style="italic">Design and evaluation of visualizations</text></g>
+<g data-id="cs-git-rendering"><rect x="372.0" y="444.0" width="308.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="379.0" y="457.0" font-size="14" font-weight="normal">GIT-Rendering  Renderizado aplicado</text></g>
+<g data-id="cs-git-rendering#t01"><text x="842.2" y="424.0" font-size="12" font-weight="normal" font-style="italic">Object and scene modeling</text></g>
+<g data-id="cs-git-rendering#t02"><text x="842.2" y="446.0" font-size="12" font-weight="normal" font-style="italic">Camera and projection modeling</text></g>
+<g data-id="cs-git-rendering#t03"><text x="842.2" y="468.0" font-size="12" font-weight="normal" font-style="italic">Radiometry and light models</text></g>
+<g data-id="cs-git-rendering#t04"><text x="842.2" y="490.0" font-size="12" font-weight="normal" font-style="italic">Rendering</text></g>
+<g data-id="cs-git-modeling"><rect x="372.0" y="554.0" width="291.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="379.0" y="567.0" font-size="14" font-weight="normal">GIT-Modeling  Modelado geométrico</text></g>
+<g data-id="cs-git-modeling#t01"><text x="842.2" y="512.0" font-size="12" font-weight="normal" font-style="italic">Basic geometric operations such as intersection calculation and proximity tests on 2D objects</text></g>
+<g data-id="cs-git-modeling#t02"><text x="842.2" y="534.0" font-size="12" font-weight="normal" font-style="italic">Surface representation/model</text></g>
+<g data-id="cs-git-modeling#t03"><text x="842.2" y="556.0" font-size="12" font-weight="normal" font-style="italic">Volumetric representation/model</text></g>
+<g data-id="cs-git-modeling#t04"><text x="842.2" y="578.0" font-size="12" font-weight="normal" font-style="italic">Procedural representation/model</text></g>
+<g data-id="cs-git-modeling#t05"><text x="842.2" y="600.0" font-size="12" font-weight="normal" font-style="italic">Multi-resolution modeling</text></g>
+<g data-id="cs-git-modeling#t06"><text x="842.2" y="622.0" font-size="12" font-weight="normal" font-style="italic">Reconstruction, e.g., 3D scanning, photogrammetry</text></g>
+<g data-id="cs-git-shading"><rect x="372.0" y="763.0" width="392.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="379.0" y="776.0" font-size="14" font-weight="normal">GIT-Shading  Sombreado y renderizado avanzado</text></g>
+<g data-id="cs-git-shading#t01"><text x="842.2" y="644.0" font-size="12" font-weight="normal" font-style="italic">Solutions and approximations to the rendering equation, for example</text></g>
+<g data-id="cs-git-shading#t02"><text x="842.2" y="666.0" font-size="12" font-weight="normal" font-style="italic">Time (motion blur), lens position (focus), and continuous frequency (color) and their impact on rendering</text></g>
+<g data-id="cs-git-shading#t03"><text x="842.2" y="688.0" font-size="12" font-weight="normal" font-style="italic">Shadow mapping</text></g>
+<g data-id="cs-git-shading#t04"><text x="842.2" y="710.0" font-size="12" font-weight="normal" font-style="italic">Occlusion culling</text></g>
+<g data-id="cs-git-shading#t05"><text x="842.2" y="732.0" font-size="12" font-weight="normal" font-style="italic">Bidirectional Scattering Distribution function (BSDF) theory and microfacets</text></g>
+<g data-id="cs-git-shading#t06"><text x="842.2" y="754.0" font-size="12" font-weight="normal" font-style="italic">Subsurface scattering</text></g>
+<g data-id="cs-git-shading#t07"><text x="842.2" y="776.0" font-size="12" font-weight="normal" font-style="italic">Area light sources</text></g>
+<g data-id="cs-git-shading#t08"><text x="842.2" y="798.0" font-size="12" font-weight="normal" font-style="italic">Hierarchical depth buffering</text></g>
+<g data-id="cs-git-shading#t09"><text x="842.2" y="820.0" font-size="12" font-weight="normal" font-style="italic">Image-based rendering</text></g>
+<g data-id="cs-git-shading#t10"><text x="842.2" y="842.0" font-size="12" font-weight="normal" font-style="italic">Non-photorealistic rendering</text></g>
+<g data-id="cs-git-shading#t11"><text x="842.2" y="864.0" font-size="12" font-weight="normal" font-style="italic">Realtime rendering</text></g>
+<g data-id="cs-git-shading#t12"><text x="842.2" y="886.0" font-size="12" font-weight="normal" font-style="italic">GPU architecture</text></g>
+<g data-id="cs-git-shading#t13"><text x="842.2" y="908.0" font-size="12" font-weight="normal" font-style="italic">Human visual systems including adaptation to light, sensitivity to noise, and flicker fusion</text></g>
+<g data-id="cs-git-animation"><rect x="372.0" y="972.0" width="341.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="379.0" y="985.0" font-size="14" font-weight="normal">GIT-Animation  Animación por computador</text></g>
+<g data-id="cs-git-animation#t01"><text x="842.2" y="930.0" font-size="12" font-weight="normal" font-style="italic">Principles of Animation: Squash and Stretch, Timing, Anticipation, Staging, Follow Through and Overlapping Action, Straight Ahead Action, and Pose-to-Pose Action, Slow In and Out, Arcs, Exaggeration, and</text></g>
+<g data-id="cs-git-animation#t02"><text x="842.2" y="952.0" font-size="12" font-weight="normal" font-style="italic">Types of animation</text></g>
+<g data-id="cs-git-animation#t03"><text x="842.2" y="974.0" font-size="12" font-weight="normal" font-style="italic">Key-frame animation</text></g>
+<g data-id="cs-git-animation#t04"><text x="842.2" y="996.0" font-size="12" font-weight="normal" font-style="italic">Forward and inverse kinematics</text></g>
+<g data-id="cs-git-animation#t05"><text x="842.2" y="1018.0" font-size="12" font-weight="normal" font-style="italic">Skinning algorithms</text></g>
+<g data-id="cs-git-animation#t06"><text x="842.2" y="1040.0" font-size="12" font-weight="normal" font-style="italic">Motion capture</text></g>
+<g data-id="cs-git-simulation"><rect x="372.0" y="1104.0" width="232.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="379.0" y="1117.0" font-size="14" font-weight="normal">GIT-Simulation  Simulación</text></g>
+<g data-id="cs-git-simulation#t01"><text x="842.2" y="1062.0" font-size="12" font-weight="normal" font-style="italic">Collision detection and response</text></g>
+<g data-id="cs-git-simulation#t02"><text x="842.2" y="1084.0" font-size="12" font-weight="normal" font-style="italic">Procedural animation using noise</text></g>
+<g data-id="cs-git-simulation#t03"><text x="842.2" y="1106.0" font-size="12" font-weight="normal" font-style="italic">Particle systems</text></g>
+<g data-id="cs-git-simulation#t04"><text x="842.2" y="1128.0" font-size="12" font-weight="normal" font-style="italic">Grid-based fluids</text></g>
+<g data-id="cs-git-simulation#t05"><text x="842.2" y="1150.0" font-size="12" font-weight="normal" font-style="italic">Heightfields</text></g>
+<g data-id="cs-git-simulation#t06"><text x="842.2" y="1172.0" font-size="12" font-weight="normal" font-style="italic">Rule-based systems (e.g., L-systems, space-colonizing systems, Game of Life)</text></g>
+<g data-id="cs-git-immersion"><rect x="372.0" y="1291.0" width="215.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="379.0" y="1304.0" font-size="14" font-weight="normal">GIT-Immersion  Inmersión</text></g>
+<g data-id="cs-git-immersion#t01"><text x="842.2" y="1194.0" font-size="12" font-weight="normal" font-style="italic">Immersion levels (i.e., Virtual Reality (VR), Augmented Reality (AR), and Mixed Reality (MR))</text></g>
+<g data-id="cs-git-immersion#t02"><text x="842.2" y="1216.0" font-size="12" font-weight="normal" font-style="italic">Definitions of and distinctions between immersion and presence</text></g>
+<g data-id="cs-git-immersion#t03"><text x="842.2" y="1238.0" font-size="12" font-weight="normal" font-style="italic">360 Video</text></g>
+<g data-id="cs-git-immersion#t04"><text x="842.2" y="1260.0" font-size="12" font-weight="normal" font-style="italic">Stereoscopic display</text></g>
+<g data-id="cs-git-immersion#t05"><text x="842.2" y="1282.0" font-size="12" font-weight="normal" font-style="italic">Viewer tracking</text></g>
+<g data-id="cs-git-immersion#t06"><text x="842.2" y="1304.0" font-size="12" font-weight="normal" font-style="italic">Time-critical rendering to achieve optimal Motion To Photon (MTP) latency</text></g>
+<g data-id="cs-git-immersion#t07"><text x="842.2" y="1326.0" font-size="12" font-weight="normal" font-style="italic">Distributed VR, collaboration over computer network</text></g>
+<g data-id="cs-git-immersion#t08"><text x="842.2" y="1348.0" font-size="12" font-weight="normal" font-style="italic">Presence and factors that impact level of immersion</text></g>
+<g data-id="cs-git-immersion#t09"><text x="842.2" y="1370.0" font-size="12" font-weight="normal" font-style="italic">3D interaction</text></g>
+<g data-id="cs-git-immersion#t10"><text x="842.2" y="1392.0" font-size="12" font-weight="normal" font-style="italic">Applications in medicine, simulation, training, and visualization</text></g>
+<g data-id="cs-git-immersion#t11"><text x="842.2" y="1414.0" font-size="12" font-weight="normal" font-style="italic">Safety in immersive applications</text></g>
+<g data-id="cs-git-interaction"><rect x="372.0" y="1500.0" width="249.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="379.0" y="1513.0" font-size="14" font-weight="normal">GIT-Interaction  Interacción</text></g>
+<g data-id="cs-git-interaction#t01"><text x="842.2" y="1436.0" font-size="12" font-weight="normal" font-style="italic">Event Driven Programming</text></g>
+<g data-id="cs-git-interaction#t02"><text x="842.2" y="1458.0" font-size="12" font-weight="normal" font-style="italic">Graphical User Interface (Single Channel)</text></g>
+<g data-id="cs-git-interaction#t03"><text x="842.2" y="1480.0" font-size="12" font-weight="normal" font-style="italic">Accessibility</text></g>
+<g data-id="cs-git-interaction#t04"><text x="842.2" y="1502.0" font-size="12" font-weight="normal" font-style="italic">Gestural Interfaces</text></g>
+<g data-id="cs-git-interaction#t05"><text x="842.2" y="1524.0" font-size="12" font-weight="normal" font-style="italic">Haptic Interfaces</text></g>
+<g data-id="cs-git-interaction#t06"><text x="842.2" y="1546.0" font-size="12" font-weight="normal" font-style="italic">Multimodal Interfaces</text></g>
+<g data-id="cs-git-interaction#t07"><text x="842.2" y="1568.0" font-size="12" font-weight="normal" font-style="italic">Head-worn Interfaces</text></g>
+<g data-id="cs-git-interaction#t08"><text x="842.2" y="1590.0" font-size="12" font-weight="normal" font-style="italic">Natural Language Interfaces</text></g>
+<g data-id="cs-git-image"><rect x="372.0" y="1654.0" width="316.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="379.0" y="1667.0" font-size="14" font-weight="normal">GIT-Image  Procesamiento de imágenes</text></g>
+<g data-id="cs-git-image#t01"><text x="842.2" y="1612.0" font-size="12" font-weight="normal" font-style="italic">Morphological operations</text></g>
+<g data-id="cs-git-image#t02"><text x="842.2" y="1634.0" font-size="12" font-weight="normal" font-style="italic">Color histograms</text></g>
+<g data-id="cs-git-image#t03"><text x="842.2" y="1656.0" font-size="12" font-weight="normal" font-style="italic">Image enhancement</text></g>
+<g data-id="cs-git-image#t04"><text x="842.2" y="1678.0" font-size="12" font-weight="normal" font-style="italic">Image restoration</text></g>
+<g data-id="cs-git-image#t05"><text x="842.2" y="1700.0" font-size="12" font-weight="normal" font-style="italic">Image coding</text></g>
+<g data-id="cs-git-image#t06"><text x="842.2" y="1722.0" font-size="12" font-weight="normal" font-style="italic">Connections to deep learning (e.g., Convolutional Neural Networks)</text></g>
+<g data-id="cs-git-physical"><rect x="372.0" y="1753.0" width="375.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="379.0" y="1766.0" font-size="14" font-weight="normal">GIT-Physical  Computación tangible y física</text></g>
+<g data-id="cs-git-physical#t01"><text x="842.2" y="1744.0" font-size="12" font-weight="normal" font-style="italic">Interaction with the physical world</text></g>
+<g data-id="cs-git-physical#t02"><text x="842.2" y="1766.0" font-size="12" font-weight="normal" font-style="italic">Connection to physical artifacts</text></g>
+<g data-id="cs-git-physical#t03"><text x="842.2" y="1788.0" font-size="12" font-weight="normal" font-style="italic">Internet of Things</text></g>
+<g data-id="cs-git-sep"><rect x="372.0" y="1830.0" width="417.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="379.0" y="1843.0" font-size="14" font-weight="normal">GIT-SEP  Sociedad, ética y profesión en gráficos</text></g>
+<g data-id="cs-git-sep#t01"><text x="842.2" y="1810.0" font-size="12" font-weight="normal" font-style="italic">Accessibility in immersive, interactive, and physical computing applications</text></g>
+<g data-id="cs-git-sep#t02"><text x="842.2" y="1832.0" font-size="12" font-weight="normal" font-style="italic">Ethics/privacy in graphics applications.</text></g>
+<g data-id="cs-git-sep#t03"><text x="842.2" y="1854.0" font-size="12" font-weight="normal" font-style="italic">Intellectual Property law as it relates to computer graphics and interactive techniques</text></g>
+<g data-id="cs-git-sep#t04"><text x="842.2" y="1876.0" font-size="12" font-weight="normal" font-style="italic">Current and past contributors to the field</text></g>
+</svg>

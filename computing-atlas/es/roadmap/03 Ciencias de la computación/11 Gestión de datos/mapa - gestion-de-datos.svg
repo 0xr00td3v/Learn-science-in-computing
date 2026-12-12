@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1988" height="2006" viewBox="0 0 1988 2006" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace">
+<!-- generado por sistema/motor/roadmap.py — no editar a mano: se regenera desde la estructura del vault -->
+<title>Gestión de datos</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g fill="none" stroke="#000000" stroke-width="1">
+<path d="M182.0,953.5 H205.0 V24.0 H228.0"/>
+<path d="M182.0,953.5 H205.0 V167.0 H228.0"/>
+<path d="M182.0,953.5 H205.0 V387.0 H228.0"/>
+<path d="M182.0,953.5 H205.0 V563.0 H228.0"/>
+<path d="M182.0,953.5 H205.0 V739.0 H228.0"/>
+<path d="M182.0,953.5 H205.0 V915.0 H228.0"/>
+<path d="M182.0,953.5 H205.0 V1069.0 H228.0"/>
+<path d="M182.0,953.5 H205.0 V1223.0 H228.0"/>
+<path d="M182.0,953.5 H205.0 V1421.0 H228.0"/>
+<path d="M182.0,953.5 H205.0 V1619.0 H228.0"/>
+<path d="M182.0,953.5 H205.0 V1729.0 H228.0"/>
+<path d="M182.0,953.5 H205.0 V1773.0 H228.0"/>
+<path d="M182.0,953.5 H205.0 V1883.0 H228.0"/>
+<path d="M603.2,24.0 H693.4 V24.0 H783.6"/>
+<path d="M712.4,167.0 H748.0 V46.0 H783.6"/>
+<path d="M712.4,167.0 H748.0 V68.0 H783.6"/>
+<path d="M712.4,167.0 H748.0 V90.0 H783.6"/>
+<path d="M712.4,167.0 H748.0 V112.0 H783.6"/>
+<path d="M712.4,167.0 H748.0 V134.0 H783.6"/>
+<path d="M712.4,167.0 H748.0 V156.0 H783.6"/>
+<path d="M712.4,167.0 H748.0 V178.0 H783.6"/>
+<path d="M712.4,167.0 H748.0 V200.0 H783.6"/>
+<path d="M712.4,167.0 H748.0 V222.0 H783.6"/>
+<path d="M712.4,167.0 H748.0 V244.0 H783.6"/>
+<path d="M712.4,167.0 H748.0 V266.0 H783.6"/>
+<path d="M712.4,167.0 H748.0 V288.0 H783.6"/>
+<path d="M494.0,387.0 H638.8 V310.0 H783.6"/>
+<path d="M494.0,387.0 H638.8 V332.0 H783.6"/>
+<path d="M494.0,387.0 H638.8 V354.0 H783.6"/>
+<path d="M494.0,387.0 H638.8 V376.0 H783.6"/>
+<path d="M494.0,387.0 H638.8 V398.0 H783.6"/>
+<path d="M494.0,387.0 H638.8 V420.0 H783.6"/>
+<path d="M494.0,387.0 H638.8 V442.0 H783.6"/>
+<path d="M494.0,387.0 H638.8 V464.0 H783.6"/>
+<path d="M594.8,563.0 H689.2 V486.0 H783.6"/>
+<path d="M594.8,563.0 H689.2 V508.0 H783.6"/>
+<path d="M594.8,563.0 H689.2 V530.0 H783.6"/>
+<path d="M594.8,563.0 H689.2 V552.0 H783.6"/>
+<path d="M594.8,563.0 H689.2 V574.0 H783.6"/>
+<path d="M594.8,563.0 H689.2 V596.0 H783.6"/>
+<path d="M594.8,563.0 H689.2 V618.0 H783.6"/>
+<path d="M594.8,563.0 H689.2 V640.0 H783.6"/>
+<path d="M561.2,739.0 H672.4 V662.0 H783.6"/>
+<path d="M561.2,739.0 H672.4 V684.0 H783.6"/>
+<path d="M561.2,739.0 H672.4 V706.0 H783.6"/>
+<path d="M561.2,739.0 H672.4 V728.0 H783.6"/>
+<path d="M561.2,739.0 H672.4 V750.0 H783.6"/>
+<path d="M561.2,739.0 H672.4 V772.0 H783.6"/>
+<path d="M561.2,739.0 H672.4 V794.0 H783.6"/>
+<path d="M561.2,739.0 H672.4 V816.0 H783.6"/>
+<path d="M586.4,915.0 H685.0 V838.0 H783.6"/>
+<path d="M586.4,915.0 H685.0 V860.0 H783.6"/>
+<path d="M586.4,915.0 H685.0 V882.0 H783.6"/>
+<path d="M586.4,915.0 H685.0 V904.0 H783.6"/>
+<path d="M586.4,915.0 H685.0 V926.0 H783.6"/>
+<path d="M586.4,915.0 H685.0 V948.0 H783.6"/>
+<path d="M586.4,915.0 H685.0 V970.0 H783.6"/>
+<path d="M586.4,915.0 H685.0 V992.0 H783.6"/>
+<path d="M620.0,1069.0 H701.8 V1014.0 H783.6"/>
+<path d="M620.0,1069.0 H701.8 V1036.0 H783.6"/>
+<path d="M620.0,1069.0 H701.8 V1058.0 H783.6"/>
+<path d="M620.0,1069.0 H701.8 V1080.0 H783.6"/>
+<path d="M620.0,1069.0 H701.8 V1102.0 H783.6"/>
+<path d="M620.0,1069.0 H701.8 V1124.0 H783.6"/>
+<path d="M443.6,1223.0 H613.6 V1146.0 H783.6"/>
+<path d="M443.6,1223.0 H613.6 V1168.0 H783.6"/>
+<path d="M443.6,1223.0 H613.6 V1190.0 H783.6"/>
+<path d="M443.6,1223.0 H613.6 V1212.0 H783.6"/>
+<path d="M443.6,1223.0 H613.6 V1234.0 H783.6"/>
+<path d="M443.6,1223.0 H613.6 V1256.0 H783.6"/>
+<path d="M443.6,1223.0 H613.6 V1278.0 H783.6"/>
+<path d="M443.6,1223.0 H613.6 V1300.0 H783.6"/>
+<path d="M611.6,1421.0 H697.6 V1322.0 H783.6"/>
+<path d="M611.6,1421.0 H697.6 V1344.0 H783.6"/>
+<path d="M611.6,1421.0 H697.6 V1366.0 H783.6"/>
+<path d="M611.6,1421.0 H697.6 V1388.0 H783.6"/>
+<path d="M611.6,1421.0 H697.6 V1410.0 H783.6"/>
+<path d="M611.6,1421.0 H697.6 V1432.0 H783.6"/>
+<path d="M611.6,1421.0 H697.6 V1454.0 H783.6"/>
+<path d="M611.6,1421.0 H697.6 V1476.0 H783.6"/>
+<path d="M611.6,1421.0 H697.6 V1498.0 H783.6"/>
+<path d="M611.6,1421.0 H697.6 V1520.0 H783.6"/>
+<path d="M510.8,1619.0 H647.2 V1542.0 H783.6"/>
+<path d="M510.8,1619.0 H647.2 V1564.0 H783.6"/>
+<path d="M510.8,1619.0 H647.2 V1586.0 H783.6"/>
+<path d="M510.8,1619.0 H647.2 V1608.0 H783.6"/>
+<path d="M510.8,1619.0 H647.2 V1630.0 H783.6"/>
+<path d="M510.8,1619.0 H647.2 V1652.0 H783.6"/>
+<path d="M510.8,1619.0 H647.2 V1674.0 H783.6"/>
+<path d="M510.8,1619.0 H647.2 V1696.0 H783.6"/>
+<path d="M662.0,1729.0 H722.8 V1718.0 H783.6"/>
+<path d="M662.0,1729.0 H722.8 V1740.0 H783.6"/>
+<path d="M737.6,1773.0 H760.6 V1762.0 H783.6"/>
+<path d="M737.6,1773.0 H760.6 V1784.0 H783.6"/>
+<path d="M611.6,1883.0 H697.6 V1806.0 H783.6"/>
+<path d="M611.6,1883.0 H697.6 V1828.0 H783.6"/>
+<path d="M611.6,1883.0 H697.6 V1850.0 H783.6"/>
+<path d="M611.6,1883.0 H697.6 V1872.0 H783.6"/>
+<path d="M611.6,1883.0 H697.6 V1894.0 H783.6"/>
+<path d="M611.6,1883.0 H697.6 V1916.0 H783.6"/>
+<path d="M611.6,1883.0 H697.6 V1938.0 H783.6"/>
+<path d="M611.6,1883.0 H697.6 V1960.0 H783.6"/>
+</g>
+<g data-id="gestion-de-datos"><rect x="24.0" y="944.5" width="158.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="31.0" y="957.5" font-size="15" font-weight="bold">Gestión de datos</text></g>
+<g data-id="cs-dm-data"><rect x="228.0" y="15.0" width="375.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="235.0" y="28.0" font-size="14" font-weight="normal">DM-Data  Papel de los datos y ciclo de vida</text></g>
+<g data-id="cs-dm-data#t01"><text x="790.6" y="28.0" font-size="12" font-weight="normal" font-style="italic">The Data Life Cycle: Creation-Processing-Review/Reporting-Retention/Retrieval-Destruction (See also: SEP-Context, SEP-Ethical-Analysis, SEP-Professional-Ethics</text></g>
+<g data-id="cs-dm-core"><rect x="228.0" y="158.0" width="484.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="235.0" y="171.0" font-size="14" font-weight="normal">DM-Core  Conceptos básicos de sistemas de bases de datos</text></g>
+<g data-id="cs-dm-core#t01"><text x="790.6" y="50.0" font-size="12" font-weight="normal" font-style="italic">Purpose and advantages of database systems</text></g>
+<g data-id="cs-dm-core#t02"><text x="790.6" y="72.0" font-size="12" font-weight="normal" font-style="italic">Components of database systems</text></g>
+<g data-id="cs-dm-core#t03"><text x="790.6" y="94.0" font-size="12" font-weight="normal" font-style="italic">Design of core DBMS functions (e.g., query mechanisms, transaction management, buffer management, access methods)</text></g>
+<g data-id="cs-dm-core#t04"><text x="790.6" y="116.0" font-size="12" font-weight="normal" font-style="italic">Database architecture, data independence, and data abstraction</text></g>
+<g data-id="cs-dm-core#t05"><text x="790.6" y="138.0" font-size="12" font-weight="normal" font-style="italic">Transaction management</text></g>
+<g data-id="cs-dm-core#t06"><text x="790.6" y="160.0" font-size="12" font-weight="normal" font-style="italic">Normalization</text></g>
+<g data-id="cs-dm-core#t07"><text x="790.6" y="182.0" font-size="12" font-weight="normal" font-style="italic">Approaches for managing large volumes of data (e.g., NoSQL database systems, use of MapReduce)</text></g>
+<g data-id="cs-dm-core#t08"><text x="790.6" y="204.0" font-size="12" font-weight="normal" font-style="italic">How to support CRUD-only applications</text></g>
+<g data-id="cs-dm-core#t09"><text x="790.6" y="226.0" font-size="12" font-weight="normal" font-style="italic">Distributed databases/cloud-based systems</text></g>
+<g data-id="cs-dm-core#t10"><text x="790.6" y="248.0" font-size="12" font-weight="normal" font-style="italic">Structured, semi-structured, and unstructured data</text></g>
+<g data-id="cs-dm-core#t11"><text x="790.6" y="270.0" font-size="12" font-weight="normal" font-style="italic">Use of a declarative query language</text></g>
+<g data-id="cs-dm-core#t12"><text x="790.6" y="292.0" font-size="12" font-weight="normal" font-style="italic">Systems supporting structured and/or stream content</text></g>
+<g data-id="cs-dm-modeling"><rect x="228.0" y="378.0" width="266.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="235.0" y="391.0" font-size="14" font-weight="normal">DM-Modeling  Modelado de datos</text></g>
+<g data-id="cs-dm-modeling#t01"><text x="790.6" y="314.0" font-size="12" font-weight="normal" font-style="italic">Data modeling</text></g>
+<g data-id="cs-dm-modeling#t02"><text x="790.6" y="336.0" font-size="12" font-weight="normal" font-style="italic">Relational data model</text></g>
+<g data-id="cs-dm-modeling#t03"><text x="790.6" y="358.0" font-size="12" font-weight="normal" font-style="italic">Conceptual models (e.g., entity-relationship, UML diagrams)</text></g>
+<g data-id="cs-dm-modeling#t04"><text x="790.6" y="380.0" font-size="12" font-weight="normal" font-style="italic">Semi-structured data models (expressed using DTD, XML, or JSON Schema, for example)</text></g>
+<g data-id="cs-dm-modeling#t05"><text x="790.6" y="402.0" font-size="12" font-weight="normal" font-style="italic">Spreadsheet models</text></g>
+<g data-id="cs-dm-modeling#t06"><text x="790.6" y="424.0" font-size="12" font-weight="normal" font-style="italic">Object-oriented models</text></g>
+<g data-id="cs-dm-modeling#t07"><text x="790.6" y="446.0" font-size="12" font-weight="normal" font-style="italic">New features in SQL</text></g>
+<g data-id="cs-dm-modeling#t08"><text x="790.6" y="468.0" font-size="12" font-weight="normal" font-style="italic">Specialized Data Modeling topics</text></g>
+<g data-id="cs-dm-relational"><rect x="228.0" y="554.0" width="366.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="235.0" y="567.0" font-size="14" font-weight="normal">DM-Relational  Bases de datos relacionales</text></g>
+<g data-id="cs-dm-relational#t01"><text x="790.6" y="490.0" font-size="12" font-weight="normal" font-style="italic">Entity and referential integrity: Candidate key, superkeys</text></g>
+<g data-id="cs-dm-relational#t02"><text x="790.6" y="512.0" font-size="12" font-weight="normal" font-style="italic">Relational database design</text></g>
+<g data-id="cs-dm-relational#t03"><text x="790.6" y="534.0" font-size="12" font-weight="normal" font-style="italic">Mapping conceptual schema to a relational schema</text></g>
+<g data-id="cs-dm-relational#t04"><text x="790.6" y="556.0" font-size="12" font-weight="normal" font-style="italic">Physical database design: file and storage structures</text></g>
+<g data-id="cs-dm-relational#t05"><text x="790.6" y="578.0" font-size="12" font-weight="normal" font-style="italic">Introduction to Functional dependency theory</text></g>
+<g data-id="cs-dm-relational#t06"><text x="790.6" y="600.0" font-size="12" font-weight="normal" font-style="italic">Normalization Theory</text></g>
+<g data-id="cs-dm-relational#t07"><text x="790.6" y="622.0" font-size="12" font-weight="normal" font-style="italic">Functional dependency theory</text></g>
+<g data-id="cs-dm-relational#t08"><text x="790.6" y="644.0" font-size="12" font-weight="normal" font-style="italic">Normalization theory</text></g>
+<g data-id="cs-dm-querying"><rect x="228.0" y="730.0" width="333.2" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="235.0" y="743.0" font-size="14" font-weight="normal">DM-Querying  Construcción de consultas</text></g>
+<g data-id="cs-dm-querying#t01"><text x="790.6" y="666.0" font-size="12" font-weight="normal" font-style="italic">SQL Query Formation</text></g>
+<g data-id="cs-dm-querying#t02"><text x="790.6" y="688.0" font-size="12" font-weight="normal" font-style="italic">Relational Algebra</text></g>
+<g data-id="cs-dm-querying#t03"><text x="790.6" y="710.0" font-size="12" font-weight="normal" font-style="italic">SQL</text></g>
+<g data-id="cs-dm-querying#t04"><text x="790.6" y="732.0" font-size="12" font-weight="normal" font-style="italic">Relational Calculus</text></g>
+<g data-id="cs-dm-querying#t05"><text x="790.6" y="754.0" font-size="12" font-weight="normal" font-style="italic">QBE and 4th-generation environments</text></g>
+<g data-id="cs-dm-querying#t06"><text x="790.6" y="776.0" font-size="12" font-weight="normal" font-style="italic">Different ways to invoke non-procedural queries in conventional languages</text></g>
+<g data-id="cs-dm-querying#t07"><text x="790.6" y="798.0" font-size="12" font-weight="normal" font-style="italic">Introduction to other major query languages (e.g., XPATH, SPARQL)</text></g>
+<g data-id="cs-dm-querying#t08"><text x="790.6" y="820.0" font-size="12" font-weight="normal" font-style="italic">Stored procedures</text></g>
+<g data-id="cs-dm-processing"><rect x="228.0" y="906.0" width="358.4" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="235.0" y="919.0" font-size="14" font-weight="normal">DM-Processing  Procesamiento de consultas</text></g>
+<g data-id="cs-dm-processing#t01"><text x="790.6" y="842.0" font-size="12" font-weight="normal" font-style="italic">Page structures</text></g>
+<g data-id="cs-dm-processing#t02"><text x="790.6" y="864.0" font-size="12" font-weight="normal" font-style="italic">Index structures</text></g>
+<g data-id="cs-dm-processing#t03"><text x="790.6" y="886.0" font-size="12" font-weight="normal" font-style="italic">File structures</text></g>
+<g data-id="cs-dm-processing#t04"><text x="790.6" y="908.0" font-size="12" font-weight="normal" font-style="italic">Algorithms for query operators</text></g>
+<g data-id="cs-dm-processing#t05"><text x="790.6" y="930.0" font-size="12" font-weight="normal" font-style="italic">Query transformations</text></g>
+<g data-id="cs-dm-processing#t06"><text x="790.6" y="952.0" font-size="12" font-weight="normal" font-style="italic">Query optimization</text></g>
+<g data-id="cs-dm-processing#t07"><text x="790.6" y="974.0" font-size="12" font-weight="normal" font-style="italic">Parallel Query Processing (e.g., parallel scan, parallel join, parallel aggregation)</text></g>
+<g data-id="cs-dm-processing#t08"><text x="790.6" y="996.0" font-size="12" font-weight="normal" font-style="italic">Database tuning/performance</text></g>
+<g data-id="cs-dm-internals"><rect x="228.0" y="1060.0" width="392.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="235.0" y="1073.0" font-size="14" font-weight="normal">DM-Internals  Funcionamiento interno del SGBD</text></g>
+<g data-id="cs-dm-internals#t01"><text x="790.6" y="1018.0" font-size="12" font-weight="normal" font-style="italic">DB Buffer Management</text></g>
+<g data-id="cs-dm-internals#t02"><text x="790.6" y="1040.0" font-size="12" font-weight="normal" font-style="italic">Transaction Management</text></g>
+<g data-id="cs-dm-internals#t03"><text x="790.6" y="1062.0" font-size="12" font-weight="normal" font-style="italic">Concurrency Control</text></g>
+<g data-id="cs-dm-internals#t04"><text x="790.6" y="1084.0" font-size="12" font-weight="normal" font-style="italic">Recovery Manager</text></g>
+<g data-id="cs-dm-internals#t05"><text x="790.6" y="1106.0" font-size="12" font-weight="normal" font-style="italic">Concurrency Control</text></g>
+<g data-id="cs-dm-internals#t06"><text x="790.6" y="1128.0" font-size="12" font-weight="normal" font-style="italic">Recovery Manager</text></g>
+<g data-id="cs-dm-nosql"><rect x="228.0" y="1214.0" width="215.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="235.0" y="1227.0" font-size="14" font-weight="normal">DM-NoSQL  Sistemas NoSQL</text></g>
+<g data-id="cs-dm-nosql#t01"><text x="790.6" y="1150.0" font-size="12" font-weight="normal" font-style="italic">Why NoSQL? (e.g., Impedance mismatch between Application [CRUD] and RDBMS)</text></g>
+<g data-id="cs-dm-nosql#t02"><text x="790.6" y="1172.0" font-size="12" font-weight="normal" font-style="italic">Key-Value and Document data model</text></g>
+<g data-id="cs-dm-nosql#t03"><text x="790.6" y="1194.0" font-size="12" font-weight="normal" font-style="italic">Storage systems (e.g., Key-Value systems, Data Lakes)</text></g>
+<g data-id="cs-dm-nosql#t04"><text x="790.6" y="1216.0" font-size="12" font-weight="normal" font-style="italic">Distribution Models (Sharding and Replication)</text></g>
+<g data-id="cs-dm-nosql#t05"><text x="790.6" y="1238.0" font-size="12" font-weight="normal" font-style="italic">Graph Databases</text></g>
+<g data-id="cs-dm-nosql#t06"><text x="790.6" y="1260.0" font-size="12" font-weight="normal" font-style="italic">Consistency Models (Update and Read, Quorum consistency, CAP theorem)</text></g>
+<g data-id="cs-dm-nosql#t07"><text x="790.6" y="1282.0" font-size="12" font-weight="normal" font-style="italic">Processing model (e.g., Map-Reduce, multi-stage map-reduce, incremental map-reduce)</text></g>
+<g data-id="cs-dm-nosql#t08"><text x="790.6" y="1304.0" font-size="12" font-weight="normal" font-style="italic">Case Studies: Cloud storage system (e.g., S3); Graph databases; When not to use NoSQL</text></g>
+<g data-id="cs-dm-security"><rect x="228.0" y="1412.0" width="383.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="235.0" y="1425.0" font-size="14" font-weight="normal">DM-Security  Seguridad y privacidad de datos</text></g>
+<g data-id="cs-dm-security#t01"><text x="790.6" y="1326.0" font-size="12" font-weight="normal" font-style="italic">Differences between data security and data privacy</text></g>
+<g data-id="cs-dm-security#t02"><text x="790.6" y="1348.0" font-size="12" font-weight="normal" font-style="italic">Protecting data and database systems from attacks, including injection attacks such as SQL injection</text></g>
+<g data-id="cs-dm-security#t03"><text x="790.6" y="1370.0" font-size="12" font-weight="normal" font-style="italic">Personally identifying information (PII) and its protection</text></g>
+<g data-id="cs-dm-security#t04"><text x="790.6" y="1392.0" font-size="12" font-weight="normal" font-style="italic">Ethical considerations in ensuring the security and privacy of data</text></g>
+<g data-id="cs-dm-security#t05"><text x="790.6" y="1414.0" font-size="12" font-weight="normal" font-style="italic">Need for, and different approaches to securing data at rest, in transit, and during processing</text></g>
+<g data-id="cs-dm-security#t06"><text x="790.6" y="1436.0" font-size="12" font-weight="normal" font-style="italic">Database auditing and its role in digital forensics</text></g>
+<g data-id="cs-dm-security#t07"><text x="790.6" y="1458.0" font-size="12" font-weight="normal" font-style="italic">Data inferencing and preventing attacks</text></g>
+<g data-id="cs-dm-security#t08"><text x="790.6" y="1480.0" font-size="12" font-weight="normal" font-style="italic">Laws and regulations governing data security and data privacy</text></g>
+<g data-id="cs-dm-security#t09"><text x="790.6" y="1502.0" font-size="12" font-weight="normal" font-style="italic">Typical risk factors and prevention measures for ensuring data integrity</text></g>
+<g data-id="cs-dm-security#t10"><text x="790.6" y="1524.0" font-size="12" font-weight="normal" font-style="italic">Ransomware and prevention of data loss and destruction Illustrative</text></g>
+<g data-id="cs-dm-analytics"><rect x="228.0" y="1610.0" width="282.8" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="235.0" y="1623.0" font-size="14" font-weight="normal">DM-Analytics  Analítica de datos</text></g>
+<g data-id="cs-dm-analytics#t01"><text x="790.6" y="1546.0" font-size="12" font-weight="normal" font-style="italic">Exploratory data techniques (motivation, representation, descriptive statistics, visualizations)</text></g>
+<g data-id="cs-dm-analytics#t02"><text x="790.6" y="1568.0" font-size="12" font-weight="normal" font-style="italic">Data science lifecycle: business understanding, data understanding, data preparation, modeling, evaluation, deployment, and user acceptance</text></g>
+<g data-id="cs-dm-analytics#t03"><text x="790.6" y="1590.0" font-size="12" font-weight="normal" font-style="italic">Data mining and machine learning algorithms: e.g., classification, clustering, association, regression</text></g>
+<g data-id="cs-dm-analytics#t04"><text x="790.6" y="1612.0" font-size="12" font-weight="normal" font-style="italic">Data acquisition and governance</text></g>
+<g data-id="cs-dm-analytics#t05"><text x="790.6" y="1634.0" font-size="12" font-weight="normal" font-style="italic">Data security and privacy considerations</text></g>
+<g data-id="cs-dm-analytics#t06"><text x="790.6" y="1656.0" font-size="12" font-weight="normal" font-style="italic">Data fairness and bias</text></g>
+<g data-id="cs-dm-analytics#t07"><text x="790.6" y="1678.0" font-size="12" font-weight="normal" font-style="italic">Data visualization techniques and their use in data analytics</text></g>
+<g data-id="cs-dm-analytics#t08"><text x="790.6" y="1700.0" font-size="12" font-weight="normal" font-style="italic">Entity Resolution</text></g>
+<g data-id="cs-dm-distributed"><rect x="228.0" y="1720.0" width="434.0" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="235.0" y="1733.0" font-size="14" font-weight="normal">DM-Distributed  Bases de datos distribuidas y nube</text></g>
+<g data-id="cs-dm-distributed#t01"><text x="790.6" y="1722.0" font-size="12" font-weight="normal" font-style="italic">Distributed DBMS</text></g>
+<g data-id="cs-dm-distributed#t02"><text x="790.6" y="1744.0" font-size="12" font-weight="normal" font-style="italic">Parallel DBMS</text></g>
+<g data-id="cs-dm-unstructured"><rect x="228.0" y="1764.0" width="509.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="235.0" y="1777.0" font-size="14" font-weight="normal">DM-Unstructured  Datos semiestructurados y no estructurados</text></g>
+<g data-id="cs-dm-unstructured#t01"><text x="790.6" y="1766.0" font-size="12" font-weight="normal" font-style="italic">Vectorized unstructured data (text, video, audio, etc.) and vector storage</text></g>
+<g data-id="cs-dm-unstructured#t02"><text x="790.6" y="1788.0" font-size="12" font-weight="normal" font-style="italic">Semi-structured databases (e.g., JSON)</text></g>
+<g data-id="cs-dm-sep"><rect x="228.0" y="1874.0" width="383.6" height="18" fill="#ffffff" stroke="#000000" stroke-width="0.8"/><text x="235.0" y="1887.0" font-size="14" font-weight="normal">DM-SEP  Sociedad, ética y profesión en datos</text></g>
+<g data-id="cs-dm-sep#t01"><text x="790.6" y="1810.0" font-size="12" font-weight="normal" font-style="italic">Issues related to scale</text></g>
+<g data-id="cs-dm-sep#t02"><text x="790.6" y="1832.0" font-size="12" font-weight="normal" font-style="italic">Data privacy overall</text></g>
+<g data-id="cs-dm-sep#t03"><text x="790.6" y="1854.0" font-size="12" font-weight="normal" font-style="italic">Data anonymity</text></g>
+<g data-id="cs-dm-sep#t04"><text x="790.6" y="1876.0" font-size="12" font-weight="normal" font-style="italic">Data ownership/custodianship</text></g>
+<g data-id="cs-dm-sep#t05"><text x="790.6" y="1898.0" font-size="12" font-weight="normal" font-style="italic">Intended and unintended applications of stored data</text></g>
+<g data-id="cs-dm-sep#t06"><text x="790.6" y="1920.0" font-size="12" font-weight="normal" font-style="italic">Reliability of data</text></g>
+<g data-id="cs-dm-sep#t07"><text x="790.6" y="1942.0" font-size="12" font-weight="normal" font-style="italic">Provenance, data lineage, and metadata management</text></g>
+<g data-id="cs-dm-sep#t08"><text x="790.6" y="1964.0" font-size="12" font-weight="normal" font-style="italic">Data security</text></g>
+</svg>

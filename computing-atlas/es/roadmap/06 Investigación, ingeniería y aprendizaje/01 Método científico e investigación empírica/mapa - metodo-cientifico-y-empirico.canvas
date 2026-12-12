@@ -1,0 +1,92 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "949eab93fd8ebc5b",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/01 Método científico e investigación empírica/Método científico e investigación empírica.md",
+   "x": 38,
+   "y": 171,
+   "width": 588,
+   "height": 50
+  },
+  {
+   "id": "3141d105dcba5759",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/01 Método científico e investigación empírica/SWE 18.4 - Métodos empíricos y técnicas experimentales.md",
+   "x": 739,
+   "y": 72,
+   "width": 688,
+   "height": 50
+  },
+  {
+   "id": "2fe4aac2c3482579",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/01 Método científico e investigación empírica/SWE 18.7 - Medición.md",
+   "x": 739,
+   "y": 138,
+   "width": 247,
+   "height": 50
+  },
+  {
+   "id": "871bd62b744b1052",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/01 Método científico e investigación empírica/SWE 18.9 - Análisis de causa raíz.md",
+   "x": 739,
+   "y": 204,
+   "width": 424,
+   "height": 50
+  },
+  {
+   "id": "fa4f3cfff0dfb9f4",
+   "type": "file",
+   "file": "roadmap/06 Investigación, ingeniería y aprendizaje/01 Método científico e investigación empírica/INV-01 - Revisión de literatura y lectura crítica.md",
+   "x": 739,
+   "y": 270,
+   "width": 625,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "e3836c2306f29092",
+   "fromNode": "949eab93fd8ebc5b",
+   "fromSide": "right",
+   "toNode": "3141d105dcba5759",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "5827137fe3161e93",
+   "fromNode": "949eab93fd8ebc5b",
+   "fromSide": "right",
+   "toNode": "2fe4aac2c3482579",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "998fead2fe4aaa85",
+   "fromNode": "949eab93fd8ebc5b",
+   "fromSide": "right",
+   "toNode": "871bd62b744b1052",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "cbc15d2ae4bd74ab",
+   "fromNode": "949eab93fd8ebc5b",
+   "fromSide": "right",
+   "toNode": "fa4f3cfff0dfb9f4",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

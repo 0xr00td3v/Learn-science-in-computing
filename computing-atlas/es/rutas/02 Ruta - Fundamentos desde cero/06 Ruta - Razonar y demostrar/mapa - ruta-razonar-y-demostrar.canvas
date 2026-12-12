@@ -1,0 +1,58 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "668d34805b69386d",
+   "type": "file",
+   "file": "rutas/02 Ruta - Fundamentos desde cero/06 Ruta - Razonar y demostrar/Ruta - Razonar y demostrar.md",
+   "x": 38,
+   "y": 105,
+   "width": 277,
+   "height": 50
+  },
+  {
+   "id": "e91286a5096945d3",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/01 Lógica y demostración/SWE 17.1 - Lógica básica.md",
+   "x": 408,
+   "y": 72,
+   "width": 348,
+   "height": 50
+  },
+  {
+   "id": "0affcfacb29fcf4b",
+   "type": "file",
+   "file": "roadmap/01 Fundamentos formales/01 Lógica y demostración/SWE 17.2 - Técnicas de demostración.md",
+   "x": 408,
+   "y": 138,
+   "width": 487,
+   "height": 50
+  }
+ ],
+ "edges": [
+  {
+   "id": "bb2788f4c425b915",
+   "fromNode": "668d34805b69386d",
+   "fromSide": "right",
+   "toNode": "e91286a5096945d3",
+   "toSide": "left",
+   "toEnd": "none"
+  },
+  {
+   "id": "43d2a9257a843e56",
+   "fromNode": "668d34805b69386d",
+   "fromSide": "right",
+   "toNode": "0affcfacb29fcf4b",
+   "toSide": "left",
+   "toEnd": "none"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "nodes": [
+  {
+   "id": "gen-aviso",
+   "type": "text",
+   "x": 24,
+   "y": -80,
+   "width": 560,
+   "height": 60,
+   "text": "Mapa generado por sistema/motor/roadmap.py. Para un diagrama propio, duplica este archivo en `trabajo/diagramas/`."
+  },
+  {
+   "id": "4552adb0b7eadad8",
+   "type": "file",
+   "file": "roadmap/04 Ingeniería de software/10 Ingeniería de sistemas/Ingeniería de sistemas.md",
+   "x": 38,
+   "y": 72,
+   "width": 318,
+   "height": 50
+  }
+ ],
+ "edges": []
+}
